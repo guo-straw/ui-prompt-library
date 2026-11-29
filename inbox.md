@@ -509,7 +509,8 @@
   ],
   "added_at": "2026-11-17T23:11:51+08:00",
   "source": "SpicyTater 抖音（2026-11-17 收集；视频未能播放，要点据页面文案与抖音章节要点摘录，非逐字原文）",
-  "source_video": "https://www.douyin.com/video/7682679805443149108"
+  "source_video": "https://www.douyin.com/video/7682679805443149108",
+  "verify_note": "2026-11-29 复核：仍留待验证——与 2026-11-24/11-27 各批同一阻塞（抖音网页无下载途径，无法取得视频文件截取 GIF/关键帧；本轮未重复尝试下载）；待用户从手机抖音 App 保存视频文件后补验；不许用生成图冒充。"
 }
 ```
 
@@ -535,7 +536,8 @@
   ],
   "added_at": "2026-11-17T23:11:51+08:00",
   "source": "SpicyTater 抖音（2026-11-17 收集；视频未能播放，要点据页面文案与抖音章节要点摘录，非逐字原文）",
-  "source_video": "https://www.douyin.com/video/7684165291919543586"
+  "source_video": "https://www.douyin.com/video/7684165291919543586",
+  "verify_note": "2026-11-29 复核：仍留待验证——与 2026-11-24/11-27 各批同一阻塞（抖音网页无下载途径，无法取得视频文件截取 GIF/关键帧；本轮未重复尝试下载）；待用户从手机抖音 App 保存视频文件后补验；不许用生成图冒充。"
 }
 ```
 
@@ -563,109 +565,13 @@
 来源核对：404 错误页见 Medium《Top 10 Easy Prompts for Professional UI Design with designer-skill》（第 10 条，搜索结果原文）与 Liniqo《404 page and error page design》（AI 生成器提示词与插画尺寸要点，搜索结果原文）；通知中心见 design.dev《Toast Notification Stack》提示词模板（四种类型、自动消失进度条）与 JSBits《Design a Notification Center & Toast System》（Toast + 持久通知中心双面结构，搜索结果原文）；搜索筛选见 21st.dev《Filter Menu》与《Search Results》组件说明（分组筛选、可移除 chips、清空全部、键盘导航，搜索结果原文）；学习仪表盘见 danbyers.ai《Build a Learning Dashboard with AI》（顶部四张数据卡+课程/项目进度+深色主题，搜索结果原文）；博客阅读页见同一 Medium 文第 6 条博客主页提示词与 NotVibesCoded UI 提示词库博客类（单栏阅读视图、吸顶目录，搜索结果原文）；活动票务见 Ticko 票务 App 案例研究（发现→详情→选座→结账→票据流程、分区配色选座）与 Showpass 选座地图指南（按票种分区定价、最佳座位推荐，搜索结果原文）。以上 6 条均为库里没有的页面/功能类型，只进待验证区；提示词按来源要点原创改写，标注「同类收集，非原作摘录」，不冒充原作逐字摘录。已与正式库 41 条 + 待验证区 49 条去重：404 与 detail-states-complete（通用空/加载/错误态）不同，是带品牌插画与找回路径的整页；通知中心与 spt-overlay-six（浮层选型）不同，是持久通知列表+Toast 双面系统；学习仪表盘与 saas-dashboard-linear（通用 SaaS 仪表盘）不同，是课程进度/连胜/学习时长场景；博客阅读页与 landing-editorial（杂志风落地页）不同，是长文阅读页而非营销落地页；活动票务与 ecom-checkout-flow（购物车到支付）不同，是选座地图+票种分区流程。
 
 
-#### 活动票务：分区选座+订单汇总 (`event-ticket-seat-picker`)
-
-```json
-{
-  "id": "event-ticket-seat-picker",
-  "title": "活动票务：分区选座+订单汇总",
-  "category": "电商零售",
-  "styles": [
-    "票务",
-    "选座",
-    "活动"
-  ],
-  "scenario": "做演唱会/演出/赛事票务 App，需要选座购票流程时",
-  "prompt": "Design a mobile event ticketing flow in five steps: 1) Discover — event list with poster, date, venue and starting price; 2) Event detail — one screen with date, venue map, short description, and the starting price with a pinned 'Pick a seat' button at the bottom; 3) Pick a seat — a venue seat map with color-coded zones (one color per ticket type, matching the zone list), quantity steppers beside each zone, best-available seat suggestions ranked and shown as a short list, accessible and limited-view seats clearly marked; 4) Checkout — order summary showing ticket types, quantities, tax and total before payment, with a timed hold on the selected seats; 5) Ticket — each ticket its own card with barcode and booking ID, swipeable if bought for friends. Keep the flow to a few taps, prices honest, and the selected seats always visible on the map.",
-  "prompt_zh": "活动票务五步：发现（海报+日期+场馆+起价）→详情（单屏+底部固定选座）→选座（分区配色座位图+数量步进+最佳座位推荐+无障碍/视线受限标注）→结账（税费明细+限时锁座）→票据（每张票独立条码卡、可滑动）。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-19T09:12:00+08:00",
-  "source": "Ticko 票务 App 案例研究（sigalih.com）+ Showpass《Seating maps and assigned seating》选座地图指南（搜索结果原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-19）"
-}
-```
 
 ## 2026-11-20 · 公开渠道新收集（5 条）
 
 来源核对：5 条原文均已打开核对，按要点改写（非逐字摘录）；与正式库 45 条 + 待验证区 51 条逐一去重，无重复。added_at 统一记本轮时间 2026-11-20T08:10:00+08:00。
 
-### 宠物领养滑动匹配 App (`mobile-pet-adoption-swipe`)
 
-```json
-{
-  "id": "mobile-pet-adoption-swipe",
-  "title": "宠物领养滑动匹配 App",
-  "category": "移动端App",
-  "styles": [
-    "滑动卡片",
-    "活泼",
-    "图片主导"
-  ],
-  "scenario": "宠物领养/收容所 App，用左右滑动匹配心仪宠物",
-  "prompt": "Design a mobile pet adoption app with a Tinder-style swipe experience: a stack of pet cards, each with a large pet photo, name, age, breed and a short funny one-line bio; drag a card left to pass or right to like — the card flies off with a slight rotation — or use the big heart and cross buttons below the stack. Liked pets go to a Matches tab; when both sides match, show a full-screen 'It's a match!' celebration with confetti and a 'Meet them' button. Add a Super Like star button that sends the card flying upward and marks the pet with a star in Matches. Warm, playful design: cream background, coral and amber accents, rounded 24px cards, friendly rounded type. Include filter chips (dog/cat, age, size) above the stack and a pet detail sheet (temperament, health status, shelter, adoption fee) on tap.",
-  "prompt_zh": "宠物领养滑动 App：左右滑动选宠物（照片+名字年龄品种+一句俏皮介绍），右滑喜欢进 Matches、双向匹配弹出庆祝屏，星标超喜欢可上滑飞出；顶部筛选 chips，点卡片看性格/健康/收容所/领养费详情，暖色活泼风。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-20T08:10:00+08:00",
-  "source": "Medium《I vibe coded Tinder for dogs in 2 minutes 38 seconds. Here is the exact prompt.》原文提示词核对改写，2026-11-20；https://medium.com/@ezzakyyy/i-vibe-coded-tinder-for-dogs-in-2-minutes-38-seconds-here-is-the-exact-prompt-0fd5d943328e"
-}
-```
 
-### 在线课程单节课播放页 (`edu-course-lesson-player`)
-
-```json
-{
-  "id": "edu-course-lesson-player",
-  "title": "在线课程单节课播放页",
-  "category": "移动端App",
-  "styles": [
-    "教育",
-    "视频播放",
-    "学习"
-  ],
-  "scenario": "在线教育 App 的单节课学习页（视频+笔记+讨论）",
-  "prompt": "Design a mobile online-course lesson screen: a 16:9 video player area on top with a large play button overlay, playback speed control and a progress bar with chapter markers; below it the lesson title, course name and instructor with avatar; a progress line 'Lesson 3 of 12' with a thin progress bar; a tab bar with four tabs — Overview, Notes, Resources, Discussion. Overview tab shows the lesson description, 3 key takeaways as bullets and a 'Next lesson' card; Notes tab has a timestamped note editor (tap a timestamp to jump the video); Resources tab lists downloadable files; Discussion tab shows a short Q&A thread. A sticky 'Mark Complete' button sits at the bottom. Clean academic design: white background, one deep-blue accent, readable 16px body text, generous spacing, no decorative gradients.",
-  "prompt_zh": "在线课程播放页：16:9 视频区带章节刻度进度条，下方课名/讲师/第 3/12 节进度，概览/笔记/资料/讨论四 tabs（笔记带时间戳可跳视频），底部吸底「标记完成」按钮，干净学术风。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-20T08:10:00+08:00",
-  "source": "GenDesigns《The Ultimate AI Design Prompt Library》第 103 条 iOS lesson/lecture screen 原文核对改写，2026-11-20；https://gendesigns.ai/blog/ai-design-prompt-library-100-prompts"
-}
-```
-
-### 健身房训练记录 App：动作库+组数+休息计时 (`mobile-gym-workout-logger`)
-
-```json
-{
-  "id": "mobile-gym-workout-logger",
-  "title": "健身房训练记录 App：动作库+组数+休息计时",
-  "category": "移动端App",
-  "styles": [
-    "健身",
-    "力量训练",
-    "深色"
-  ],
-  "scenario": "力量训练/去健身房时，边练边记录组数次数和组间休息",
-  "prompt": "Design a gym workout logger app for strength training: an exercise library screen with categories (Chest, Back, Legs, Arms) and filters, each exercise row showing name, muscle group and a small demo thumbnail; an active workout screen where the current exercise shows a large set table — set number, weight, reps — with tap-to-increment reps and quick weight stepper, a prominent rest timer between sets that counts down from 90s with a circular progress ring and auto-advances to the next set, and a big 'Finish set' button; a session summary with total volume, duration and personal records highlighted; a progress screen with weekly volume bar chart and strength trend lines. Dark theme with electric lime-green accent, huge glanceable numbers (reps/sets/time), minimum 56px tap targets, minimal typing — users are sweating and mid-workout. Distinct from a general health app: this is about logging sets and rest, not daily activity rings or sleep.",
-  "prompt_zh": "健身房训练记录：动作库按肌群分类筛选、训练中大字组数表（组/重量/次数点按递增）、90 秒组间休息计时圆环自动进下一组、练后总容量与 PR 汇总、周容量柱状图，深色+荧光绿大字大按钮，出汗时也能单手操作；与库里 mobile-health（日常活动圆环+睡眠）场景不同。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-20T08:10:00+08:00",
-  "source": "GenDesigns《Fitness App Design: Workout & Tracker UI with AI》Gym Workout Logger 原文提示词核对改写，2026-11-20；https://gendesigns.ai/design/fitness-app"
-}
-```
 
 ### 房地产看房 App：AI 搜房+约看房 (`mobile-real-estate-viewing`)
 
@@ -2832,5 +2738,263 @@
   ],
   "added_at": "2026-11-28T08:05:00+08:00",
   "source": "Motion Library No.234 滑動確認 Slide to Confirm（https://kittenjam-motion-library.vercel.app/fx/234/，2026-11-28 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+## 2026-11-28 · 公开渠道收集（空间自动收集轮次）
+
+来源：web 搜索公开渠道的 UI 提示词/组件说明页，均只看到搜索结果页正文片段，未逐字抄录原文；以下 5 条按主题原创改写成统一格式，标注「同类收集，非原作摘录」。与正式库及待验证区去重：计费页区别于已有 saas-settings-master-detail（设置主从布局）与 landing-pricing-saas（对外定价页）；命令面板、动态时间线、客服聊天窗、心愿单网格均无同场景同风格条目。
+
+#### SaaS 账单与订阅管理页 (`saas-billing-subscription`)
+
+```json
+{
+  "id": "saas-billing-subscription",
+  "title": "SaaS 账单与订阅管理页",
+  "category": "SaaS后台",
+  "styles": [
+    "企业级",
+    "表格密集",
+    "浅色"
+  ],
+  "scenario": "B2B SaaS 产品内「设置 → 账单/订阅」页：看当前套餐、用量、付款方式与发票记录",
+  "prompt": "Design a billing and subscription settings page for a B2B SaaS product (React + shadcn/ui, Stripe as payment provider): a current-plan card showing plan name, renewal date, seat count (e.g. using 8 of 10 seats) and a clear cancel/downgrade path; a usage meter showing consumption vs plan limit with an at-risk warning state when usage passes 80%; a plan comparison table for Starter / Pro / Business / Enterprise with upgrade CTAs and a proration note; a payment-methods section to add, set default and remove cards, with a card-expiry warning; a billing-history table with status badges (paid / pending / failed) and downloadable invoices, plus a tax ID field for EU VAT reverse charge. Include loading, empty and failed-payment states; mobile-responsive and keyboard accessible. Calm enterprise look: light neutral canvas, one indigo accent, hairline separators, tabular numerals for all amounts, 8px spacing grid.",
+  "prompt_zh": "SaaS 账单订阅页：当前套餐卡片（续费日/席位数/降级路径）+ 用量表（超 80% 告警）+ 四档套餐对比表 + 付款方式管理（过期提醒）+ 发票记录表（状态徽章/可下载），含加载、空态与支付失败态。",
+  "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+  ],
+  "added_at": "2026-11-28T09:15:00+08:00",
+  "source": "同类收集，非原作摘录。参考：mejba.me《Claude/ChatGPT Prompt to Build a SaaS Billing & Subscription Settings Screen》（https://www.mejba.me/prompts/saas-ui-billing-subscription-settings，2026-11-28 搜索结果页见其提示词要点）与 open-design.ai 订阅计费提示词页；按统一格式改写，未逐字摘录。"
+}
+```
+
+#### Cmd+K 命令面板（含 AI 问答）(`saas-command-palette`)
+
+```json
+{
+  "id": "saas-command-palette",
+  "title": "Cmd+K 命令面板（含 AI 问答）",
+  "category": "SaaS后台",
+  "styles": [
+    "极简",
+    "深色",
+    "效率工具"
+  ],
+  "scenario": "SaaS/效率工具内的全局快捷操作入口：按 Cmd+K 呼出，搜页面、跑操作或直接问 AI",
+  "prompt": "Design a global command palette for a SaaS app, opened anywhere with Cmd+K / Ctrl+K: a centered floating panel (max-width 640px) with a large search input at the top, grouped results below (Pages, Actions, Recent) with one icon, label and keyboard shortcut per row; arrow keys move the highlight, Enter runs the highlighted command, Esc closes, and focus is trapped inside while open. Add an Ask AI mode: pressing Tab switches to AI mode, where the answer streams in place with numbered source citations and runnable next-step actions (e.g. file a Linear issue, post to Slack); when no local result matches, fall back to an AI answer instead of an empty state. Dark floating surface with backdrop blur, 12px radius, subtle shadow, kbd-style shortcut chips, 150ms scale-and-fade open animation, full keyboard and screen-reader support (aria-activedescendant, roles).",
+  "prompt_zh": "Cmd+K 全局命令面板：分组搜索结果+快捷键提示+上下键导航，Tab 切 AI 问答模式，答案流式呈现并带编号引用与可执行下一步，暗色浮层+模糊背景。",
+  "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+  ],
+  "added_at": "2026-11-28T09:15:00+08:00",
+  "source": "同类收集，非原作摘录。参考：Arc UI《AI Command Palette: Cmd+K Search with Ask AI》（https://uiarc.dev/components/ai-command）与 Hyzer Labs《Command palette》模式页（https://design.hyzer.sh/docs/patterns/command-palette），2026-11-28 搜索结果页见其形态要点；按统一格式改写，未逐字摘录。"
+}
+```
+
+#### 动态时间线 / 审计日志 (`saas-activity-feed`)
+
+```json
+{
+  "id": "saas-activity-feed",
+  "title": "动态时间线 / 审计日志",
+  "category": "SaaS后台",
+  "styles": [
+    "极简",
+    "表格密集",
+    "专业"
+  ],
+  "scenario": "协作类 SaaS 里「谁在什么时候做了什么」的动态流：团队动态、审计历史或 AI 智能体操作记录",
+  "prompt": "Design an activity feed / audit log page for a SaaS product: a chronological timeline grouped by day, each entry written as one plain-language sentence — actor, action verb, object with a link to it, and relative time with the exact timestamp on hover (e.g. 'Ava Patel sent Invoice INV-00789 · 2h ago'). Entries carry compact status icons and labels (created / updated / deleted / failed / reverted), never color alone; group AI-agent runs into collapsible run cards showing the original request, who started it and the overall result, with nested tool calls one level deeper. Filters for date range, actor, action type and source (UI / API / system), plus full-text search and CSV/JSON export. A detail drawer for any event shows before/after diffs side by side. Include loading, empty and partial-data states. Clean professional look: light neutral canvas, hairline timeline spine, one accent color, tabular numerals for times and counts.",
+  "prompt_zh": "动态时间线/审计日志：按天分组的“谁做了什么”时间线，动词短句+对象链接+相对时间，状态图标配文字，AI 智能体操作按轮次折叠分组，支持按人/动作/来源筛选与导出。",
+  "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+  ],
+  "added_at": "2026-11-28T09:15:00+08:00",
+  "source": "同类收集，非原作摘录。参考：Morten A. Giraffe《Activity feed UI Prompt》（https://www.mortenagiraffe.com/journal/ui-prompt-library-for-vibe-coders/08-06-activity-feed）与 Designify Associates《Agent Activity Logs: Designing a Timeline Users Can Audit》（https://www.designifyassociates.com/blog/agent-activity-log-ui），2026-11-28 搜索结果页见其要点；按统一格式改写，未逐字摘录。"
+}
+```
+
+#### 客服聊天悬浮窗 (`saas-support-chat-widget`)
+
+```json
+{
+  "id": "saas-support-chat-widget",
+  "title": "客服聊天悬浮窗",
+  "category": "SaaS后台",
+  "styles": [
+    "圆润",
+    "浅色",
+    "对话式"
+  ],
+  "scenario": "网站/产品右下角的客服聊天入口：先由 AI 客服回答，答不上来转人工，附带转人工与工单",
+  "prompt": "Design a floating customer-support chat widget for a website: a round launcher button docked 24px from the bottom-right corner (16px on mobile) with an unread badge; tapping it opens a 380px-wide chat panel with a header (agent avatar, name, 'typically replies in ~20 min', online status dot), a message thread with clearly distinct incoming/outgoing bubbles, timestamps and read ticks, a three-dot typing indicator while the agent or AI replies, quick-reply chips for the three most-asked questions (billing, seats, exports), and a composer with attach-file and send buttons. The AI assistant answers first from the account context (real numbers for billing holds and seat counts, never a link to a help article) and, when it cannot answer, hands the thread to a human agent with the full transcript attached and says honestly when the human will reply. On mobile the panel becomes a full-height drawer. Calm trustworthy look: white panels, one blue accent, 16-22px radii, soft shadows, visible focus states, respects prefers-reduced-motion. Note: differs from saas-support-ticketing (工单列表管理) — this is the visitor-facing live chat widget.",
+  "prompt_zh": "客服聊天悬浮窗：右下角圆形入口+380px 对话面板，AI 先答（引用账户真实数据）、答不上来带完整记录转人工，快捷回复 chips、输入中指示器与已读标记，移动端变全高抽屉。",
+  "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+  ],
+  "added_at": "2026-11-28T09:15:00+08:00",
+  "source": "同类收集，非原作摘录。参考：Web Innoventix《Chat Support Widget》（https://webinnoventix.com/freecode/chat/chat-support-widget，附可复制提示词）与 OwnlyPlans《Customer support inbox》（https://ownlyplans.com/bhaskar/customer-support-inbox/），2026-11-28 搜索结果页见其要点；按统一格式改写，未逐字摘录。"
+}
+```
+
+#### 心愿单收藏网格页 (`ecom-wishlist-grid`)
+
+```json
+{
+  "id": "ecom-wishlist-grid",
+  "title": "心愿单收藏网格页",
+  "category": "电商零售",
+  "styles": [
+    "浅色",
+    "卡片",
+    "清新"
+  ],
+  "scenario": "电商 App/网站的「我的心愿单」页：用户点爱心收藏的商品集合，可批量加购、分组与分享",
+  "prompt": "Design a wishlist / saved-items page for an online store: a header with the page title, saved-item count and a prominent 'Add all to cart' button; a responsive product grid (4 columns on desktop, 3 on tablet, 2 then 1 on mobile) where each card shows a 4:5 product photo, name linked to the product page, price in tabular numerals, a small price-drop badge when the price has fallen since saving, an Add to cart button and a Remove link. Support drag-and-drop reordering of cards with a subtle scale-and-shadow lift while dragging, and let shoppers organize items into named lists (e.g. 'Gift ideas', 'Home') with a list switcher at the top. A heart button on product pages toggles items into the same list (aria-pressed) and the header shows a live saved-count badge. Include a warm empty state: a heart outline icon, one short line ('Nothing saved yet'), and a button back to the shop. Light airy look: white cards, one warm accent, 12-16px radii, soft shadows, 8px spacing grid.",
+  "prompt_zh": "心愿单收藏页：商品卡片网格（4:5 图+价格+加购/移除），支持拖拽排序与命名分组、降价徽章、“全部加购”按钮，空态带爱心图标与回商城入口。",
+  "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+  ],
+  "added_at": "2026-11-28T09:15:00+08:00",
+  "source": "同类收集，非原作摘录。参考：WebDevPuneet《Wishlist Page Template》（https://webdevpuneet.com/website-section-templates/wishlist-page/，附可复制提示词）与 VibeCodePack《E-Commerce & Sales UI Pack》第 12 条心愿单网格（https://www.vibecodepack.com/packs/ecommerce-sales-ui/），2026-11-28 搜索结果页见其要点；按统一格式改写，未逐字摘录。"
+}
+```
+
+## 2026-11-29 · Motion Library 收集（5 条进待验证区）
+
+来源：Motion Library 详情页点「複製 AI 提示詞」取原文（原文繁体中文照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）。与正式库 81 条 + 待验证区 106 条逐一去重：弹出视窗与待验证区 saas-modal-dialog-system（弹窗系统：三种尺寸底座+确认框+焦点/关闭/未保存规则）角度不同（前者是单弹窗开合动效，后者是全应用弹窗系统规范）保留；其余 4 条无同场景同风格条目。5 条均为动效类、无来源视频，按旧法生成验证；本轮验证额度已用满，5 条留待后续轮次。added_at 统一记本轮时间 2026-11-29T08:05:00+08:00。
+
+#### Motion Library：开关切换 Toggle Switch (`ml-toggle-switch`)
+
+```json
+{
+  "id": "ml-toggle-switch",
+  "title": "Motion Library：开关切换 Toggle Switch",
+  "category": "细节优化",
+  "styles": [
+    "开关",
+    "微交互",
+    "动效"
+  ],
+  "scenario": "App 设置页/表单里的开关控件，需要带弹性的开合动效时",
+  "prompt": "App 設定頁的開關：點擊時圓鈕從一側滑到另一側，滑動過程中圓鈕會先橫向拉長再縮回（像有彈性的果凍），抵達時略微過衝後定位；軌道同時切換成開啟狀態的強調色，關閉時回到低對比的狀態。約 0.35 秒。（CSS：button role=\"switch\"，圓鈕用 left 的 transition 搭配 cubic-bezier(.5,1.4,.5,1) 做過衝，另用 keyframes 在 50% 時加寬；記得更新 aria-checked）",
+  "prompt_zh": "开关切换：果冻弹性圆钮滑过轨道、过冲定位，轨道同步切强调色，约 0.35 秒。",
+  "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+  ],
+  "added_at": "2026-11-29T08:05:00+08:00",
+  "source": "Motion Library No.141 開關切換 Toggle Switch（https://kittenjam-motion-library.vercel.app/fx/141/，2026-11-29 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：弹出视窗 Modal Dialog (`ml-modal-dialog`)
+
+```json
+{
+  "id": "ml-modal-dialog",
+  "title": "Motion Library：弹出视窗 Modal Dialog",
+  "category": "细节优化",
+  "styles": [
+    "弹窗",
+    "动效",
+    "弹性"
+  ],
+  "scenario": "需要带弹性开合动效的确认/编辑弹窗时",
+  "prompt": "點擊按鈕後，背景加上一層半透明遮罩並輕微模糊（約 0.35 秒淡入），對話框從 90% 大小、略低於中心的位置以帶一點過衝的彈性浮到正中央，內容包含標題、說明與取消／確定兩顆按鈕；點擊遮罩或任一按鈕時，對話框淡出縮回、遮罩淡出。（CSS：開關一個 open class；遮罩 opacity + backdrop-filter:blur；對話框 transform:translate(-50%,-40%) scale(.9) → translate(-50%,-50%) scale(1)，transition cubic-bezier(.3,1.4,.5,1)；記得處理焦點與 Esc 鍵關閉）",
+  "prompt_zh": "弹出视窗：遮罩淡入+轻微模糊，对话框从 90% 带过冲弹性浮到正中，点遮罩或按钮淡出缩回。",
+  "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+  ],
+  "added_at": "2026-11-29T08:05:00+08:00",
+  "source": "Motion Library No.205 彈出視窗 Modal Dialog（https://kittenjam-motion-library.vercel.app/fx/205/，2026-11-29 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：分页标签切换 Directional Tabs (`ml-directional-tabs`)
+
+```json
+{
+  "id": "ml-directional-tabs",
+  "title": "Motion Library：分页标签切换 Directional Tabs",
+  "category": "细节优化",
+  "styles": [
+    "分页标签",
+    "方向感",
+    "动效"
+  ],
+  "scenario": "多页签内容区切换，需要用滑动方向表达前后顺序时",
+  "prompt": "一組分頁標籤，點選其他分頁時，標籤下方的底線指示器平滑滑到新標籤並調整成它的寬度；內容區依切換方向滑動——往右邊的分頁切時，舊內容往左滑出淡出、新內容從右側滑入淡入，往左切則相反，讓使用者感受到分頁的前後順序。約 0.45 秒。（GSAP：比較新舊索引決定方向 d，舊內容 xPercent → -30×d 並淡出後移除，新內容從 xPercent 30×d 進來；指示器用 offsetLeft / offsetWidth 設定 transform 與 width）",
+  "prompt_zh": "分页标签切换：底线指示器平滑滑到新标签并适配宽度，内容按切换方向滑入滑出，约 0.45 秒。",
+  "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+  ],
+  "added_at": "2026-11-29T08:05:00+08:00",
+  "source": "Motion Library No.207 分頁標籤切換 Directional Tabs（https://kittenjam-motion-library.vercel.app/fx/207/，2026-11-29 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：手风琴问答 Accordion FAQ (`ml-accordion-faq`)
+
+```json
+{
+  "id": "ml-accordion-faq",
+  "title": "Motion Library：手风琴问答 Accordion FAQ",
+  "category": "细节优化",
+  "styles": [
+    "手风琴",
+    "问答",
+    "展开收起"
+  ],
+  "scenario": "常见问题列表，一次只展开一题时",
+  "prompt": "常見問題列表，每題右側有一個加號；點開某一題時，答案區的高度從 0 平滑展開到內容高度（不是瞬間跳出），加號同時旋轉 135 度變成叉叉，其他已展開的題目同步收起，一次只開一題。約 0.45 秒、緩入緩出。（CSS：答案外層 display:grid + grid-template-rows:0fr → 1fr 的 transition，內層 overflow:hidden；加號用兩條線組成並 rotate；也可用 details/summary 搭配 JS）",
+  "prompt_zh": "手风琴问答：答案区高度从 0 平滑展开，加号旋 135° 变叉叉，一次只开一题，约 0.45 秒缓入缓出。",
+  "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+  ],
+  "added_at": "2026-11-29T08:05:00+08:00",
+  "source": "Motion Library No.206 手風琴問答 Accordion FAQ（https://kittenjam-motion-library.vercel.app/fx/206/，2026-11-29 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：几何载入动画 Geometric Loader (`ml-geometric-loader`)
+
+```json
+{
+  "id": "ml-geometric-loader",
+  "title": "Motion Library：几何载入动画 Geometric Loader",
+  "category": "细节优化",
+  "styles": [
+    "载入动画",
+    "几何",
+    "循环"
+  ],
+  "scenario": "需要比转圈更有性格的加载提示时",
+  "prompt": "載入中提示：三個描邊的幾何圖形（圓形、方形、三角形）排成一列，依序像波浪一樣先壓扁蓄力、跳起並翻轉 360 度、落地時再壓扁回彈，循環播放，比一般轉圈圖示更有個性。（CSS：同一組 keyframes 包含 scale 壓扁、translateY 跳起、rotate 翻轉，三個圖形用 animation-delay 錯開 0.18 秒）",
+  "prompt_zh": "几何载入动画：圆/方/三角三描边图形排成一列，依序压扁蓄力、跳起翻转 360°、落地回弹，循环播放。",
+  "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+  ],
+  "added_at": "2026-11-29T08:05:00+08:00",
+  "source": "Motion Library No.200 幾何載入動畫 Geometric Loader（https://kittenjam-motion-library.vercel.app/fx/200/，2026-11-29 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）"
 }
 ```

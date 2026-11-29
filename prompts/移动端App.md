@@ -95,3 +95,54 @@ Design a calendar/scheduling screen: a top bar with month/week toggle, prev/next
 ```
 
 **中文说明**：日历/日程屏：顶栏月周切换+前后翻页+今天+新建、左侧可选小月历、主网格 7 列日期格或周视图时间列、事件按类型配色、今天高亮，移动端优先、大点击区。
+## 宠物领养滑动匹配 App (`mobile-pet-adoption-swipe`)
+
+![生成验证效果图](../previews/mobile-pet-adoption-swipe.png)
+
+生成验证：✅ 2026-11-29 通过 — 生成图为宠物领养滑动页：宠物卡片堆叠（柯基大图+Peanut, 2y/Corgi Mix/一句俏皮介绍）、顶部筛选 chips（Dogs/Cats/Age/Size）、Pass/星标 Super Like/爱心 Like 三按钮、Swipe/Matches 顶部切换、奶油底+珊瑚/琥珀强调色、圆角卡片，通过
+
+- 风格：滑动卡片 / 活泼 / 图片主导
+- 场景：宠物领养/收容所 App，用左右滑动匹配心仪宠物
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a mobile pet adoption app with a Tinder-style swipe experience: a stack of pet cards, each with a large pet photo, name, age, breed and a short funny one-line bio; drag a card left to pass or right to like — the card flies off with a slight rotation — or use the big heart and cross buttons below the stack. Liked pets go to a Matches tab; when both sides match, show a full-screen 'It's a match!' celebration with confetti and a 'Meet them' button. Add a Super Like star button that sends the card flying upward and marks the pet with a star in Matches. Warm, playful design: cream background, coral and amber accents, rounded 24px cards, friendly rounded type. Include filter chips (dog/cat, age, size) above the stack and a pet detail sheet (temperament, health status, shelter, adoption fee) on tap.
+```
+
+**中文说明**：宠物领养滑动 App：左右滑动选宠物（照片+名字年龄品种+一句俏皮介绍），右滑喜欢进 Matches、双向匹配弹出庆祝屏，星标超喜欢可上滑飞出；顶部筛选 chips，点卡片看性格/健康/收容所/领养费详情，暖色活泼风。
+## 在线课程单节课播放页 (`edu-course-lesson-player`)
+
+![生成验证效果图](../previews/edu-course-lesson-player.png)
+
+生成验证：✅ 2026-11-29 通过 — 生成图为在线课程播放页：16:9 视频区带大播放键、1x 倍速与章节刻度进度条、课名+课程/讲师头像、Lesson 3 of 12 + 25% 进度条、概览/笔记/资料/讨论四 tabs（概览含课程简介+3 条要点+下一课卡片）、底部吸底 Mark Complete 按钮、白底+深蓝强调色，通过（小瑕疵：视频区背景文字为模糊帧，不影响版式特征）
+
+- 风格：教育 / 视频播放 / 学习
+- 场景：在线教育 App 的单节课学习页（视频+笔记+讨论）
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a mobile online-course lesson screen: a 16:9 video player area on top with a large play button overlay, playback speed control and a progress bar with chapter markers; below it the lesson title, course name and instructor with avatar; a progress line 'Lesson 3 of 12' with a thin progress bar; a tab bar with four tabs — Overview, Notes, Resources, Discussion. Overview tab shows the lesson description, 3 key takeaways as bullets and a 'Next lesson' card; Notes tab has a timestamped note editor (tap a timestamp to jump the video); Resources tab lists downloadable files; Discussion tab shows a short Q&A thread. A sticky 'Mark Complete' button sits at the bottom. Clean academic design: white background, one deep-blue accent, readable 16px body text, generous spacing, no decorative gradients.
+```
+
+**中文说明**：在线课程播放页：16:9 视频区带章节刻度进度条，下方课名/讲师/第 3/12 节进度，概览/笔记/资料/讨论四 tabs（笔记带时间戳可跳视频），底部吸底「标记完成」按钮，干净学术风。
+## 健身房训练记录 App：动作库+组数+休息计时 (`mobile-gym-workout-logger`)
+
+![生成验证效果图](../previews/mobile-gym-workout-logger.png)
+
+生成验证：✅ 2026-11-29 通过 — 生成图为健身房训练记录页：深色+荧光绿、Active Workout（Bench Press 胸肌/杠铃/Set 2 of 3）、组间休息计时大圆环 1:28 带 Auto-advances 提示、组数表（组/重量/次数步进器，当前组高亮）、Quick weight 快捷按钮、大号 Finish Set 按钮，通过（小瑕疵：第 3 组行组号重复显示为两个 3，不影响功能特征）
+
+- 风格：健身 / 力量训练 / 深色
+- 场景：力量训练/去健身房时，边练边记录组数次数和组间休息
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a gym workout logger app for strength training: an exercise library screen with categories (Chest, Back, Legs, Arms) and filters, each exercise row showing name, muscle group and a small demo thumbnail; an active workout screen where the current exercise shows a large set table — set number, weight, reps — with tap-to-increment reps and quick weight stepper, a prominent rest timer between sets that counts down from 90s with a circular progress ring and auto-advances to the next set, and a big 'Finish set' button; a session summary with total volume, duration and personal records highlighted; a progress screen with weekly volume bar chart and strength trend lines. Dark theme with electric lime-green accent, huge glanceable numbers (reps/sets/time), minimum 56px tap targets, minimal typing — users are sweating and mid-workout. Distinct from a general health app: this is about logging sets and rest, not daily activity rings or sleep.
+```
+
+**中文说明**：健身房训练记录：动作库按肌群分类筛选、训练中大字组数表（组/重量/次数点按递增）、90 秒组间休息计时圆环自动进下一组、练后总容量与 PR 汇总、周容量柱状图，深色+荧光绿大字大按钮，出汗时也能单手操作；与库里 mobile-health（日常活动圆环+睡眠）场景不同。

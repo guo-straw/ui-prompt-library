@@ -573,55 +573,7 @@
 
 
 
-### 房地产看房 App：AI 搜房+约看房 (`mobile-real-estate-viewing`)
 
-```json
-{
-  "id": "mobile-real-estate-viewing",
-  "title": "房地产看房 App：AI 搜房+约看房",
-  "category": "移动端App",
-  "styles": [
-    "房产",
-    "图片主导",
-    "简洁"
-  ],
-  "scenario": "找房/买房 App：搜房、看房源详情、预约实地看房",
-  "prompt": "Design a mobile real estate app for finding and viewing homes: a photo-led discovery home screen with large property photos, price, bedrooms, area and location on each card, plus filter chips for budget, bedrooms and must-haves and a map toggle that shows listings as pins; an AI-assisted search where the user describes their ideal home in plain words ('quiet, two bedrooms, near a park, under $400k'), the assistant asks one focused follow-up and turns the answer into editable criteria chips the user can review — no unexplained match scores; a property detail screen that presents the essentials first (price, rooms, area, amenities, neighbourhood notes) before a prominent 'Book a viewing' button; a short viewing flow asking for preferred date, time and visit type (in person / video call), ending on a confirmation screen that says the request was sent and the agent still needs to confirm. Warm minimal design: pale surfaces, rounded property cards, one warm-orange accent for primary actions, restrained typography, quiet and trustworthy.",
-  "prompt_zh": "房产看房 App：照片主导的房源发现+地图找房、说人话的 AI 搜房（追问一句后转成可编辑的条件 chips，不给玄学匹配分）、详情页先给关键信息再约看房、选日期时间与看房方式后确认待中介回复，米白底+暖橙强调色。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-20T08:10:00+08:00",
-  "source": "Luay AlRahahleh《Real Estate App UI/UX — Daira》设计概念原文核对，按要点改写（非逐字摘录），2026-11-20；https://luay.info/daira/"
-}
-```
-
-### 电商 AR 试穿：商品页试穿入口与试穿屏 (`ecom-ar-tryon-product`)
-
-```json
-{
-  "id": "ecom-ar-tryon-product",
-  "title": "电商 AR 试穿：商品页试穿入口与试穿屏",
-  "category": "电商零售",
-  "styles": [
-    "AR试穿",
-    "电商",
-    "转化"
-  ],
-  "scenario": "眼镜/美妆/配饰电商商品页，加 AR 虚拟试穿时",
-  "prompt": "Design an e-commerce product page with AR virtual try-on for glasses/cosmetics/accessories: in the product catalog, every try-on-enabled product card carries a visible 'Available for try-on' tag; on the product detail page, a clear high-contrast 'Try it on' button (mirror or brush icon + text, contrast at least 4.5:1) sits within 650px of the top of the screen, below but never overshadowing the 'Add to cart' button; tapping it opens the try-on screen where the product is applied to the live camera view immediately — no extra steps; the try-on screen keeps an 'Add to cart' button with price and size options visible so the user can buy without leaving; below the try-on area show a small recommendation row ('Recommended for you') suggesting the best-fitting products to avoid choice overload. Mobile-first layout, fast-loading compressed 3D assets, trust signals (ratings, returns policy) near the try-on area. Do not present the AR preview as proof of fit — keep the size chart visible.",
-  "prompt_zh": "电商 AR 试穿：可试穿商品卡带「可试穿」标签、详情页 650px 内放高对比「试一试」按钮（不抢加购按钮风头）、点开立即上脸不用多余步骤、试穿屏保留加购按钮与价格尺码、下方给少量推荐防选择困难，附尺码表不把预览当合身保证。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-20T08:10:00+08:00",
-  "source": "Banuba《Ecommerce UX & UI Design: How AR Try-On Improves Engagement and Sales》试穿 UI 最佳实践原文核对，按要点改写（非逐字摘录），2026-11-20；https://www.banuba.com/blog/ecommerce-ui-design-best-practices-for-augmented-reality"
-}
-```
 
 ## 2026-11-20 · 公开渠道收集（Achraf Arabi 22 风格库 / Medium 加载态实测 / n8n 工作流画布）
 
@@ -629,65 +581,7 @@
 
 ### 本批新增待验证条目（5 条）
 
-#### 黏土拟态落地页 (`landing-claymorphism`)
 
-```json
-{
-  "id": "landing-claymorphism",
-  "title": "黏土拟态落地页",
-  "category": "落地页官网",
-  "styles": [
-    "黏土拟态",
-    "柔和立体",
-    "落地页"
-  ],
-  "scenario": "儿童、游戏、健康类产品落地页想要柔软可触的黏土质感时",
-  "prompt": "Design a landing page in Claymorphism style: everything looks like soft, inflated modelling clay you could press with a finger. Layout: a centred hero with one large matte 3D clay object beside the headline, then floating cards with at least 32px of space between them and few elements per section. Type: Fredoka semi-bold for headings (48-72px), Nunito for body, rounded letterforms only. Colour: pale base #F4EEFF, three pastel accents — pink #FFB8D9, mint #A8E6CF, periwinkle #B5C7FF — text in deep plum #2B2340, never pure black; the primary button uses the strongest pastel. Surfaces: corner radius 28-40px on everything; every card uses the same three shadows — a soft drop shadow (0 18px 40px at 18% opacity), an inner highlight at the top left (inset 6px 6px 12px white at 70%) and an inner shade at the bottom right (inset -8px -8px 16px black at 8%); no borders. Images: matte 3D clay renders, one per section, all lit from the same side. Motion: the hero object floats 6-8px on a slow 4-second loop; buttons squash to 96% when pressed and spring back; cards rise 4px on hover. One primary action per screen, body text at least 16px with 4.5:1 contrast, Lucide icons only, no emoji; respect prefers-reduced-motion.",
-  "prompt_zh": "黏土拟态落地页：#F4EEFF 淡底+三色粉彩、圆角 28–40px、每张卡同一组三重阴影（外投影+左上内高光+右下内暗角）、无边框，3D 黏土物 4 秒缓浮、按钮按压缩 96% 回弹。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Framer"
-  ],
-  "group": {
-    "id": "landing-styles",
-    "name": "落地页官网 · 风格组"
-  },
-  "variant_label": "黏土拟态",
-  "added_at": "2026-11-20T09:15:00+08:00",
-  "source": "Achraf Arabi《22 website style prompts》Claymorphism 模板原文核对，按要点改写（非逐字摘录），2026-11-20；https://www.achref.dev/resources/style-prompts"
-}
-```
-
-#### Y2K 液态铬落地页 (`landing-y2k-chrome`)
-
-```json
-{
-  "id": "landing-y2k-chrome",
-  "title": "Y2K 液态铬落地页",
-  "category": "落地页官网",
-  "styles": [
-    "Y2K",
-    "液态铬",
-    "复古未来"
-  ],
-  "scenario": "时尚、美妆、音乐、Z 世代产品落地页想要 2000 年千禧复古未来感时",
-  "prompt": "Design a landing page in Y2K aesthetic: the year-2000 internet — glossy bubbles, iridescent stickers, pixel type and pop-up windows. Layout: a playful hero with one big glossy word, sticker elements around it, and content inside retro 'window' frames with blue title bars and small square buttons. Type: Syne extra-bold for headings, DM Sans for body, Silkscreen only for tiny pixel labels and tags. Colour: baby pink #FFB3DE, baby blue #A6D8FF, lilac #CBB6FF, chrome silver and white; iridescent gradients only on stickers, never behind text. Surfaces: glossy pill buttons with a white highlight ellipse on top; sticker shapes (stars, hearts, butterflies) with a white outline. Images: flash-photography portraits and products, chrome hearts and stars, iridescent 3D bubbles. Motion: stickers twinkle and bob in place; buttons bounce on hover; one thin marquee band of text. One primary action per screen, body text at least 16px with 4.5:1 contrast, Lucide icons only, no emoji; respect prefers-reduced-motion.",
-  "prompt_zh": "Y2K 液态铬落地页：粉蓝紫+铬银、Syne 粗体标题+Silkscreen 像素小标签、光泽药丸按钮配白色高光椭圆、内容装进复古蓝标题栏窗口、贴纸星星爱心白边闪烁浮动，彩虹渐变只用在贴纸上不垫正文。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Framer"
-  ],
-  "group": {
-    "id": "landing-styles",
-    "name": "落地页官网 · 风格组"
-  },
-  "variant_label": "Y2K液态铬",
-  "added_at": "2026-11-20T09:15:00+08:00",
-  "source": "Achraf Arabi《22 website style prompts》Y2K Aesthetic 模板原文核对，按要点改写（非逐字摘录），2026-11-20；https://www.achref.dev/resources/style-prompts"
-}
-```
 
 #### 像素风落地页 (`landing-pixel-art`)
 
@@ -2996,5 +2890,266 @@
   ],
   "added_at": "2026-11-29T08:05:00+08:00",
   "source": "Motion Library No.200 幾何載入動畫 Geometric Loader（https://kittenjam-motion-library.vercel.app/fx/200/，2026-11-29 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+## 2026-11-29 · 公开渠道收集（空间自动收集轮次，第二轮）
+
+来源核对：持久设计指令见 Livery《How to Make Lovable, Bolt and v0 Apps Look Custom》（2026-11-26 更新，搜索结果原文）与 Sam Vllaco《Lovable App Looks Generic? 7 Fixes to Paste In》（搜索结果原文）；SaaS 新手引导清单见 mejba.me《B2B Onboarding Flow Designer》模板要点与 yeshbe《In-Product Tours and Onboarding Checklists Guide》首跑清单模式（搜索结果原文）；表单行内校验见 reform.app《How Inline Validation Improves Form UX》与 fatcow《How to Design Inline Form Validation That Helps Users Instead of Frustrating Them》（搜索结果原文）；落地页证言区见 VibeCodingEngineer《AI Prompts for Cleaner UI Generation》Hero + proof + CTA 配方（搜索结果原文）；空状态插画见 GenPrompto《12 Midjourney Prompts for UI Design Concepts》第 10 条（搜索结果原文）。以上 5 条提示词均按来源要点原创改写，标注「同类收集，非原作摘录」，不冒充原作逐字摘录。Designify Associates《UI Design Prompts for v0 and Lovable: 30 That Produce Better Layouts》一文因域名 DNS 无法解析（浏览器 2026-11-29 09:12–09:13 多次尝试均 name_not_resolved），未读到原文，未采用该文内容。
+
+已与正式库 81 条 + 待验证区 111 条逐一去重，无重复：持久设计指令与 detail-design-direction-first（一次性定方向简报）不同，是写进项目指令、每轮生成都生效的规则块；新手引导清单与 mobile-onboarding-flow（移动端 4 步滑动引导）不同，是 Web SaaS 常驻任务清单；表单校验与 saas-form-builder（表单搭建器）不同，是校验时机、文案与无障碍规则；证言区与 landing-ai-product（hero 内 logo 墙）不同，是带引言卡的独立社会证明区；空状态插画与 detail-states-complete（空状态整屏布局）不同，是插画资产生成提示词。
+
+### 本批新增待验证条目（5 条）
+
+#### 持久设计指令：写进项目指令、每轮都生效 (`detail-persistent-design-instructions`)
+
+```json
+{
+  "id": "detail-persistent-design-instructions",
+  "title": "持久设计指令：写进项目指令、每轮都生效",
+  "category": "细节优化",
+  "styles": [
+    "设计指令",
+    "去AI味",
+    "持久规则"
+  ],
+  "scenario": "每次改动后风格总跑偏、想让同一套设计规则对项目里每一次生成都生效时",
+  "prompt": "Write the design down once, in the place your builder reads on every prompt — Lovable Project Settings → Instructions, Bolt Project Knowledge, or v0 Instructions (up to 10,000 characters) — so every later change inherits it instead of drifting back to defaults. Keep it short: colours by role with hex values (background, surface one step off background, text near-black, muted text, one border value everywhere, one brand accent for primary actions, links and selected states only); type (one family, sizes 13/15/18/24/36/56, headings weight 600 with tighter tracking as they grow, body 16px+ at line-height 1.5); shape and space (radius 12px cards and 999px buttons, spacing on a 4px grid, sections 96px apart, hairline borders instead of shadows, max content width 1200px, reading text 680px); and a Never list (no gradients, no coloured shadows, no second accent colour, don't put every block in an identical card). End with: 'Follow these rules on every screen and every change.'",
+  "prompt_zh": "持久设计指令：把按角色分的颜色、字阶、圆角间距、Never 清单写进 Lovable Instructions / Bolt Knowledge / v0 Instructions，让项目里每一次生成都沿用同一套规则、不再漂回默认脸。",
+  "tools": [
+    "Lovable",
+    "Bolt",
+    "v0"
+  ],
+  "added_at": "2026-11-29T09:25:00+08:00",
+  "source": "Livery《How to Make Lovable, Bolt and v0 Apps Look Custom》（2026-11-26 更新）与 Sam Vllaco《Lovable App Looks Generic? 7 Fixes to Paste In》，搜索结果原文核对，2026-11-29；按要点原创改写，同类收集，非原作摘录"
+}
+```
+
+#### SaaS 新手引导清单：常驻任务清单推向首次价值 (`saas-onboarding-checklist`)
+
+```json
+{
+  "id": "saas-onboarding-checklist",
+  "title": "SaaS 新手引导清单：常驻任务清单推向首次价值",
+  "category": "SaaS后台",
+  "styles": [
+    "新手引导",
+    "任务清单",
+    "激活"
+  ],
+  "scenario": "B2B SaaS 新用户首次进入产品、需要几步配置才能用到核心价值时",
+  "prompt": "Design a first-run onboarding checklist for a B2B SaaS product that lives as a persistent widget near the primary navigation (not a blocking modal): 4-7 tasks, each deep-linking to where it gets done, with a progress bar that counts only real value steps — never filler like 'add a profile photo'. Tasks: connect a data source (offer CSV upload, API/OAuth connection, manual entry, plus sample datasets so value shows before work); create the first project/dashboard with live data (the activation metric); invite teammates only after the first success (bulk email invite, shareable link, role per invitee). Each completed task gets a check and a short confirmation; finishing all shows a small celebration and next-step suggestions, then the checklist collapses away. Rules: never gate product access behind completed onboarding, every wizard step skippable, no mandatory video tutorials, contextual help as tooltips not modals, checklist content adapts by role.",
+  "prompt_zh": "SaaS 新手引导清单：导航旁常驻 4–7 项任务+进度条（只计真实价值步骤），接数据源/建首个项目/首见价值后再邀人，全做完小庆祝后收起；绝不拿引导挡住产品入口、每步都可跳过。",
+  "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+  ],
+  "added_at": "2026-11-29T09:25:00+08:00",
+  "source": "mejba.me《B2B Onboarding Flow Designer》模板要点与 yeshbe《In-Product Tours and Onboarding Checklists Guide》首跑清单模式，搜索结果原文核对，2026-11-29；按要点原创改写，同类收集，非原作摘录"
+}
+```
+
+#### 表单行内校验：失焦才报错、改对立刻消 (`detail-form-validation-inline`)
+
+```json
+{
+  "id": "detail-form-validation-inline",
+  "title": "表单行内校验：失焦才报错、改对立刻消",
+  "category": "细节优化",
+  "styles": [
+    "表单校验",
+    "行内反馈",
+    "无障碍"
+  ],
+  "scenario": "长表单填到提交才爆一堆错、用户反复返工时",
+  "prompt": "Design inline form validation that feels like guidance, not punishment: stay silent while the user is typing a field for the first time; validate on blur for most fields (email, name, phone, ZIP, date, required fields); once an error is shown, re-check live while the user fixes it so the message clears the moment the input becomes valid; use live feedback only where it helps — password strength meter, character counts, username availability. Error messages sit directly below the field and say what went wrong and how to fix it, with an example when needed ('Enter a 10-digit U.S. phone number, like 555-123-4567'), never just 'Invalid input'; don't clear the user's wrong input, and don't flag untouched required fields until submit, when everything is re-validated as a safety net. Show state with colour + icon + text together (red + exclamation for error, green check for success, amber triangle for warning), never colour alone; show success checks only for fields with complex rules, not obvious ones. Accessibility: aria-invalid on error fields, aria-describedby linking input to its message, aria-live='polite' announcements, and keep layout stable so fields don't jump when messages appear.",
+  "prompt_zh": "表单行内校验：首次输入保持安静、失焦才报错，改错时实时复核、改对立刻消；错误贴在字段下方、说清错在哪与怎么改（带例子），颜色+图标+文字三重提示，aria 播报，布局不跳动。",
+  "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+  ],
+  "added_at": "2026-11-29T09:25:00+08:00",
+  "source": "reform.app《How Inline Validation Improves Form UX》与 fatcow《How to Design Inline Form Validation That Helps Users Instead of Frustrating Them》，搜索结果原文核对，2026-11-29；按要点原创改写，同类收集，非原作摘录"
+}
+```
+
+#### 落地页证言区：引言卡+评分+客户墙 (`landing-testimonial-proof`)
+
+```json
+{
+  "id": "landing-testimonial-proof",
+  "title": "落地页证言区：引言卡+评分+客户墙",
+  "category": "落地页官网",
+  "styles": [
+    "客户证言",
+    "社会证明",
+    "落地页"
+  ],
+  "scenario": "落地页需要用真实客户背书建立信任、而不是自夸式功能罗列时",
+  "prompt": "Design a social-proof section for a landing page, placed after the hero and features: a slim metric strip first (overall rating like 4.9/5, number of teams, one outcome stat — never invent metrics unless labelled demo), then three testimonial cards in one row, each with a quote of 25 words or fewer in the customer's own words about one concrete outcome, a 5-star row, and an attribution line with avatar, name, role and company. Add one featured longer quote above or beside the row for the strongest story. Below the cards, a customer logo wall in a single muted colour, logos evenly spaced and clearly smaller than the quotes so proof, not branding, leads. Cards share the page's radius, spacing and type scale; keep one primary CTA at the end of the section.",
+  "prompt_zh": "落地页证言区：先放评分+团队数+成果数据条，再三张引言卡（≤25 词引言+五星+头像姓名职位公司），配一条重点长引言与单色客户 logo 墙，用客户原话讲具体成果。",
+  "tools": [
+    "v0",
+    "Lovable",
+    "Framer"
+  ],
+  "added_at": "2026-11-29T09:25:00+08:00",
+  "source": "VibeCodingEngineer《AI Prompts for Cleaner UI Generation》Hero + proof + CTA 配方，搜索结果原文核对，2026-11-29；按要点原创改写，同类收集，非原作摘录"
+}
+```
+
+#### 空状态插画三件套：收件箱/无结果/已完成 (`detail-empty-state-illustration`)
+
+```json
+{
+  "id": "detail-empty-state-illustration",
+  "title": "空状态插画三件套：收件箱/无结果/已完成",
+  "category": "细节优化",
+  "styles": [
+    "空状态插画",
+    "插画生成",
+    "扁平"
+  ],
+  "scenario": "需要给空收件箱、无搜索结果、清单完成三种空状态配一套风格统一的小插画时",
+  "prompt": "A set of three friendly spot illustrations for empty states in an app: an empty inbox, no search results, and a finished checklist. Flat vector style, soft pastel colours, rounded shapes, white background, no text. Keep one consistent character and prop language across all three so they read as a set, with generous negative space so each still works small inside the app. Each illustration should communicate its state at a glance without words — an open empty box, a magnifier over nothing, a checklist with every box ticked.",
+  "prompt_zh": "空状态插画三件套：空收件箱、无搜索结果、清单已完成，扁平矢量+柔和粉彩+圆润造型、白底无字，同一套角色与道具语言，留白充足、放小也看得清。",
+  "tools": [
+    "Midjourney",
+    "即梦"
+  ],
+  "added_at": "2026-11-29T09:25:00+08:00",
+  "source": "GenPrompto《12 Midjourney Prompts for UI Design Concepts》第 10 条空状态插画，搜索结果原文核对，2026-11-29；按要点原创改写，同类收集，非原作摘录；本条是插画资产生成提示词，与正式库 detail-states-complete 的空状态整屏布局不同"
+}
+```
+
+## 2026-11-30 · Motion Library 收集（5 条进待验证区）
+
+来源：Motion Library 详情页点「複製 AI 提示詞」取原文（原文繁体中文照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明）；与正式库 85 条 + 待验证区 112 条逐一去重：数字累加与正式库 detail-tabular-nums（等宽数字静态规则）不同（前者是数字滚动累加+进度条同步的动效）；其余 4 条无同场景同风格条目。5 条均为动效类、无来源视频，按旧法生成验证；本轮验证额度已用满，5 条留待后续轮次。added_at 统一记本轮时间 2026-11-30T08:05:00+08:00。
+
+#### Motion Library：數字累加 Number Counter (`ml-number-counter`)
+
+```json
+{
+  "id": "ml-number-counter",
+  "title": "Motion Library：數字累加 Number Counter",
+  "category": "细节优化",
+  "styles": [
+    "数字累加",
+    "动效",
+    "数据"
+  ],
+  "scenario": "数据仪表盘/统计卡片里的关键数字，希望从 0 滚动累加到目标值并同步进度条时",
+  "prompt": "標籤下方的大數字從 0 快速累加到 128,450，越接近終點越慢，下方進度條同步填滿，停留後淡出重來，數字用等寬數字。（GSAP：tween 一個物件數值 + onUpdate 寫入 toLocaleString，ease power3.out）",
+  "prompt_zh": "数字累加：标签下大数字从 0 快速累加到目标值、越接近越慢，下方进度条同步填满，停留后淡出重来，等宽数字。",
+  "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+  ],
+  "added_at": "2026-11-30T08:05:00+08:00",
+  "source": "Motion Library No.084 數字累加 Number Counter（https://kittenjam-motion-library.vercel.app/fx/84/，2026-11-30 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：螢光筆 Highlight Text (`ml-highlight-text`)
+
+```json
+{
+  "id": "ml-highlight-text",
+  "title": "Motion Library：螢光筆 Highlight Text",
+  "category": "细节优化",
+  "styles": [
+    "荧光笔",
+    "强调",
+    "动效"
+  ],
+  "scenario": "卡片/段落里想强调一句重点文字，用荧光笔划过时",
+  "prompt": "卡片上的文字，一條螢光筆線由左往右從字的下半部後方劃過，停留後淡出。劃過約 1 秒，整輪約 3 秒，強調解說感。",
+  "prompt_zh": "荧光笔：卡片文字下半部后方一条荧光笔线由左往右划过约 1 秒、停留后淡出，整轮约 3 秒，强调解说感。",
+  "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+  ],
+  "added_at": "2026-11-30T08:05:00+08:00",
+  "source": "Motion Library No.074 螢光筆 Highlight Text（https://kittenjam-motion-library.vercel.app/fx/74/，2026-11-30 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：印章 Text Stamp (`ml-text-stamp`)
+
+```json
+{
+  "id": "ml-text-stamp",
+  "title": "Motion Library：印章 Text Stamp",
+  "category": "细节优化",
+  "styles": [
+    "印章",
+    "强调",
+    "动效"
+  ],
+  "scenario": "想给标题或标签盖上印章感、带斑驳质感的强调字样时",
+  "prompt": "兩個帶粗框的印章字樣，從 2.4 倍大斜斜地「啪」一聲蓋上去，略微回縮後停住，印面帶一點斑駁質感，兩枚依序蓋下。約 2.8 秒一輪。",
+  "prompt_zh": "印章：两枚粗框印章字样从 2.4 倍大斜斜盖下、略微回缩停住，印面带斑驳质感，依序盖下，约 2.8 秒一轮。",
+  "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+  ],
+  "added_at": "2026-11-30T08:05:00+08:00",
+  "source": "Motion Library No.043 印章 Text Stamp（https://kittenjam-motion-library.vercel.app/fx/43/，2026-11-30 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：閃電砸落 Lightning Strike (`ml-lightning-strike`)
+
+```json
+{
+  "id": "ml-lightning-strike",
+  "title": "Motion Library：閃電砸落 Lightning Strike",
+  "category": "细节优化",
+  "styles": [
+    "闪电",
+    "砸落",
+    "动效"
+  ],
+  "scenario": "Hero 大标题想要带闪电闪光、重重砸下的爆发式入场时",
+  "prompt": "畫面先閃兩下強光並出現一道閃電線，文字從 2 倍大瞬間砸下縮回原尺寸，落地時輕微震動，之後保持柔和的外發光。整段約 2.4 秒，節奏急促有爆發力。",
+  "prompt_zh": "闪电砸落：画面先闪两下强光并出现闪电线，文字从 2 倍大瞬间砸下缩回原尺寸、落地轻微震动，之后保持柔和外发光，约 2.4 秒。",
+  "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+  ],
+  "added_at": "2026-11-30T08:05:00+08:00",
+  "source": "Motion Library No.001 閃電砸落 Lightning Strike（https://kittenjam-motion-library.vercel.app/fx/1/，2026-11-30 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：倒數砸落 Number Slam (`ml-number-slam`)
+
+```json
+{
+  "id": "ml-number-slam",
+  "title": "Motion Library：倒數砸落 Number Slam",
+  "category": "细节优化",
+  "styles": [
+    "倒数",
+    "砸落",
+    "动效"
+  ],
+  "scenario": "开场倒数（发布/直播/活动开场）想让数字逐个砸下时",
+  "prompt": "倒數「3、2、1、GO!」依序出現，每個數字從 3 倍大猛力砸下、回彈到原尺寸，每個數字約 0.75 秒，GO! 用強調色凸顯。粗黑體，開場感強烈。",
+  "prompt_zh": "倒数砸落：倒数 3、2、1、GO! 依序出现，每个数字从 3 倍大猛力砸下回弹到原尺寸、各约 0.75 秒，GO! 用强调色凸显，粗黑体；演示内容固定为 3、2、1、GO!，不套用自定义文字。",
+  "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+  ],
+  "added_at": "2026-11-30T08:05:00+08:00",
+  "source": "Motion Library No.008 倒數砸落 Number Slam（https://kittenjam-motion-library.vercel.app/fx/8/，2026-11-30 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该页注明演示内容固定为 3、2、1、GO!，不套用自定义文字；该站无源码与授权说明，只当收集来源与参考）"
 }
 ```

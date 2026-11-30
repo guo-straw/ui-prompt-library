@@ -146,3 +146,21 @@ Design a gym workout logger app for strength training: an exercise library scree
 ```
 
 **中文说明**：健身房训练记录：动作库按肌群分类筛选、训练中大字组数表（组/重量/次数点按递增）、90 秒组间休息计时圆环自动进下一组、练后总容量与 PR 汇总、周容量柱状图，深色+荧光绿大字大按钮，出汗时也能单手操作；与库里 mobile-health（日常活动圆环+睡眠）场景不同。
+
+## 房地产看房 App：AI 搜房+约看房 (`mobile-real-estate-viewing`)
+
+![生成验证效果图](../previews/mobile-real-estate-viewing.png)
+
+生成验证：✅ 2026-11-30 通过 — 生成图为四屏房产 App：发现页大图房源卡+预算/卧室/必备筛选 chips 与地图切换、AI 搜索说人话提问（quiet, two bedrooms, near a park, under $400k）后追问一句并转成可编辑 criteria chips、详情页价格/卧室/面积/设施/社区说明+Book a viewing、约看房选日期时间与到场/视频方式后显示 Request sent 待中介确认，米白底+暖橙强调色，通过（小瑕疵：发现页一处地址拼写为 neighborhoud）
+
+- 风格：房产、图片主导、简洁
+- 场景：找房/买房 App：搜房、看房源详情、预约实地看房
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a mobile real estate app for finding and viewing homes: a photo-led discovery home screen with large property photos, price, bedrooms, area and location on each card, plus filter chips for budget, bedrooms and must-haves and a map toggle that shows listings as pins; an AI-assisted search where the user describes their ideal home in plain words ('quiet, two bedrooms, near a park, under $400k'), the assistant asks one focused follow-up and turns the answer into editable criteria chips the user can review — no unexplained match scores; a property detail screen that presents the essentials first (price, rooms, area, amenities, neighbourhood notes) before a prominent 'Book a viewing' button; a short viewing flow asking for preferred date, time and visit type (in person / video call), ending on a confirmation screen that says the request was sent and the agent still needs to confirm. Warm minimal design: pale surfaces, rounded property cards, one warm-orange accent for primary actions, restrained typography, quiet and trustworthy.
+```
+
+**中文说明**：房产看房 App：照片主导的房源发现+地图找房、说人话的 AI 搜房（追问一句后转成可编辑的条件 chips，不给玄学匹配分）、详情页先给关键信息再约看房、选日期时间与看房方式后确认待中介回复，米白底+暖橙强调色。

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "categories": [
   "AI产品",
   "SaaS后台",
@@ -2188,6 +2188,128 @@
     "method": "按提示词实际生成 UI 效果图并逐张目检",
     "result": "pass",
     "note": "生成图为健身房训练记录页：深色+荧光绿、Active Workout（Bench Press 胸肌/杠铃/Set 2 of 3）、组间休息计时大圆环 1:28 带 Auto-advances 提示、组数表（组/重量/次数步进器，当前组高亮）、Quick weight 快捷按钮、大号 Finish Set 按钮，通过（小瑕疵：第 3 组行组号重复显示为两个 3，不影响功能特征）"
+   }
+  },
+  {
+   "id": "mobile-real-estate-viewing",
+   "title": "房地产看房 App：AI 搜房+约看房",
+   "category": "移动端App",
+   "styles": [
+    "房产",
+    "图片主导",
+    "简洁"
+   ],
+   "scenario": "找房/买房 App：搜房、看房源详情、预约实地看房",
+   "prompt": "Design a mobile real estate app for finding and viewing homes: a photo-led discovery home screen with large property photos, price, bedrooms, area and location on each card, plus filter chips for budget, bedrooms and must-haves and a map toggle that shows listings as pins; an AI-assisted search where the user describes their ideal home in plain words ('quiet, two bedrooms, near a park, under $400k'), the assistant asks one focused follow-up and turns the answer into editable criteria chips the user can review — no unexplained match scores; a property detail screen that presents the essentials first (price, rooms, area, amenities, neighbourhood notes) before a prominent 'Book a viewing' button; a short viewing flow asking for preferred date, time and visit type (in person / video call), ending on a confirmation screen that says the request was sent and the agent still needs to confirm. Warm minimal design: pale surfaces, rounded property cards, one warm-orange accent for primary actions, restrained typography, quiet and trustworthy.",
+   "prompt_zh": "房产看房 App：照片主导的房源发现+地图找房、说人话的 AI 搜房（追问一句后转成可编辑的条件 chips，不给玄学匹配分）、详情页先给关键信息再约看房、选日期时间与看房方式后确认待中介回复，米白底+暖橙强调色。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-20T08:10:00+08:00",
+   "source": "Luay AlRahahleh《Real Estate App UI/UX — Daira》设计概念原文核对，按要点改写（非逐字摘录），2026-11-20；https://luay.info/daira/",
+   "preview_img": "previews/mobile-real-estate-viewing.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-11-30",
+    "method": "按提示词实际生成 UI 效果图并逐张目检",
+    "result": "pass",
+    "note": "生成图为四屏房产 App：发现页大图房源卡+预算/卧室/必备筛选 chips 与地图切换、AI 搜索说人话提问（quiet, two bedrooms, near a park, under $400k）后追问一句并转成可编辑 criteria chips、详情页价格/卧室/面积/设施/社区说明+Book a viewing、约看房选日期时间与到场/视频方式后显示 Request sent 待中介确认，米白底+暖橙强调色，通过（小瑕疵：发现页一处地址拼写为 neighborhoud）"
+   }
+  },
+  {
+   "id": "ecom-ar-tryon-product",
+   "title": "电商 AR 试穿：商品页试穿入口与试穿屏",
+   "category": "电商零售",
+   "styles": [
+    "AR试穿",
+    "电商",
+    "转化"
+   ],
+   "scenario": "眼镜/美妆/配饰电商商品页，加 AR 虚拟试穿时",
+   "prompt": "Design an e-commerce product page with AR virtual try-on for glasses/cosmetics/accessories: in the product catalog, every try-on-enabled product card carries a visible 'Available for try-on' tag; on the product detail page, a clear high-contrast 'Try it on' button (mirror or brush icon + text, contrast at least 4.5:1) sits within 650px of the top of the screen, below but never overshadowing the 'Add to cart' button; tapping it opens the try-on screen where the product is applied to the live camera view immediately — no extra steps; the try-on screen keeps an 'Add to cart' button with price and size options visible so the user can buy without leaving; below the try-on area show a small recommendation row ('Recommended for you') suggesting the best-fitting products to avoid choice overload. Mobile-first layout, fast-loading compressed 3D assets, trust signals (ratings, returns policy) near the try-on area. Do not present the AR preview as proof of fit — keep the size chart visible.",
+   "prompt_zh": "电商 AR 试穿：可试穿商品卡带「可试穿」标签、详情页 650px 内放高对比「试一试」按钮（不抢加购按钮风头）、点开立即上脸不用多余步骤、试穿屏保留加购按钮与价格尺码、下方给少量推荐防选择困难，附尺码表不把预览当合身保证。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-20T08:10:00+08:00",
+   "source": "Banuba《Ecommerce UX & UI Design: How AR Try-On Improves Engagement and Sales》试穿 UI 最佳实践原文核对，按要点改写（非逐字摘录），2026-11-20；https://www.banuba.com/blog/ecommerce-ui-design-best-practices-for-augmented-reality",
+   "preview_img": "previews/ecom-ar-tryon-product.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-11-30",
+    "method": "按提示词实际生成 UI 效果图并逐张目检",
+    "result": "pass",
+    "note": "生成图为三屏眼镜电商：商品目录可试穿标签、详情页高对比 Try it on 按钮在 Add to cart 下方、附尺码表与评分/退货保障，试穿屏实时上脸（LIVE · AR ACTIVE）且保留加购按钮与价格尺码、下方 Recommended for you 推荐行与 No proof of fit 提示，通过"
+   }
+  },
+  {
+   "id": "landing-claymorphism",
+   "title": "黏土拟态落地页",
+   "category": "落地页官网",
+   "styles": [
+    "黏土拟态",
+    "柔和立体",
+    "落地页"
+   ],
+   "scenario": "儿童、游戏、健康类产品落地页想要柔软可触的黏土质感时",
+   "prompt": "Design a landing page in Claymorphism style: everything looks like soft, inflated modelling clay you could press with a finger. Layout: a centred hero with one large matte 3D clay object beside the headline, then floating cards with at least 32px of space between them and few elements per section. Type: Fredoka semi-bold for headings (48-72px), Nunito for body, rounded letterforms only. Colour: pale base #F4EEFF, three pastel accents — pink #FFB8D9, mint #A8E6CF, periwinkle #B5C7FF — text in deep plum #2B2340, never pure black; the primary button uses the strongest pastel. Surfaces: corner radius 28-40px on everything; every card uses the same three shadows — a soft drop shadow (0 18px 40px at 18% opacity), an inner highlight at the top left (inset 6px 6px 12px white at 70%) and an inner shade at the bottom right (inset -8px -8px 16px black at 8%); no borders. Images: matte 3D clay renders, one per section, all lit from the same side. Motion: the hero object floats 6-8px on a slow 4-second loop; buttons squash to 96% when pressed and spring back; cards rise 4px on hover. One primary action per screen, body text at least 16px with 4.5:1 contrast, Lucide icons only, no emoji; respect prefers-reduced-motion.",
+   "prompt_zh": "黏土拟态落地页：#F4EEFF 淡底+三色粉彩、圆角 28–40px、每张卡同一组三重阴影（外投影+左上内高光+右下内暗角）、无边框，3D 黏土物 4 秒缓浮、按钮按压缩 96% 回弹。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Framer"
+   ],
+   "group": {
+    "id": "landing-styles",
+    "name": "落地页官网 · 风格组"
+   },
+   "variant_label": "黏土拟态",
+   "added_at": "2026-11-20T09:15:00+08:00",
+   "source": "Achraf Arabi《22 website style prompts》Claymorphism 模板原文核对，按要点改写（非逐字摘录），2026-11-20；https://www.achref.dev/resources/style-prompts",
+   "preview_img": "previews/landing-claymorphism.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-11-30",
+    "method": "按提示词实际生成 UI 效果图并逐张目检",
+    "result": "pass",
+    "note": "生成图为黏土拟态落地页：#F4EEFF 淡底、粉/薄荷/长春花三色 3D 黏土螺旋物、深紫圆体大标题、Design/Build/Launch 三张大圆角粉彩卡（同组三重阴影、无边框）、粉色主按钮，通过"
+   }
+  },
+  {
+   "id": "landing-y2k-chrome",
+   "title": "Y2K 液态铬落地页",
+   "category": "落地页官网",
+   "styles": [
+    "Y2K",
+    "液态铬",
+    "复古未来"
+   ],
+   "scenario": "时尚、美妆、音乐、Z 世代产品落地页想要 2000 年千禧复古未来感时",
+   "prompt": "Design a landing page in Y2K aesthetic: the year-2000 internet — glossy bubbles, iridescent stickers, pixel type and pop-up windows. Layout: a playful hero with one big glossy word, sticker elements around it, and content inside retro 'window' frames with blue title bars and small square buttons. Type: Syne extra-bold for headings, DM Sans for body, Silkscreen only for tiny pixel labels and tags. Colour: baby pink #FFB3DE, baby blue #A6D8FF, lilac #CBB6FF, chrome silver and white; iridescent gradients only on stickers, never behind text. Surfaces: glossy pill buttons with a white highlight ellipse on top; sticker shapes (stars, hearts, butterflies) with a white outline. Images: flash-photography portraits and products, chrome hearts and stars, iridescent 3D bubbles. Motion: stickers twinkle and bob in place; buttons bounce on hover; one thin marquee band of text. One primary action per screen, body text at least 16px with 4.5:1 contrast, Lucide icons only, no emoji; respect prefers-reduced-motion.",
+   "prompt_zh": "Y2K 液态铬落地页：粉蓝紫+铬银、Syne 粗体标题+Silkscreen 像素小标签、光泽药丸按钮配白色高光椭圆、内容装进复古蓝标题栏窗口、贴纸星星爱心白边闪烁浮动，彩虹渐变只用在贴纸上不垫正文。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Framer"
+   ],
+   "group": {
+    "id": "landing-styles",
+    "name": "落地页官网 · 风格组"
+   },
+   "variant_label": "Y2K液态铬",
+   "added_at": "2026-11-20T09:15:00+08:00",
+   "source": "Achraf Arabi《22 website style prompts》Y2K Aesthetic 模板原文核对，按要点改写（非逐字摘录），2026-11-20；https://www.achref.dev/resources/style-prompts",
+   "preview_img": "previews/landing-y2k-chrome.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-11-30",
+    "method": "按提示词实际生成 UI 效果图并逐张目检",
+    "result": "pass",
+    "note": "生成图为 Y2K 液态铬落地页：铬银气球字 BUBBLY 大标题、彩虹贴纸（星星/爱心/蝴蝶白边）、粉蓝紫配色、内容装进蓝标题栏复古窗口（ABOUT/FEATURED DROPS/NEWSLETTER）、像素小标签、光泽粉色药丸按钮、顶部细 marquee，通过（小瑕疵：About 段一处文字拼写为 iridesond bubblrs）"
    }
   }
  ]

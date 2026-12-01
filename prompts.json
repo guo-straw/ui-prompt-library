@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "categories": [
   "AI产品",
   "SaaS后台",
@@ -16,7 +16,8 @@
   "游戏娱乐",
   "邮件模板",
   "简历文档",
-  "在线教育"
+  "在线教育",
+  "效率工具"
  ],
  "prompts": [
   {
@@ -2310,6 +2311,124 @@
     "method": "按提示词实际生成 UI 效果图并逐张目检",
     "result": "pass",
     "note": "生成图为 Y2K 液态铬落地页：铬银气球字 BUBBLY 大标题、彩虹贴纸（星星/爱心/蝴蝶白边）、粉蓝紫配色、内容装进蓝标题栏复古窗口（ABOUT/FEATURED DROPS/NEWSLETTER）、像素小标签、光泽粉色药丸按钮、顶部细 marquee，通过（小瑕疵：About 段一处文字拼写为 iridesond bubblrs）"
+   }
+  },
+  {
+   "id": "landing-pixel-art",
+   "title": "像素风落地页",
+   "category": "落地页官网",
+   "styles": [
+    "像素风",
+    "复古游戏",
+    "8-bit"
+   ],
+   "scenario": "游戏、开发者工具、黑客松、复古品牌落地页想要 8-bit 像素游戏感时",
+   "prompt": "Design a landing page in Pixel Art style: an interface straight out of a retro game — chunky pixels, dialog boxes and sprites. Layout: an 8px grid for everything; a hero with a pixel scene and a dialog box carrying the headline; menus styled like game menus; stats shown as health bars. Type: Pixelify Sans for headings, Space Mono for body so long text stays readable; pixel fonts only at their designed sizes, never stretched. Colour: one limited palette of at most 16 colours (for example PICO-8: #1D2B53, #7E2553, #008751, #FFA300, #FFEC27, #29ADFF, #FF77A8, #FFF1E8); no colours outside it. Surfaces: square corners, borders built from 4px pixel steps, buttons with a pixel bevel (light top-left, dark bottom-right); no radius, no blur. Images: pixel sprites and scenes made at a small size and scaled up by whole numbers (2x, 3x, 4x) with image-rendering: pixelated, never smooth-scaled. Motion: the hero sprite plays an idle animation at about 8 frames per second in steps; buttons move 4px down when pressed; dialog text types in letter by letter. One primary action per screen, body text at least 16px with 4.5:1 contrast, Lucide icons only, no emoji; respect prefers-reduced-motion.",
+   "prompt_zh": "像素风落地页：8px 网格、PICO-8 限色 16 色内、方角+4px 像素阶梯边框+像素斜面按钮、精灵按整数倍放大（pixelated 不模糊缩放）、主角 8fps 逐帧待机动画、对话框逐字打出。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Framer"
+   ],
+   "group": {
+    "id": "landing-styles",
+    "name": "落地页官网 · 风格组"
+   },
+   "variant_label": "像素风",
+   "added_at": "2026-11-20T09:15:00+08:00",
+   "source": "Achraf Arabi《22 website style prompts》Pixel Art 模板原文核对，按要点改写（非逐字摘录），2026-11-20；https://www.achref.dev/resources/style-prompts",
+   "preview_img": "previews/landing-pixel-art.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-01",
+    "method": "按提示词实际生成 UI 效果图并逐张目检",
+    "result": "pass",
+    "note": "生成图为像素风落地页：8px 网格、PICO-8 限色、方角+4px 像素阶梯边框+像素斜面按钮、主角像素精灵配对话框『WELCOME, ADVENTURER!』、游戏菜单按钮（PLAY/INVENTORY/QUESTS/OPTIONS）、生命/体力/金币血条、START QUEST 主按钮，通过（图内标注了 8fps 待机动画与逐字打出等动效说明，静态预览仅呈现画面本身）"
+   }
+  },
+  {
+   "id": "detail-skeleton-loading",
+   "title": "骨架屏加载占位",
+   "category": "细节优化",
+   "styles": [
+    "骨架屏",
+    "加载态",
+    "微光"
+   ],
+   "scenario": "页面数据加载时，不想只转圈、想先露出页面轮廓时",
+   "prompt": "Add a skeleton loading state to this page: render the real header, search bar and bottom navigation immediately — only the data-driven parts load. While content is fetching, show skeleton placeholders with the exact layout of the real content: a row of pill-shaped chips, then a grid of rounded image blocks with two short text lines under each, using the same spacing as the real cards. Use a soft shimmer sweep (about 1.4s, left to right, staggered per column by 150ms so it reads as a wave, not a synchronized blink) and swap each placeholder for its real card as data arrives so nothing shifts. If the wait is driven by an AI feature, add a status line with a sparkle icon and a specific message ('Finding the best options...') above a skeleton list that matches the final row layout. Mark the loading region aria-busy='true' and replace the shimmer with a static 60% opacity fill under prefers-reduced-motion. Use a skeleton only when the final shape is known; use a spinner for short actions where the layout does not change.",
+   "prompt_zh": "骨架屏加载：先渲染真实页眉/搜索/底栏，只给数据区做与真实内容同尺寸同间距的灰块占位、1.4 秒柔和微光按列错峰扫过、数据一到逐块替换不跳动；AI 任务加一句具体状态文案，减动效时改静态填充。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-20T09:15:00+08:00",
+   "source": "Medium《Loading Screen UI for AI Builders and Vibe Coders》eBay 骨架屏示例原文提示词核对，按要点改写（非逐字摘录），2026-11-20；https://medium.com/codetodeploy/loading-screen-ui-for-ai-builders-and-vibe-coders-12-real-app-examples-with-copy-paste-prompts-84d3eefea25d",
+   "preview_img": "previews/detail-skeleton-loading.png",
+   "preview_gif": "previews/detail-skeleton-loading.gif",
+   "preview_type": "motion",
+   "verified": {
+    "date": "2026-12-01",
+    "method": "按提示词实际生成 UI 效果图并逐张目检",
+    "result": "pass",
+    "note": "生成图为骨架屏加载页：真实页眉+搜索栏+底栏已渲染、胶囊 chips 行、两列圆角骨架卡配两行文字占位、AI 状态行『Finding the best options...』配闪光图标；GIF（5 秒循环，40 帧，取自真实生成视频前 5 秒）呈现微光由左向右按列错峰扫过，静态机位无推近，通过（小瑕疵：视频版头像圆圈变紫、底部导航文字与减动效注释行略有重叠）"
+   }
+  },
+  {
+   "id": "ai-agent-workflow-canvas",
+   "title": "AI 智能体工作流画布",
+   "category": "AI产品",
+   "styles": [
+    "工作流画布",
+    "节点编辑器",
+    "智能体"
+   ],
+   "scenario": "做 n8n 风格的 AI 智能体工作流搭建器、节点连线画布界面时",
+   "prompt": "Design an AI agent workflow builder with a node-based canvas: a large dotted-grid canvas where users drag nodes and connect them with curved edges — Trigger nodes (manual, webhook, schedule, new email) start a flow, Action nodes call models or apps, Logic nodes (IF, Switch, Filter) branch the path, and AI Agent nodes let an LLM plan and call tools. Each AI Agent node shows its sub-nodes underneath: a Chat Model (provider + model picker), an optional Memory node (session-based), and one or more Tool nodes (web search, calculator, email, database). Canvas interactions: pan by dragging empty space, zoom around the pointer, minimap with a draggable viewport box, snap-to-grid, multi-select and group. Running state: each node shows live status (idle / running / done / error) with animated data dots travelling along active edges, plus a side execution log panel listing each step's input and output. Safety: insert a human approval step before any node that sends a message, writes to a database, deletes data or spends money; the run pauses there until approved. Clean light theme, one accent colour for the active path, monospace labels for node types, zoom controls and a 'Test workflow' button in the top bar.",
+   "prompt_zh": "AI 智能体工作流画布：触发器/动作/逻辑/AI Agent 节点拖拽连线（Agent 节点下挂模型+记忆+工具子节点），平移缩放+小地图+吸附网格，运行时节点亮状态、数据点沿连线流动、侧栏执行日志，凡发消息/写库/删除/花钱的节点前必须插人工审批。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-20T09:15:00+08:00",
+   "source": "同类收集，非原作摘录（节点模型据 n8n 官方文档与 Neuraui Flow 组件文档搜索结果核对，提示词原创，2026-11-20）",
+   "preview_img": "previews/ai-agent-workflow-canvas.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-01",
+    "method": "按提示词实际生成 UI 效果图并逐张目检",
+    "result": "pass",
+    "note": "生成图为 AI 智能体工作流画布：点状网格画布、Manual Trigger（done）→ Research Agent（running）→ IF Condition、Agent 节点下挂 Chat Model（GPT-5）/Memory/Tools 三个子节点、Human Approval 审批节点（paused，Approve/Reject）、Write to Database 动作节点、右侧执行日志（每步输入输出）、小地图+缩放控件+Test workflow 按钮，通过（小瑕疵：图例一行文字误作『animated toots』应为 dots）"
+   }
+  },
+  {
+   "id": "mobile-pomodoro-timer",
+   "title": "番茄钟专注计时：番茄倒计时环+四节进度点",
+   "category": "效率工具",
+   "styles": [
+    "专注",
+    "番茄钟",
+    "效率工具"
+   ],
+   "scenario": "做专注计时/番茄钟界面，希望倒计时本身就是视觉主角时",
+   "prompt": "Design a Pomodoro focus timer widget for a desktop focus app or dashboard corner: a cream card with a 2.5px brown outline and a hard 8px offset shadow, like a sticker. The countdown ring IS the tomato — a thick red ring with a green star-shaped calyx and stem on top at 12 o'clock; the ring empties clockwise as time runs down. Three modes (Focus 25, Short break 5, Long break 15) recolour the ring: tomato red for focus, leaf green for breaks. Four session dots under the controls show progress through a set. First frame mid-session and running: Focus mode, 17:24 remaining, label \"Focus · 2 of 4\", first dot filled, second dot ringed as current, \"Next: short break · 5 min\", \"Today: 50 min focused\". Big centre button toggles Start/Pause.",
+   "prompt_zh": "番茄钟计时器：倒计时环本身就是一颗番茄（红色粗环+顶部绿色星形萼片），专注 25/短休 5/长休 15 三档换色，下方 4 个进度点标示一轮进度；奶油卡片+棕色粗描边+硬阴影贴纸风，首帧为专注进行中 17:24。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-21T08:11:00+08:00",
+   "source": "Design Lounge《Tomato pomodoro timer widget》brief（2026-11-21 已打开核对原文，按要点改写，非逐字摘录）",
+   "preview_img": "previews/mobile-pomodoro-timer.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-01",
+    "method": "按提示词实际生成 UI 效果图并逐张目检",
+    "result": "pass",
+    "note": "生成图为番茄钟计时器：奶油卡片+棕色粗描边+硬偏移阴影、倒计时环本身就是番茄（红色粗环+顶部绿色星形萼片与茎）、17:24、Focus · 2 of 4、Focus 25/Short break 5/Long break 15 三档（专注红选中）、Pause 大按钮、4 个进度点（第 1 个填满、第 2 个圈出为当前）、Next: short break · 5 min、Today: 50 min focused，通过（小瑕疵：番茄环缺口较小，17:24 应已走约 30%，图中缺口不明显）"
    }
   }
  ]

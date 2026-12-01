@@ -583,112 +583,11 @@
 
 
 
-#### 像素风落地页 (`landing-pixel-art`)
 
-```json
-{
-  "id": "landing-pixel-art",
-  "title": "像素风落地页",
-  "category": "落地页官网",
-  "styles": [
-    "像素风",
-    "复古游戏",
-    "8-bit"
-  ],
-  "scenario": "游戏、开发者工具、黑客松、复古品牌落地页想要 8-bit 像素游戏感时",
-  "prompt": "Design a landing page in Pixel Art style: an interface straight out of a retro game — chunky pixels, dialog boxes and sprites. Layout: an 8px grid for everything; a hero with a pixel scene and a dialog box carrying the headline; menus styled like game menus; stats shown as health bars. Type: Pixelify Sans for headings, Space Mono for body so long text stays readable; pixel fonts only at their designed sizes, never stretched. Colour: one limited palette of at most 16 colours (for example PICO-8: #1D2B53, #7E2553, #008751, #FFA300, #FFEC27, #29ADFF, #FF77A8, #FFF1E8); no colours outside it. Surfaces: square corners, borders built from 4px pixel steps, buttons with a pixel bevel (light top-left, dark bottom-right); no radius, no blur. Images: pixel sprites and scenes made at a small size and scaled up by whole numbers (2x, 3x, 4x) with image-rendering: pixelated, never smooth-scaled. Motion: the hero sprite plays an idle animation at about 8 frames per second in steps; buttons move 4px down when pressed; dialog text types in letter by letter. One primary action per screen, body text at least 16px with 4.5:1 contrast, Lucide icons only, no emoji; respect prefers-reduced-motion.",
-  "prompt_zh": "像素风落地页：8px 网格、PICO-8 限色 16 色内、方角+4px 像素阶梯边框+像素斜面按钮、精灵按整数倍放大（pixelated 不模糊缩放）、主角 8fps 逐帧待机动画、对话框逐字打出。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Framer"
-  ],
-  "group": {
-    "id": "landing-styles",
-    "name": "落地页官网 · 风格组"
-  },
-  "variant_label": "像素风",
-  "added_at": "2026-11-20T09:15:00+08:00",
-  "source": "Achraf Arabi《22 website style prompts》Pixel Art 模板原文核对，按要点改写（非逐字摘录），2026-11-20；https://www.achref.dev/resources/style-prompts"
-}
-```
 
-#### 骨架屏加载占位 (`detail-skeleton-loading`)
-
-```json
-{
-  "id": "detail-skeleton-loading",
-  "title": "骨架屏加载占位",
-  "category": "细节优化",
-  "styles": [
-    "骨架屏",
-    "加载态",
-    "微光"
-  ],
-  "scenario": "页面数据加载时，不想只转圈、想先露出页面轮廓时",
-  "prompt": "Add a skeleton loading state to this page: render the real header, search bar and bottom navigation immediately — only the data-driven parts load. While content is fetching, show skeleton placeholders with the exact layout of the real content: a row of pill-shaped chips, then a grid of rounded image blocks with two short text lines under each, using the same spacing as the real cards. Use a soft shimmer sweep (about 1.4s, left to right, staggered per column by 150ms so it reads as a wave, not a synchronized blink) and swap each placeholder for its real card as data arrives so nothing shifts. If the wait is driven by an AI feature, add a status line with a sparkle icon and a specific message ('Finding the best options...') above a skeleton list that matches the final row layout. Mark the loading region aria-busy='true' and replace the shimmer with a static 60% opacity fill under prefers-reduced-motion. Use a skeleton only when the final shape is known; use a spinner for short actions where the layout does not change.",
-  "prompt_zh": "骨架屏加载：先渲染真实页眉/搜索/底栏，只给数据区做与真实内容同尺寸同间距的灰块占位、1.4 秒柔和微光按列错峰扫过、数据一到逐块替换不跳动；AI 任务加一句具体状态文案，减动效时改静态填充。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-20T09:15:00+08:00",
-  "source": "Medium《Loading Screen UI for AI Builders and Vibe Coders》eBay 骨架屏示例原文提示词核对，按要点改写（非逐字摘录），2026-11-20；https://medium.com/codetodeploy/loading-screen-ui-for-ai-builders-and-vibe-coders-12-real-app-examples-with-copy-paste-prompts-84d3eefea25d"
-}
-```
-
-#### AI 智能体工作流画布 (`ai-agent-workflow-canvas`)
-
-```json
-{
-  "id": "ai-agent-workflow-canvas",
-  "title": "AI 智能体工作流画布",
-  "category": "AI产品",
-  "styles": [
-    "工作流画布",
-    "节点编辑器",
-    "智能体"
-  ],
-  "scenario": "做 n8n 风格的 AI 智能体工作流搭建器、节点连线画布界面时",
-  "prompt": "Design an AI agent workflow builder with a node-based canvas: a large dotted-grid canvas where users drag nodes and connect them with curved edges — Trigger nodes (manual, webhook, schedule, new email) start a flow, Action nodes call models or apps, Logic nodes (IF, Switch, Filter) branch the path, and AI Agent nodes let an LLM plan and call tools. Each AI Agent node shows its sub-nodes underneath: a Chat Model (provider + model picker), an optional Memory node (session-based), and one or more Tool nodes (web search, calculator, email, database). Canvas interactions: pan by dragging empty space, zoom around the pointer, minimap with a draggable viewport box, snap-to-grid, multi-select and group. Running state: each node shows live status (idle / running / done / error) with animated data dots travelling along active edges, plus a side execution log panel listing each step's input and output. Safety: insert a human approval step before any node that sends a message, writes to a database, deletes data or spends money; the run pauses there until approved. Clean light theme, one accent colour for the active path, monospace labels for node types, zoom controls and a 'Test workflow' button in the top bar.",
-  "prompt_zh": "AI 智能体工作流画布：触发器/动作/逻辑/AI Agent 节点拖拽连线（Agent 节点下挂模型+记忆+工具子节点），平移缩放+小地图+吸附网格，运行时节点亮状态、数据点沿连线流动、侧栏执行日志，凡发消息/写库/删除/花钱的节点前必须插人工审批。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-20T09:15:00+08:00",
-  "source": "同类收集，非原作摘录（节点模型据 n8n 官方文档与 Neuraui Flow 组件文档搜索结果核对，提示词原创，2026-11-20）"
-}
-```
 
 ## 2026-11-21 · 公开渠道收集（番茄钟/习惯打卡/睡眠呼吸/智能手表表盘）
 
-### 番茄钟专注计时：番茄倒计时环+四节进度点 (`mobile-pomodoro-timer`)
-
-```json
-{
- "id": "mobile-pomodoro-timer",
- "title": "番茄钟专注计时：番茄倒计时环+四节进度点",
- "category": "效率工具",
- "styles": [
-  "专注",
-  "番茄钟",
-  "效率工具"
- ],
- "scenario": "做专注计时/番茄钟界面，希望倒计时本身就是视觉主角时",
- "prompt": "Design a Pomodoro focus timer widget for a desktop focus app or dashboard corner: a cream card with a 2.5px brown outline and a hard 8px offset shadow, like a sticker. The countdown ring IS the tomato — a thick red ring with a green star-shaped calyx and stem on top at 12 o'clock; the ring empties clockwise as time runs down. Three modes (Focus 25, Short break 5, Long break 15) recolour the ring: tomato red for focus, leaf green for breaks. Four session dots under the controls show progress through a set. First frame mid-session and running: Focus mode, 17:24 remaining, label \"Focus · 2 of 4\", first dot filled, second dot ringed as current, \"Next: short break · 5 min\", \"Today: 50 min focused\". Big centre button toggles Start/Pause.",
- "prompt_zh": "番茄钟计时器：倒计时环本身就是一颗番茄（红色粗环+顶部绿色星形萼片），专注 25/短休 5/长休 15 三档换色，下方 4 个进度点标示一轮进度；奶油卡片+棕色粗描边+硬阴影贴纸风，首帧为专注进行中 17:24。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-21T08:11:00+08:00",
- "source": "Design Lounge《Tomato pomodoro timer widget》brief（2026-11-21 已打开核对原文，按要点改写，非逐字摘录）"
-}
-```
 
 ### 习惯打卡：今日一键打卡+连续记录+热力图 (`mobile-habit-tracker`)
 
@@ -3151,5 +3050,262 @@
   ],
   "added_at": "2026-11-30T08:05:00+08:00",
   "source": "Motion Library No.008 倒數砸落 Number Slam（https://kittenjam-motion-library.vercel.app/fx/8/，2026-11-30 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该页注明演示内容固定为 3、2、1、GO!，不套用自定义文字；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+## 2026-11-30 · 公开渠道收集（加密钱包/排行榜/限时闪购/AI 创意工作室/短视频信息流）
+
+来源核对：加密钱包见 0xminds《Build Web3 dApp UI with AI: Prompts That Work》钱包连接/代币仪表盘/交易记录三节与 God of Prompt 加密钱包 App 模板（搜索结果原文）；排行榜见 Embeddable《How to Build a Leaderboard Widget》、VisiblePage《Build a Leaderboard With AI》与 UI Name Zukan《Leaderboard / Ranking List》提示词（搜索结果原文）；限时闪购见 Fudge《AI Flash Sale Landing Page Builder for Shopify》扩展提示词与页面结构（搜索结果原文）；AI 创意工作室见 Griffin Wooldridge《AI Creative Studio》完整搭建提示词与 ReactFrame《AI Image Generation Grid》组件说明（搜索结果原文）；短视频信息流见 VibeFather《Short Video Feed App》模板提示词（设计系统：暖炭底+藏红花强调色、4px 基准间距，搜索结果原文）。以上 5 条均为库里没有的页面/功能类型，只进待验证区；提示词按来源要点原创改写，标注「同类收集，非原作摘录」，不冒充原作逐字摘录。已与正式库 85 条 + 待验证区 117 条去重：AI 创意工作室与正式库 ai-image-tool（单一绘图工具界面）不同，是图/视频双模式+多模型切换+按次计费的工作台；短视频信息流与 social-feed（通用图片社交流）不同，是竖屏滑动故事+右侧操作栏+评论抽屉；排行榜与 saas-data-table（通用数据表）不同，是带奖牌/名次变化动效/“我的位置”的竞赛榜；加密钱包与 fin-portfolio-dashboard（传统投资组合）不同，是钱包连接状态+链/网络感知+代币持仓；限时闪购与 landing-pricing-saas（定价页）不同，是倒计时+库存紧迫感+售罄替换的整页促销。
+
+### 本批新增待验证条目（5 条）
+
+#### 加密钱包资产仪表盘 (`fin-crypto-wallet-dashboard`)
+
+```json
+{
+  "id": "fin-crypto-wallet-dashboard",
+  "title": "加密钱包资产仪表盘",
+  "category": "金融",
+  "styles": [
+    "加密钱包",
+    "Web3",
+    "深色"
+  ],
+  "scenario": "做加密钱包/代币资产仪表盘，需要钱包连接、持仓、交易记录完整状态时",
+  "prompt": "Design a crypto wallet dashboard with full Web3 states: a wallet connection component offering MetaMask, WalletConnect and Coinbase Wallet; once connected show the truncated address (0x1234...5678) with a copy button, the ETH balance beside it, and a disconnect dropdown. Make it chain-aware: the connect button shows the current network icon (ETH, Polygon, Arbitrum, Base), a network selector on click, a visual indicator for supported vs unsupported chains, an auto-prompt to add a missing network, and the gas estimate in the native token, with a different accent colour per chain. Below, a portfolio overview card with total value in USD (large, bold), 24h change in green/red, a 7-day sparkline and the top 3 holdings as token icons with labels. Add a token balance list — each row shows icon, name, symbol, balance and USD value, sortable by balance or value, with a search/filter input on top — and a transaction history feed with status per transaction. Dark theme, subtle gradient border, skeleton loading while data fetches, responsive so cards stack on mobile. State the user state (disconnected / connected / wrong network / pending transaction), not just the visuals, when asking an AI to build it.",
+  "prompt_zh": "加密钱包仪表盘：钱包连接三态（未连接/已连接截断地址+复制/错链提示）+按链换强调色与 Gas 估算，总资产大字+24h 涨跌+7 日迷你趋势线，代币列表可排序可搜索，交易记录带状态，深色+骨架屏加载。",
+  "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+  ],
+  "added_at": "2026-11-30T09:20:00+08:00",
+  "source": "同类收集，非原作摘录（要点据 0xminds《Build Web3 dApp UI with AI: Prompts That Work》钱包连接/代币仪表盘/交易记录三节与 God of Prompt 加密钱包 App 模板搜索结果核对，提示词原创，2026-11-30；https://0xminds.com/blog/guides/build-web3-dapp-ui-ai-prompts-guide，https://godofprompt.ai/prompt-library/design-crypto-wallet-app-mockups）"
+}
+```
+
+#### 游戏化排行榜 (`game-leaderboard`)
+
+```json
+{
+  "id": "game-leaderboard",
+  "title": "游戏化排行榜",
+  "category": "游戏娱乐",
+  "styles": [
+    "排行榜",
+    "游戏化",
+    "奖牌"
+  ],
+  "scenario": "做销售/健身/学习/游戏排行榜，想一眼看出谁领先、名次怎么变时",
+  "prompt": "Build a leaderboard as a single page that answers one question at a glance: who is winning, and by how much. A ranked list sorted high-to-low, numbered 1, 2, 3...; each row shows rank, avatar, name and score. The top three get a visual callout — gold, silver and bronze medal colours, a podium or highlight on #1 — and rows animate swapping places (FLIP animation) when ranks change. Decide the tie-break rule up front: same rank on a tie, then break by name or by who got there first. Add a search box that filters rows by name as you type, a time-period filter (daily / weekly / monthly), trend arrows showing rank changes from last week, achievement badges next to top performers, and a 'Your Position' row pinned at the bottom for the logged-in user so they never lose themselves in a long list. Include a small form to add an entry (name + score) that re-ranks live, and sortable column headers (score / name). Keep it a ranking, not a spreadsheet: the order is the point.",
+  "prompt_zh": "游戏化排行榜：高到低编号排名，前三金银铜牌+第一名高亮，名次变化时行交换动效，平局先定规则，带按名搜索、日/周/月切换、升降箭头、成就徽章与底部常驻“我的位置”行。",
+  "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+  ],
+  "added_at": "2026-11-30T09:20:00+08:00",
+  "source": "同类收集，非原作摘录（要点据 Embeddable《How to Build a Leaderboard Widget》、VisiblePage《Build a Leaderboard With AI》与 UI Name Zukan《Leaderboard / Ranking List》提示词搜索结果核对，提示词原创，2026-11-30；https://embeddable.co/blog/how-to-build-leaderboard-widget-for-your-website，https://www.visiblepage.com/insights/data-viz/build-a-leaderboard-with-ai/，https://ui-name-zukan.com/en/item/leaderboard/）"
+}
+```
+
+#### 限时闪购落地页 (`ecom-flash-sale`)
+
+```json
+{
+  "id": "ecom-flash-sale",
+  "title": "限时闪购落地页",
+  "category": "电商零售",
+  "styles": [
+    "限时秒杀",
+    "倒计时",
+    "紧迫感"
+  ],
+  "scenario": "电商做 24–48 小时限时闪购页，要把倒计时、折扣、库存紧迫感集中表达时",
+  "prompt": "Build a 48-hour flash sale page that concentrates urgency instead of looking like a normal sale with a smaller badge: a red urgent hero with a large live countdown (hours, minutes, seconds tiles, blinking colons) and the offer in big type ('30% off everything'), a sticky '% off everything' banner that stays visible while scrolling, and a sale product grid with strikethrough original prices, red sale prices, percent-off labels and real stock indicators ('Only 3 left' — only when inventory tracking is on, never fake scarcity). When an item sells out, swap in a replacement product automatically and mark it sold out as social proof. Write an 'over' state so the page degrades gracefully after expiry — and a countdown hero that auto-swaps to 'It's live — shop now' when the timer hits zero. Add trust signals and reviews, plus an email capture for the next flash sale. Set the deadline in the store's timezone so every region sees the same expiry moment, and reserve the timer's space on first paint so the hero never jumps. Keep 48 hours as the default window; longer than 72 hours loses urgency.",
+  "prompt_zh": "限时闪购页：红色紧迫主视觉+大倒计时（时分秒格、闪烁冒号）与吸顶折扣横幅，商品网格划线原价+红字售价+真实库存（“仅剩 3 件”），售罄自动换品，过期自动切换“已开售/已结束”态，时区统一、防布局跳动。",
+  "tools": [
+    "v0",
+    "Lovable",
+    "Framer"
+  ],
+  "added_at": "2026-11-30T09:20:00+08:00",
+  "source": "同类收集，非原作摘录（要点据 Fudge《AI Flash Sale Landing Page Builder for Shopify》扩展提示词与页面结构搜索结果核对，提示词原创，2026-11-30；https://www.fudge.ai/features/flash-sale-landing-page/）"
+}
+```
+
+#### AI 创意工作室（图/视频双模式生成台） (`ai-creative-studio`)
+
+```json
+{
+  "id": "ai-creative-studio",
+  "title": "AI 创意工作室（图/视频双模式生成台）",
+  "category": "AI产品",
+  "styles": [
+    "创意工作室",
+    "生图生视频",
+    "多模型"
+  ],
+  "scenario": "做 AI 图片+视频双模式生成工作台（多模型切换、按次计费、生成历史）时",
+  "prompt": "Build a polished web app: an AI creative studio for generating images and videos from multiple AI models — a professional creative tool that feels like a real product, not a demo. One unified workspace with two primary modes, Image and Video, switchable without leaving the main page. Layout: a dark, premium creative-tool aesthetic; a compact left sidebar (Create, Generations, Favorites, Settings) with a configurable studio name and simple original logo; a large central generation workspace; a right-side or bottom results area. Image mode: a large prompt input, model selector, aspect ratio selector, resolution selector, number of outputs and a Generate button. Video mode: prompt input, model selector, optional image upload/reference area, duration, resolution, aspect ratio and Generate. Show the estimated cost near the Generate button based on the selected model and duration (for example '5 seconds · 1080p · Estimated cost: $0.71'). Results: a polished generation area where each generation lands as a card with hover actions to make variations, upscale or like, a copy-prompt button with success confirmation, native playback controls for videos, and a detail view showing the prompt and settings used. A Generations page displays previous image and video generations in a visual grid with a history strip for quick re-load, and skeleton tiles while images render. Include empty and error states that guide the next action. Do not connect to any real AI API yet; structure the app so a real image/video API can be connected later without rebuilding the UI.",
+  "prompt_zh": "AI 创意工作室：图/视频双模式同一工作台切换，深色专业质感，左侧栏（创作/历史/收藏/设置），提示词+模型/比例/分辨率/数量选择，生成按钮旁按模型与时长显示预估费用，结果卡片可变体/放大/收藏/复制提示词，历史网格+骨架屏加载态。",
+  "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+  ],
+  "added_at": "2026-11-30T09:20:00+08:00",
+  "source": "同类收集，非原作摘录（要点据 Griffin Wooldridge《AI Creative Studio》完整搭建提示词与 ReactFrame《AI Image Generation Grid》组件说明搜索结果核对，提示词原创，2026-11-30；https://griffinwooldridge.com/blog/ai-creative-studio-prompt，https://reactframe.com/components/ai-image-generation-grid）"
+}
+```
+
+#### 短视频竖屏信息流 (`content-short-video-feed`)
+
+```json
+{
+  "id": "content-short-video-feed",
+  "title": "短视频竖屏信息流",
+  "category": "内容社交",
+  "styles": [
+    "短视频",
+    "竖屏信息流",
+    "创作者"
+  ],
+  "scenario": "做短视频竖屏信息流 App（滑动切故事、右侧操作栏、评论抽屉、创作者主页）时",
+  "prompt": "Build a short video feed app: a portrait feed where one story fills the screen and the user moves to the next by swipe, mouse wheel or arrow keys. A compact action rail on the right supports like, comment, save and share with counts, and added comments persist; a slide-in conversation drawer opens for comments, with a spinning sound control and animated feedback on every tap. Tapping a creator opens their profile with a grid of their stories that returns to the selected one. Design system: warm charcoal canvas (#0C0B0F), parchment ink (#F7F3EB), muted grey (#AAA3AF) and a saffron accent (#E9B44C); Manrope for interface labels, an editorial serif for story captions. Spacing on a 4px base unit: desktop header 72px with 32px horizontal padding, the portrait stage with 24px vertical breathing room, caption blocks with 16px internal gaps, action buttons 52px with 12px gaps, drawer rows 20px; mobile header 56px, bottom navigation 64px plus safe-area inset, captions 16px from the left and actions 12px from the right; desktop portrait stage radius 28px, mobile drawer 28px 28px 0 0. Desktop presents a framed portrait stage with generous dark surroundings; mobile turns the same stage into a full-bleed, thumb-friendly feed. Keep all copy and sample data in one content file, support keyboard navigation and prefers-reduced-motion, and make the feed feel alive without pretending to connect to a real media backend.",
+  "prompt_zh": "短视频竖屏信息流：一次一屏竖屏故事，滑动/滚轮/方向键切换，右侧 52px 操作栏（点赞评论收藏分享+计数），滑入式评论抽屉，创作者主页网格可回看；暖炭底+藏红花强调色，4px 基准间距，桌面框式舞台、移动端全屏拇指友好。",
+  "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+  ],
+  "added_at": "2026-11-30T09:20:00+08:00",
+  "source": "同类收集，非原作摘录（要点据 VibeFather《Short Video Feed App》模板提示词与设计系统搜索结果核对，提示词原创，2026-11-30；https://vibefather.ai/templates/short-video-feed-app）"
+}
+```
+## 2026-12-01 · Motion Library 收集（5 条进待验证区）
+
+#### Motion Library：分段控制器 Segmented Control (`ml-segmented-control`)
+
+```json
+{
+ "id": "ml-segmented-control",
+ "title": "Motion Library：分段控制器 Segmented Control",
+ "category": "细节优化",
+ "styles": [
+  "分段控制",
+  "微交互",
+  "动效"
+ ],
+ "scenario": "App/网页里日/週/月/年等分段切换，需要胶囊滑块带回弹跟随选项时",
+ "prompt": "膠囊形的分段控制器，例如「日／週／月／年」；目前選項底下有一塊實心滑塊，點擊其他選項時滑塊帶一點回彈地滑到新位置，並同時改變寬度貼合新選項的文字長度；選中的文字變成與滑塊對比的顏色。約 0.45 秒。（CSS：滑塊絕對定位，JS 讀取被點按鈕的 offsetLeft 與 offsetWidth 寫進 CSS 變數，transform:translateX(var(--x)) 與 width 用 cubic-bezier(.5,1.5,.5,1) 過渡）",
+ "prompt_zh": "分段控制器：胶囊滑块带回弹滑到新选项、宽度贴合文字长度，选中文字变对比色，约 0.45 秒。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-01T08:05:00+08:00",
+ "source": "Motion Library No.242 分段控制器 Segmented Control（https://kittenjam-motion-library.vercel.app/fx/242/，2026-12-01 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：底部導覽列切換 Tab Bar Indicator (`ml-tab-bar-indicator`)
+
+```json
+{
+ "id": "ml-tab-bar-indicator",
+ "title": "Motion Library：底部導覽列切換 Tab Bar Indicator",
+ "category": "细节优化",
+ "styles": [
+  "底部导航",
+  "微交互",
+  "动效"
+ ],
+ "scenario": "App 底部导航栏切换分頁，需要指示器像液体一样流过去时",
+ "prompt": "App 底部的膠囊形導覽列有 4 個圖示，目前分頁底下有一顆膠囊指示器；點選另一個分頁時，指示器先往目標方向拉長、同時覆蓋新舊兩個位置（約 0.18 秒），再收縮到新分頁（約 0.34 秒、減速），像液體一樣流過去；新分頁的圖示同時從 0.7 倍彈回原尺寸，圖示與指示器形成反差。（GSAP：兩段 timeline 改變指示器的 x 與 width；圖示 scale 用 back.out(3)）",
+ "prompt_zh": "底部导航切换：胶囊指示器先拉长覆盖新旧位置、再收缩到新分页，像液体一样流过去，图标从 0.7 倍弹回原尺寸。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-01T08:05:00+08:00",
+ "source": "Motion Library No.144 底部導覽列切換 Tab Bar Indicator（https://kittenjam-motion-library.vercel.app/fx/144/，2026-12-01 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：卡片展開詳情 Card Expand Detail (`ml-card-expand-detail`)
+
+```json
+{
+ "id": "ml-card-expand-detail",
+ "title": "Motion Library：卡片展開詳情 Card Expand Detail",
+ "category": "细节优化",
+ "styles": [
+  "卡片展开",
+  "动效",
+  "详情"
+ ],
+ "scenario": "作品/商品卡片列表，点击卡片展开成填满区块的详情面板时",
+ "prompt": "一排作品卡片，點擊其中一張時，它從原本的位置與大小平滑放大成填滿整個區塊的詳情面板（左側大圖、右側標題與說明），其他卡片同時淡出；詳情內的文字在放大完成前後依序淡入；再點一次則縮回原位、其他卡片淡回。約 0.6 秒、緩入緩出。（GSAP Flip：Flip.getState 記錄所有卡片 → 切換放大那張的 class（改成絕對定位填滿容器與新版面）→ Flip.from 補間，nested:true 讓內部元素一起變形）",
+ "prompt_zh": "卡片展开详情：点击卡片从原位平滑放大成详情面板（左图右文），其他卡片淡出，文字依序淡入，再点缩回，约 0.6 秒。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-01T08:05:00+08:00",
+ "source": "Motion Library No.216 卡片展開詳情 Card Expand Detail（https://kittenjam-motion-library.vercel.app/fx/216/，2026-12-01 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：驗證碼輸入 OTP Input (`ml-otp-input`)
+
+```json
+{
+ "id": "ml-otp-input",
+ "title": "Motion Library：驗證碼輸入 OTP Input",
+ "category": "细节优化",
+ "styles": [
+  "验证码",
+  "表单",
+  "微交互"
+ ],
+ "scenario": "登录/验证流程的四格验证码输入，需要逐格跳转与成功/失败反馈时",
+ "prompt": "四格驗證碼輸入框：每格只能輸入一個數字，輸入後該格輕彈一下並自動跳到下一格，在空格按倒退鍵會回到上一格並清除；四格填滿後自動驗證：正確時每格依序向上跳起並填滿底色，錯誤時整排左右抖動、外框變成警示樣式。（JS：每格 maxLength=1、inputMode=\"numeric\"，input 事件後 focus 下一格，keydown Backspace 處理倒退；結果用 class 觸發 CSS keyframes，跳起用 animation-delay 錯開；手機上字級至少 16px 避免自動放大）",
+ "prompt_zh": "验证码输入：四格逐格输入、输完自动跳格，填满自动验证，正确逐格跳起填底色，错误整排抖动变警示框。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-01T08:05:00+08:00",
+ "source": "Motion Library No.245 驗證碼輸入 OTP Input（https://kittenjam-motion-library.vercel.app/fx/245/，2026-12-01 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：按鈕載入成功 Loading Button (`ml-loading-button`)
+
+```json
+{
+ "id": "ml-loading-button",
+ "title": "Motion Library：按鈕載入成功 Loading Button",
+ "category": "细节优化",
+ "styles": [
+  "按钮",
+  "加载",
+  "微交互"
+ ],
+ "scenario": "表单提交/支付等按钮，需要按下→载入→成功打勾的完整状态反馈时",
+ "prompt": "點擊「送出」按鈕時，按鈕先輕輕按下（縮到 95%），文字淡出，按鈕寬度收縮成一個圓形（約 0.4 秒），圓形中出現旋轉的載入圈；完成後載入圈消失，換成一個被畫出來的打勾，按鈕輕彈一下；停留約 0.8 秒後再展開回原本寬度、文字淡入。防止重複點擊，也讓使用者清楚知道狀態。（GSAP：timeline 依序 tween width、spinner rotation、DrawSVG 打勾；寬度用固定單位做 fromTo）",
+ "prompt_zh": "按钮载入成功：按下缩 95%、文字淡出、收成圆形转载入圈，完成后打勾轻弹、停 0.8 秒再展开回原宽，防重复点击。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-01T08:05:00+08:00",
+ "source": "Motion Library No.146 按鈕載入成功 Loading Button（https://kittenjam-motion-library.vercel.app/fx/146/，2026-12-01 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
 }
 ```

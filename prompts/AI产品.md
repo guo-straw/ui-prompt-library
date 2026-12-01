@@ -27,3 +27,20 @@ Create an AI image generation tool UI: dark editor theme, large central canvas w
 ```
 
 **中文说明**：AI 绘图工具：深色编辑器、中央大画布、左工具栏、右提示词+模型+比例+风格面板、底部历史胶片条，生成按钮紫蓝光效。
+## AI 智能体工作流画布 (`ai-agent-workflow-canvas`)
+
+![生成验证效果图](../previews/ai-agent-workflow-canvas.png)
+
+生成验证：✅ 2026-12-01 通过 — 生成图为 AI 智能体工作流画布：点状网格画布、Manual Trigger（done）→ Research Agent（running）→ IF Condition、Agent 节点下挂 Chat Model（GPT-5）/Memory/Tools 三个子节点、Human Approval 审批节点（paused，Approve/Reject）、Write to Database 动作节点、右侧执行日志（每步输入输出）、小地图+缩放控件+Test workflow 按钮，通过（小瑕疵：图例一行文字误作『animated toots』应为 dots）
+
+- 风格：工作流画布、节点编辑器、智能体
+- 场景：做 n8n 风格的 AI 智能体工作流搭建器、节点连线画布界面时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design an AI agent workflow builder with a node-based canvas: a large dotted-grid canvas where users drag nodes and connect them with curved edges — Trigger nodes (manual, webhook, schedule, new email) start a flow, Action nodes call models or apps, Logic nodes (IF, Switch, Filter) branch the path, and AI Agent nodes let an LLM plan and call tools. Each AI Agent node shows its sub-nodes underneath: a Chat Model (provider + model picker), an optional Memory node (session-based), and one or more Tool nodes (web search, calculator, email, database). Canvas interactions: pan by dragging empty space, zoom around the pointer, minimap with a draggable viewport box, snap-to-grid, multi-select and group. Running state: each node shows live status (idle / running / done / error) with animated data dots travelling along active edges, plus a side execution log panel listing each step's input and output. Safety: insert a human approval step before any node that sends a message, writes to a database, deletes data or spends money; the run pauses there until approved. Clean light theme, one accent colour for the active path, monospace labels for node types, zoom controls and a 'Test workflow' button in the top bar.
+```
+
+**中文说明**：AI 智能体工作流画布：触发器/动作/逻辑/AI Agent 节点拖拽连线（Agent 节点下挂模型+记忆+工具子节点），平移缩放+小地图+吸附网格，运行时节点亮状态、数据点沿连线流动、侧栏执行日志，凡发消息/写库/删除/花钱的节点前必须插人工审批。

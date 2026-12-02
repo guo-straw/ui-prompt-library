@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "categories": [
   "AI产品",
   "SaaS后台",
@@ -17,7 +17,8 @@
   "邮件模板",
   "简历文档",
   "在线教育",
-  "效率工具"
+  "效率工具",
+  "智能穿戴"
  ],
  "prompts": [
   {
@@ -2429,6 +2430,120 @@
     "method": "按提示词实际生成 UI 效果图并逐张目检",
     "result": "pass",
     "note": "生成图为番茄钟计时器：奶油卡片+棕色粗描边+硬偏移阴影、倒计时环本身就是番茄（红色粗环+顶部绿色星形萼片与茎）、17:24、Focus · 2 of 4、Focus 25/Short break 5/Long break 15 三档（专注红选中）、Pause 大按钮、4 个进度点（第 1 个填满、第 2 个圈出为当前）、Next: short break · 5 min、Today: 50 min focused，通过（小瑕疵：番茄环缺口较小，17:24 应已走约 30%，图中缺口不明显）"
+   }
+  },
+  {
+   "id": "mobile-habit-tracker",
+   "title": "习惯打卡：今日一键打卡+连续记录+热力图",
+   "category": "效率工具",
+   "styles": [
+    "习惯",
+    "打卡",
+    "连续记录"
+   ],
+   "scenario": "做习惯养成 App，希望打卡快到打开即点、进度一眼可见时",
+   "prompt": "Design a habit tracker app for people building 3 to 5 daily habits. Today screen: a list of today's habits, each with one large tap target (at least 44x44pt) and its current streak with a flame; one tap marks complete with a small satisfying fill animation — no confirmation step. Habit detail screen: current and longest streak, a monthly heatmap calendar of past weeks, completion rate and reminder settings, with three distinguishable states (done / not yet / missed) carried by shape and fill, not colour alone. Add-habit form kept short: name, frequency (every day, specific days, or N times a week), reminder time, optional icon or colour. Weekly stats screen: completion rates and streaks only. Calm and encouraging tone, never shaming; a missed day does not reset progress harshly — offer skip days or a streak freeze.",
+   "prompt_zh": "习惯打卡 App：今日页每条习惯一个大号一键打卡目标+连续天数火焰标，打卡有点亮填充小动画无需确认；详情页有月热力图与最长连续记录，未做/未到/漏做三种状态用形状+填充区分而不只靠颜色；语气平静鼓励、不羞辱，漏打卡不粗暴清零。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-21T08:11:00+08:00",
+   "source": "Outclass《Habit tracker app design: screens and patterns》+ greta.sh 单提示词（2026-11-21 已打开核对原文，按要点改写，非逐字摘录）",
+   "preview_img": "previews/mobile-habit-tracker.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-02",
+    "method": "按提示词实际生成 UI 效果图并逐张目检",
+    "result": "pass",
+    "note": "生成图为习惯打卡今日页：4 条习惯各带大号打卡目标与火焰连续天数（晨走 7 天/喝水 12 天已完成打勾、阅读 3 天/冥想 5 天待打卡）、顶部“3 of 4 habits done”鼓励横幅+75% 进度条、Freeze · 1 left 与漏打卡不粗暴清零说明齐全，通过（图为今日页单屏，详情页热力图与周统计未在同一屏呈现）"
+   }
+  },
+  {
+   "id": "mobile-sleep-breath",
+   "title": "睡眠呼吸助眠屏：4-7-8 呼吸光球+环形时长拨盘",
+   "category": "移动端App",
+   "styles": [
+    "睡眠",
+    "呼吸",
+    "助眠"
+   ],
+   "scenario": "做睡眠 App 的睡前放松屏，希望一屏只做呼吸引导、慢慢淡出时",
+   "prompt": "Design the wind-down screen of a sleep app called Hushwell: one rich material — a lit breathing sphere — sits on near-black. The orb swells and shrinks through a 4-7-8 breath (4 seconds in, 7 held, 8 out) and its colours follow the hour: moonlit silver-blue at night, amber at dusk, peach at dawn, pale gold by day. A thin 300° ring around the orb doubles as the session dial: drag its ivory knob from 5 to 45 minutes and the end time updates beneath. Three sound chips (Rain, Brown noise, Harbour). Start lets the chrome dissolve over 1.4 seconds, leaving only the orb, the breath cue, a remaining time and one quiet \"End session\"; in the last stretch the screen, the orb and the sound fade down together. iOS-style restraint: serif italics for the voice, a grotesk for the facts, one primary button. Initial state: 21:30 · Night, dial set to 20 minutes, \"20 min · ends 21:50\", Rain selected.",
+   "prompt_zh": "睡眠助眠屏：近黑底上一颗发光呼吸球做 4-7-8 呼吸（吸 4/屏 7/呼 8），颜色随夜/暮/晨/昼变化；球外 300° 细环是时长拨盘（5–45 分钟拖动），配雨声/白噪音/海港三枚音效芯片；开始后界面 1.4 秒淡出只剩呼吸球与剩余时间，结尾一起淡暗。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-21T08:11:00+08:00",
+   "source": "Design Lounge《Sleep breath wind-down》brief（2026-11-21 已打开核对原文，按要点改写，非逐字摘录）",
+   "preview_img": "previews/mobile-sleep-breath.png",
+   "preview_gif": "previews/mobile-sleep-breath.gif",
+   "preview_type": "motion",
+   "verified": {
+    "date": "2026-12-02",
+    "method": "按提示词实际生成 UI 效果图并逐张目检",
+    "result": "pass",
+    "note": "生成图为睡眠呼吸助眠屏：近黑底、银蓝发光呼吸球、300° 细环配象牙拨盘钮、21:30 · NIGHT、20 min · ends 21:50、Breathe · 4—7—8、雨声/白噪音/海港三枚音效芯片（Rain 已选）、Start 大按钮与 End session 齐全；GIF（5 秒循环，40 帧，取自真实生成视频前 5 秒）呈现呼吸球由小变大、亮度增强的吸气 swell，静态机位无推近，通过"
+   }
+  },
+  {
+   "id": "wearable-watchface-matrix",
+   "title": "智能手表表盘：Matrix 数字雨+时间电量心率",
+   "category": "智能穿戴",
+   "styles": [
+    "智能穿戴",
+    "表盘",
+    "赛博"
+   ],
+   "scenario": "做智能手表表盘，希望一眼可读又有强烈主题氛围时",
+   "prompt": "Design a smartwatch face in the style of the Matrix digital rain: green katakana characters pour down the screen in columns from the top, columns starting at random times and falling at different speeds, a white leading character in each column with a tail that fades through three greens. The rain washes away the battery and heart rate readouts as it passes, with the time showing through clearly. Battery icon shows the charge level and a heart icon replaces text labels for heart rate. The rain starts the moment the wrist is raised and runs for as long as the screen stays on. Treat the face as a mini dashboard: keep hierarchy readable at a glance on a small round display (416×416), bold silhouettes, minimal text, strong contrast, no hairline strokes or busy textures.",
+   "prompt_zh": "智能手表 Matrix 数字雨表盘：绿色片假名雨柱自顶部落下、各列随机起落速度不一，每列首字白色、尾迹三档绿色渐隐；雨水漫过电量与心率读数、时间始终清晰；电池与心率改用图标而非文字，抬腕即开始下雨。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-21T08:11:00+08:00",
+   "source": "the5krunner《How to Make A Garmin Watch Face With Claude》（2026-11-21 已打开核对原文，按要点改写，非逐字摘录）+ CapCut《AI Image for Wearables》表盘可读性要点",
+   "preview_img": "previews/wearable-watchface-matrix.png",
+   "preview_gif": "previews/wearable-watchface-matrix.gif",
+   "preview_type": "motion",
+   "verified": {
+    "date": "2026-12-02",
+    "method": "按提示词实际生成 UI 效果图并逐张目检",
+    "result": "pass",
+    "note": "生成图为 Matrix 数字雨圆形表盘：绿色片假名雨柱自顶部落下、各列首字白色、尾迹三档绿色渐隐，时间 10:08 清晰居中、电池图标 82%、心率图标 72 bpm；GIF（5 秒循环，40 帧，取自真实生成视频前 5 秒）呈现雨柱持续下落、首字不断更替，静态机位无推近，通过"
+   }
+  },
+  {
+   "id": "mobile-recipe-detail",
+   "title": "菜谱详情页：大图+配料勾选+步骤分签",
+   "category": "移动端App",
+   "styles": [
+    "食谱",
+    "菜谱详情",
+    "美食"
+   ],
+   "scenario": "做菜谱/食谱 App 的菜品详情页，希望做菜时能边看边勾选配料时",
+   "prompt": "Design an iOS recipe detail screen: a large hero image of the dish at the top, recipe name, author with avatar, stats row (cooking time, servings, difficulty), rating with stars and review count. Tabs below: Ingredients, Instructions, Reviews. The Ingredients tab lists 8 ingredients with checkboxes so the cook can tick items off while shopping or cooking. Save/bookmark and share buttons in the header. Clean, food-focused design with warm appetizing colors, generous spacing, and large readable type for use in the kitchen.",
+   "prompt_zh": "菜谱详情页：菜品大图+作者+时长/份量/难度/评分，配料/步骤/评价三签切换，配料带勾选框可边做边打勾，厨房场景下字要大、间距要宽。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-21T09:14:00+08:00",
+   "source": "GenDesigns《The Ultimate AI Design Prompt Library》#98 菜谱详情节（2026-11-21 已打开核对原文，按要点改写，同类收集，非原作摘录）",
+   "preview_img": "previews/mobile-recipe-detail.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-02",
+    "method": "按提示词实际生成 UI 效果图并逐张目检",
+    "result": "pass",
+    "note": "生成图为菜谱详情页：菜品大图（柠檬蒜香帕玛森鸡）、作者 Emma Clarke+头像、35 min/4 人份/Easy、4.7 · 128 reviews、配料/步骤/评价三签（配料已选）、8 种配料带勾选框（3 项已勾），通过"
    }
   }
  ]

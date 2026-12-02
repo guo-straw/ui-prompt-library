@@ -164,3 +164,39 @@ Design a mobile real estate app for finding and viewing homes: a photo-led disco
 ```
 
 **中文说明**：房产看房 App：照片主导的房源发现+地图找房、说人话的 AI 搜房（追问一句后转成可编辑的条件 chips，不给玄学匹配分）、详情页先给关键信息再约看房、选日期时间与看房方式后确认待中介回复，米白底+暖橙强调色。
+## 睡眠呼吸助眠屏：4-7-8 呼吸光球+环形时长拨盘 (`mobile-sleep-breath`)
+
+![生成验证动效 GIF](../previews/mobile-sleep-breath.gif)
+
+生成验证：✅ 2026-12-02 通过 — 生成图为睡眠呼吸助眠屏：近黑底、银蓝发光呼吸球、300° 细环配象牙拨盘钮、21:30 · NIGHT、20 min · ends 21:50、Breathe · 4—7—8、雨声/白噪音/海港三枚音效芯片（Rain 已选）、Start 大按钮与 End session 齐全；GIF（5 秒循环，40 帧，取自真实生成视频前 5 秒）呈现呼吸球由小变大、亮度增强的吸气 swell，静态机位无推近，通过
+
+- 风格：睡眠、呼吸、助眠
+- 场景：做睡眠 App 的睡前放松屏，希望一屏只做呼吸引导、慢慢淡出时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design the wind-down screen of a sleep app called Hushwell: one rich material — a lit breathing sphere — sits on near-black. The orb swells and shrinks through a 4-7-8 breath (4 seconds in, 7 held, 8 out) and its colours follow the hour: moonlit silver-blue at night, amber at dusk, peach at dawn, pale gold by day. A thin 300° ring around the orb doubles as the session dial: drag its ivory knob from 5 to 45 minutes and the end time updates beneath. Three sound chips (Rain, Brown noise, Harbour). Start lets the chrome dissolve over 1.4 seconds, leaving only the orb, the breath cue, a remaining time and one quiet "End session"; in the last stretch the screen, the orb and the sound fade down together. iOS-style restraint: serif italics for the voice, a grotesk for the facts, one primary button. Initial state: 21:30 · Night, dial set to 20 minutes, "20 min · ends 21:50", Rain selected.
+```
+
+**中文说明**：睡眠助眠屏：近黑底上一颗发光呼吸球做 4-7-8 呼吸（吸 4/屏 7/呼 8），颜色随夜/暮/晨/昼变化；球外 300° 细环是时长拨盘（5–45 分钟拖动），配雨声/白噪音/海港三枚音效芯片；开始后界面 1.4 秒淡出只剩呼吸球与剩余时间，结尾一起淡暗。
+
+## 菜谱详情页：大图+配料勾选+步骤分签 (`mobile-recipe-detail`)
+
+![生成验证效果图](../previews/mobile-recipe-detail.png)
+
+生成验证：✅ 2026-12-02 通过 — 生成图为菜谱详情页：菜品大图（柠檬蒜香帕玛森鸡）、作者 Emma Clarke+头像、35 min/4 人份/Easy、4.7 · 128 reviews、配料/步骤/评价三签（配料已选）、8 种配料带勾选框（3 项已勾），通过
+
+- 风格：食谱、菜谱详情、美食
+- 场景：做菜谱/食谱 App 的菜品详情页，希望做菜时能边看边勾选配料时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design an iOS recipe detail screen: a large hero image of the dish at the top, recipe name, author with avatar, stats row (cooking time, servings, difficulty), rating with stars and review count. Tabs below: Ingredients, Instructions, Reviews. The Ingredients tab lists 8 ingredients with checkboxes so the cook can tick items off while shopping or cooking. Save/bookmark and share buttons in the header. Clean, food-focused design with warm appetizing colors, generous spacing, and large readable type for use in the kitchen.
+```
+
+**中文说明**：菜谱详情页：菜品大图+作者+时长/份量/难度/评分，配料/步骤/评价三签切换，配料带勾选框可边做边打勾，厨房场景下字要大、间距要宽。
+

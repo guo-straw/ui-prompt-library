@@ -589,109 +589,9 @@
 ## 2026-11-21 · 公开渠道收集（番茄钟/习惯打卡/睡眠呼吸/智能手表表盘）
 
 
-### 习惯打卡：今日一键打卡+连续记录+热力图 (`mobile-habit-tracker`)
-
-```json
-{
- "id": "mobile-habit-tracker",
- "title": "习惯打卡：今日一键打卡+连续记录+热力图",
- "category": "效率工具",
- "styles": [
-  "习惯",
-  "打卡",
-  "连续记录"
- ],
- "scenario": "做习惯养成 App，希望打卡快到打开即点、进度一眼可见时",
- "prompt": "Design a habit tracker app for people building 3 to 5 daily habits. Today screen: a list of today's habits, each with one large tap target (at least 44x44pt) and its current streak with a flame; one tap marks complete with a small satisfying fill animation — no confirmation step. Habit detail screen: current and longest streak, a monthly heatmap calendar of past weeks, completion rate and reminder settings, with three distinguishable states (done / not yet / missed) carried by shape and fill, not colour alone. Add-habit form kept short: name, frequency (every day, specific days, or N times a week), reminder time, optional icon or colour. Weekly stats screen: completion rates and streaks only. Calm and encouraging tone, never shaming; a missed day does not reset progress harshly — offer skip days or a streak freeze.",
- "prompt_zh": "习惯打卡 App：今日页每条习惯一个大号一键打卡目标+连续天数火焰标，打卡有点亮填充小动画无需确认；详情页有月热力图与最长连续记录，未做/未到/漏做三种状态用形状+填充区分而不只靠颜色；语气平静鼓励、不羞辱，漏打卡不粗暴清零。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-21T08:11:00+08:00",
- "source": "Outclass《Habit tracker app design: screens and patterns》+ greta.sh 单提示词（2026-11-21 已打开核对原文，按要点改写，非逐字摘录）"
-}
-```
-
-### 睡眠呼吸助眠屏：4-7-8 呼吸光球+环形时长拨盘 (`mobile-sleep-breath`)
-
-```json
-{
- "id": "mobile-sleep-breath",
- "title": "睡眠呼吸助眠屏：4-7-8 呼吸光球+环形时长拨盘",
- "category": "移动端App",
- "styles": [
-  "睡眠",
-  "呼吸",
-  "助眠"
- ],
- "scenario": "做睡眠 App 的睡前放松屏，希望一屏只做呼吸引导、慢慢淡出时",
- "prompt": "Design the wind-down screen of a sleep app called Hushwell: one rich material — a lit breathing sphere — sits on near-black. The orb swells and shrinks through a 4-7-8 breath (4 seconds in, 7 held, 8 out) and its colours follow the hour: moonlit silver-blue at night, amber at dusk, peach at dawn, pale gold by day. A thin 300° ring around the orb doubles as the session dial: drag its ivory knob from 5 to 45 minutes and the end time updates beneath. Three sound chips (Rain, Brown noise, Harbour). Start lets the chrome dissolve over 1.4 seconds, leaving only the orb, the breath cue, a remaining time and one quiet \"End session\"; in the last stretch the screen, the orb and the sound fade down together. iOS-style restraint: serif italics for the voice, a grotesk for the facts, one primary button. Initial state: 21:30 · Night, dial set to 20 minutes, \"20 min · ends 21:50\", Rain selected.",
- "prompt_zh": "睡眠助眠屏：近黑底上一颗发光呼吸球做 4-7-8 呼吸（吸 4/屏 7/呼 8），颜色随夜/暮/晨/昼变化；球外 300° 细环是时长拨盘（5–45 分钟拖动），配雨声/白噪音/海港三枚音效芯片；开始后界面 1.4 秒淡出只剩呼吸球与剩余时间，结尾一起淡暗。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-21T08:11:00+08:00",
- "source": "Design Lounge《Sleep breath wind-down》brief（2026-11-21 已打开核对原文，按要点改写，非逐字摘录）"
-}
-```
-
-### 智能手表表盘：Matrix 数字雨+时间电量心率 (`wearable-watchface-matrix`)
-
-```json
-{
- "id": "wearable-watchface-matrix",
- "title": "智能手表表盘：Matrix 数字雨+时间电量心率",
- "category": "智能穿戴",
- "styles": [
-  "智能穿戴",
-  "表盘",
-  "赛博"
- ],
- "scenario": "做智能手表表盘，希望一眼可读又有强烈主题氛围时",
- "prompt": "Design a smartwatch face in the style of the Matrix digital rain: green katakana characters pour down the screen in columns from the top, columns starting at random times and falling at different speeds, a white leading character in each column with a tail that fades through three greens. The rain washes away the battery and heart rate readouts as it passes, with the time showing through clearly. Battery icon shows the charge level and a heart icon replaces text labels for heart rate. The rain starts the moment the wrist is raised and runs for as long as the screen stays on. Treat the face as a mini dashboard: keep hierarchy readable at a glance on a small round display (416×416), bold silhouettes, minimal text, strong contrast, no hairline strokes or busy textures.",
- "prompt_zh": "智能手表 Matrix 数字雨表盘：绿色片假名雨柱自顶部落下、各列随机起落速度不一，每列首字白色、尾迹三档绿色渐隐；雨水漫过电量与心率读数、时间始终清晰；电池与心率改用图标而非文字，抬腕即开始下雨。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-21T08:11:00+08:00",
- "source": "the5krunner《How to Make A Garmin Watch Face With Claude》（2026-11-21 已打开核对原文，按要点改写，非逐字摘录）+ CapCut《AI Image for Wearables》表盘可读性要点"
-}
-```
-
 ## 2026-11-21 · 公开渠道收集（第二轮：菜谱详情/订阅追踪/三栏收件箱/先定设计方向/数据表格）
 
 来源核对：菜谱详情、订阅管理、数据表格见 GenDesigns《The Ultimate AI Design Prompt Library: 100+ Copy-Paste Prompts》（2026-11-21 已打开全文核对，#98 菜谱详情、#38 订阅管理、#58 数据表格）；个人订阅追踪见 Medium《Build your subscription tracker with AI in First.new》（搜索结果原文核对：循环付款、续费日历、费用汇总）；三栏收件箱见 Techpresso《30 Claude Prompts That Design UI Screens》Inbox / Messaging 节（搜索结果原文核对）；先定设计方向见 Nebula《Frontend prompt library》所摘 Anthropic 官方 frontend-design Skill（搜索结果原文核对）。以上 5 条均为库里没有的场景/角度（外卖点餐 mobile-food 是下单不是菜谱；mobile-fintech 是通用金融 App 不是订阅追踪；ai-chat-app 是 AI 对话不是三栏收件箱；detail-feizhang-deai-four 是视觉规则、先定方向是生成前的规划步骤；saas-admin-light 是整体管理系统不是数据表格单屏），提示词均按主题原创改写，标注「同类收集，非原作摘录」，只进待验证区。
-
-### 菜谱详情页：大图+配料勾选+步骤分签 (`mobile-recipe-detail`)
-
-```json
-{
-  "id": "mobile-recipe-detail",
-  "title": "菜谱详情页：大图+配料勾选+步骤分签",
-  "category": "移动端App",
-  "styles": [
-    "食谱",
-    "菜谱详情",
-    "美食"
-  ],
-  "scenario": "做菜谱/食谱 App 的菜品详情页，希望做菜时能边看边勾选配料时",
-  "prompt": "Design an iOS recipe detail screen: a large hero image of the dish at the top, recipe name, author with avatar, stats row (cooking time, servings, difficulty), rating with stars and review count. Tabs below: Ingredients, Instructions, Reviews. The Ingredients tab lists 8 ingredients with checkboxes so the cook can tick items off while shopping or cooking. Save/bookmark and share buttons in the header. Clean, food-focused design with warm appetizing colors, generous spacing, and large readable type for use in the kitchen.",
-  "prompt_zh": "菜谱详情页：菜品大图+作者+时长/份量/难度/评分，配料/步骤/评价三签切换，配料带勾选框可边做边打勾，厨房场景下字要大、间距要宽。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-21T09:14:00+08:00",
-  "source": "GenDesigns《The Ultimate AI Design Prompt Library》#98 菜谱详情节（2026-11-21 已打开核对原文，按要点改写，同类收集，非原作摘录）"
-}
-```
 
 ### 订阅追踪：续费日历+月度支出汇总 (`mobile-subscription-tracker`)
 
@@ -3307,5 +3207,271 @@
  ],
  "added_at": "2026-12-01T08:05:00+08:00",
  "source": "Motion Library No.146 按鈕載入成功 Loading Button（https://kittenjam-motion-library.vercel.app/fx/146/，2026-12-01 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+## 2026-12-01 · 公开渠道收集（StyleKit Dashboard Prompts / Vibe Coding Engineer）
+
+- 原文/链接：https://www.stylekit.top/en/dashboard-prompts（8 条仪表盘提示词页，2026-12-01 已打开核对）；https://vibecodingengineer.com/ai-prompts-for-ui-generation/（Recipe B 仪表盘提示词，2026-12-01 已打开核对）
+- 状态：2026-12-01 已核对上述两页正文，按统一格式改写整理，非逐字摘录；与现有库去重（避开已有 Linear 后台、数据可读性仪表盘、投资组合仪表盘、设置页主从布局/三步设置等同场景同风格条目）。
+- 说明：本批 5 条均为待验证候选，未进 prompts.json 正式库；验证通过后由验证流程转入并补 verified 与 previews 效果图。
+
+### 本批新增待验证条目（5 条）
+
+#### 订阅数据分析仪表盘 (`saas-subscription-analytics`)
+
+```json
+{
+ "id": "saas-subscription-analytics",
+ "title": "订阅数据分析仪表盘",
+ "category": "SaaS后台",
+ "styles": [
+  "订阅分析",
+  "KPI",
+  "数据看板"
+ ],
+ "scenario": "增长负责人要看 MRR、流失、试用转化等订阅指标并据此做决策时",
+ "prompt": "Build a responsive subscription analytics dashboard for a growth manager using React, TypeScript, Tailwind CSS, and Recharts. Rank the KPIs by decision priority: MRR, churn rate, trial conversion, then active accounts. On desktop use a collapsible sidebar and a 12-column content grid; on mobile use a top bar and stack the KPI cards. Add a date-range filter with a comparison period, a loading skeleton, an empty state, an API error state, keyboard-visible focus, a text label for every status color, and a data table that exposes the chart values. Return the page component, typed sample data, and a short verification checklist.",
+ "prompt_zh": "订阅数据分析仪表盘：按 MRR/流失/试用转化/活跃账户排 KPI 优先级，桌面可折叠侧栏+12 列网格、移动端堆叠卡片，带日期对比、骨架屏、空态与报错态，状态颜色一律配文字标签。",
+ "tools": [
+  "v0",
+  "Cursor",
+  "ChatGPT"
+ ],
+ "added_at": "2026-12-01T09:12:00+08:00",
+ "source": "StyleKit《Dashboard UI Prompts for AI》（https://www.stylekit.top/en/dashboard-prompts，2026-12-01 打开核对；实施级示例按统一格式改写，非逐字摘录）"
+}
+```
+
+#### 深色侧栏财务仪表盘 (`fin-dashboard-dark-sidebar`)
+
+```json
+{
+ "id": "fin-dashboard-dark-sidebar",
+ "title": "深色侧栏财务仪表盘",
+ "category": "金融",
+ "styles": [
+  "深色侧栏",
+  "财务",
+  "等宽数字"
+ ],
+ "scenario": "做收支与余额财务看板，要深色导航配浅色内容区、数字对齐可读时",
+ "prompt": "Design a finance dashboard with a dark sidebar (#0f172a) and a light content area (#f8fafc). Sidebar: 256px wide, nav labels in #94a3b8, the active item with a #3b82f6 left border and #1e293b background. Content: 4 KPI cards showing balance, income, expenses, and savings rate, each with a 12-point sparkline. Numbers use tabular-nums at 28px semibold; positive deltas in #16a34a, negative in #dc2626, always paired with an arrow icon so color is not the only signal. Cards are white with 1px #e2e8f0 borders, 24px padding, and a 24px grid gap. Include a transactions table with zebra rows (#f1f5f9) and right-aligned amounts.",
+ "prompt_zh": "深色侧栏财务仪表盘：256px 深色导航+浅色内容区，余额/收入/支出/储蓄率 4 张 KPI 卡配迷你折线，数字 28px 等宽 semibold，涨跌配箭头图标不只靠颜色，交易表斑马纹、金额右对齐。",
+ "tools": [
+  "v0",
+  "Cursor",
+  "ChatGPT"
+ ],
+ "added_at": "2026-12-01T09:12:00+08:00",
+ "source": "StyleKit《Dashboard UI Prompts for AI》（https://www.stylekit.top/en/dashboard-prompts，2026-12-01 打开核对；财务仪表盘示例按统一格式改写，非逐字摘录）"
+}
+```
+
+#### 实时运维监控仪表盘 (`saas-realtime-ops-dashboard`)
+
+```json
+{
+ "id": "saas-realtime-ops-dashboard",
+ "title": "实时运维监控仪表盘",
+ "category": "SaaS后台",
+ "styles": [
+  "实时监控",
+  "运维",
+  "深色"
+ ],
+ "scenario": "运维值班要一眼看到各服务健康状态、实时曲线和日志流时",
+ "prompt": "Build a realtime operations dashboard in Next.js with Tailwind and Recharts. Dark theme: background #09090b, panels #131316 with 1px #26262b borders, 8px radius. Status semantics: healthy #22c55e, degraded #f59e0b, down #ef4444, each shown as a dot plus a text label, never color alone. Layout: a top status strip of 6 service tiles, a large streaming line chart with a 60-second window, and a log feed in JetBrains Mono 13px with #a1a1aa timestamps. Use aria-live=polite on the log feed, 16px grid gaps, and a pulsing dot animation limited to transform and opacity for performance.",
+ "prompt_zh": "实时运维监控仪表盘：深色主题，顶部 6 个服务状态 tile，60 秒窗口流式折线图加等宽字体日志流，健康/降级/故障一律圆点加文字标签，日志区 aria-live 播报，脉冲动效只用 transform 与 opacity。",
+ "tools": [
+  "Cursor",
+  "v0",
+  "ChatGPT"
+ ],
+ "added_at": "2026-12-01T09:12:00+08:00",
+ "source": "StyleKit《Dashboard UI Prompts for AI》（https://www.stylekit.top/en/dashboard-prompts，2026-12-01 打开核对；实时运维示例按统一格式改写，非逐字摘录）"
+}
+```
+
+#### 移动优先数据分析仪表盘 (`mobile-analytics-dashboard`)
+
+```json
+{
+ "id": "mobile-analytics-dashboard",
+ "title": "移动优先数据分析仪表盘",
+ "category": "移动端App",
+ "styles": [
+  "移动优先",
+  "数据分析",
+  "响应式"
+ ],
+ "scenario": "手机上看数据分析，先定移动端形态、再扩展到桌面时",
+ "prompt": "Create a mobile-first analytics dashboard with shadcn/ui. On mobile: a bottom tab bar with 4 items, 56px tall, 44px minimum touch targets; stacked full-width metric cards; and horizontally scrollable chart cards with scroll-snap. On md and up: switch to a 12-column grid with a collapsible left sidebar. Palette: background #fafafa, cards #ffffff with border #e5e5e5, a single accent indigo #4f46e5 for active states and chart lines. Typography: Inter, 14px body, 24px card values. Charts must include visible axis labels at 12px #737373 and pass 4.5:1 contrast for all text.",
+ "prompt_zh": "移动优先数据分析仪表盘：手机端 56px 底部导航、44px 最小触点、指标卡全宽堆叠、图表卡横向滚动吸附；md 以上切 12 列网格加可折叠侧栏，单靛蓝强调色，图表坐标轴 12px 标签、全文 4.5:1 对比度。",
+ "tools": [
+  "v0",
+  "Cursor",
+  "ChatGPT"
+ ],
+ "added_at": "2026-12-01T09:12:00+08:00",
+ "source": "StyleKit《Dashboard UI Prompts for AI》（https://www.stylekit.top/en/dashboard-prompts，2026-12-01 打开核对；移动优先示例按统一格式改写，非逐字摘录）"
+}
+```
+
+#### 仪表盘信息架构简报 (`saas-dashboard-ia-brief`)
+
+```json
+{
+ "id": "saas-dashboard-ia-brief",
+ "title": "仪表盘信息架构简报",
+ "category": "SaaS后台",
+ "styles": [
+  "信息架构",
+  "需求简报",
+  "KPI"
+ ],
+ "scenario": "生成仪表盘之前，先定核心实体、KPI 上限和筛选器，不让 AI 乱发明图表时",
+ "prompt": "Act as a product designer for a B2B dashboard. Entity: [Invoice / Task / Campaign]. User job: [job-to-be-done]. Propose exactly: 1 primary list view; 4 KPI cards max, each with a name, a plain-English definition, and empty-state text; 3 filters; 1 empty state CTA. Ban: world maps, fake realtime graphs, chat widgets, and dark theme unless requested. Output as a bullet information architecture I can paste into v0.",
+ "prompt_zh": "仪表盘信息架构简报：先定核心实体与用户任务，只出 1 个主列表、最多 4 张 KPI 卡（各带定义与空态文案）、3 个筛选器、1 个空态 CTA，禁世界地图、假实时图与聊天挂件，输出可直接贴进 v0 的要点架构。",
+ "tools": [
+  "ChatGPT",
+  "v0",
+  "Cursor"
+ ],
+ "added_at": "2026-12-01T09:12:00+08:00",
+ "source": "Vibe Coding Engineer《AI Prompts for Cleaner UI Generation》（https://vibecodingengineer.com/ai-prompts-for-ui-generation/，2026-12-01 打开核对；Recipe B1 仪表盘信息架构按统一格式改写，非逐字摘录）"
+}
+```
+
+## 2026-12-02 · Motion Library 收集（5 条进待验证区）
+
+- 原文/链接：https://kittenjam-motion-library.vercel.app/fx/99/、/fx/100/、/fx/106/、/fx/107/、/fx/108/（2026-12-02 已打开详情页核对原文）
+- 状态：2026-12-02 已核对上述五页正文，点「複製 AI 提示詞」取原文（原文繁体中文照录）；与现有库去重（避开已有霓虹呼吸按钮光晕、打字机/逐字升起等同场景同风格条目）。
+- 说明：本批 5 条均为待验证候选，未进 prompts.json 正式库；5 条均为动效类、无来源视频，按旧法生成验证；本轮验证额度已用满，留待后续轮次。
+
+### 本批新增待验证条目（5 条）
+
+#### Motion Library：彩紙爆發 Confetti Burst (`ml-confetti-burst`)
+
+```json
+{
+ "id": "ml-confetti-burst",
+ "title": "Motion Library：彩紙爆發 Confetti Burst",
+ "category": "细节优化",
+ "styles": [
+  "彩紙",
+  "慶祝",
+  "進場"
+ ],
+ "scenario": "成就達成、抽獎中獎等時刻，想用一陣彩紙噴發慶祝時",
+ "prompt": "文字彈性放大的同時，從下方噴出一大把紙片，紙片受重力拋物線落下、旋轉並在尾段淡出，每 2 秒一次。（GSAP：Physics2DPlugin velocity / angle / gravity，random 隨機化）",
+ "prompt_zh": "彩纸爆发：文字弹性放大同时下方喷出大把纸片，纸片受重力抛物线落下、旋转、尾段淡出，每 2 秒一次。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-02T08:05:00+08:00",
+ "source": "Motion Library No.099 彩紙爆發 Confetti Burst（https://kittenjam-motion-library.vercel.app/fx/99/，2026-12-02 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：滾輪加速跑馬燈 Velocity Marquee (`ml-velocity-marquee`)
+
+```json
+{
+ "id": "ml-velocity-marquee",
+ "title": "Motion Library：滾輪加速跑馬燈 Velocity Marquee",
+ "category": "细节优化",
+ "styles": [
+  "跑马灯",
+  "滚动触发",
+  "拖曳"
+ ],
+ "scenario": "首页 Hero 或活动横幅想做一条随滚动加速、倾斜的跑马灯时",
+ "prompt": "兩行無限跑馬燈（一行實心、一行空心描邊，方向相反），使用者滾動滾輪或拖曳時加速並依方向傾斜，停下後慢慢恢復原速。（GSAP：Observer 取得 velocityY，調整 tween.timeScale 與 skewX）",
+ "prompt_zh": "滚轮加速跑马灯：两行无限跑马灯（一行实心、一行空心描边、方向相反），滚动或拖曳时加速并依方向倾斜，停下后慢慢恢复原速。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-02T08:05:00+08:00",
+ "source": "Motion Library No.100 滾輪加速跑馬燈 Velocity Marquee（https://kittenjam-motion-library.vercel.app/fx/100/，2026-12-02 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：流動光暈漸層 Aurora Gradient (`ml-aurora-gradient`)
+
+```json
+{
+ "id": "ml-aurora-gradient",
+ "title": "Motion Library：流動光暈漸層 Aurora Gradient",
+ "category": "细节优化",
+ "styles": [
+  "光晕",
+  "渐层",
+  "背景"
+ ],
+ "scenario": "Hero 区块背景想做持续流动的极光渐层、前景标题保持清晰时",
+ "prompt": "Hero 區塊背景放 3–4 團大型圓形光暈，經過強烈模糊後互相重疊交融，各自以不同速度（約 9–16 秒）緩慢漂移、放大縮小、來回擺盪，形成像極光一樣持續流動的漸層；前景標題保持清楚可讀。（CSS：每團用大尺寸圓形 + filter:blur + mix-blend-mode:screen，各自設不同 animation-duration 與負的 animation-delay，animation-direction:alternate）",
+ "prompt_zh": "流动光晕渐层：Hero 背景 3–4 团大圆形光晕强模糊后重叠交融，各以 9–16 秒不同速度缓慢漂移、放大缩小、来回摆荡，像极光一样持续流动，前景标题保持清晰。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-02T08:05:00+08:00",
+ "source": "Motion Library No.106 流動光暈漸層 Aurora Gradient（https://kittenjam-motion-library.vercel.app/fx/106/，2026-12-02 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：聚光網格 Spotlight Grid (`ml-spotlight-grid`)
+
+```json
+{
+ "id": "ml-spotlight-grid",
+ "title": "Motion Library：聚光網格 Spotlight Grid",
+ "category": "细节优化",
+ "styles": [
+  "聚光网格",
+  "游标跟随",
+  "背景"
+ ],
+ "scenario": "页面背景想做细格线、游标移到哪就点亮哪一片时",
+ "prompt": "整個區塊背景是淡淡的細格線，游標所在位置周圍一圈的格線會被點亮成強調色，並帶一團柔和光暈，亮區跟著游標移動、邊緣自然淡出；游標離開時亮區消失。（做法：兩層相同的格線背景，上層用強調色，再用 mask:radial-gradient(circle at var(--mx) var(--my)) 只露出游標附近；mousemove 時更新 CSS 變數 --mx、--my）",
+ "prompt_zh": "聚光网格：整块背景是淡淡细格线，游标周围一圈格线被点亮成强调色、带一团柔和光晕，亮区跟随游标、边缘自然淡出，游标离开亮区消失。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-02T08:05:00+08:00",
+ "source": "Motion Library No.107 聚光網格 Spotlight Grid（https://kittenjam-motion-library.vercel.app/fx/107/，2026-12-02 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：粒子連線 Particle Network (`ml-particle-network`)
+
+```json
+{
+ "id": "ml-particle-network",
+ "title": "Motion Library：粒子連線 Particle Network",
+ "category": "细节优化",
+ "styles": [
+  "粒子",
+  "连线",
+  "背景"
+ ],
+ "scenario": "Hero 背景想做漂浮粒子靠近自动连线、游标能吸引粒子的星座网络时",
+ "prompt": "背景有數十顆小粒子緩慢隨機漂浮、碰到邊界反彈；兩顆粒子距離夠近時自動連一條線，越近線越清楚、越遠越淡；游標移入時，附近粒子會被輕輕吸過去並和游標連線，形成像星座網路的效果。前景標題保持清楚。（Canvas 2D：requestAnimationFrame 每幀更新位置，兩兩計算距離畫線並依距離調整透明度；注意依 devicePixelRatio 設定畫布尺寸）",
+ "prompt_zh": "粒子连线：背景数十颗小粒子缓慢随机漂浮、碰边界反弹，够近的两颗自动连线（越近越清楚），游标移入会轻轻吸住附近粒子并与之连线，像星座网络，前景标题保持清楚。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-02T08:05:00+08:00",
+ "source": "Motion Library No.108 粒子連線 Particle Network（https://kittenjam-motion-library.vercel.app/fx/108/，2026-12-02 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
 }
 ```

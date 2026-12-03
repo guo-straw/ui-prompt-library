@@ -593,106 +593,6 @@
 
 来源核对：菜谱详情、订阅管理、数据表格见 GenDesigns《The Ultimate AI Design Prompt Library: 100+ Copy-Paste Prompts》（2026-11-21 已打开全文核对，#98 菜谱详情、#38 订阅管理、#58 数据表格）；个人订阅追踪见 Medium《Build your subscription tracker with AI in First.new》（搜索结果原文核对：循环付款、续费日历、费用汇总）；三栏收件箱见 Techpresso《30 Claude Prompts That Design UI Screens》Inbox / Messaging 节（搜索结果原文核对）；先定设计方向见 Nebula《Frontend prompt library》所摘 Anthropic 官方 frontend-design Skill（搜索结果原文核对）。以上 5 条均为库里没有的场景/角度（外卖点餐 mobile-food 是下单不是菜谱；mobile-fintech 是通用金融 App 不是订阅追踪；ai-chat-app 是 AI 对话不是三栏收件箱；detail-feizhang-deai-four 是视觉规则、先定方向是生成前的规划步骤；saas-admin-light 是整体管理系统不是数据表格单屏），提示词均按主题原创改写，标注「同类收集，非原作摘录」，只进待验证区。
 
-### 订阅追踪：续费日历+月度支出汇总 (`mobile-subscription-tracker`)
-
-```json
-{
-  "id": "mobile-subscription-tracker",
-  "title": "订阅追踪：续费日历+月度支出汇总",
-  "category": "移动端App",
-  "styles": [
-    "订阅管理",
-    "续费日历",
-    "支出汇总"
-  ],
-  "scenario": "流媒体/会员/软件订阅太多，想一眼看清每月花多少、下一次续费是哪天时",
-  "prompt": "Design a personal subscription tracker app: a cost summary card at the top showing total monthly spend and total yearly spend, with a small breakdown by category (streaming, software, fitness, news). Below, a renewal calendar marking each upcoming renewal date with the service logo and amount. The subscription list shows each service with its icon, name, price, billing cycle (monthly/yearly), payment method and renewal date, plus a cancellation status. Include a prominent 'Add subscription' action and a filter by category or billing cycle. Clean, trustworthy design with one accent color; amounts in tabular numerals so totals line up.",
-  "prompt_zh": "个人订阅追踪：顶部月/年总支出汇总卡+分类小计，下方续费日历标出每次扣费日期，订阅列表含图标/价格/周期/付款方式/续费日，金额用等宽数字对齐。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-21T09:14:00+08:00",
-  "source": "Medium《Build your subscription tracker with AI in First.new》（循环付款、续费日历、费用汇总）+ GenDesigns #38 订阅管理节（搜索结果原文核对，2026-11-21；按主题原创改写，同类收集，非原作摘录）"
-}
-```
-
-### 三栏收件箱：文件夹+会话列表+阅读窗 (`saas-inbox-three-pane`)
-
-```json
-{
-  "id": "saas-inbox-three-pane",
-  "title": "三栏收件箱：文件夹+会话列表+阅读窗",
-  "category": "SaaS后台",
-  "styles": [
-    "收件箱",
-    "三栏布局",
-    "消息"
-  ],
-  "scenario": "做客服/团队收件箱或消息中心，希望文件夹、会话列表、阅读窗三栏并行时",
-  "prompt": "Design a three-pane inbox / messaging screen for a support or team workspace: a narrow left rail of folders and filters with unread counts (Inbox, Starred, Assigned to me, Archived), a middle conversation list where each row shows avatar, sender, subject, a one-line preview snippet, timestamp and an unread dot, and a right reading pane showing the selected thread as message bubbles with a reply composer at the bottom. The selected conversation is highlighted in the list; unread rows are bold. Include a search box above the list and a compose button. Clean, dense but scannable layout with subtle dividers, one accent color for the active selection.",
-  "prompt_zh": "三栏收件箱：左窄栏文件夹/筛选带未读数，中栏会话列表（头像/发件人/主题/摘要/时间/未读点），右栏阅读窗+底部回复框；选中会话高亮、未读加粗。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-21T09:14:00+08:00",
-  "source": "Techpresso《30 Claude Prompts That Design UI Screens》Inbox / Messaging 节（搜索结果原文核对，2026-11-21；按主题原创改写，同类收集，非原作摘录）"
-}
-```
-
-### 先定设计方向再写代码：主题+配色+字阶+线框 (`detail-design-direction-first`)
-
-```json
-{
-  "id": "detail-design-direction-first",
-  "title": "先定设计方向再写代码：主题+配色+字阶+线框",
-  "category": "细节优化",
-  "styles": [
-    "设计方向",
-    "去AI味",
-    "方法论"
-  ],
-  "scenario": "写代码前先让 AI 定设计方向，避免一上来就出通用模板脸时",
-  "prompt": "Before writing any code, act as a senior design director and first establish a unique design plan for this project: 1) confirm the core theme and audience; 2) set 4-6 core hex colors; 3) plan the typography and type scale (1-2 curated fonts); 4) describe the layout in one sentence plus a small ASCII wireframe; 5) state the design principles. Strictly avoid common AI default tropes: warm beige with terracotta, black backgrounds with acid green, newspaper-style columns, and SaaS cards with all rounded corners. Only after the plan is agreed, generate the interface from it.",
-  "prompt_zh": "生成前先让 AI 当设计总监定方向：主题与受众、4-6 个主色、1-2 款字体与字阶、一句话布局+ASCII 线框、设计原则；并点名避开暖米+陶土、黑底+荧光绿、报纸分栏、全圆角 SaaS 卡等 AI 默认脸。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-21T09:14:00+08:00",
-  "source": "Nebula《Frontend prompt library》所摘 Anthropic 官方 frontend-design Skill（搜索结果原文核对，2026-11-21；按主题原创改写，同类收集，非原作摘录）"
-}
-```
-
-### 数据表格：可排序筛选+多选批量操作 (`saas-data-table`)
-
-```json
-{
-  "id": "saas-data-table",
-  "title": "数据表格：可排序筛选+多选批量操作",
-  "category": "SaaS后台",
-  "styles": [
-    "数据表格",
-    "排序筛选",
-    "批量操作"
-  ],
-  "scenario": "后台需要一张能排序、筛选、多选批量处理的数据表时",
-  "prompt": "Design a web data table for an admin workspace: a table header with 5 column titles and 5 rows of realistic data. Columns are sortable by clicking the header; rows show a hover state; a checkbox column enables multi-select with a bulk-action bar appearing when rows are selected. Above the table, a search bar and column filters; below, pagination reading 'Showing 1-10 of 234' with page controls. Professional, data-dense design with tabular numerals, sticky header, generous row height for readability, and one accent color for sort indicators and selected states.",
-  "prompt_zh": "后台数据表格：5 列可点击表头排序、行悬停、复选框多选后出现批量操作栏，上方搜索+列筛选，下方“显示 1-10 / 共 234 条”分页；等宽数字、吸顶表头、信息密集但可读。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-21T09:14:00+08:00",
-  "source": "GenDesigns《The Ultimate AI Design Prompt Library》#58 数据表格节（2026-11-21 已打开核对原文，按要点改写，同类收集，非原作摘录）"
-}
-```
-
 ## 2026-11-22 · 公开渠道收集（打车/天气/新闻/冥想/求职）
 
 ### 打车 App：夜间叫车三态 (`mobile-ride-hailing-night`)
@@ -3473,5 +3373,270 @@
  ],
  "added_at": "2026-12-02T08:05:00+08:00",
  "source": "Motion Library No.108 粒子連線 Particle Network（https://kittenjam-motion-library.vercel.app/fx/108/，2026-12-02 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+## 2026-12-02 · 公开渠道收集（提示词工作台/地图导航/AI 角色聊天/酒店预订/设计交付）
+
+- 原文/链接：提示词工作台见 m3forge《Prompt Playground》与 Opik《Prompt Playground》文档（变量自动识别、模型选择、并排对比、测试集评分，2026-12-02 搜索结果原文核对）；地图导航见 VibeFather《City Transit & Route Planner App》模板（底部四栏/分屏地图/最快或最少换乘排序，2026-12-02 搜索结果原文核对）与 Google《Design for Driving》Navigation 模板（路线卡片、ETA 卡片，搜索结果原文核对）；AI 角色聊天见 DocsBot《AI Persona Chat MVP Design》（选人设/WhatsApp 式聊天/人设风格回复与免责声明，搜索结果原文核对）与 Neura《Interactive Persona-Based Chat UI》（聊天中切换人设、历史不断线，搜索结果原文核对）；酒店预订见 TopFreePrompts《Travel Booking App Template》（发现页/酒店详情/结账/行程四屏，搜索结果原文核对）与 Appetite UI《Booking app UI kit》（11 屏预订流程：搜索/结果地图价格钉/日期/人数/价格明细/确认，搜索结果原文核对）；设计交付见 CodexSkills《Design Handoff Skill》（Token 标注红线、状态矩阵、响应式规则、验收标准，搜索结果原文核对）与 DesignZig《UI Design Developer Handoff Documentation Generator》（标注/视觉标准/组件状态/切图包，搜索结果原文核对）。
+- 状态：2026-12-02 已核对上述各页搜索结果原文，按统一格式改写整理，非逐字摘录，标注「同类收集，非原作摘录」；与正式库 93 条 + 待验证区 129 条去重：地图导航与 mobile-ride-hailing-night（夜间打车下单）不同，是进行中的逐向导航屏；酒店预订与 mobile-travel-booking（旅行预订总流程）不同，是酒店详情+房型+价格明细单屏；AI 角色聊天与 ai-chat-app（通用 AI 对话助手）不同，是选人设/换人设的角色聊天；设计交付与 design-system-docs-site（设计系统文档站）不同，是单屏交付标注页；提示词工作台是库里没有的新场景。
+- 说明：本批 5 条均为待验证候选，未进 prompts.json 正式库；验证通过后由验证流程转入并补 verified 与 previews 效果图。
+
+### 本批新增待验证条目（5 条）
+
+#### AI 提示词工作台：变量插值+多模型并排对比+测试集评分 (`ai-prompt-playground`)
+
+```json
+{
+ "id": "ai-prompt-playground",
+ "title": "AI 提示词工作台：变量插值+多模型并排对比+测试集评分",
+ "category": "AI产品",
+ "styles": [
+  "提示词调试",
+  "多模型对比",
+  "变量插值"
+ ],
+ "scenario": "调试提示词、想让同一输入在多个模型或版本上并排跑、并用测试集打分时",
+ "prompt": "Design an AI prompt playground / prompt testing workbench: a left panel with a Monaco-style prompt editor where {{variable}} placeholders are highlighted and auto-generate fillable input fields; a model bar to pick up to 4 models (OpenAI, Anthropic, Gemini) with temperature and max-token sliders per panel; one Run button (Cmd+Enter) that streams all variants side by side, each showing its response plus token usage and latency; a test-suite mode that runs every variant against a dataset and scores pass/fail in a results table below; a version history rail on the side so a winning variant can be saved. Dark developer-tool aesthetic, JetBrains Mono for code, dense but calm layout, one accent color.",
+ "prompt_zh": "AI 提示词工作台：左侧编辑器里 {{变量}} 高亮并自动生成填写框，可选最多 4 个模型并排流式跑同一输入、各带 token 与耗时，测试集模式批量打分出通过率表，侧栏留版本历史可保存优胜版。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-02T09:12:00+08:00",
+ "source": "m3forge《Prompt Playground》+ Opik《Prompt Playground》文档（变量自动识别、模型选择、并排对比、测试集评分；搜索结果原文核对，2026-12-02；按主题原创改写，同类收集，非原作摘录）"
+}
+```
+
+#### 地图导航：全屏地图+路线卡片+ETA+可拖拽行程单 (`mobile-map-navigation`)
+
+```json
+{
+ "id": "mobile-map-navigation",
+ "title": "地图导航：全屏地图+路线卡片+ETA+可拖拽行程单",
+ "category": "移动端App",
+ "styles": [
+  "地图导航",
+  "路线规划",
+  "底部抽屉"
+ ],
+ "scenario": "做出行类 App 的进行中导航页，全屏地图上要路线、ETA 与分步指引时",
+ "prompt": "Design a mobile turn-by-turn map navigation screen: a full-screen base map with the active route drawn as a thick accent line and the alternative route in grey; a top search bar with origin and destination fields and a swap button; a routing card showing the current maneuver (direction arrow icon, distance, street name) plus lane guidance and the next step; an ETA card with arrival time, minutes remaining and remaining distance; a draggable bottom sheet listing step-by-step directions that expands on drag; recenter and traffic-layer buttons floating on the right. Keep the map uncluttered: no more than one accent color, large touch targets, high-contrast text over the map.",
+ "prompt_zh": "地图导航页：全屏地图上主路线粗强调色、备选路线灰色，顶部起终点可互换搜索栏，路线卡片含当前转向/车道指引/下一步，ETA 卡片给到达时间与剩余里程，底部可拖拽行程单展开看分步指引。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-02T09:12:00+08:00",
+ "source": "VibeFather《City Transit & Route Planner App》模板 + Google《Design for Driving》Navigation 模板（路线卡片、ETA 卡片、分屏地图；搜索结果原文核对，2026-12-02；按主题原创改写，同类收集，非原作摘录）"
+}
+```
+
+#### AI 角色聊天：角色卡片墙+聊天中换人设+逐角色会话记录 (`ai-character-chat`)
+
+```json
+{
+ "id": "ai-character-chat",
+ "title": "AI 角色聊天：角色卡片墙+聊天中换人设+逐角色会话记录",
+ "category": "AI产品",
+ "styles": [
+  "角色聊天",
+  "人设切换",
+  "对话"
+ ],
+ "scenario": "做 AI 角色/人设聊天 App，首页选角色、聊天中可换人设且历史不断线时",
+ "prompt": "Design an AI character chat app: a home screen with a 'Choose a Persona' grid of character cards — each with an avatar, name, one-line bio, personality tags and a greeting that hooks; tapping a card opens a WhatsApp-style chat (user bubbles on the right, AI on the left) where the AI always replies in that persona's voice; a persona switcher in the header lets the user change persona mid-conversation without losing history; every AI message carries a small 'Inspired by [Persona]' transparency label. Warm, minimal design, one accent color, generous message spacing, quick-reply chips under the first greeting.",
+ "prompt_zh": "AI 角色聊天：首页角色卡片墙（头像/一句话简介/人设标签/开场白），点进 WhatsApp 式聊天、AI 始终用该人设口吻回复，顶栏可中途换人设不断线，每条 AI 回复带「Inspired by 人设」小标注。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-02T09:12:00+08:00",
+ "source": "DocsBot《AI Persona Chat MVP Design》+ Neura《Interactive Persona-Based Chat UI》（选人设、聊天中切换人设、历史不断线；搜索结果原文核对，2026-12-02；按主题原创改写，同类收集，非原作摘录）"
+}
+```
+
+#### 酒店预订详情：全幅图库+房型选择+价格明细+预订 CTA (`mobile-hotel-booking`)
+
+```json
+{
+ "id": "mobile-hotel-booking",
+ "title": "酒店预订详情：全幅图库+房型选择+价格明细+预订 CTA",
+ "category": "移动端App",
+ "styles": [
+  "酒店预订",
+  "房型选择",
+  "价格明细"
+ ],
+ "scenario": "做酒店/民宿预订 App 的房源详情与下单页时",
+ "prompt": "Design a mobile hotel booking detail screen: a full-bleed photo gallery with a photo-count pill and swipe dots; hotel name, star rating and review count; amenity chips (WiFi, Pool, Breakfast, Parking); a date-range picker and guest stepper; room-type cards showing bed type, max guests, nightly price and how many rooms are left; a sticky bottom bar with the total price and a 'Book now' button; tapping it opens a checkout sheet with a price breakdown — subtotal, taxes, service fee, total — plus free-cancellation terms and a confirm button. Clean travel-app look, warm neutral palette, one accent color for price and CTA.",
+ "prompt_zh": "酒店预订详情页：全幅图库带照片数角标，星级评分+设施 chips，日期范围与人数步进器，房型卡给床型/可住人数/每晚价/余房数，底部吸底总价+预订按钮，点开结算抽屉列小计/税费/服务费/总价与免费取消条款。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-02T09:12:00+08:00",
+ "source": "TopFreePrompts《Travel Booking App Template》+ Appetite UI《Booking app UI kit》（酒店详情、房型、日期、价格明细、确认流程；搜索结果原文核对，2026-12-02；按主题原创改写，同类收集，非原作摘录）"
+}
+```
+
+#### 设计交付标注页：红线标注+状态矩阵+切图导出 (`saas-design-handoff`)
+
+```json
+{
+ "id": "saas-design-handoff",
+ "title": "设计交付标注页：红线标注+状态矩阵+切图导出",
+ "category": "SaaS后台",
+ "styles": [
+  "设计交付",
+  "标注规范",
+  "开发对接"
+ ],
+ "scenario": "设计稿要交给开发实现，需要一页说清标注、状态与切图时",
+ "prompt": "Design a design-handoff / developer spec page for one screen: a large annotated mockup in the center with redline measurements (spacing, sizes, radii) that can be toggled on and off; a right panel listing the design tokens used on this screen (colors with hex codes, type scale, spacing units); a state matrix table covering default, hover, focus, disabled, loading, error and empty states for every interactive element; responsive rules per breakpoint; and an assets panel with exportable icons and images at 1x/2x/3x, each with format and file size. End with an acceptance checklist a reviewer can tick. Clean documentation aesthetic, monospace for values, subtle dividers, one accent color.",
+ "prompt_zh": "设计交付标注页：中央大图标注稿、红线尺寸可开关，右侧列本屏用到的设计 Token（色值/字阶/间距单位），状态矩阵覆盖默认/悬停/聚焦/禁用/加载/报错/空态，断点响应式规则+1x/2x/3x 切图包，末尾附验收清单。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-02T09:12:00+08:00",
+ "source": "CodexSkills《Design Handoff Skill》+ DesignZig《UI Design Developer Handoff Documentation Generator》（Token 标注红线、状态矩阵、切图包、验收标准；搜索结果原文核对，2026-12-02；按主题原创改写，同类收集，非原作摘录）"
+}
+```
+
+## 2026-12-03 · Motion Library 收集（5 条进待验证区）
+- 原文/链接：https://kittenjam-motion-library.vercel.app/fx/82/、/fx/69/、/fx/56/、/fx/54/、/fx/53/（2026-12-03 已打开详情页核对原文）
+- 状态：2026-12-03 已核对上述五页正文，点「複製 AI 提示詞」取原文（原文繁体中文照录）；与正式库 97 条 + 待验证区 130 条逐一去重：格狀擴散与正式库 detail-staggered-entrance（错开入场：区块元素依次淡入上浮）不同，是同一字符排成 10×5 格子、中心向外波纹缩放旋转；空心字与待验证区 ml-highlight-text（荧光笔扫过）不同，是空心描边字逐行填色；直書三層与待验证区 ml-split-rise（逐字升起）不同，是三层直排竖字视差流动；其余 2 条无重复。No.069/056/054/053 四页注明参考来源 @ai_tjb「文字動態效果」（Threads），已记入条目来源。
+- 说明：本批 5 条均为待验证候选，未进 prompts.json 正式库；5 条均为动效类、无来源视频，按旧法生成验证；本轮验证额度已用满，留待后续轮次。
+
+### 本批新增待验证条目（5 条）
+
+#### Motion Library：格狀擴散 Grid Stagger (`ml-grid-stagger`)
+
+```json
+{
+ "id": "ml-grid-stagger",
+ "title": "Motion Library：格狀擴散 Grid Stagger",
+ "category": "细节优化",
+ "styles": [
+  "格狀擴散",
+  "动效",
+  "背景氛圍"
+ ],
+ "scenario": "页面标题/背景想用同一字符排成格子、从中心向外一波波缩放旋转成波纹时",
+ "prompt": "同一個字排成 10×5 的格子，從中心向外一波波縮小旋轉變淡，再從邊緣往內放大轉回，形成波紋。（GSAP：stagger { grid:[5,10], from:\"center\" / \"edges\", amount:1 }）",
+ "prompt_zh": "格狀擴散：同一字符排成 10×5 格子，从中心向外一波波缩小旋转变淡、再从边缘往内放大转回成波纹。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-03T08:05:00+08:00",
+ "source": "Motion Library No.082 格狀擴散 Grid Stagger（https://kittenjam-motion-library.vercel.app/fx/82/，2026-12-03 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：空心字 Outline Text (`ml-outline-text`)
+
+```json
+{
+ "id": "ml-outline-text",
+ "title": "Motion Library：空心字 Outline Text",
+ "category": "细节优化",
+ "styles": [
+  "空心字",
+  "动效",
+  "背景氛圍"
+ ],
+ "scenario": "页面背景/标题想铺满空心描边大字、逐行填色再退回空心，做出质感 MV 感时",
+ "prompt": "畫面鋪滿多行重複的空心描邊文字，每行往不同方向緩慢橫移，並由上到下一行一行填滿顏色再退回空心。約 3.2 秒一輪，質感 MV。",
+ "prompt_zh": "空心字：画面铺满多行重复空心描边字，每行往不同方向缓慢横移，由上到下逐行填满颜色再退回空心，约 3.2 秒一轮。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-03T08:05:00+08:00",
+ "source": "Motion Library No.069 空心字 Outline Text（https://kittenjam-motion-library.vercel.app/fx/69/，2026-12-03 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；页面注明参考来源 @ai_tjb「文字動態效果」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：文字走廊 Text Corridor (`ml-text-corridor`)
+
+```json
+{
+ "id": "ml-text-corridor",
+ "title": "Motion Library：文字走廊 Text Corridor",
+ "category": "细节优化",
+ "styles": [
+  "文字走廊",
+  "动效",
+  "3D透视"
+ ],
+ "scenario": "想做沉浸式标题/Hero 背景，文字铺满走廊四壁、持续向前流动时",
+ "prompt": "3D 透視的走廊，地板、天花板、左右牆面全部鋪滿重複文字，文字往觀者方向持續流動，中心消失點處有暗色漸層。約 6 秒一輪，沉浸往前感。",
+ "prompt_zh": "文字走廊：3D 透视走廊地板/天花板/左右墙全铺重复文字，文字向观者持续流动，中心消失点暗色渐层，约 6 秒一轮。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-03T08:05:00+08:00",
+ "source": "Motion Library No.056 文字走廊 Text Corridor（https://kittenjam-motion-library.vercel.app/fx/56/，2026-12-03 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；页面注明参考来源 @ai_tjb「文字動態效果」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：封鎖膠帶 Tape Cross (`ml-tape-cross`)
+
+```json
+{
+ "id": "ml-tape-cross",
+ "title": "Motion Library：封鎖膠帶 Tape Cross",
+ "category": "细节优化",
+ "styles": [
+  "封鎖膠帶",
+  "动效",
+  "警告"
+ ],
+ "scenario": "页面需要警告/封锁感的强调背景或分隔带时",
+ "prompt": "兩條上下有粗邊的警示膠帶交叉成 X 形，膠帶上的重複文字往相反方向滑動，帶陰影。約 6–8 秒一輪，警告封鎖感。",
+ "prompt_zh": "封鎖膠帶：两条粗边警示胶带交叉成 X 形，胶带上重复文字往相反方向滑动带阴影，约 6–8 秒一轮。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-03T08:05:00+08:00",
+ "source": "Motion Library No.054 封鎖膠帶 Tape Cross（https://kittenjam-motion-library.vercel.app/fx/54/，2026-12-03 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；页面注明参考来源 @ai_tjb「文字動態效果」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：直書三層 Parallax Columns (`ml-parallax-columns`)
+
+```json
+{
+ "id": "ml-parallax-columns",
+ "title": "Motion Library：直書三層 Parallax Columns",
+ "category": "细节优化",
+ "styles": [
+  "直書三層",
+  "动效",
+  "视差"
+ ],
+ "scenario": "想做夜晚东方感的标题/背景，三层直排竖字以不同速度与透明度流动、形成景深视差时",
+ "prompt": "三層直排文字直向流動：最後層字小、很淡、速度快；中間層半透明、中速；最前層字大、不透明、速度慢，形成景深視差，明體字。夜晚東方感。",
+ "prompt_zh": "直書三層：三层直排竖字纵向流动，后层字小很淡速度快、中层半透明中速、前层字大不透明速度慢，景深视差、明体字，夜晚东方感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-03T08:05:00+08:00",
+ "source": "Motion Library No.053 直書三層 Parallax Columns（https://kittenjam-motion-library.vercel.app/fx/53/，2026-12-03 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；页面注明参考来源 @ai_tjb「文字動態效果」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
 }
 ```

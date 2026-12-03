@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "categories": [
   "AI产品",
   "SaaS后台",
@@ -2544,6 +2544,118 @@
     "method": "按提示词实际生成 UI 效果图并逐张目检",
     "result": "pass",
     "note": "生成图为菜谱详情页：菜品大图（柠檬蒜香帕玛森鸡）、作者 Emma Clarke+头像、35 min/4 人份/Easy、4.7 · 128 reviews、配料/步骤/评价三签（配料已选）、8 种配料带勾选框（3 项已勾），通过"
+   }
+  },
+  {
+   "id": "mobile-subscription-tracker",
+   "title": "订阅追踪：续费日历+月度支出汇总",
+   "category": "移动端App",
+   "styles": [
+    "订阅管理",
+    "续费日历",
+    "支出汇总"
+   ],
+   "scenario": "流媒体/会员/软件订阅太多，想一眼看清每月花多少、下一次续费是哪天时",
+   "prompt": "Design a personal subscription tracker app: a cost summary card at the top showing total monthly spend and total yearly spend, with a small breakdown by category (streaming, software, fitness, news). Below, a renewal calendar marking each upcoming renewal date with the service logo and amount. The subscription list shows each service with its icon, name, price, billing cycle (monthly/yearly), payment method and renewal date, plus a cancellation status. Include a prominent 'Add subscription' action and a filter by category or billing cycle. Clean, trustworthy design with one accent color; amounts in tabular numerals so totals line up.",
+   "prompt_zh": "个人订阅追踪：顶部月/年总支出汇总卡+分类小计，下方续费日历标出每次扣费日期，订阅列表含图标/价格/周期/付款方式/续费日，金额用等宽数字对齐。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-21T09:14:00+08:00",
+   "source": "Medium《Build your subscription tracker with AI in First.new》（循环付款、续费日历、费用汇总）+ GenDesigns #38 订阅管理节（搜索结果原文核对，2026-11-21；按主题原创改写，同类收集，非原作摘录）",
+   "preview_img": "previews/mobile-subscription-tracker.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-03",
+    "method": "按提示词实际生成 UI 效果图并逐张目检",
+    "result": "pass",
+    "note": "生成图为订阅追踪 App：顶部 Cost Summary（月 $47.92/年 $575.04）+ 四分类小计、续费日历标出 Netflix $15.00（10/18）等扣费日、订阅列表含图标/价格/周期/付款方式/续费日与取消状态（Spotify Cancelling）、Add subscription 按钮与分类筛选齐全，通过（小瑕疵：续费日历星期与日期错一位，跳过 10/16；不影响验证特征）"
+   }
+  },
+  {
+   "id": "saas-inbox-three-pane",
+   "title": "三栏收件箱：文件夹+会话列表+阅读窗",
+   "category": "SaaS后台",
+   "styles": [
+    "收件箱",
+    "三栏布局",
+    "消息"
+   ],
+   "scenario": "做客服/团队收件箱或消息中心，希望文件夹、会话列表、阅读窗三栏并行时",
+   "prompt": "Design a three-pane inbox / messaging screen for a support or team workspace: a narrow left rail of folders and filters with unread counts (Inbox, Starred, Assigned to me, Archived), a middle conversation list where each row shows avatar, sender, subject, a one-line preview snippet, timestamp and an unread dot, and a right reading pane showing the selected thread as message bubbles with a reply composer at the bottom. The selected conversation is highlighted in the list; unread rows are bold. Include a search box above the list and a compose button. Clean, dense but scannable layout with subtle dividers, one accent color for the active selection.",
+   "prompt_zh": "三栏收件箱：左窄栏文件夹/筛选带未读数，中栏会话列表（头像/发件人/主题/摘要/时间/未读点），右栏阅读窗+底部回复框；选中会话高亮、未读加粗。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-21T09:14:00+08:00",
+   "source": "Techpresso《30 Claude Prompts That Design UI Screens》Inbox / Messaging 节（搜索结果原文核对，2026-11-21；按主题原创改写，同类收集，非原作摘录）",
+   "preview_img": "previews/saas-inbox-three-pane.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-03",
+    "method": "按提示词实际生成 UI 效果图并逐张目检",
+    "result": "pass",
+    "note": "生成图为三栏收件箱：左栏文件夹（Inbox 12/Starred 3/Assigned to me 2/Archived）+筛选与 Compose 按钮、中栏会话列表（头像/发件人/主题/摘要/时间/未读点，选中会话高亮、未读加粗）、右栏阅读窗气泡+底部回复框齐全，通过（小瑕疵：附件行 Download 文字右缘略被裁切；不影响验证特征）"
+   }
+  },
+  {
+   "id": "detail-design-direction-first",
+   "title": "先定设计方向再写代码：主题+配色+字阶+线框",
+   "category": "细节优化",
+   "styles": [
+    "设计方向",
+    "去AI味",
+    "方法论"
+   ],
+   "scenario": "写代码前先让 AI 定设计方向，避免一上来就出通用模板脸时",
+   "prompt": "Before writing any code, act as a senior design director and first establish a unique design plan for this project: 1) confirm the core theme and audience; 2) set 4-6 core hex colors; 3) plan the typography and type scale (1-2 curated fonts); 4) describe the layout in one sentence plus a small ASCII wireframe; 5) state the design principles. Strictly avoid common AI default tropes: warm beige with terracotta, black backgrounds with acid green, newspaper-style columns, and SaaS cards with all rounded corners. Only after the plan is agreed, generate the interface from it.",
+   "prompt_zh": "生成前先让 AI 当设计总监定方向：主题与受众、4-6 个主色、1-2 款字体与字阶、一句话布局+ASCII 线框、设计原则；并点名避开暖米+陶土、黑底+荧光绿、报纸分栏、全圆角 SaaS 卡等 AI 默认脸。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-21T09:14:00+08:00",
+   "source": "Nebula《Frontend prompt library》所摘 Anthropic 官方 frontend-design Skill（搜索结果原文核对，2026-11-21；按主题原创改写，同类收集，非原作摘录）",
+   "preview_img": "previews/detail-design-direction-first.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-03",
+    "method": "按提示词实际生成 UI 效果图并逐张目检",
+    "result": "pass",
+    "note": "生成图为设计方向看板（按提示词产物呈现）：核心主题 Coastline Clarity 与目标受众、5 个主色带 hex、Suisse Neue + IBM Plex Mono 两款字体与字阶、一句话布局+ASCII 线框、4 条设计原则齐全，且避开了提示词点名的暖米+陶土、黑底+荧光绿、报纸分栏、全圆角卡等 AI 默认脸，通过（小瑕疵：ASCII 线框个别字符错乱、原则行一处拼写为 readabilty；不影响验证特征）"
+   }
+  },
+  {
+   "id": "saas-data-table",
+   "title": "数据表格：可排序筛选+多选批量操作",
+   "category": "SaaS后台",
+   "styles": [
+    "数据表格",
+    "排序筛选",
+    "批量操作"
+   ],
+   "scenario": "后台需要一张能排序、筛选、多选批量处理的数据表时",
+   "prompt": "Design a web data table for an admin workspace: a table header with 5 column titles and 5 rows of realistic data. Columns are sortable by clicking the header; rows show a hover state; a checkbox column enables multi-select with a bulk-action bar appearing when rows are selected. Above the table, a search bar and column filters; below, pagination reading 'Showing 1-10 of 234' with page controls. Professional, data-dense design with tabular numerals, sticky header, generous row height for readability, and one accent color for sort indicators and selected states.",
+   "prompt_zh": "后台数据表格：5 列可点击表头排序、行悬停、复选框多选后出现批量操作栏，上方搜索+列筛选，下方“显示 1-10 / 共 234 条”分页；等宽数字、吸顶表头、信息密集但可读。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-21T09:14:00+08:00",
+   "source": "GenDesigns《The Ultimate AI Design Prompt Library》#58 数据表格节（2026-11-21 已打开核对原文，按要点改写，同类收集，非原作摘录）",
+   "preview_img": "previews/saas-data-table.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-03",
+    "method": "按提示词实际生成 UI 效果图并逐张目检",
+    "result": "pass",
+    "note": "生成图为后台数据表格：5 列（Name/Email/Role/Status/Last Active）+5 行、表头带排序指示、多选 3 行后出现批量操作栏（Delete/Export/Archive）、上方搜索+列筛选、下方 Showing 1–10 of 234 分页齐全，通过（小瑕疵：Last Active 列头重复出现一次、Marcus Delgado 邮箱拼为 delhoo、14:18 后多写 PM；不影响验证特征）"
    }
   }
  ]

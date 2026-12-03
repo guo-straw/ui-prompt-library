@@ -200,3 +200,21 @@ Design an iOS recipe detail screen: a large hero image of the dish at the top, r
 
 **中文说明**：菜谱详情页：菜品大图+作者+时长/份量/难度/评分，配料/步骤/评价三签切换，配料带勾选框可边做边打勾，厨房场景下字要大、间距要宽。
 
+
+## 订阅追踪：续费日历+月度支出汇总 (`mobile-subscription-tracker`)
+
+![生成验证效果图](../previews/mobile-subscription-tracker.png)
+
+生成验证：✅ 2026-12-03 通过 — 生成图为订阅追踪 App：顶部 Cost Summary（月 $47.92/年 $575.04）+ 四分类小计、续费日历标出 Netflix $15.00（10/18）等扣费日、订阅列表含图标/价格/周期/付款方式/续费日与取消状态（Spotify Cancelling）、Add subscription 按钮与分类筛选齐全，通过（小瑕疵：续费日历星期与日期错一位，跳过 10/16；不影响验证特征）
+
+- 风格：订阅管理、续费日历、支出汇总
+- 场景：流媒体/会员/软件订阅太多，想一眼看清每月花多少、下一次续费是哪天时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a personal subscription tracker app: a cost summary card at the top showing total monthly spend and total yearly spend, with a small breakdown by category (streaming, software, fitness, news). Below, a renewal calendar marking each upcoming renewal date with the service logo and amount. The subscription list shows each service with its icon, name, price, billing cycle (monthly/yearly), payment method and renewal date, plus a cancellation status. Include a prominent 'Add subscription' action and a filter by category or billing cycle. Clean, trustworthy design with one accent color; amounts in tabular numerals so totals line up.
+```
+
+**中文说明**：个人订阅追踪：顶部月/年总支出汇总卡+分类小计，下方续费日历标出每次扣费日期，订阅列表含图标/价格/周期/付款方式/续费日，金额用等宽数字对齐。

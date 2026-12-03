@@ -147,3 +147,39 @@ Design a search results page with a filter sidebar: a search bar at the top with
 ```
 
 **中文说明**：搜索结果页：顶部搜索框+结果数、左侧可折叠复选框筛选分组（带数量）、已选条件以 chips 显示可逐个移除+清空全部、结果列表关键词加粗或图片网格切换、排序与分页，移动端筛选项收进底部浮层。
+
+## 三栏收件箱：文件夹+会话列表+阅读窗 (`saas-inbox-three-pane`)
+
+![生成验证效果图](../previews/saas-inbox-three-pane.png)
+
+生成验证：✅ 2026-12-03 通过 — 生成图为三栏收件箱：左栏文件夹（Inbox 12/Starred 3/Assigned to me 2/Archived）+筛选与 Compose 按钮、中栏会话列表（头像/发件人/主题/摘要/时间/未读点，选中会话高亮、未读加粗）、右栏阅读窗气泡+底部回复框齐全，通过（小瑕疵：附件行 Download 文字右缘略被裁切；不影响验证特征）
+
+- 风格：收件箱、三栏布局、消息
+- 场景：做客服/团队收件箱或消息中心，希望文件夹、会话列表、阅读窗三栏并行时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a three-pane inbox / messaging screen for a support or team workspace: a narrow left rail of folders and filters with unread counts (Inbox, Starred, Assigned to me, Archived), a middle conversation list where each row shows avatar, sender, subject, a one-line preview snippet, timestamp and an unread dot, and a right reading pane showing the selected thread as message bubbles with a reply composer at the bottom. The selected conversation is highlighted in the list; unread rows are bold. Include a search box above the list and a compose button. Clean, dense but scannable layout with subtle dividers, one accent color for the active selection.
+```
+
+**中文说明**：三栏收件箱：左窄栏文件夹/筛选带未读数，中栏会话列表（头像/发件人/主题/摘要/时间/未读点），右栏阅读窗+底部回复框；选中会话高亮、未读加粗。
+
+## 数据表格：可排序筛选+多选批量操作 (`saas-data-table`)
+
+![生成验证效果图](../previews/saas-data-table.png)
+
+生成验证：✅ 2026-12-03 通过 — 生成图为后台数据表格：5 列（Name/Email/Role/Status/Last Active）+5 行、表头带排序指示、多选 3 行后出现批量操作栏（Delete/Export/Archive）、上方搜索+列筛选、下方 Showing 1–10 of 234 分页齐全，通过（小瑕疵：Last Active 列头重复出现一次、Marcus Delgado 邮箱拼为 delhoo、14:18 后多写 PM；不影响验证特征）
+
+- 风格：数据表格、排序筛选、批量操作
+- 场景：后台需要一张能排序、筛选、多选批量处理的数据表时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a web data table for an admin workspace: a table header with 5 column titles and 5 rows of realistic data. Columns are sortable by clicking the header; rows show a hover state; a checkbox column enables multi-select with a bulk-action bar appearing when rows are selected. Above the table, a search bar and column filters; below, pagination reading 'Showing 1-10 of 234' with page controls. Professional, data-dense design with tabular numerals, sticky header, generous row height for readability, and one accent color for sort indicators and selected states.
+```
+
+**中文说明**：后台数据表格：5 列可点击表头排序、行悬停、复选框多选后出现批量操作栏，上方搜索+列筛选，下方“显示 1-10 / 共 234 条”分页；等宽数字、吸顶表头、信息密集但可读。

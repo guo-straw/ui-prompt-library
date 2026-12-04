@@ -595,106 +595,6 @@
 
 ## 2026-11-22 · 公开渠道收集（打车/天气/新闻/冥想/求职）
 
-### 打车 App：夜间叫车三态 (`mobile-ride-hailing-night`)
-
-```json
-{
- "id": "mobile-ride-hailing-night",
- "title": "打车 App：夜间叫车三态",
- "category": "移动端App",
- "styles": [
-  "深色",
-  "地图主导",
-  "底部面板"
- ],
- "scenario": "打车/共享出行 App 叫车主界面（选车→找司机→司机已接单）",
- "prompt": "Design a night ride-hailing app screen (390x844): a near-black map fills the whole phone with a dashed acid-yellow route from a white ring pickup pin to a yellow square destination pin, and a small '18 MIN' trip-time tag on the drop pin. A flat dark bottom sheet holds two place rows in one box (Pickup / Destination) with a 44px swap button that rotates 180° when tapped, three ride options as a radio group (Moto 3 min · 1 seat $6.40, Car 5 min · 4 seats $11.80 selected, XL 9 min · 6 seats $17.20) each showing wait time, seats and price in monospace, a payment row (VISA ···· 4417 · Change), and one big acid-yellow button whose label names the selected ride ('Request Car' becomes 'Request XL' when XL is picked). Include the three states: plan, finding (radar rings spreading from the pickup pin, progress bar, 'Finding your driver', Cancel), and found (driver card with photo, name, 4.92 rating, trips count, plate in large mono like a real plate, Message/Call buttons). Industrial night look: near-black greys #0d0e0f/#121314, white type, one acid accent #d7ff2e, condensed caps for names, IBM Plex Mono for every number, 8px corners, 1px hairlines, no shadows, no glass. Hit targets 44px or larger.",
- "prompt_zh": "夜间打车主界面：近黑地图+酸黄虚线路线、上下车点可互换、三档车型单选、主按钮文案跟着选中车型变，含选车/找司机/已接单三态与司机卡片车牌。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-22T08:10:00+08:00",
- "source": "Design Lounge《Phone ride request》（https://www.designlounge.live/p/phone-ride-request，已打开页面核对原文全文；提示词按其设计简报要点原创改写，同类收集，非原作摘录，2026-11-22）"
-}
-```
-
-### 天气 App：全屏动态天空+玻璃数据卡 (`mobile-weather-app`)
-
-```json
-{
- "id": "mobile-weather-app",
- "title": "天气 App：全屏动态天空+玻璃数据卡",
- "category": "移动端App",
- "styles": [
-  "沉浸",
-  "玻璃拟态",
-  "数据可视化"
- ],
- "scenario": "天气 App 首页（当前天气+逐小时+10 日预报+指标网格）",
- "prompt": "Design a polished native-style weather app home screen (390x844): a full-screen animated sky fills the background behind everything (rain streaks, sun glow, drifting clouds, snowflakes or a starry night, matched to the condition). Centered header with the city name, a huge thin temperature (100pt, e.g. 48°), the condition word and H/L range; the header collapses on scroll to a compact pinned line '48° | Rain'. Below, a glass Conditions card (20pt corners, thin white border) with a 24-column hourly row (hour, weather icon, precipitation % in blue when ≥30%, temperature), a next-hour precipitation bar chart when it is raining, a 10-day forecast card with one row per day (day, icon, low, a temperature-range bar filled with a cold-to-hot gradient, high), and a 2-column grid of square glass tiles: UV index, sunset curve, wind compass, precipitation, feels like, humidity, visibility, pressure — each with an icon header, one big value and a one-line caption. Bottom bar: a glass map circle left, a page-dot capsule in the centre, a glass list circle right. White text, glass cards over a sky-tinted background, one accent color per sky, springy 300ms transitions, pressed states scale 0.97. Include a locations list screen (live mini-sky cards per city with temperature and H/L) and a day-detail sheet with a 24-hour temperature line chart.",
- "prompt_zh": "天气 App 首页：全屏动态天空背景、超大细体温度、玻璃质感逐小时卡片、10 日温度区间条、UV/日落/风速等指标玻璃格，滚动时标题收起。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-22T08:10:00+08:00",
- "source": "Vibecode《Apple Weather Clone》（https://www.vibecodeapp.com/templates/apple-weather，已打开页面核对原文全文；原文为 2845 词 SwiftUI 专属构建提示词，本条按其结构与视觉要点改写为通用 UI 提示词，同类收集，非原作摘录，2026-11-22）"
-}
-```
-
-### 新闻资讯 App：纸感头版+离线收藏 (`mobile-news-reader`)
-
-```json
-{
- "id": "mobile-news-reader",
- "title": "新闻资讯 App：纸感头版+离线收藏",
- "category": "移动端App",
- "styles": [
-  "纸感",
-  "衬线标题",
-  "编辑排版"
- ],
- "scenario": "新闻资讯 App 首页（头条卡片+栏目筛选+文章列表+离线收藏）",
- "prompt": "Design a news app front page (390x844) with a paper-toned editorial look: cream paper background #FAF6EE, a 30px serif masthead with the date, a horizontally scrolling row of section chips (Top stories, World, Climate, Technology, Culture, Sport) with the pressed chip filled dark ink and the rest outlined. A lead card with a CSS-drawn landscape illustration (gradient sky, sun disc, two hills, no photos), a red kicker, a 26px serif headline, a one-line dek, and a meta line with author, reading time and a green 'saved' mark. Below, a 'Latest' section label and a hairline-separated story list of six stories: 72px thumbnail, 17px serif headline, meta line with section and reading time, and a 40px round bookmark button on the right; saved stories show '· saved' in green inside the meta line (not a separate icon column) and update the badge on the Saved tab. Bottom nav with four items (Today, Sections, Saved with count badge, Me), 64px tall. Serif headlines (Newsreader/Georgia), Inter for UI text, one red accent #A83A2A plus one green #2F6B4F for saved state only, hairlines instead of cards, 280ms dip animation when switching sections, focus rings visible, no horizontal scroll.",
- "prompt_zh": "新闻头版：米白纸感底、30px 衬线刊头、横滑栏目 chips、纯 CSS 风景头条卡、细线分隔的文章列表，收藏状态直接写进元信息行并同步更新 Saved 角标。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-22T08:10:00+08:00",
- "source": "Design Lounge《PWA news reader》（https://www.designlounge.live/p/pwa-news-reader，已打开页面核对原文全文；提示词按其设计简报要点原创改写，同类收集，非原作摘录，2026-11-22）"
-}
-```
-
-### 冥想/正念 App：今日一课+呼吸播放器 (`mobile-meditation-app`)
-
-```json
-{
- "id": "mobile-meditation-app",
- "title": "冥想/正念 App：今日一课+呼吸播放器",
- "category": "移动端App",
- "styles": [
-  "治愈",
-  "低饱和",
-  "留白"
- ],
- "scenario": "冥想/正念 App（目标选择→今日推荐→播放→完成→进度）",
- "prompt": "Design a 7-screen iOS meditation app (393x852): Welcome (one breathing animation and the line 'Let's take a minute for you'), Goal picker (4-6 large tappable goal chips: sleep, stress, focus, anxiety, habit), Home/Today (time-aware greeting, one hero 'Today's session' card with artwork, duration and a single play button, a small streak/minutes row, 3-5 quick picks like '1-minute breath', and a 'Day 4 of 10' continue-course card), Session detail (title, teacher, 5/10/20-minute duration selector, description, download), Player (one huge ≥64pt play/pause button centred and reachable without looking, a slow progress ring or breathing circle, skip back 15s, timer, ambient-sound volume slider in a sheet, no bright flashes), Completion (calm animation, minutes added, optional mood check-in), Progress (mindful days per week instead of punishing streaks, total minutes, calendar). Warm off-white #F7F4EE background, soft sage #E3EBE3 surfaces, muted teal #2F7D78 primary action, dark navy #0F1729 sleep theme; rounded humanist sans, 34pt large title, 22pt section titles, 17pt body; 20-24pt side margins, 16-24pt card radii, slow ease-in-out motion ≥400ms for ambient elements, breathing animation timed to real breath cycles, Reduce Motion fallback to gentle fades, 44pt minimum tap targets. Get the user into their first session within about a minute of opening the app; defer account creation, reminders and payment until after the first completed session.",
- "prompt_zh": "冥想 App 全套 7 屏：呼吸欢迎页→目标选择→今日一课主卡+温和打卡→可闭眼操作的超大播放键呼吸播放器→完成心情签到→按周统计进度，暖白+鼠尾草+深夜藏青睡眠主题。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-22T08:10:00+08:00",
- "source": "floow.design《Meditation App Design: Screens, Flows and UI Patterns》（https://www.floow.design/blog/how-to-design-a-meditation-app，已打开页面核对原文全文；提示词按其屏幕清单、三条流程与 MVP 规格原创改写，同类收集，非原作摘录，2026-11-22）"
-}
-```
-
 ### 求职 App：薪资前置的职位列表首页 (`mobile-job-search-home`)
 
 ```json
@@ -3638,5 +3538,243 @@
  ],
  "added_at": "2026-12-03T08:05:00+08:00",
  "source": "Motion Library No.053 直書三層 Parallax Columns（https://kittenjam-motion-library.vercel.app/fx/53/，2026-12-03 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；页面注明参考来源 @ai_tjb「文字動態效果」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+## 2026-12-03 · Motion Library 收集（4 条进待验证区）
+- 原文/链接：https://kittenjam-motion-library.vercel.app/en/fx/346/、/en/fx/272/、/en/fx/264/、/en/fx/117/（2026-12-03 已打开英文详情页核对原文）
+- 状态：2026-12-03 已核对上述四页正文，点「Copy AI prompt」取原文（英文原文照录）；与正式库 97 条 + 待验证区逐一去重：按住录音与待验证区 ml-slide-to-confirm（滑块确认按钮）不同，是聊天语音消息的按住录音/左滑取消/上滑锁定手势；穿字缩放与待验证区 ml-split-rise（逐字升起）不同，是滚动时大标题加速放大、镜头穿过字母间隙切到下一屏；悬停播放与正式库 content-short-video-feed（短视频信息流）不同，是视频缩略图悬停即播+进度条；收缩吸顶导航与正式库 saas-responsive-navbar（响应式导航栏）不同，是滚动后导航变矮、logo 缩小、毛玻璃浮现。其余无重复。
+- 说明：本批 4 条均为待验证候选，未进 prompts.json 正式库；4 条均为动效/交互类、无来源视频，按旧法生成验证；留待后续轮次。
+
+### 本批新增待验证条目（4 条）
+
+#### Motion Library：按住录音 Hold to Record (`ml-hold-to-record`)
+
+```json
+{
+ "id": "ml-hold-to-record",
+ "title": "Motion Library：按住录音 Hold to Record",
+ "category": "细节优化",
+ "styles": [
+  "语音消息",
+  "手势拖拽",
+  "聊天输入栏"
+ ],
+ "scenario": "聊天窗口要做微信式语音消息：按住录音、左滑取消、上滑锁定免提时",
+ "prompt": "The input bar at the bottom of a chat window: a text field on the left and a round microphone button on the right, with a few chat bubbles above. Holding the mic: the button springs up to about 1.55x and switches to the accent color, with a glow around it pulsing with the volume; the text field fades out and becomes a recording strip (a blinking red dot, a timer counting from 0:00 and a shimmering 'Slide to cancel' hint in the middle), and a lock pill with an up arrow floats above the button. Dragging left moves the button and hint left as the hint fades; past a set distance it cancels: a red trash can pops up on the left, its lid opens, a small microphone hops into it along an arc, the lid closes and the can shrinks away. Dragging up moves the lock pill up; past a set distance it locks: the shackle closes, the mic turns into a send button and you can let go and keep recording, then tap send. Releasing during recording sends it: the input bar returns and a voice message bubble (play button, bars of varying height, duration) springs up from the bottom right of the chat. When idle it takes turns demonstrating send, slide to cancel and lock. (GSAP: dragging follows one axis only, horizontal distance decides cancel and vertical distance decides lock; the trash can is one timeline: pop in, open lid, tween the mic's left while y goes up then down for an arc, close lid, shrink)",
+ "prompt_zh": "按住录音：聊天输入栏按住麦克风放大变色录音，左滑丢进垃圾桶取消、上滑锁定免提，松手发送语音气泡。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-03T09:12:00+08:00",
+ "source": "Motion Library No.346 Hold to Record（https://kittenjam-motion-library.vercel.app/en/fx/346/，2026-12-03 打开英文详情页点「Copy AI prompt」取原文；英文原文照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：穿字缩放 Zoom Through Text (`ml-zoom-through-text`)
+
+```json
+{
+ "id": "ml-zoom-through-text",
+ "title": "Motion Library：穿字缩放 Zoom Through Text",
+ "category": "细节优化",
+ "styles": [
+  "滚动缩放",
+  "大标题",
+  "场景过渡"
+ ],
+ "scenario": "落地页 hero 大标题想在滚动时加速放大、镜头穿过字母间隙切到下一屏时",
+ "prompt": "A giant headline (e.g. ZOOM) sits in the center; as the user scrolls down it starts to grow, faster and faster (an accelerating curve), until it's dozens of times larger and the camera seems to pass through the gap in a letter; once the letters fill the screen it gives way to the next section (which fades in behind and grows from 0.8x to 1x). (GSAP ScrollTrigger scrub: fromTo scale 1 to 38 inside a sticky section, ease power2.in, with transform-origin aimed at the letter gap to pass through; the next section fades in after 70% progress)",
+ "prompt_zh": "穿字缩放：滚动时中央巨型标题加速放大至数十倍，镜头穿过字母间隙，下一屏淡入接上。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-03T09:12:00+08:00",
+ "source": "Motion Library No.272 Zoom Through Text（https://kittenjam-motion-library.vercel.app/en/fx/272/，2026-12-03 打开英文详情页点「Copy AI prompt」取原文；英文原文照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：悬停播放 Hover to Play Video (`ml-hover-play-video`)
+
+```json
+{
+ "id": "ml-hover-play-video",
+ "title": "Motion Library：悬停播放 Hover to Play Video",
+ "category": "细节优化",
+ "styles": [
+  "悬停播放",
+  "视频缩略图",
+  "进度条"
+ ],
+ "scenario": "视频列表/作品集里想让缩略图悬停即播、离开暂停并回到静帧时",
+ "prompt": "A video thumbnail card: normally slightly dark and still, with a round play button in the middle and the duration at the bottom right; on hover the play button shrinks and fades, the picture brightens and starts playing (shown here with a slow push-in), and a progress bar appears at the bottom and starts moving; leaving pauses it and returns to the still state. (Implementation: call video.play() on hover and pause() on leave, resetting currentTime to 0; the play button transitions scale and opacity; the video needs muted and playsinline to autoplay)",
+ "prompt_zh": "悬停播放：视频缩略图平时微暗静止带播放钮，悬停时播放钮缩小消失、画面变亮开播并出现进度条，离开暂停回静帧。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-03T09:12:00+08:00",
+ "source": "Motion Library No.264 Hover to Play Video（https://kittenjam-motion-library.vercel.app/en/fx/264/，2026-12-03 打开英文详情页点「Copy AI prompt」取原文；英文原文照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：收缩吸顶导航 Shrinking Sticky Header (`ml-shrinking-sticky-header`)
+
+```json
+{
+ "id": "ml-shrinking-sticky-header",
+ "title": "Motion Library：收缩吸顶导航 Shrinking Sticky Header",
+ "category": "细节优化",
+ "styles": [
+  "吸顶导航",
+  "滚动收缩",
+  "毛玻璃"
+ ],
+ "scenario": "页面顶部导航想在滚动后变矮、logo 缩小并浮现毛玻璃背景时",
+ "prompt": "The header nav is fixed at the top (sticky). At the top of the page it is taller with a larger logo and a transparent background; once you scroll down a little, it smoothly gets shorter, the logo shrinks, and a semi-transparent frosted-glass background with a faint shadow appears, restoring when you scroll back to the top. About a 0.35s transition. (How: listen to scroll and add a .shrink class when scrollY passes a threshold; CSS transitions padding, font-size, background and box-shadow, with backdrop-filter: blur for the background)",
+ "prompt_zh": "收缩吸顶导航：页面顶部导航滚动后变矮、logo 缩小，浮现半透明毛玻璃背景与淡阴影，约 0.35 秒过渡。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-03T09:12:00+08:00",
+ "source": "Motion Library No.117 Shrinking Sticky Header（https://kittenjam-motion-library.vercel.app/en/fx/117/，2026-12-03 打开英文详情页点「Copy AI prompt」取原文；英文原文照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+## 2026-12-04 · Motion Library 收集（5 条进待验证区）
+- 原文/链接：https://kittenjam-motion-library.vercel.app/fx/52/、/fx/51/、/fx/50/、/fx/49/、/fx/48/（2026-12-04 已打开详情页核对原文）
+- 状态：2026-12-04 已核对上述五页正文，点「複製 AI 提示詞」取原文（原文繁体中文照录）；与正式库 101 条 + 待验证区 135 条逐一去重：跑馬燈与待验证区 ml-velocity-marquee（滾輪加速跑馬燈）不同，是四条字体/字级/速度/方向各异的横向带子叠加、街头公告看板感；緞帶与待验证区 ml-text-corridor（文字走廊）不同，是单条半透明波浪缎带、文字沿波浪曲线流动；斜線帶与待验证区 ml-tape-cross（封鎖膠帶）不同，前者是两条斜放带子交错、不同底色、俏皮转场感，后者是 X 形交叉警示胶带、警告封锁感；直書逆走与待验证区 ml-parallax-columns（直書三層）不同，前者是多栏直排粗细交错、相邻栏反向流动，后者是三层视差纵向流动；巨字滑過与待验证区 ml-zoom-through-text（穿字縮放）不同，前者是超大字持续横越+底部反向细带，后者是滚动驱动放大穿过字母间隙。No.052/051/050/049/048 五页均注明参考来源 @ai_tjb「文字動態效果」（Threads），已记入条目来源。
+
+### 本批新增待验证条目（5 条）
+
+#### Motion Library：跑馬燈 Marquee (`ml-marquee`)
+
+```json
+{
+ "id": "ml-marquee",
+ "title": "Motion Library：跑馬燈 Marquee",
+ "category": "细节优化",
+ "styles": [
+  "跑馬燈",
+  "动效",
+  "背景氛圍"
+ ],
+ "scenario": "页面想用街头公告感的横向跑马灯作标题/背景装饰，多条带子字体速度各异时",
+ "prompt": "四條橫向跑馬燈疊在一起，每條字體、字級、速度、方向都不同，帶子之間有細分隔線。速度 5–11 秒一輪不等，像街頭公告看板。",
+ "prompt_zh": "跑馬燈：四条横向跑马灯叠在一起，每条字体/字级/速度/方向都不同，带子间细分隔线，5–11 秒一轮，街头公告看板感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-04T08:05:00+08:00",
+ "source": "Motion Library No.052 跑馬燈 Marquee（https://kittenjam-motion-library.vercel.app/fx/52/，2026-12-04 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；页面注明参考来源 @ai_tjb「文字動態效果」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：緞帶 Text Ribbon (`ml-text-ribbon`)
+
+```json
+{
+ "id": "ml-text-ribbon",
+ "title": "Motion Library：緞帶 Text Ribbon",
+ "category": "细节优化",
+ "styles": [
+  "緞帶",
+  "动效",
+  "背景氛圍"
+ ],
+ "scenario": "想给页面加一条波浪缎带、文字沿波浪曲线流动的配乐感装饰时",
+ "prompt": "一條寬的半透明波浪緞帶橫過畫面，文字沿著波浪曲線持續流動前進。約 2.4 秒流過一段，有配樂律動的裝飾感。",
+ "prompt_zh": "緞帶：一条宽半透明波浪缎带横过画面，文字沿波浪曲线持续流动前进，约 2.4 秒流过一段，配乐律动装饰感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-04T08:05:00+08:00",
+ "source": "Motion Library No.051 緞帶 Text Ribbon（https://kittenjam-motion-library.vercel.app/fx/51/，2026-12-04 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；页面注明参考来源 @ai_tjb「文字動態效果」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：斜線帶 Diagonal Text Bands (`ml-diagonal-bands`)
+
+```json
+{
+ "id": "ml-diagonal-bands",
+ "title": "Motion Library：斜線帶 Diagonal Text Bands",
+ "category": "细节优化",
+ "styles": [
+  "斜線帶",
+  "动效",
+  "转场"
+ ],
+ "scenario": "想用两条斜放文字带交错穿过画面、作俏皮转场或分隔装饰时",
+ "prompt": "兩條斜放的文字帶子交錯穿過畫面，兩條帶子用不同底色區分，帶上的重複文字往相反方向持續滑動，帶子有陰影。約 7–9 秒一輪，俏皮轉場感。",
+ "prompt_zh": "斜線帶：两条斜放文字带交错穿过画面，不同底色区分，带上重复文字往相反方向持续滑动带阴影，约 7–9 秒一轮，俏皮转场感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-04T08:05:00+08:00",
+ "source": "Motion Library No.050 斜線帶 Diagonal Text Bands（https://kittenjam-motion-library.vercel.app/fx/50/，2026-12-04 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；页面注明参考来源 @ai_tjb「文字動態效果」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：直書逆走 Vertical Typography (`ml-vertical-reverse`)
+
+```json
+{
+ "id": "ml-vertical-reverse",
+ "title": "Motion Library：直書逆走 Vertical Typography",
+ "category": "细节优化",
+ "styles": [
+  "直書逆走",
+  "动效",
+  "东方"
+ ],
+ "scenario": "想做东方感标题/背景，多栏直排文字粗细交错、相邻栏反向流动时",
+ "prompt": "多欄直排文字，粗欄與細欄交錯，相鄰欄位一欄往上、一欄往下反方向流動，明體字。大欄慢（約 11 秒）、小欄快（約 6 秒），東方靜與動。",
+ "prompt_zh": "直書逆走：多栏直排文字粗细栏交错，相邻栏一栏往上、一栏往下反向流动，明体字，大栏慢约 11 秒、小栏快约 6 秒，东方静与动。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-04T08:05:00+08:00",
+ "source": "Motion Library No.049 直書逆走 Vertical Typography（https://kittenjam-motion-library.vercel.app/fx/49/，2026-12-04 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；页面注明参考来源 @ai_tjb「文字動態效果」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：巨字滑過 Huge Text Scroll (`ml-huge-text-scroll`)
+
+```json
+{
+ "id": "ml-huge-text-scroll",
+ "title": "Motion Library：巨字滑過 Huge Text Scroll",
+ "category": "细节优化",
+ "styles": [
+  "巨字滑過",
+  "动效",
+  "背景氛圍"
+ ],
+ "scenario": "想用超大字横越画面作远景背景、底部再配一条反向细带时",
+ "prompt": "超大字級的文字（比畫面還大）持續由右往左慢慢橫越，底部另有一條細帶，帶上的小字以較快速度反方向滑動。大字約 9 秒一輪，遠景背景感。",
+ "prompt_zh": "巨字滑過：超大字级文字（比画面还大）持续由右往左慢慢横越，底部细带上小字以较快速度反向滑动，大字约 9 秒一轮，远景背景感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-04T08:05:00+08:00",
+ "source": "Motion Library No.048 巨字滑過 Huge Text Scroll（https://kittenjam-motion-library.vercel.app/fx/48/，2026-12-04 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；页面注明参考来源 @ai_tjb「文字動態效果」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
 }
 ```

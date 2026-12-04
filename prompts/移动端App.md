@@ -218,3 +218,79 @@ Design a personal subscription tracker app: a cost summary card at the top showi
 ```
 
 **中文说明**：个人订阅追踪：顶部月/年总支出汇总卡+分类小计，下方续费日历标出每次扣费日期，订阅列表含图标/价格/周期/付款方式/续费日，金额用等宽数字对齐。
+
+
+## 打车 App：夜间叫车三态 (`mobile-ride-hailing-night`)
+
+![生成验证效果图](../previews/mobile-ride-hailing-night.png)
+
+生成验证：✅ 2026-12-04 通过 — 生成图为夜间打车主界面：近黑地图+酸黄虚线路线、白圈上车点与黄方目的地、18 MIN 标签，上下车点行+互换按钮、三档车型单选（Car 5 min·4 seats·$11.80 已选）、VISA ···· 4417 与酸黄 Request Car 大按钮齐全，通过（小瑕疵：Car 行 SELECTED 小字与 Car 标签轻微重叠；图只呈现选车态，找司机/已接单两态未同屏呈现；不影响验证特征）
+
+- 风格：深色、地图主导、底部面板
+- 场景：打车/共享出行 App 叫车主界面（选车→找司机→司机已接单）
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a night ride-hailing app screen (390x844): a near-black map fills the whole phone with a dashed acid-yellow route from a white ring pickup pin to a yellow square destination pin, and a small '18 MIN' trip-time tag on the drop pin. A flat dark bottom sheet holds two place rows in one box (Pickup / Destination) with a 44px swap button that rotates 180° when tapped, three ride options as a radio group (Moto 3 min · 1 seat $6.40, Car 5 min · 4 seats $11.80 selected, XL 9 min · 6 seats $17.20) each showing wait time, seats and price in monospace, a payment row (VISA ···· 4417 · Change), and one big acid-yellow button whose label names the selected ride ('Request Car' becomes 'Request XL' when XL is picked). Include the three states: plan, finding (radar rings spreading from the pickup pin, progress bar, 'Finding your driver', Cancel), and found (driver card with photo, name, 4.92 rating, trips count, plate in large mono like a real plate, Message/Call buttons). Industrial night look: near-black greys #0d0e0f/#121314, white type, one acid accent #d7ff2e, condensed caps for names, IBM Plex Mono for every number, 8px corners, 1px hairlines, no shadows, no glass. Hit targets 44px or larger.
+```
+
+**中文说明**：夜间打车主界面：近黑地图+酸黄虚线路线、上下车点可互换、三档车型单选、主按钮文案跟着选中车型变，含选车/找司机/已接单三态与司机卡片车牌。
+
+
+## 天气 App：全屏动态天空+玻璃数据卡 (`mobile-weather-app`)
+
+![生成验证效果图](../previews/mobile-weather-app.png)
+
+生成验证：✅ 2026-12-04 通过 — 生成图为雨天天气首页：全屏雨天动态天空、San Francisco 与超大 48°、Rain 与 H:54° L:43°、玻璃逐小时卡片（降水百分比蓝色、温度）与 10 日预报卡片（冷暖渐变温度区间条）、UV/日落/风速/降水/体感/湿度/能见度/气压 8 格指标、底部地图圆+页点+列表圆齐全，通过（小瑕疵：逐小时行 3 PM 重复一次；10 日卡片只呈现 5 行；UV 图标下标有小字重影；不影响验证特征）
+
+- 风格：沉浸、玻璃拟态、数据可视化
+- 场景：天气 App 首页（当前天气+逐小时+10 日预报+指标网格）
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a polished native-style weather app home screen (390x844): a full-screen animated sky fills the background behind everything (rain streaks, sun glow, drifting clouds, snowflakes or a starry night, matched to the condition). Centered header with the city name, a huge thin temperature (100pt, e.g. 48°), the condition word and H/L range; the header collapses on scroll to a compact pinned line '48° | Rain'. Below, a glass Conditions card (20pt corners, thin white border) with a 24-column hourly row (hour, weather icon, precipitation % in blue when ≥30%, temperature), a next-hour precipitation bar chart when it is raining, a 10-day forecast card with one row per day (day, icon, low, a temperature-range bar filled with a cold-to-hot gradient, high), and a 2-column grid of square glass tiles: UV index, sunset curve, wind compass, precipitation, feels like, humidity, visibility, pressure — each with an icon header, one big value and a one-line caption. Bottom bar: a glass map circle left, a page-dot capsule in the centre, a glass list circle right. White text, glass cards over a sky-tinted background, one accent color per sky, springy 300ms transitions, pressed states scale 0.97. Include a locations list screen (live mini-sky cards per city with temperature and H/L) and a day-detail sheet with a 24-hour temperature line chart.
+```
+
+**中文说明**：天气 App 首页：全屏动态天空背景、超大细体温度、玻璃质感逐小时卡片、10 日温度区间条、UV/日落/风速等指标玻璃格，滚动时标题收起。
+
+
+## 新闻资讯 App：纸感头版+离线收藏 (`mobile-news-reader`)
+
+![生成验证效果图](../previews/mobile-news-reader.png)
+
+生成验证：✅ 2026-12-04 通过 — 生成图为纸感新闻头版：米白纸底、THE DAILY RECORD 衬线刊头+日期、栏目 chips（Top stories 深色填充）、CSS 风景头条卡（渐变天空+日盘+双丘）、红 kicker 与衬线标题、作者/阅读时长/绿色 saved 元信息、Latest 下 6 条细线分隔列表（72px 缩略图+衬线标题+收藏按钮，saved 状态写进元信息行）、底部 Today/Sections/Saved（角标 3）/Me 导航齐全，通过（小瑕疵：首条收藏按钮为空心圆而非书签轮廓；不影响验证特征）
+
+- 风格：纸感、衬线标题、编辑排版
+- 场景：新闻资讯 App 首页（头条卡片+栏目筛选+文章列表+离线收藏）
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a news app front page (390x844) with a paper-toned editorial look: cream paper background #FAF6EE, a 30px serif masthead with the date, a horizontally scrolling row of section chips (Top stories, World, Climate, Technology, Culture, Sport) with the pressed chip filled dark ink and the rest outlined. A lead card with a CSS-drawn landscape illustration (gradient sky, sun disc, two hills, no photos), a red kicker, a 26px serif headline, a one-line dek, and a meta line with author, reading time and a green 'saved' mark. Below, a 'Latest' section label and a hairline-separated story list of six stories: 72px thumbnail, 17px serif headline, meta line with section and reading time, and a 40px round bookmark button on the right; saved stories show '· saved' in green inside the meta line (not a separate icon column) and update the badge on the Saved tab. Bottom nav with four items (Today, Sections, Saved with count badge, Me), 64px tall. Serif headlines (Newsreader/Georgia), Inter for UI text, one red accent #A83A2A plus one green #2F6B4F for saved state only, hairlines instead of cards, 280ms dip animation when switching sections, focus rings visible, no horizontal scroll.
+```
+
+**中文说明**：新闻头版：米白纸感底、30px 衬线刊头、横滑栏目 chips、纯 CSS 风景头条卡、细线分隔的文章列表，收藏状态直接写进元信息行并同步更新 Saved 角标。
+
+
+## 冥想/正念 App：今日一课+呼吸播放器 (`mobile-meditation-app`)
+
+![生成验证效果图](../previews/mobile-meditation-app.png)
+
+生成验证：✅ 2026-12-04 通过 — 生成图为冥想 App 今日页：暖白底+鼠尾草面、Good morning 问候、Today's session 主卡（Focus & Calm 水彩画、10 min、单播放钮）、7-day streak 与 124 min 本周行、Quick picks（1-minute breath 等 3 项）、Day 4 of 10 继续课程卡齐全，通过（小瑕疵：底部 Day 4 of 10 课程卡被底部导航轻微裁切；不影响验证特征）
+
+- 风格：治愈、低饱和、留白
+- 场景：冥想/正念 App（目标选择→今日推荐→播放→完成→进度）
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a 7-screen iOS meditation app (393x852): Welcome (one breathing animation and the line 'Let's take a minute for you'), Goal picker (4-6 large tappable goal chips: sleep, stress, focus, anxiety, habit), Home/Today (time-aware greeting, one hero 'Today's session' card with artwork, duration and a single play button, a small streak/minutes row, 3-5 quick picks like '1-minute breath', and a 'Day 4 of 10' continue-course card), Session detail (title, teacher, 5/10/20-minute duration selector, description, download), Player (one huge ≥64pt play/pause button centred and reachable without looking, a slow progress ring or breathing circle, skip back 15s, timer, ambient-sound volume slider in a sheet, no bright flashes), Completion (calm animation, minutes added, optional mood check-in), Progress (mindful days per week instead of punishing streaks, total minutes, calendar). Warm off-white #F7F4EE background, soft sage #E3EBE3 surfaces, muted teal #2F7D78 primary action, dark navy #0F1729 sleep theme; rounded humanist sans, 34pt large title, 22pt section titles, 17pt body; 20-24pt side margins, 16-24pt card radii, slow ease-in-out motion ≥400ms for ambient elements, breathing animation timed to real breath cycles, Reduce Motion fallback to gentle fades, 44pt minimum tap targets. Get the user into their first session within about a minute of opening the app; defer account creation, reminders and payment until after the first completed session.
+```
+
+**中文说明**：冥想 App 全套 7 屏：呼吸欢迎页→目标选择→今日一课主卡+温和打卡→可闭眼操作的超大播放键呼吸播放器→完成心情签到→按周统计进度，暖白+鼠尾草+深夜藏青睡眠主题。

@@ -294,3 +294,75 @@ Design a 7-screen iOS meditation app (393x852): Welcome (one breathing animation
 ```
 
 **中文说明**：冥想 App 全套 7 屏：呼吸欢迎页→目标选择→今日一课主卡+温和打卡→可闭眼操作的超大播放键呼吸播放器→完成心情签到→按周统计进度，暖白+鼠尾草+深夜藏青睡眠主题。
+
+## 求职 App：薪资前置的职位列表首页 (`mobile-job-search-home`)
+
+![生成验证效果图](../previews/mobile-job-search-home.png)
+
+生成验证：✅ 2026-12-05 通过 — 生成图为求职首页：Jobly 紫色字标、12 new jobs for you、一个搜索框 Product designer, remote 带筛选图标、Remote 激活 chips 横滑（末 chip 截断）、最佳匹配单独成块（A 字母 tile、Senior Product Designer、Airloop · Remote (US)、$120k–$150k 加粗、96% match、Easy Apply 全宽按钮+Save）、其余职位三行扁平列表（标题/公司地点/加粗薪资+书签）、Try Premium, 50% off 单行文字、四 tab 栏齐全，通过（小瑕疵：搜索框与最佳匹配块带轻微阴影，提示词要求无阴影；不影响验证特征）
+
+- 风格：列表、信息层级、极简
+- 场景：求职/招聘 App 首页（搜索+筛选+最佳匹配+职位列表）
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a job search app home screen (390x844) built around one rule: the number candidates compare — pay — must be visible in the list, never hidden behind a tap. Top: wordmark and a line '12 new jobs for you', then ONE 44px search field (radius 10, #F2F2F2 fill) reading 'Product designer, remote' with a filter icon inside; category, part-time, entry-level and sort live behind that filter icon, not on screen. Below, a horizontally swiping row of 32px filter chips (Remote, Full-time, $100k+, Easy Apply) with the active filter filled in ink so the current state is obvious, the last chip cut off by the screen edge as the swipe cue. Then the best match gets its own block: 48px logo tile, 16px job title, company and place, the pay range in bold at the same weight as the title (e.g. $120k–$150k), a violet 96% match line, and one full-width Easy Apply button beside a Save bookmark. Every other job is a flat three-line row separated by a hairline: title, company and place, pay range in bold — one bookmark only, no Apply button per row. One margin (20px both sides), one violet accent #5D2EEA used for the wordmark, Easy Apply, the match line and the active tab only; no cards, no shadows, no photos; logos are plain letter tiles radius 8; a four-tab bar in one icon style with a hairline. The sale offer is a single text row under the list ('Try Premium, 50% off'), never a banner above the results.
+```
+
+**中文说明**：求职首页：一个搜索框+横滑筛选 chips、最佳匹配单独成块带薪资与一键申请、其余职位三行扁平列表且每行都明码标薪，一个边距、一个紫色强调色、无卡片无阴影。
+
+## 语言学习 App：游戏化课程路径+爱心/XP (`mobile-language-learning`)
+
+![生成验证效果图](../previews/mobile-language-learning.png)
+
+生成验证：✅ 2026-12-05 通过 — 生成图为语言学习三屏拼贴：LingoLeap 狐狸吉祥物、蜿蜒金绿课程路径（START 气泡、锁住的宝箱与奖杯）、顶部火焰 27 天+3 颗爱心+1240 XP、每日目标环 60/100 XP、课堂四选一（The cat is small → El gato es pequeño）配绿色 Nice job! 反馈条与 CHECK 按钮、庆祝页 TOTAL XP +80、AMAZING 7/8、SPEEDY 1:24、连胜 27→28 齐全，通过（小瑕疵：题干 Spanish 一处渲染为 S aninsh；单词拼句第二种题型未同屏呈现；底部爱心扣减文案与顶部 3 颗爱心计数不一致；不影响验证特征）
+
+- 风格：游戏化、明亮活泼、圆润
+- 场景：语言学习 App 首页（课程路径+连胜+爱心/XP）与课堂练习（四选一+单词拼句）
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a gamified language learning app (390x844) with a bright, playful look and its own name, mascot, colours and logo — do not copy any existing brand. Home: a winding lesson path of five gold and green nodes down the screen, a bouncing START bubble on the current node, a locked chest and a trophy at the end; a top bar with a flame streak counter (e.g. 27 days), three hearts and an XP total. A daily goal ring at the top fills up as XP is earned today and resets each day. A lesson has eight exercises of two kinds only: pick the right translation from four choices, and build the sentence by tapping word tiles that fly from the bank to the answer line in 0.3s. After each answer show a full-width green or red feedback bar ('Nice job!' / correct answer) with a CHECK button; a wrong answer costs one heart, and losing all hearts opens a refill-and-retry screen instead of a dead end. Finish with a celebration screen: TOTAL XP, AMAZING and SPEEDY boxes, the flame lighting up as the streak rolls from 27 to 28. Rounded bold type (Nunito or similar), 52px minimum tap targets, lime green for correct, soft red for wrong, one purple for XP and one orange for streak — colour always means the same thing. Progress saves locally so a reload keeps streak, hearts and XP.
+```
+
+**中文说明**：语言学习 App：蜿蜒金绿课程路径+连胜火焰+爱心/XP，每课 8 道四选一与单词拼句练习，词块 0.3 秒飞入答案行，答错扣爱心、通关点亮连胜火焰，附每日 XP 目标环。
+
+## 充电桩查找 App：三态应急/计划/旅途+可靠度优先 (`mobile-ev-charging-finder`)
+
+![生成验证效果图](../previews/mobile-ev-charging-finder.png)
+
+生成验证：✅ 2026-12-05 通过 — 生成图为充电桩应急态：EMERGENCY 5-20% 已选、PLANNED 20-50% 与 ROAD TRIP 50%+ 三态切换、EMERGENCY MODE ACTIVE 5 秒决策横幅、最佳选项 Ionity Services M5 North（0.8 km·2 min drive·Open 24/7）、3 of 4 ports FREE 与 4 闪电+红叉实时条、CCS2·350kW·£0.65/kWh·98% Reliability、黑色 NAVIGATE TO NEAREST AVAILABLE 大按钮、CCS2/50kW+/Free Ports≥1 筛选 chips、地图 YOU 定位+绿色桩 pin 与颜色图例齐全，通过（小瑕疵：FILTERS ACTIVE 行 CHAARGERS 一处拼写错误；地图标签 IONITY M5 N 被裁切；计划/旅途两态未同屏呈现；不影响验证特征）
+
+- 风格：高对比、地图、应急优先
+- 场景：电动车充电桩查找 App（地图+列表：应急找桩/计划停靠/旅途规划）
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design an EV charging finder app (390x844) built for high-stress outdoor use: one interface that adapts to three mental states. Emergency mode (battery 5-20%): the nearest WORKING charger wins — one huge 'Navigate to nearest available' action, distance and live availability first, decision in 5 seconds. Planned stop (20-50%): compare speed, price per kWh and reliability side by side, with a 'Recommended' badge that ends choice paralysis and a 'Filling fast' urgency note. Road trip (50%+): route integration with corridor fast chargers, amenities and ratings. Every charger shows reliability, not just location: live free/total port count (e.g. 3 of 4 free), connector types (CCS2, Type 2), price, and a four-lightning-bolt availability pattern (⚡⚡⚡⚡❌) readable in half a second. Map pins and list rows share one availability colour system; colour is reserved for meaning only — green safe, orange urgency, black action, nothing decorative. 56px tap targets, per-card actions instead of a sticky button (the sticky button wastes map space), high contrast for sunlight readability, filter by connector type so no one arrives at the wrong plug. Black/white/green/orange palette only, no decorative colour.
+```
+
+**中文说明**：充电桩查找 App：应急 5 秒直达最近可用桩、计划停靠比价比可靠度、旅途规划看配套设施，可靠度（空闲桩数/接口/电价）优先于位置，56px 大触区、颜色只表意。
+
+## 咖啡点单 App：自提卡+积分进度+行式菜单 (`mobile-coffee-order`)
+
+![生成验证效果图](../previews/mobile-coffee-order.png)
+
+生成验证：✅ 2026-12-05 通过 — 生成图为咖啡点单首页：奶油底 #F5EFE4、Good morning, Leo 大问候+圆形铃铛、Pickup at Downtown 自提卡（0.3 mi·Open until 9 pm、蓝色 Change 链接）、深蓝积分卡（1,250 points、250 points to a free drink、黄油进度条约 83%、A free drink at 1,500 points）、恰好放得下的 4 个分类 chips（All 已选填蓝）、热门单品行式列表（60px 图+名称+灰色说明+价格+圆形蓝色 + 按钮右对齐）、Home/Menu/Rewards/Account 四 tab 齐全，通过（小瑕疵：问候折成两行；不影响验证特征）
+
+- 风格：暖色、奶油底、行式列表
+- 场景：咖啡点单 App 首页（自提门店+积分进度+分类+热门单品）
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a coffee ordering app home screen (390x844) on a cream ground #F5EFE4 where one thing is read per block and one action per row. Top: a large 'Good morning, Leo' greeting with a round bell button, then ONE pickup card: 'Pickup at Downtown' as the title, one grey line '0.3 mi · Open until 9 pm' beneath it, and a blue 'Change' link at the right — the street address is not on the home screen. Below, one deep blue rewards card: 'Rewards' and '1,250 points' on top, the large line '250 points to a free drink', a butter progress bar filled 83% (1,250 of 1,500), and a small line 'A free drink at 1,500 points' — show the distance to the reward, not just the balance. Category row: exactly four chips that fit on screen (All, Coffee, Cold drinks, Bakery), the selected one filled cafe blue with white text; the rest of the menu lives one tap away in the Menu tab. Popular items are rows, not a grid: each row has a 60px photo, name, one grey line and price, with ONE round blue '+' button (44pt tap target) at the right — when every item has the same action, the action stays small and aligned so names and prices line up on one edge. One 20px side margin, 16px between blocks, iOS type scale 11-28pt, four-tab bar (Home, Menu, Rewards, Account). Palette of four only: cafe cobalt #2342A8, deep blue #15276B, butter #F3C77A, cream #F5EFE4; no gradients, no shouting banners.
+```
+
+**中文说明**：咖啡点单首页：自提门店一张卡+积分进度讲清离免费饮品还差多少、恰好放得下的 4 个分类 chips、热门单品用 60px 图行式列表配单个圆形加号键，奶油底+钴蓝+黄油四色。

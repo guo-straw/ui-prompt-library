@@ -595,107 +595,7 @@
 
 ## 2026-11-22 · 公开渠道收集（打车/天气/新闻/冥想/求职）
 
-### 求职 App：薪资前置的职位列表首页 (`mobile-job-search-home`)
-
-```json
-{
- "id": "mobile-job-search-home",
- "title": "求职 App：薪资前置的职位列表首页",
- "category": "移动端App",
- "styles": [
-  "列表",
-  "信息层级",
-  "极简"
- ],
- "scenario": "求职/招聘 App 首页（搜索+筛选+最佳匹配+职位列表）",
- "prompt": "Design a job search app home screen (390x844) built around one rule: the number candidates compare — pay — must be visible in the list, never hidden behind a tap. Top: wordmark and a line '12 new jobs for you', then ONE 44px search field (radius 10, #F2F2F2 fill) reading 'Product designer, remote' with a filter icon inside; category, part-time, entry-level and sort live behind that filter icon, not on screen. Below, a horizontally swiping row of 32px filter chips (Remote, Full-time, $100k+, Easy Apply) with the active filter filled in ink so the current state is obvious, the last chip cut off by the screen edge as the swipe cue. Then the best match gets its own block: 48px logo tile, 16px job title, company and place, the pay range in bold at the same weight as the title (e.g. $120k–$150k), a violet 96% match line, and one full-width Easy Apply button beside a Save bookmark. Every other job is a flat three-line row separated by a hairline: title, company and place, pay range in bold — one bookmark only, no Apply button per row. One margin (20px both sides), one violet accent #5D2EEA used for the wordmark, Easy Apply, the match line and the active tab only; no cards, no shadows, no photos; logos are plain letter tiles radius 8; a four-tab bar in one icon style with a hairline. The sale offer is a single text row under the list ('Try Premium, 50% off'), never a banner above the results.",
- "prompt_zh": "求职首页：一个搜索框+横滑筛选 chips、最佳匹配单独成块带薪资与一键申请、其余职位三行扁平列表且每行都明码标薪，一个边距、一个紫色强调色、无卡片无阴影。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-22T08:10:00+08:00",
- "source": "Brainy《Job Search App Design: Home Screen Before and After》（http://brainy.ink/paper/job-search-app-design，已打开页面核对原文全文；提示词按其改版前后四条规则与测量值原创改写，同类收集，非原作摘录，2026-11-22）"
-}
-```
-
 来源核对：打车三态见 Design Lounge《Phone ride request》、天气 App 见 Vibecode《Apple Weather Clone》、新闻头版见 Design Lounge《PWA news reader》、冥想 App 见 floow.design《Meditation App Design》、求职首页见 Brainy《Job Search App Design: Home Screen Before and After》，5 个来源页面均于 2026-11-22 已打开全文核对；提示词均按主题原创改写，标注「同类收集，非原作摘录」，只进待验证区。去重说明：记账/预算与正式库 mobile-fintech（钱包/记账/理财 App 首页）同场景已跳过；民宿预订与待验证区 mobile-travel-booking（旅行预订）场景相近已跳过；新闻头版与待验证区 content-blog-reading（单篇博客阅读页）场景不同、睡眠呼吸单屏与冥想 App 全套流程场景不同，均保留。
-
-### 语言学习 App：游戏化课程路径+爱心/XP (`mobile-language-learning`)
-
-```json
-{
- "id": "mobile-language-learning",
- "title": "语言学习 App：游戏化课程路径+爱心/XP",
- "category": "移动端App",
- "styles": [
-  "游戏化",
-  "明亮活泼",
-  "圆润"
- ],
- "scenario": "语言学习 App 首页（课程路径+连胜+爱心/XP）与课堂练习（四选一+单词拼句）",
- "prompt": "Design a gamified language learning app (390x844) with a bright, playful look and its own name, mascot, colours and logo — do not copy any existing brand. Home: a winding lesson path of five gold and green nodes down the screen, a bouncing START bubble on the current node, a locked chest and a trophy at the end; a top bar with a flame streak counter (e.g. 27 days), three hearts and an XP total. A daily goal ring at the top fills up as XP is earned today and resets each day. A lesson has eight exercises of two kinds only: pick the right translation from four choices, and build the sentence by tapping word tiles that fly from the bank to the answer line in 0.3s. After each answer show a full-width green or red feedback bar ('Nice job!' / correct answer) with a CHECK button; a wrong answer costs one heart, and losing all hearts opens a refill-and-retry screen instead of a dead end. Finish with a celebration screen: TOTAL XP, AMAZING and SPEEDY boxes, the flame lighting up as the streak rolls from 27 to 28. Rounded bold type (Nunito or similar), 52px minimum tap targets, lime green for correct, soft red for wrong, one purple for XP and one orange for streak — colour always means the same thing. Progress saves locally so a reload keeps streak, hearts and XP.",
- "prompt_zh": "语言学习 App：蜿蜒金绿课程路径+连胜火焰+爱心/XP，每课 8 道四选一与单词拼句练习，词块 0.3 秒飞入答案行，答错扣爱心、通关点亮连胜火焰，附每日 XP 目标环。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-22T09:20:00+08:00",
- "source": "Medium Ezzaky Ab.《I vibe coded my own Duolingo with one prompt》（https://medium.com/@ezzakyyy/i-vibe-coded-my-own-duolingo-with-one-prompt-streaks-hearts-and-a-party-at-the-end-for-6-cents-b00cd92d3929，已打开页面核对原文全文；提示词按其一句话提示词与三条生效要点原创改写为通用 UI 提示词，同类收集，非原作摘录，2026-11-22）"
-}
-```
-
-### 充电桩查找 App：三态应急/计划/旅途+可靠度优先 (`mobile-ev-charging-finder`)
-
-```json
-{
- "id": "mobile-ev-charging-finder",
- "title": "充电桩查找 App：三态应急/计划/旅途+可靠度优先",
- "category": "移动端App",
- "styles": [
-  "高对比",
-  "地图",
-  "应急优先"
- ],
- "scenario": "电动车充电桩查找 App（地图+列表：应急找桩/计划停靠/旅途规划）",
- "prompt": "Design an EV charging finder app (390x844) built for high-stress outdoor use: one interface that adapts to three mental states. Emergency mode (battery 5-20%): the nearest WORKING charger wins — one huge 'Navigate to nearest available' action, distance and live availability first, decision in 5 seconds. Planned stop (20-50%): compare speed, price per kWh and reliability side by side, with a 'Recommended' badge that ends choice paralysis and a 'Filling fast' urgency note. Road trip (50%+): route integration with corridor fast chargers, amenities and ratings. Every charger shows reliability, not just location: live free/total port count (e.g. 3 of 4 free), connector types (CCS2, Type 2), price, and a four-lightning-bolt availability pattern (⚡⚡⚡⚡❌) readable in half a second. Map pins and list rows share one availability colour system; colour is reserved for meaning only — green safe, orange urgency, black action, nothing decorative. 56px tap targets, per-card actions instead of a sticky button (the sticky button wastes map space), high contrast for sunlight readability, filter by connector type so no one arrives at the wrong plug. Black/white/green/orange palette only, no decorative colour.",
- "prompt_zh": "充电桩查找 App：应急 5 秒直达最近可用桩、计划停靠比价比可靠度、旅途规划看配套设施，可靠度（空闲桩数/接口/电价）优先于位置，56px 大触区、颜色只表意。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-22T09:20:00+08:00",
- "source": "Anna Foltman《EV Charging Finder》（https://www.annafoltman.pl/projects/ev-charging.html，已打开页面核对原文全文；提示词按其三态用例、三条设计原则与关键决策原创改写，同类收集，非原作摘录，2026-11-22）"
-}
-```
-
-### 咖啡点单 App：自提卡+积分进度+行式菜单 (`mobile-coffee-order`)
-
-```json
-{
- "id": "mobile-coffee-order",
- "title": "咖啡点单 App：自提卡+积分进度+行式菜单",
- "category": "移动端App",
- "styles": [
-  "暖色",
-  "奶油底",
-  "行式列表"
- ],
- "scenario": "咖啡点单 App 首页（自提门店+积分进度+分类+热门单品）",
- "prompt": "Design a coffee ordering app home screen (390x844) on a cream ground #F5EFE4 where one thing is read per block and one action per row. Top: a large 'Good morning, Leo' greeting with a round bell button, then ONE pickup card: 'Pickup at Downtown' as the title, one grey line '0.3 mi · Open until 9 pm' beneath it, and a blue 'Change' link at the right — the street address is not on the home screen. Below, one deep blue rewards card: 'Rewards' and '1,250 points' on top, the large line '250 points to a free drink', a butter progress bar filled 83% (1,250 of 1,500), and a small line 'A free drink at 1,500 points' — show the distance to the reward, not just the balance. Category row: exactly four chips that fit on screen (All, Coffee, Cold drinks, Bakery), the selected one filled cafe blue with white text; the rest of the menu lives one tap away in the Menu tab. Popular items are rows, not a grid: each row has a 60px photo, name, one grey line and price, with ONE round blue '+' button (44pt tap target) at the right — when every item has the same action, the action stays small and aligned so names and prices line up on one edge. One 20px side margin, 16px between blocks, iOS type scale 11-28pt, four-tab bar (Home, Menu, Rewards, Account). Palette of four only: cafe cobalt #2342A8, deep blue #15276B, butter #F3C77A, cream #F5EFE4; no gradients, no shouting banners.",
- "prompt_zh": "咖啡点单首页：自提门店一张卡+积分进度讲清离免费饮品还差多少、恰好放得下的 4 个分类 chips、热门单品用 60px 图行式列表配单个圆形加号键，奶油底+钴蓝+黄油四色。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-22T09:20:00+08:00",
- "source": "Brainy《Coffee App Design: Order Home Screen Before and After》（https://brainy.ink/paper/coffee-app-design，已打开页面核对原文全文；提示词按其四项改版规则与测量值原创改写，同类收集，非原作摘录，2026-11-22）"
-}
-```
 
 ### 在线会议工具：主讲/网格视频+聊天/实时摘要/时间轴 (`saas-video-meeting`)
 
@@ -3776,5 +3676,292 @@
  ],
  "added_at": "2026-12-04T08:05:00+08:00",
  "source": "Motion Library No.048 巨字滑過 Huge Text Scroll（https://kittenjam-motion-library.vercel.app/fx/48/，2026-12-04 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；页面注明参考来源 @ai_tjb「文字動態效果」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+## 2026-12-04 · 公开渠道收集（BackTier 高级提示词库 + Vibran 去 AI 味 8 修复，6 条进待验证区）
+- 原文/链接：https://seoaeo.lovable.app/prompts（2026-12-04 已打开全文核对，§01 设计系统/§02 3D 与动效的英文提示词为站上公开的 copy-ready 原文，本轮按统一格式整理、个别处略作收敛）；https://vibran.dev/en/blog/make-lovable-site-look-good/（2026-12-04 已打开全文核对，第 8 条「Fewer cards」修复提示词原文）
+- 状态：2026-12-04 已核对上述两页正文，与正式库 101 条 + 待验证区逐一去重：设计 token 审计与现有 detail-dark-mode-tokens/detail-color-restraint 不同，是全站语义 token 体系化审计（含 oklch、暗色变体、硬编码清理、动效 token）；Awwwards 级 Hero 精修与现有 landing-* 各条不同，是针对已有 Hero 的不对称/纵深/磁吸 CTA/<600ms 编排式入场精修而非整页风格；粗野编辑混搭与正式库 landing-brutalist 同页型异风格（现有为白底亮色撞色，本条为墨黑底+暖米字+衬线大标题+数字标号），按库规作为 landing-styles 风格组的新 variant（variant_label「粗野编辑混搭」）而非独立堆量；R3F 3D Hero 与现有 ml-aurora-gradient（CSS 极光背景）不同，是具体 3D 场景规格（4 个扭曲二十面体+200 粒子+日落环境光）；GSAP 滚动叙事与现有 ml-* 动效条目不同，是钉住 Hero+镜头推近+横向 scrub+滚动进度线的整页编排；去卡片化分区与正式库 detail-card-three-fixes 不同，后者是改良单张数据卡片，本条是把服务区改成列表、卡片只留定价区。BackTier §03 SEO/AEO 与 §04/§05 后端/元提示词不在本库收录范围（非 UI 视觉提示词），未收。
+
+### 本批新增待验证条目（6 条）
+
+#### BackTier：建立真正的设计系统 Design Token Audit (`detail-design-token-audit`)
+
+```json
+{
+ "id": "detail-design-token-audit",
+ "title": "BackTier：建立真正的设计系统 Design Token Audit",
+ "category": "细节优化",
+ "styles": [
+  "设计系统",
+  "设计 token",
+  "一致性"
+ ],
+ "scenario": "AI 生成的界面到处是随手写的颜色/字号/圆角，看着不统一，想先立一套语义 token 再改组件时",
+ "prompt": "Audit the entire app for visual consistency. Then: 1. Define a complete semantic token set in src/styles.css using oklch — background, foreground, primary, primary-foreground, secondary, muted, accent, destructive, border, ring, plus gradients and shadows. Include a dark mode variant. 2. Remove every hardcoded color class from components (text-white, bg-black, text-gray-500, etc.) and replace with semantic tokens. 3. Define a type scale (display, h1–h4, body, caption) as Tailwind utilities or a Typography component. 4. Define motion tokens (duration-fast/normal/slow, ease-out-expo) and use them via CVA variants on Button, Card, Dialog. 5. Print a short report of every token added and every component refactored. Do not introduce new colors outside the token set. Do not skip the audit.",
+ "prompt_zh": "设计系统审计：用 oklch 立一套完整语义 token（含暗色变体），清掉全部硬编码颜色，定字阶与动效 token，改完出清单报告，全站从此只用 token 不用散色。",
+ "tools": [
+  "Lovable",
+  "v0",
+  "Cursor"
+ ],
+ "added_at": "2026-12-04T09:15:00+08:00",
+ "source": "BackTier《Advanced Lovable Prompt Library 2026》§01「Establish a real design system」（https://seoaeo.lovable.app/prompts，2026-12-04 打开全文核对；站上公开的 copy-ready 英文提示词原文，按统一格式整理）"
+}
+```
+
+#### BackTier：Awwwards 级 Hero 精修 (`landing-awwwards-hero-refine`)
+
+```json
+{
+ "id": "landing-awwwards-hero-refine",
+ "title": "BackTier：Awwwards 级 Hero 精修",
+ "category": "落地页官网",
+ "styles": [
+  "Awwwards",
+  "Hero",
+  "不对称"
+ ],
+ "scenario": "落地页 Hero 还是默认的居中标题+按钮，想精修到获奖级质感但不换文案时",
+ "prompt": "Refine the hero section to Awwwards-grade quality. Use these moves: - Asymmetric layout with at least one element breaking the grid. - Real depth: layered gradients, soft noise texture, a 3D or canvas element behind the headline. - Variable-weight typography with one oversized display character or ligature as a graphic. - Micro-interaction: cursor-reactive parallax on the background, magnetic CTA button. - Entry animation choreographed in <600ms — text mask reveal, then CTA fade, then peripheral elements. Constraints: no stock illustrations, no centered hero, no gradient text on top of gradient backgrounds. Keep the existing copy.",
+ "prompt_zh": "Awwwards 级 Hero 精修：不对称破格布局+分层渐变噪点纵深+超大字形作图形+光标视差与磁吸 CTA，600ms 内编排式入场，不换文案、不用俗套居中 Hero。",
+ "tools": [
+  "Lovable",
+  "v0"
+ ],
+ "added_at": "2026-12-04T09:15:00+08:00",
+ "source": "BackTier《Advanced Lovable Prompt Library 2026》§01「Awwwards-grade hero refinement」（https://seoaeo.lovable.app/prompts，2026-12-04 打开全文核对；站上公开的 copy-ready 英文提示词原文，按统一格式整理）"
+}
+```
+
+#### BackTier：粗野编辑混搭 Brutalist + Editorial Hybrid (`landing-brutalist-editorial`)
+
+```json
+{
+ "id": "landing-brutalist-editorial",
+ "title": "BackTier：粗野编辑混搭 Brutalist + Editorial Hybrid",
+ "category": "落地页官网",
+ "styles": [
+  "粗野主义",
+  "编辑杂志",
+  "深色"
+ ],
+ "scenario": "品牌落地页想高级又不想撞脸每个 SaaS 站，用粗野主义+编辑杂志的混搭风格整体重塑时",
+ "prompt": "Rebuild the landing page in a brutalist-editorial hybrid: - Off-black background (#0d0d0d), warm cream text (#f5f0e0), one saturated accent. - Heavy display serif for H1 (Instrument Serif or DM Serif Display), mono for labels, neutral sans for body. - Hard 1px borders, no rounded corners above 4px, generous negative space. - Editorial grid: 12-col with at least 3 spans breaking convention (e.g. text in col 2-5, image in col 7-12). - Replace all icons with numeric labels (01, 02, 03) in monospace. Keep all existing routes and content. Only restyle.",
+ "prompt_zh": "粗野编辑混搭：墨黑底+暖米字+一枚饱和强调色，衬线大标题+等宽标号代替图标，硬 1px 边框、12 栏破格编辑网格，只换风格不改内容。",
+ "tools": [
+  "Lovable",
+  "v0",
+  "Bolt"
+ ],
+ "group": {"id": "landing-styles", "name": "落地页官网 · 风格组"},
+ "variant_label": "粗野编辑混搭",
+ "added_at": "2026-12-04T09:15:00+08:00",
+ "source": "BackTier《Advanced Lovable Prompt Library 2026》§01「Brutalist + editorial hybrid」（https://seoaeo.lovable.app/prompts，2026-12-04 打开全文核对；站上公开的 copy-ready 英文提示词原文，按统一格式整理；与正式库 landing-brutalist 同页型异风格，按库规作为 landing-styles 组新 variant）"
+}
+```
+
+#### BackTier：React Three Fiber 交互 3D Hero (`ml-r3f-hero-scene`)
+
+```json
+{
+ "id": "ml-r3f-hero-scene",
+ "title": "BackTier：React Three Fiber 交互 3D Hero",
+ "category": "细节优化",
+ "styles": [
+  "3D",
+  "WebGL",
+  "Hero 动效"
+ ],
+ "scenario": "想给 Hero 加一个真正的交互 3D 场景，而不是默认的静态球体/模糊色块时",
+ "prompt": "Add an interactive 3D hero behind the headline using @react-three/fiber and @react-three/drei. Scene spec: - 4 floating distorted icosahedrons in brand colors (orange, hot pink, electric blue, violet), each with MeshDistortMaterial. - ~200 additive-blended particles drifting in the background. - Sunset Environment preset for reflections. - Two directional lights + one rim point light in the brand accent. - Float wrapper for organic motion, Suspense + lazy import, ClientOnly wrapper to avoid SSR window errors. - Canvas dpr=[1,2], antialias on, high-performance powerPreference. - Keep the existing hero image as a poster underneath for LCP and as a fallback. Do not use OrbitControls. Do not add a loading spinner. Do not exceed 60fps cost on a mid-tier laptop.",
+ "prompt_zh": "R3F 交互 3D Hero：4 个品牌色扭曲二十面体+约 200 粒子+日落环境光，漂浮律动、懒加载防 SSR 报错，原图作海报兜底，性能控制在中端本 60fps 内。",
+ "tools": [
+  "Lovable",
+  "Cursor",
+  "v0"
+ ],
+ "added_at": "2026-12-04T09:15:00+08:00",
+ "source": "BackTier《Advanced Lovable Prompt Library 2026》§02「React Three Fiber hero scene」（https://seoaeo.lovable.app/prompts，2026-12-04 打开全文核对；站上公开的 copy-ready 英文提示词原文，按统一格式整理）"
+}
+```
+
+#### BackTier：GSAP 滚动叙事 Scroll Storytelling (`ml-gsap-scroll-story`)
+
+```json
+{
+ "id": "ml-gsap-scroll-story",
+ "title": "BackTier：GSAP 滚动叙事 Scroll Storytelling",
+ "category": "细节优化",
+ "styles": [
+  "滚动叙事",
+  "GSAP",
+  "动效编排"
+ ],
+ "scenario": "想让整页滚动变成一段有编排的叙事，而不是每个区块各自淡入时",
+ "prompt": "Install gsap and @gsap/react. Build a scroll-triggered narrative for the page: 1. Pin the hero for one viewport height; animate the 3D scene's camera dolly-in as the user scrolls. 2. On release, the first section's heading enters with a SplitText character mask from below. 3. Each subsequent section pins briefly and reveals its content as a horizontal scrub. 4. A persistent progress indicator (1px line, brand accent) tracks scroll progress at the top. Use useGSAP for cleanup. Disable all scroll animations on prefers-reduced-motion. Do not animate layout-shifting properties (width/height) — only transform and opacity.",
+ "prompt_zh": "GSAP 滚动叙事：钉住 Hero 推近镜头、标题逐字遮罩入场、后续章节横向 scrub 展开、顶部 1px 品牌色进度线，只动 transform/透明度并尊重减弱动效设置。",
+ "tools": [
+  "Cursor",
+  "Lovable"
+ ],
+ "added_at": "2026-12-04T09:15:00+08:00",
+ "source": "BackTier《Advanced Lovable Prompt Library 2026》§02「GSAP scroll-triggered storytelling」（https://seoaeo.lovable.app/prompts，2026-12-04 打开全文核对；站上公开的 copy-ready 英文提示词原文，按统一格式整理）"
+}
+```
+
+#### Vibran：去卡片化分区 Fewer Cards (`detail-decard-sections`)
+
+```json
+{
+ "id": "detail-decard-sections",
+ "title": "Vibran：去卡片化分区 Fewer Cards",
+ "category": "细节优化",
+ "styles": [
+  "去卡片化",
+  "列表",
+  "克制"
+ ],
+ "scenario": "页面到处是三张一模一样的卡片、一看就是 AI 生成的模板，想让分区看起来像有人做过取舍时",
+ "prompt": "Turn the services section into a list with the name, one line of description and the price, with no cards and no icons. Keep cards only in the pricing section. Remove the shadow from blocks that aren't clickable. A card is for making one item stand out — lists, tables and plain text handle most sections and look like someone made a decision.",
+ "prompt_zh": "去卡片化分区：服务区改成名称+一句话描述+价格的纯列表、去掉图标，卡片只留给真正需要突出的定价区，不可点的区块去掉阴影。",
+ "tools": [
+  "Lovable",
+  "v0",
+  "Cursor"
+ ],
+ "added_at": "2026-12-04T09:15:00+08:00",
+ "source": "Vibran《How to make your Lovable site look good (and not AI-generated)》第 8 条「Fewer cards」（https://vibran.dev/en/blog/make-lovable-site-look-good/，2026-11-28 发布，2026-12-04 打开全文核对；站上公开的修复提示词原文，按统一格式整理；与正式库 detail-card-three-fixes 不同，后者是改良单张数据卡片）"
+}
+```
+
+## 2026-12-05 · Motion Library 收集（5 条进待验证区）
+- 原文/链接：https://kittenjam-motion-library.vercel.app/fx/47/、/fx/46/、/fx/45/、/fx/44/、/fx/42/（2026-12-05 已打开详情页核对原文）
+- 状态：2026-12-05 已核对上述五页正文，点「複製 AI 提示詞」取原文（原文繁体中文照录）；与正式库 105 条 + 待验证区 142 条逐一去重：穿越放大与待验证区 ml-zoom-through-text（穿字縮放）不同，后者是滚动驱动放大穿过字母间隙，前者是自动定时逐词放大冲进画面再淡出；逐字敲擊与待验证区 ml-split-rise（逐字升起）不同，前者是逐字从上方砸下、落下压缩再回弹，后者是逐字从下方升起；衝擊放大与待验证区 ml-text-stamp（印章）不同，前者是从深处冲出带 4 层残影，后者是盖下定格；擠壓彈跳与待验证区 ml-jelly-button（果冻弹跳按钮）不同，前者是文字压扁弹起切换，后者是按钮本体弹跳；動態堆疊与正式库 detail-staggered-entrance（错开入场）不同，前者是三行词从左/右/下方旋转飞入叠成居中排版、中间行强调色。No.047/046/045/044/042 五页均注明参考来源 @ai_tjb「文字動態效果」（Threads），已记入条目来源。候选：No.041 文字爆開留待下轮。
+
+### 本批新增待验证条目（5 条）
+
+#### Motion Library：擠壓彈跳 Text Squeeze (`ml-text-squeeze`)
+
+```json
+{
+ "id": "ml-text-squeeze",
+ "title": "Motion Library：擠壓彈跳 Text Squeeze",
+ "category": "细节优化",
+ "styles": [
+  "擠壓彈跳",
+  "动效",
+  "文字切换"
+ ],
+ "scenario": "想让标题词像橡皮一样压扁再弹起切换，带弹性节奏感时",
+ "prompt": "文字像橡皮一樣被壓扁成一條線，再彈起拉高、回彈定位，停住後又壓扁，壓到最扁時換成下一個詞。約 1.5 秒一輪，彈性切換。",
+ "prompt_zh": "擠壓彈跳：文字像橡皮一样压扁成一条线，再弹起拉高、回弹定位，停住后又压扁，压到最扁时换成下一个词，约 1.5 秒一轮，弹性切换。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-05T08:05:00+08:00",
+ "source": "Motion Library No.047 擠壓彈跳 Text Squeeze（https://kittenjam-motion-library.vercel.app/fx/47/，2026-12-05 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；页面注明参考来源 @ai_tjb「文字動態效果」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：穿越放大 Text Zoom Through (`ml-text-zoom-through`)
+
+```json
+{
+ "id": "ml-text-zoom-through",
+ "title": "Motion Library：穿越放大 Text Zoom Through",
+ "category": "细节优化",
+ "styles": [
+  "穿越放大",
+  "动效",
+  "文字切换"
+ ],
+ "scenario": "想让标题词逐个放大冲进画面再淡出、像镜头冲进字里时",
+ "prompt": "詞彙從小放大到正常尺寸，接著加速放大到填滿畫面並淡出，像鏡頭衝進字裡，下一個詞隨即從遠處出現接上。每個詞約 1.2 秒。",
+ "prompt_zh": "穿越放大：词从小放大到正常尺寸，再加速放大填满画面淡出，像镜头冲进字里，下一个词随即从远处出现接上，每个词约 1.2 秒。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-05T08:05:00+08:00",
+ "source": "Motion Library No.046 穿越放大 Text Zoom Through（https://kittenjam-motion-library.vercel.app/fx/46/，2026-12-05 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；页面注明参考来源 @ai_tjb「文字動態效果」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：動態堆疊 Kinetic Stack (`ml-kinetic-stack`)
+
+```json
+{
+ "id": "ml-kinetic-stack",
+ "title": "Motion Library：動態堆疊 Kinetic Stack",
+ "category": "细节优化",
+ "styles": [
+  "動態堆疊",
+  "动效",
+  "文字进场"
+ ],
+ "scenario": "想让三行标题词从不同方向旋转飞入、叠成一组居中排版，带 MV 歌词感时",
+ "prompt": "三行詞彙分別從左、右、下方旋轉飛入，依序疊成一組置中排版，每行字級不同、中間那行用強調色，停留後一起淡出。約 3.4 秒一輪，MV 歌詞感。",
+ "prompt_zh": "動態堆疊：三行词分别从左、右、下方旋转飞入，依序叠成一组居中排版，每行字级不同、中间行用强调色，停留后一起淡出，约 3.4 秒一轮，MV 歌词感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-05T08:05:00+08:00",
+ "source": "Motion Library No.045 動態堆疊 Kinetic Stack（https://kittenjam-motion-library.vercel.app/fx/45/，2026-12-05 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；页面注明参考来源 @ai_tjb「文字動態效果」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：衝擊放大 Punch Zoom (`ml-punch-zoom`)
+
+```json
+{
+ "id": "ml-punch-zoom",
+ "title": "Motion Library：衝擊放大 Punch Zoom",
+ "category": "细节优化",
+ "styles": [
+  "衝擊放大",
+  "动效",
+  "文字进场"
+ ],
+ "scenario": "想让标题从画面深处高速冲出、拖着残影回弹定位，作开场强调时",
+ "prompt": "文字從畫面深處（極小、模糊）高速衝向前方並略微放大過頭再回彈定位，後方拖著 4 層半透明殘影。約 2.2 秒一輪，開場強調感。",
+ "prompt_zh": "衝擊放大：文字从画面深处（极小、模糊）高速冲向前方，略微放大过头再回弹定位，后方拖着 4 层半透明残影，约 2.2 秒一轮，开场强调感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-05T08:05:00+08:00",
+ "source": "Motion Library No.044 衝擊放大 Punch Zoom（https://kittenjam-motion-library.vercel.app/fx/44/，2026-12-05 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；页面注明参考来源 @ai_tjb「文字動態效果」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：逐字敲擊 Letter Sequence (`ml-letter-sequence`)
+
+```json
+{
+ "id": "ml-letter-sequence",
+ "title": "Motion Library：逐字敲擊 Letter Sequence",
+ "category": "细节优化",
+ "styles": [
+  "逐字敲擊",
+  "动效",
+  "文字进场"
+ ],
+ "scenario": "想让标题一个字一个字从上方砸下来定位，带敲击节奏感时",
+ "prompt": "文字一個字一個字從上方大尺寸砸下來定位，每個字落下時略微壓縮再回彈，依序間隔約 0.2 秒，全部出現後一起淡出。約 3 秒一輪。",
+ "prompt_zh": "逐字敲擊：文字一个字一个字从上方大尺寸砸下来定位，每个字落下时略微压缩再回弹，依序间隔约 0.2 秒，全部出现后一起淡出，约 3 秒一轮。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-05T08:05:00+08:00",
+ "source": "Motion Library No.042 逐字敲擊 Letter Sequence（https://kittenjam-motion-library.vercel.app/fx/42/，2026-12-05 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；页面注明参考来源 @ai_tjb「文字動態效果」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
 }
 ```

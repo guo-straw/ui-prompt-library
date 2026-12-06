@@ -366,3 +366,39 @@ Design a coffee ordering app home screen (390x844) on a cream ground #F5EFE4 whe
 ```
 
 **中文说明**：咖啡点单首页：自提门店一张卡+积分进度讲清离免费饮品还差多少、恰好放得下的 4 个分类 chips、热门单品用 60px 图行式列表配单个圆形加号键，奶油底+钴蓝+黄油四色。
+
+## 交友 App 滑动卡组与匹配页 (`mobile-dating-swipe`)
+
+![生成验证动效 GIF](../previews/mobile-dating-swipe.gif)
+
+生成验证：✅ 2026-12-06 通过 — 生成图为交友 App 滑动卡组：Discover 页、顶部卡片倾斜（Maya, 26，产品设计师，2 英里，奶油色信息板含个性问答）、绿色 LIKE 印章、下一张卡（Leo, 29）在下方露出、匹配页 It's mutual（双圆头像、消息框、Keep Browsing 按钮）、底部 Pass / Super Like / Like 三钮；GIF（5 秒循环，40 帧，取自真实生成视频前 5 秒）呈现卡片由正变倾斜约 16°、绿色 LIKE 印章显现、下一张卡露出，静态机位无推近，t=1 与 t=4 两帧帧差均值 45.2、50.2% 像素变化，通过（小瑕疵：Leo 卡信息板文字重复且末行被 Super Like 按钮遮挡截断；匹配页为拼贴式同屏展示，非独立页面；视频 t=1→t=5 间为切到新卡而非同一张卡的连续拖动；兴趣标签行在卡边被截断）
+
+- 风格：社交、卡片滑动、动效
+- 场景：做交友/婚恋 App 的滑动匹配卡片组时（动效类）
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design the Discover tab of a dating app as a swipeable card deck (390x844): a stack of full-bleed profile photo cards, each with a cream info plate at the bottom holding name, age, job, distance and one personality prompt with its answer. Dragging the top card tilts it around a low pivot (up to ±16°), a LIKE or PASS stamp inks in with drag distance, and the next card grows from 0.95 to 1 beneath it. A fast flick flings the card off at release velocity; a slow short drag springs it home over 420ms. Tapping the right half of the photo steps to the next photo, the left half goes back. Liking the third profile opens a calm match screen: two round photos sliding in, 'It's mutual', a message field and a keep-browsing button — no countdowns, no likes-left counter. Below the deck, three round action buttons: Pass (64px), Super Like (52px), Like (64px). iOS-style language: 26px card radius, 44px round header buttons, spring motion, one sans family.
+```
+
+**中文说明**：交友 App 滑动卡组：全幅照片卡+底部信息板，拖动倾斜±16°、LIKE/PASS 印章随距离显现、下一张卡由 0.95 放大，快甩按速度飞出、慢拖 420ms 回弹，点照片左右半区切换照片，第三张喜欢后开安静匹配页，底部 Pass/Super Like/Like 三钮。动效类，验证需 GIF。
+
+## 在线直播刷题 QuizFlix：房间码+分屏白板 (`edu-live-quiz`)
+
+![生成验证效果图](../previews/edu-live-quiz.png)
+
+生成验证：✅ 2026-12-06 通过 — 生成图为大学生直播刷题 QuizFlix：标题+LIVE 徽标、Room: 8472-K9Q、Q 3/10、计时器 00:22；计时选择题（导数题，4 选项，B 已选，+12 pts 计分）；排行榜（you 230 pts 第一、sarah_m 210、dev_22 195）；上题下白板分屏，白板含 Pen / Eraser / Undo、Personal whiteboard · Local only · Never shared、Swipe up to expand whiteboard；底部 Synced via Firebase · Real-time，极简风，通过（小瑕疵：白板手写推导中乘积法则写错：(u·v)′ 写成 u′·v′ + u·v′，应为 u′v + uv′，其余推导与最终答案正确）
+
+- 风格：教育、直播答题、极简
+- 场景：做大学生直播刷题/考试练习 App 时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design QuizFlix, a mobile live-quiz app for university students: join a quiz by entering a room code, no host required. Timed multiple-choice questions with real-time scoring and a live leaderboard. Split-screen layout — the question on top, a personal whiteboard below for solving problems independently (pen, eraser, undo; local only, never shared), swiping up expands the whiteboard. Minimalist design to keep focus. Real-time sync via Firebase or WebSocket for rooms, questions, answers and scores. Target academic reinforcement and exam practice; keep the MVP to live participation, the whiteboard and the leaderboard.
+```
+
+**中文说明**：大学生直播刷题 App：房间码入场、无主持人，计时选择题+实时计分与排行榜，上题下白板分屏（画笔/橡皮/撤销、仅本地、上滑展开），极简专注风。

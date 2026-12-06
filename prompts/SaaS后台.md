@@ -183,3 +183,21 @@ Design a web data table for an admin workspace: a table header with 5 column tit
 ```
 
 **中文说明**：后台数据表格：5 列可点击表头排序、行悬停、复选框多选后出现批量操作栏，上方搜索+列筛选，下方“显示 1-10 / 共 234 条”分页；等宽数字、吸顶表头、信息密集但可读。
+
+## 在线会议工具：主讲/网格视频+聊天/实时摘要/时间轴 (`saas-video-meeting`)
+
+![生成验证效果图](../previews/saas-video-meeting.png)
+
+生成验证：✅ 2026-12-06 通过 — 生成图为在线会议工具主页面：中央 2×2 视频网格（Sarah 主讲蓝框高亮、Michael Speaking、Priya、David 摄像头关闭灰色 DJ 占位）、Grid View / Speaker View 切换钮、底部悬浮控制条（静音/摄像头/共享屏幕+红色 Leave 按钮单独分隔）、右侧 Participants 4 / Chat 3 双标签栏、聊天消息含表情与 Figma 链接、Live Summary 实时要点面板（3 条要点+展开全文）、底部全宽时间轴带关键时刻标记与悬停提示（42:12 — Now live: Discussing launch timeline & Figma link shared）与右侧 Now 按钮、右上角新消息 toast，通过（小瑕疵：Participants 标签页未展开，逐人菜单与未入会受邀人列表不可见；时间轴提示气泡与标记点略有重叠）
+
+- 风格：极简、浅色、圆角
+- 场景：在线会议工具主会议页（视频区+右侧聊天/摘要+底部时间轴）
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a modern online meeting tool main page (1440x900, responsive to mobile) in a minimalist light style: white and soft greys with one blue or green accent, soft shadows and rounded corners. Central area: the video feed, scalable between single-speaker view and a multi-participant tile grid; a floating control bar at the bottom of the video with mute/unmute, camera on/off, screen share and leave — the red leave button visually separated from the rest. Right side: a collapsible sidebar split into two tabs, Participants (avatar, name, mic state, per-person menu for mute/remove/roles, invited-but-not-joined listed separately) and Chat (message history with smooth scrolling, text, emoji and links). Directly below the chat, a live summary panel that updates in real time with the key points being discussed, expandable for detail and collapsible to keep the interface clean. Along the very bottom, a thin full-width timeline bar: a current-time marker draggable to rewind or fast-forward, a 'Now' button on the right to jump back to the live moment, small markers on key moments, and a hover tooltip showing time and the key event summary; scrubbing the timeline highlights the chat messages from that point in time. Non-intrusive toast notifications for new chat messages and important updates only. Every panel visually distinct, nothing competing with the video.
+```
+
+**中文说明**：在线会议主页面：中央视频主讲/网格切换+底部悬浮控制条，右侧参与者/聊天双标签栏配实时要点摘要，底部可拖动时间轴带关键时刻标记与 Now 回到直播按钮。

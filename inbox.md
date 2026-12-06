@@ -597,109 +597,10 @@
 
 来源核对：打车三态见 Design Lounge《Phone ride request》、天气 App 见 Vibecode《Apple Weather Clone》、新闻头版见 Design Lounge《PWA news reader》、冥想 App 见 floow.design《Meditation App Design》、求职首页见 Brainy《Job Search App Design: Home Screen Before and After》，5 个来源页面均于 2026-11-22 已打开全文核对；提示词均按主题原创改写，标注「同类收集，非原作摘录」，只进待验证区。去重说明：记账/预算与正式库 mobile-fintech（钱包/记账/理财 App 首页）同场景已跳过；民宿预订与待验证区 mobile-travel-booking（旅行预订）场景相近已跳过；新闻头版与待验证区 content-blog-reading（单篇博客阅读页）场景不同、睡眠呼吸单屏与冥想 App 全套流程场景不同，均保留。
 
-### 在线会议工具：主讲/网格视频+聊天/实时摘要/时间轴 (`saas-video-meeting`)
-
-```json
-{
- "id": "saas-video-meeting",
- "title": "在线会议工具：主讲/网格视频+聊天/实时摘要/时间轴",
- "category": "SaaS后台",
- "styles": [
-  "极简",
-  "浅色",
-  "圆角"
- ],
- "scenario": "在线会议工具主会议页（视频区+右侧聊天/摘要+底部时间轴）",
- "prompt": "Design a modern online meeting tool main page (1440x900, responsive to mobile) in a minimalist light style: white and soft greys with one blue or green accent, soft shadows and rounded corners. Central area: the video feed, scalable between single-speaker view and a multi-participant tile grid; a floating control bar at the bottom of the video with mute/unmute, camera on/off, screen share and leave — the red leave button visually separated from the rest. Right side: a collapsible sidebar split into two tabs, Participants (avatar, name, mic state, per-person menu for mute/remove/roles, invited-but-not-joined listed separately) and Chat (message history with smooth scrolling, text, emoji and links). Directly below the chat, a live summary panel that updates in real time with the key points being discussed, expandable for detail and collapsible to keep the interface clean. Along the very bottom, a thin full-width timeline bar: a current-time marker draggable to rewind or fast-forward, a 'Now' button on the right to jump back to the live moment, small markers on key moments, and a hover tooltip showing time and the key event summary; scrubbing the timeline highlights the chat messages from that point in time. Non-intrusive toast notifications for new chat messages and important updates only. Every panel visually distinct, nothing competing with the video.",
- "prompt_zh": "在线会议主页面：中央视频主讲/网格切换+底部悬浮控制条，右侧参与者/聊天双标签栏配实时要点摘要，底部可拖动时间轴带关键时刻标记与 Now 回到直播按钮。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-22T09:20:00+08:00",
- "source": "PureCode《Online Meeting Tool》（https://purecode.ai/community/onlinemeetingtoolui-tailwind-meetingui，已打开页面核对原文全文；提示词按其视频区、聊天、摘要、时间轴四部分规格原创改写，同类收集，非原作摘录，2026-11-22）"
-}
-```
-
-### 深色模式：语义 token+三级亮面+去饱和强调色 (`detail-dark-mode-tokens`)
-
-```json
-{
- "id": "detail-dark-mode-tokens",
- "title": "深色模式：语义 token+三级亮面+去饱和强调色",
- "category": "细节优化",
- "styles": [
-  "深色模式",
-  "设计系统",
-  "无障碍"
- ],
- "scenario": "深色模式配色系统（语义 token 表 + 仪表盘示例，浅/深双主题切换）",
- "prompt": "Design a dark mode analytics dashboard for a SaaS product (1440x900) that demonstrates a proper dark theme token system — dark mode is a second palette, never an inverted one. Base: dark grey #121212 page (never pure black — #fff on #000 hits 21:1 and causes halation), elevation tiers #1e1e1e cards and #2a2a2a dropdowns/modals; elevation comes from lighter surfaces, not shadows. Text: off-white #e6e6e6 primary (15.0:1), #a3a3a3 secondary (7.4:1); disabled text #6b6b6b (3.5:1) is reserved for genuinely disabled states and must never carry real content. One desaturated accent only — take the light-mode 500-weight brand colour and ship its 300-400 weight on dark (e.g. #8ab4f8, 8.9:1); fully saturated hues vibrate against dark surfaces. Borders are 1px rgba(255,255,255,0.12) instead of heavy shadows. Name colours by role, not value: components use --bg, --surface, --raised, --ink, --muted, --line, --accent, and each theme assigns values to those roles. Check contrast in BOTH themes (4.5:1 body text, 3:1 UI components) and test secondary text against the lightest elevated surface --surface-3, not the page background — opacity-based muted text silently fails on raised surfaces. Show the same dashboard in light and dark side by side with a theme toggle, and a small token sheet listing each token with its computed contrast ratio. Never ship filter: invert(1) as dark mode.",
- "prompt_zh": "深色模式配色系统：#121212 底+三级亮面分层、#e6e6e6/#a3a3a3 两级文字、去饱和单一强调色、按角色命名的语义 token，双主题对照并附实测对比度数值表。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-22T09:20:00+08:00",
- "source": "Superdesign《Dark Mode UI: Token Sheet With Computed Contrast, Examples and Limits》（https://superdesign.dev/styles/dark-mode，已打开页面核对原文全文；提示词按其 token 表、对比度数值与强调色规则原创改写，同类收集，非原作摘录，2026-11-22）"
-}
-```
 
 来源核对：语言学习见 Medium Ezzaky Ab.《I vibe coded my own Duolingo with one prompt》、充电桩查找见 Anna Foltman《EV Charging Finder》、咖啡点单见 Brainy《Coffee App Design》、在线会议见 PureCode《Online Meeting Tool》、深色模式见 Superdesign《Dark Mode UI》，5 个来源页面均于 2026-11-22 已打开全文核对；提示词均按主题原创改写，标注「同类收集，非原作摘录」，只进待验证区。去重说明：咖啡点单与正式库 mobile-food（外卖 App）场景不同（自提咖啡点单 vs 外卖点餐）保留；语言学习与正式库 edu-course-lesson-player（课程播放器）场景不同保留；深色模式与正式库 detail-contrast-a11y（对比度与可读性）角度不同（token 系统 vs 单项对比度）保留；充电桩与在线会议在正式库与待验证区均无同场景条目。
 
 ## 2026-11-23 · 公开渠道收集（交友滑动/在线考试/生鲜配送/家政预约/共享单车）
-
-### 交友 App 滑动卡组与匹配页 (`mobile-dating-swipe`)
-
-```json
-{
- "id": "mobile-dating-swipe",
- "title": "交友 App 滑动卡组与匹配页",
- "category": "移动端App",
- "styles": [
-  "社交",
-  "卡片滑动",
-  "动效"
- ],
- "scenario": "做交友/婚恋 App 的滑动匹配卡片组时（动效类）",
- "prompt": "Design the Discover tab of a dating app as a swipeable card deck (390x844): a stack of full-bleed profile photo cards, each with a cream info plate at the bottom holding name, age, job, distance and one personality prompt with its answer. Dragging the top card tilts it around a low pivot (up to ±16°), a LIKE or PASS stamp inks in with drag distance, and the next card grows from 0.95 to 1 beneath it. A fast flick flings the card off at release velocity; a slow short drag springs it home over 420ms. Tapping the right half of the photo steps to the next photo, the left half goes back. Liking the third profile opens a calm match screen: two round photos sliding in, 'It's mutual', a message field and a keep-browsing button — no countdowns, no likes-left counter. Below the deck, three round action buttons: Pass (64px), Super Like (52px), Like (64px). iOS-style language: 26px card radius, 44px round header buttons, spring motion, one sans family.",
- "prompt_zh": "交友 App 滑动卡组：全幅照片卡+底部信息板，拖动倾斜±16°、LIKE/PASS 印章随距离显现、下一张卡由 0.95 放大，快甩按速度飞出、慢拖 420ms 回弹，点照片左右半区切换照片，第三张喜欢后开安静匹配页，底部 Pass/Super Like/Like 三钮。动效类，验证需 GIF。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-23T08:10:00+08:00",
- "source": "Design Lounge《Dating swipe deck with match screen》（https://www.designlounge.live/p/app-dating-swipe-deck，已打开页面核对简报全文；提示词按其卡片物理、印章、匹配页规格原创改写，同类收集，非原作摘录，2026-11-23）"
-}
-```
-
-### 在线直播刷题 QuizFlix：房间码+分屏白板 (`edu-live-quiz`)
-
-```json
-{
- "id": "edu-live-quiz",
- "title": "在线直播刷题 QuizFlix：房间码+分屏白板",
- "category": "移动端App",
- "styles": [
-  "教育",
-  "直播答题",
-  "极简"
- ],
- "scenario": "做大学生直播刷题/考试练习 App 时",
- "prompt": "Design QuizFlix, a mobile live-quiz app for university students: join a quiz by entering a room code, no host required. Timed multiple-choice questions with real-time scoring and a live leaderboard. Split-screen layout — the question on top, a personal whiteboard below for solving problems independently (pen, eraser, undo; local only, never shared), swiping up expands the whiteboard. Minimalist design to keep focus. Real-time sync via Firebase or WebSocket for rooms, questions, answers and scores. Target academic reinforcement and exam practice; keep the MVP to live participation, the whiteboard and the leaderboard.",
- "prompt_zh": "大学生直播刷题 App：房间码入场、无主持人，计时选择题+实时计分与排行榜，上题下白板分屏（画笔/橡皮/撤销、仅本地、上滑展开），极简专注风。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-23T08:10:00+08:00",
- "source": "Kaushik Sarkar《From One Prompt to a Live QuizFlix Mobile App Design for Uni》转引 prompts.chat 原提示词（https://www.kaushiksarkar.com/blog/from-one-prompt-to-a-live-quizflix-mobile-app-design-for-university-students-sit，已打开页面核对原文全文；提示词按原文要点改写，同类收集，非原作摘录，2026-11-23）"
-}
-```
 
 ### 生鲜配送 App：多店+替换选择+小费 (`mobile-grocery-delivery`)
 
@@ -3963,5 +3864,269 @@
  ],
  "added_at": "2026-12-05T08:05:00+08:00",
  "source": "Motion Library No.042 逐字敲擊 Letter Sequence（https://kittenjam-motion-library.vercel.app/fx/42/，2026-12-05 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；页面注明参考来源 @ai_tjb「文字動態效果」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+
+## 2026-12-05 · Motion Library 收集（5 条进待验证区）
+- 原文/链接：https://motion.kittenjam.com/en/fx/41/、/fx/40/、/fx/39/、/fx/38/、/fx/37/（2026-12-05 已打开详情页核对 AI prompt 英文原文）
+- 状态：2026-12-05 已核对上述五页正文，AI prompt 英文原文照录；与正式库 105 条 + 待验证区 147 条逐一去重：文字爆開与待验证区 ml-punch-zoom（衝擊放大）不同，前者是 0→1.25 倍回落加一圈短线从中心迸发，后者是从深处冲出带 4 层残影；輕柔漂浮与库内无同类缓慢漂移待机循环条目；崩塌墜落与待验证区 ml-letter-sequence（逐字敲擊）不同，前者是退场向（逐字倾斜、重力下坠旋转淡出再落回重组），后者是入场向（从上方砸下、压缩回弹）；字體拼貼与待验证区 ml-grid-stagger（格狀擴散）不同，前者是 8 字 4×2 格、每字一种字体逐格反色点亮，后者是同一字符 10×5 格、中心向外波纹缩放旋转；字母聚合与待验证区 ml-split-rise（逐字升起）不同，前者是字母从四周旋转飞入、模糊放大落位、停顿后又散开，后者是逐字从下方升起。No.041 注明参考来源 @ai_tjb「文字動態效果」（Threads），No.040/039/038/037 注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），已记入条目来源。候选：No.036 留待下轮。
+
+### 本批新增待验证条目（5 条）
+
+#### Motion Library：文字爆開 Word Burst (`ml-word-burst`)
+
+```json
+{
+ "id": "ml-word-burst",
+ "title": "Motion Library：文字爆開 Word Burst",
+ "category": "细节优化",
+ "styles": [
+  "文字爆開",
+  "动效",
+  "强调"
+ ],
+ "scenario": "想让标题词带一声“砰”的强调感、突出关键词时",
+ "prompt": "The text pops from 0 up to 1.25× and settles back to normal size, while a ring of short lines bursts out from the center and fades away. About 1.8 s per loop, for emphasis and highlights.",
+ "prompt_zh": "文字爆開：文字从 0 弹到 1.25 倍再回落定型，同时一圈短线从中心迸发散开淡出，约 1.8 秒一轮，用于强调与高亮。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-05T09:12:00+08:00",
+ "source": "Motion Library No.041 文字爆開 Word Burst（https://motion.kittenjam.com/en/fx/41/，2026-12-05 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_tjb「文字動態效果」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：輕柔漂浮 Float Drift (`ml-float-drift`)
+
+```json
+{
+ "id": "ml-float-drift",
+ "title": "Motion Library：輕柔漂浮 Float Drift",
+ "category": "细节优化",
+ "styles": [
+  "輕柔漂浮",
+  "动效",
+  "氛围"
+ ],
+ "scenario": "想让标题字像羽毛一样轻柔漂浮、营造舒缓梦幻氛围时",
+ "prompt": "Each letter drifts slowly up, down and sideways at its own speed with a slight rotation and a soft glow, light as a feather. About 3–4.5 s per loop per letter, soothing and dreamy.",
+ "prompt_zh": "輕柔漂浮：每个字母以各自速度缓慢上下左右漂移、带轻微旋转与柔光，像羽毛一样轻，单字母约 3–4.5 秒一轮，舒缓梦幻。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-05T09:12:00+08:00",
+ "source": "Motion Library No.040 輕柔漂浮 Float Drift（https://motion.kittenjam.com/en/fx/40/，2026-12-05 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：崩塌墜落 Crumble Down (`ml-crumble-down`)
+
+```json
+{
+ "id": "ml-crumble-down",
+ "title": "Motion Library：崩塌墜落 Crumble Down",
+ "category": "细节优化",
+ "styles": [
+  "崩塌墜落",
+  "动效",
+  "退场"
+ ],
+ "scenario": "想让标题字逐字倾斜崩塌坠落、收尾带转折感时",
+ "prompt": "Each letter first tilts slightly, then one after another they collapse, accelerating downward under gravity while spinning and fading out, and later drop back into place from above to reassemble. About 3.4 s per loop, an ending feel.",
+ "prompt_zh": "崩塌墜落：字母先微微倾斜，再逐个在重力下加速下坠、旋转淡出，随后从上方落回原位重组，约 3.4 秒一轮，收尾感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-05T09:12:00+08:00",
+ "source": "Motion Library No.039 崩塌墜落 Crumble Down（https://motion.kittenjam.com/en/fx/39/，2026-12-05 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：字體拼貼 Text Mosaic (`ml-text-mosaic`)
+
+```json
+{
+ "id": "ml-text-mosaic",
+ "title": "Motion Library：字體拼貼 Text Mosaic",
+ "category": "细节优化",
+ "styles": [
+  "字體拼貼",
+  "动效",
+  "字体展示"
+ ],
+ "scenario": "想用不同字体轮流点亮、做字体样品式展示时",
+ "prompt": "8 characters in a 4×2 grid, each in a different typeface (sans, serif, bitmap, rounded, brush, etc.), light up inverted one cell at a time with a slight scale-up, then dim again. About 3.2 s per loop.",
+ "prompt_zh": "字體拼貼：8 个字符排成 4×2 格，每字一种字体（无衬线/衬线/点阵/圆体/手写等），逐格反色点亮微放大再暗下，约 3.2 秒一轮。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-05T09:12:00+08:00",
+ "source": "Motion Library No.038 字體拼貼 Text Mosaic（https://motion.kittenjam.com/en/fx/38/，2026-12-05 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：字母聚合 Letter Assemble (`ml-letter-assemble`)
+
+```json
+{
+ "id": "ml-letter-assemble",
+ "title": "Motion Library：字母聚合 Letter Assemble",
+ "category": "细节优化",
+ "styles": [
+  "字母聚合",
+  "动效",
+  "标题入场"
+ ],
+ "scenario": "想让标题字母从四周旋转飞入聚合、做开场标题时",
+ "prompt": "Each letter flies in from around the screen, spinning, blurred and enlarged, and one by one settles into place and sharpens; after a pause they scatter again. About 3.2 s per loop, a headline intro.",
+ "prompt_zh": "字母聚合：字母从屏幕四周旋转飞入、带模糊与放大，逐个落位变清晰，停顿后又散开，约 3.2 秒一轮，标题开场。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-05T09:12:00+08:00",
+ "source": "Motion Library No.037 字母聚合 Letter Assemble（https://motion.kittenjam.com/en/fx/37/，2026-12-05 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+
+## 2026-12-06 · Motion Library 收集（5 条进待验证区）
+- 原文/链接：https://motion.kittenjam.com/en/fx/36/、/fx/35/、/fx/34/、/fx/33/、/fx/32/（2026-12-06 已打开详情页核对 AI prompt 英文原文）
+- 状态：2026-12-06 已核对上述五页正文，AI prompt 英文原文照录；与正式库 105 条 + 待验证区 152 条逐一去重：墨水暈染与待验证区 ml-text-stamp（印章，盖下定格）不同，前者是墨渍模糊洇开再收紧成清晰字形、停留后又洇开消失；彈性波浪拉伸与待验证区 ml-split-rise（逐字升起）不同，前者是字母纵向拉伸到约 1.7 倍再横向收窄回弹的波浪循环，后者是逐字从下方升起；抖動平復与正式库 detail-tabular-nums（等宽数字防抖动静态规则）角度不同；文字螺旋与待验证区 spt-card-arrangements（空间卡片编排，含卡片螺旋排布）不同，前者是文字沿螺旋线排布旋转，后者是卡片沿螺旋路径排布；字母洗牌与待验证区 ml-letter-sequence（逐字敲擊）不同，前者是字母原地随机互换再复位，后者是逐字从上方砸下。五页均注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），已记入条目来源。候选：No.031 留待下轮。
+
+### 本批新增待验证条目（5 条）
+
+#### Motion Library：墨水暈染 Ink Bleed (`ml-ink-bleed`)
+
+```json
+{
+ "id": "ml-ink-bleed",
+ "title": "Motion Library：墨水暈染 Ink Bleed",
+ "category": "细节优化",
+ "styles": [
+  "墨水暈染",
+  "动效",
+  "文字进场"
+ ],
+ "scenario": "想让标题像毛笔字一样洇开显现、带日式手写感时",
+ "prompt": "Like ink dropped on paper, each letter starts as a blurry, spreading blot and gradually tightens into a sharp, clear shape, holds, then bleeds out and disappears, with letters staggered. About 3.4 s per loop, a Japanese brush-written feel.",
+ "prompt_zh": "墨水暈染：字母先是一团模糊洇开的墨渍，逐渐收紧成清晰锐利的字形，停留后又洇开消失，逐字错开，约 3.4 秒一轮，日式毛笔手写感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-06T08:05:00+08:00",
+ "source": "Motion Library No.036 墨水暈染 Ink Bleed（https://motion.kittenjam.com/en/fx/36/，2026-12-06 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：彈性波浪拉伸 Elastic Wave Stretch (`ml-elastic-wave`)
+
+```json
+{
+ "id": "ml-elastic-wave",
+ "title": "Motion Library：彈性波浪拉伸 Elastic Wave Stretch",
+ "category": "细节优化",
+ "styles": [
+  "彈性波浪拉伸",
+  "动效",
+  "文字循环"
+ ],
+ "scenario": "想让标题字母像波浪一样依次拉伸回弹、带流行音乐节奏感时",
+ "prompt": "Anchored at the bottom, letters stretch vertically to about 1.7× in sequence and spring back while narrowing horizontally, forming an elastic wave; the last letter uses the accent color. About 1.3 s per wave, a pop-music feel.",
+ "prompt_zh": "彈性波浪拉伸：字母底部固定、依次纵向拉伸到约 1.7 倍再横向收窄回弹，形成一道弹性波浪，末字母用强调色，约 1.3 秒一波，流行音乐感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-06T08:05:00+08:00",
+ "source": "Motion Library No.035 彈性波浪拉伸 Elastic Wave Stretch（https://motion.kittenjam.com/en/fx/35/，2026-12-06 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：抖動平復 Jitter Settle (`ml-jitter-settle`)
+
+```json
+{
+ "id": "ml-jitter-settle",
+ "title": "Motion Library：抖動平復 Jitter Settle",
+ "category": "细节优化",
+ "styles": [
+  "抖動平復",
+  "动效",
+  "强调"
+ ],
+ "scenario": "想让标题先剧烈抖动再慢慢平复、制造受惊紧张感时",
+ "prompt": "The text starts shaking violently up, down and sideways with some rotation; the shaking gradually dies down until it settles, holds for a moment, then trembles again. About 2.4 s per loop, a startled, tense feel.",
+ "prompt_zh": "抖動平復：文字先上下左右剧烈抖动带旋转，抖动逐渐衰减直至静止，停留片刻后再颤动，约 2.4 秒一轮，受惊紧张感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-06T08:05:00+08:00",
+ "source": "Motion Library No.034 抖動平復 Jitter Settle（https://motion.kittenjam.com/en/fx/34/，2026-12-06 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：文字螺旋 Text Spiral (`ml-text-spiral`)
+
+```json
+{
+ "id": "ml-text-spiral",
+ "title": "Motion Library：文字螺旋 Text Spiral",
+ "category": "细节优化",
+ "styles": [
+  "文字螺旋",
+  "动效",
+  "背景装饰"
+ ],
+ "scenario": "想让文字沿螺旋排布旋转、营造奇幻吸入感时（背景装饰/转场）",
+ "prompt": "Text is laid out along a spiral, small at the center and growing larger outward; the whole spiral keeps rotating while the letters' opacity pulses in turn. About 9 s per rotation, a fantasy feel of being drawn in.",
+ "prompt_zh": "文字螺旋：文字沿螺旋线排布、中心小、外圈大，整个螺旋持续旋转、字母透明度依次脉动，约 9 秒一转，奇幻吸入感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-06T08:05:00+08:00",
+ "source": "Motion Library No.033 文字螺旋 Text Spiral（https://motion.kittenjam.com/en/fx/33/，2026-12-06 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：字母洗牌 Shuffle Letters (`ml-shuffle-letters`)
+
+```json
+{
+ "id": "ml-shuffle-letters",
+ "title": "Motion Library：字母洗牌 Shuffle Letters",
+ "category": "细节优化",
+ "styles": [
+  "字母洗牌",
+  "动效",
+  "文字循环"
+ ],
+ "scenario": "想让标题字母像洗牌一样随机互换再归位、带游戏解谜感时",
+ "prompt": "The letters swap places at random with a bit of bounce and tilt, shuffle a few times in a row, then settle back into order; after a pause the shuffling starts again. About 0.6 s per swap, a game / puzzle feel.",
+ "prompt_zh": "字母洗牌：字母随机互换位置、带弹跳与倾斜，连续洗几次后复位归序，停顿后再洗，单次互换约 0.6 秒，游戏/解谜感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-06T08:05:00+08:00",
+ "source": "Motion Library No.032 字母洗牌 Shuffle Letters（https://motion.kittenjam.com/en/fx/32/，2026-12-06 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
 }
 ```

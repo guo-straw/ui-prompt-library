@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "categories": [
   "AI产品",
   "SaaS后台",
@@ -2880,6 +2880,119 @@
     "method": "按提示词实际生成 UI 效果图并逐张目检",
     "result": "pass",
     "note": "生成图为咖啡点单首页：奶油底 #F5EFE4、Good morning, Leo 大问候+圆形铃铛、Pickup at Downtown 自提卡（0.3 mi·Open until 9 pm、蓝色 Change 链接）、深蓝积分卡（1,250 points、250 points to a free drink、黄油进度条约 83%、A free drink at 1,500 points）、恰好放得下的 4 个分类 chips（All 已选填蓝）、热门单品行式列表（60px 图+名称+灰色说明+价格+圆形蓝色 + 按钮右对齐）、Home/Menu/Rewards/Account 四 tab 齐全，通过（小瑕疵：问候折成两行；不影响验证特征）"
+   }
+  },
+  {
+   "id": "saas-video-meeting",
+   "title": "在线会议工具：主讲/网格视频+聊天/实时摘要/时间轴",
+   "category": "SaaS后台",
+   "styles": [
+    "极简",
+    "浅色",
+    "圆角"
+   ],
+   "scenario": "在线会议工具主会议页（视频区+右侧聊天/摘要+底部时间轴）",
+   "prompt": "Design a modern online meeting tool main page (1440x900, responsive to mobile) in a minimalist light style: white and soft greys with one blue or green accent, soft shadows and rounded corners. Central area: the video feed, scalable between single-speaker view and a multi-participant tile grid; a floating control bar at the bottom of the video with mute/unmute, camera on/off, screen share and leave — the red leave button visually separated from the rest. Right side: a collapsible sidebar split into two tabs, Participants (avatar, name, mic state, per-person menu for mute/remove/roles, invited-but-not-joined listed separately) and Chat (message history with smooth scrolling, text, emoji and links). Directly below the chat, a live summary panel that updates in real time with the key points being discussed, expandable for detail and collapsible to keep the interface clean. Along the very bottom, a thin full-width timeline bar: a current-time marker draggable to rewind or fast-forward, a 'Now' button on the right to jump back to the live moment, small markers on key moments, and a hover tooltip showing time and the key event summary; scrubbing the timeline highlights the chat messages from that point in time. Non-intrusive toast notifications for new chat messages and important updates only. Every panel visually distinct, nothing competing with the video.",
+   "prompt_zh": "在线会议主页面：中央视频主讲/网格切换+底部悬浮控制条，右侧参与者/聊天双标签栏配实时要点摘要，底部可拖动时间轴带关键时刻标记与 Now 回到直播按钮。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-22T09:20:00+08:00",
+   "source": "PureCode《Online Meeting Tool》（https://purecode.ai/community/onlinemeetingtoolui-tailwind-meetingui，已打开页面核对原文全文；提示词按其视频区、聊天、摘要、时间轴四部分规格原创改写，同类收集，非原作摘录，2026-11-22）",
+   "preview_img": "previews/saas-video-meeting.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-06",
+    "method": "按提示词实际生成 UI 效果图并逐张目检",
+    "result": "pass",
+    "note": "生成图为在线会议工具主页面：中央 2×2 视频网格（Sarah 主讲蓝框高亮、Michael Speaking、Priya、David 摄像头关闭灰色 DJ 占位）、Grid View / Speaker View 切换钮、底部悬浮控制条（静音/摄像头/共享屏幕+红色 Leave 按钮单独分隔）、右侧 Participants 4 / Chat 3 双标签栏、聊天消息含表情与 Figma 链接、Live Summary 实时要点面板（3 条要点+展开全文）、底部全宽时间轴带关键时刻标记与悬停提示（42:12 — Now live: Discussing launch timeline & Figma link shared）与右侧 Now 按钮、右上角新消息 toast，通过（小瑕疵：Participants 标签页未展开，逐人菜单与未入会受邀人列表不可见；时间轴提示气泡与标记点略有重叠）"
+   }
+  },
+  {
+   "id": "detail-dark-mode-tokens",
+   "title": "深色模式：语义 token+三级亮面+去饱和强调色",
+   "category": "细节优化",
+   "styles": [
+    "深色模式",
+    "设计系统",
+    "无障碍"
+   ],
+   "scenario": "深色模式配色系统（语义 token 表 + 仪表盘示例，浅/深双主题切换）",
+   "prompt": "Design a dark mode analytics dashboard for a SaaS product (1440x900) that demonstrates a proper dark theme token system — dark mode is a second palette, never an inverted one. Base: dark grey #121212 page (never pure black — #fff on #000 hits 21:1 and causes halation), elevation tiers #1e1e1e cards and #2a2a2a dropdowns/modals; elevation comes from lighter surfaces, not shadows. Text: off-white #e6e6e6 primary (15.0:1), #a3a3a3 secondary (7.4:1); disabled text #6b6b6b (3.5:1) is reserved for genuinely disabled states and must never carry real content. One desaturated accent only — take the light-mode 500-weight brand colour and ship its 300-400 weight on dark (e.g. #8ab4f8, 8.9:1); fully saturated hues vibrate against dark surfaces. Borders are 1px rgba(255,255,255,0.12) instead of heavy shadows. Name colours by role, not value: components use --bg, --surface, --raised, --ink, --muted, --line, --accent, and each theme assigns values to those roles. Check contrast in BOTH themes (4.5:1 body text, 3:1 UI components) and test secondary text against the lightest elevated surface --surface-3, not the page background — opacity-based muted text silently fails on raised surfaces. Show the same dashboard in light and dark side by side with a theme toggle, and a small token sheet listing each token with its computed contrast ratio. Never ship filter: invert(1) as dark mode.",
+   "prompt_zh": "深色模式配色系统：#121212 底+三级亮面分层、#e6e6e6/#a3a3a3 两级文字、去饱和单一强调色、按角色命名的语义 token，双主题对照并附实测对比度数值表。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-22T09:20:00+08:00",
+   "source": "Superdesign《Dark Mode UI: Token Sheet With Computed Contrast, Examples and Limits》（https://superdesign.dev/styles/dark-mode，已打开页面核对原文全文；提示词按其 token 表、对比度数值与强调色规则原创改写，同类收集，非原作摘录，2026-11-22）",
+   "preview_img": "previews/detail-dark-mode-tokens.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-06",
+    "method": "按提示词实际生成 UI 效果图并逐张目检",
+    "result": "pass",
+    "note": "生成图为深色模式配色系统：浅/深双仪表盘左右对照+顶部 Light / Dark·Active 切换钮、深色底近 #121212、卡片三级亮面分层、token 表含 --bg #121212、--surface #1e1e1e、--raised #2a2a2a、--ink #e6e6e6 15.0:1、--muted #a3a3a3 7.4:1、--line rgba(255,255,255,0.12)、去饱和单一强调色（浅蓝 #8ab4f8 系）、底部三条合规声明（正文 ≥4.5:1、组件 ≥3:1、深色是独立调色板非反色），通过（小瑕疵：浅色侧第 3 张卡误标为 Card 4、出现两个 Card 4；token 表多处文字截断/错字：#121212 显示为 #12118、rgba 写成 rapa、表头 Date 写成 Datot、Usage 列词尾截断；纵轴刻度重复出现 $150k/$100k；--accent 未单独列行）"
+   }
+  },
+  {
+   "id": "mobile-dating-swipe",
+   "title": "交友 App 滑动卡组与匹配页",
+   "category": "移动端App",
+   "styles": [
+    "社交",
+    "卡片滑动",
+    "动效"
+   ],
+   "scenario": "做交友/婚恋 App 的滑动匹配卡片组时（动效类）",
+   "prompt": "Design the Discover tab of a dating app as a swipeable card deck (390x844): a stack of full-bleed profile photo cards, each with a cream info plate at the bottom holding name, age, job, distance and one personality prompt with its answer. Dragging the top card tilts it around a low pivot (up to ±16°), a LIKE or PASS stamp inks in with drag distance, and the next card grows from 0.95 to 1 beneath it. A fast flick flings the card off at release velocity; a slow short drag springs it home over 420ms. Tapping the right half of the photo steps to the next photo, the left half goes back. Liking the third profile opens a calm match screen: two round photos sliding in, 'It's mutual', a message field and a keep-browsing button — no countdowns, no likes-left counter. Below the deck, three round action buttons: Pass (64px), Super Like (52px), Like (64px). iOS-style language: 26px card radius, 44px round header buttons, spring motion, one sans family.",
+   "prompt_zh": "交友 App 滑动卡组：全幅照片卡+底部信息板，拖动倾斜±16°、LIKE/PASS 印章随距离显现、下一张卡由 0.95 放大，快甩按速度飞出、慢拖 420ms 回弹，点照片左右半区切换照片，第三张喜欢后开安静匹配页，底部 Pass/Super Like/Like 三钮。动效类，验证需 GIF。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-23T08:10:00+08:00",
+   "source": "Design Lounge《Dating swipe deck with match screen》（https://www.designlounge.live/p/app-dating-swipe-deck，已打开页面核对简报全文；提示词按其卡片物理、印章、匹配页规格原创改写，同类收集，非原作摘录，2026-11-23）",
+   "preview_img": "previews/mobile-dating-swipe.png",
+   "preview_gif": "previews/mobile-dating-swipe.gif",
+   "preview_type": "motion",
+   "verified": {
+    "date": "2026-12-06",
+    "method": "按提示词实际生成 UI 效果图并逐张目检",
+    "result": "pass",
+    "note": "生成图为交友 App 滑动卡组：Discover 页、顶部卡片倾斜（Maya, 26，产品设计师，2 英里，奶油色信息板含个性问答）、绿色 LIKE 印章、下一张卡（Leo, 29）在下方露出、匹配页 It's mutual（双圆头像、消息框、Keep Browsing 按钮）、底部 Pass / Super Like / Like 三钮；GIF（5 秒循环，40 帧，取自真实生成视频前 5 秒）呈现卡片由正变倾斜约 16°、绿色 LIKE 印章显现、下一张卡露出，静态机位无推近，t=1 与 t=4 两帧帧差均值 45.2、50.2% 像素变化，通过（小瑕疵：Leo 卡信息板文字重复且末行被 Super Like 按钮遮挡截断；匹配页为拼贴式同屏展示，非独立页面；视频 t=1→t=5 间为切到新卡而非同一张卡的连续拖动；兴趣标签行在卡边被截断）"
+   }
+  },
+  {
+   "id": "edu-live-quiz",
+   "title": "在线直播刷题 QuizFlix：房间码+分屏白板",
+   "category": "移动端App",
+   "styles": [
+    "教育",
+    "直播答题",
+    "极简"
+   ],
+   "scenario": "做大学生直播刷题/考试练习 App 时",
+   "prompt": "Design QuizFlix, a mobile live-quiz app for university students: join a quiz by entering a room code, no host required. Timed multiple-choice questions with real-time scoring and a live leaderboard. Split-screen layout — the question on top, a personal whiteboard below for solving problems independently (pen, eraser, undo; local only, never shared), swiping up expands the whiteboard. Minimalist design to keep focus. Real-time sync via Firebase or WebSocket for rooms, questions, answers and scores. Target academic reinforcement and exam practice; keep the MVP to live participation, the whiteboard and the leaderboard.",
+   "prompt_zh": "大学生直播刷题 App：房间码入场、无主持人，计时选择题+实时计分与排行榜，上题下白板分屏（画笔/橡皮/撤销、仅本地、上滑展开），极简专注风。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-23T08:10:00+08:00",
+   "source": "Kaushik Sarkar《From One Prompt to a Live QuizFlix Mobile App Design for Uni》转引 prompts.chat 原提示词（https://www.kaushiksarkar.com/blog/from-one-prompt-to-a-live-quizflix-mobile-app-design-for-university-students-sit，已打开页面核对原文全文；提示词按原文要点改写，同类收集，非原作摘录，2026-11-23）",
+   "preview_img": "previews/edu-live-quiz.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-06",
+    "method": "按提示词实际生成 UI 效果图并逐张目检",
+    "result": "pass",
+    "note": "生成图为大学生直播刷题 QuizFlix：标题+LIVE 徽标、Room: 8472-K9Q、Q 3/10、计时器 00:22；计时选择题（导数题，4 选项，B 已选，+12 pts 计分）；排行榜（you 230 pts 第一、sarah_m 210、dev_22 195）；上题下白板分屏，白板含 Pen / Eraser / Undo、Personal whiteboard · Local only · Never shared、Swipe up to expand whiteboard；底部 Synced via Firebase · Real-time，极简风，通过（小瑕疵：白板手写推导中乘积法则写错：(u·v)′ 写成 u′·v′ + u·v′，应为 u′v + uv′，其余推导与最终答案正确）"
    }
   }
  ]

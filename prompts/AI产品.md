@@ -44,3 +44,20 @@ Design an AI agent workflow builder with a node-based canvas: a large dotted-gri
 ```
 
 **中文说明**：AI 智能体工作流画布：触发器/动作/逻辑/AI Agent 节点拖拽连线（Agent 节点下挂模型+记忆+工具子节点），平移缩放+小地图+吸附网格，运行时节点亮状态、数据点沿连线流动、侧栏执行日志，凡发消息/写库/删除/花钱的节点前必须插人工审批。
+## AI 语音助手：四态波形+实时转写 (`ai-voice-assistant`)
+
+![生成验证动效 GIF](../previews/ai-voice-assistant.gif)
+
+生成验证：✅ 2026-12-07 通过 — 生成图为 AI 语音助手屏：Listening 大字配青色波形、逐词转写日志（weath— 划线纠正为 weather）、点亮的麦克风按钮（Listening... Mic On）、Mute 开关、Speed 0.75x–1.5x 滑杆、End Session 红按钮、文字输入框、麦克风权限说明、Session Summary 汇总栏与 Reduced Motion 注释；GIF（5 秒循环，40 帧，取自真实生成视频前 5 秒）呈现波形持续起伏变化、转写末行逐词打出（t=1 时 You: tomorro、t=4 时已完整为 tomorrow— will it rain?），静态机位无推近，t=1 与 t=4 两帧帧差均值 3.96、6.2% 像素变化，通过（小瑕疵：视频画面为比效果图更紧的裁切，底部 Session Summary 与 Reduced Motion 行被截掉；视频中 Speed 芯片显示 1.5x Normal，效果图为 1.0x Normal）
+
+- 风格：语音助手、波形、对话
+- 场景：做 AI 语音对话界面，希望听着/想着/说着三种状态一眼分清时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design an AI voice assistant screen: a large state word (Idle, Listening, Thinking, Speaking) beside a waveform that moves only while it is listening or the assistant is speaking aloud; a transcript log that fills word by word as speech is recognised, so mistakes can be caught and followed in noisy places. The microphone button lights up unmistakably while listening; Mute keeps the reply on screen but still; a speed control sets the speaking rate from 0.75x to 1.5x; an End session button sits in the same place as Start. Support barge-in: speaking while the assistant talks stops its audio immediately. Ask for microphone access only when the user taps the button, explain why first, and show how to allow it if denied; always keep a text input available as an alternative. The waveform is decorative and hidden from assistive technology — the state word and one polite status line carry the meaning; under reduced motion the waveform stops and each line appears whole. When the session ends, show a short summary of turns, length and words.
+```
+
+**中文说明**：AI 语音助手屏：Idle/Listening/Thinking/Speaking 四态大字+波形（只在聆听与说话时动）、实时逐词转写可纠错，麦克风按钮点亮态明显、可随时打断插话、支持静音与 0.75–1.5 倍语速；仅在点按时请求麦克风权限、始终保留文字输入，减动效时波形静止整行显示。

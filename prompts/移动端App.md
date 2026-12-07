@@ -402,3 +402,37 @@ Design QuizFlix, a mobile live-quiz app for university students: join a quiz by 
 ```
 
 **中文说明**：大学生直播刷题 App：房间码入场、无主持人，计时选择题+实时计分与排行榜，上题下白板分屏（画笔/橡皮/撤销、仅本地、上滑展开），极简专注风。
+## 家政保洁预约 App：冬季大扫除 (`mobile-home-cleaning-booking`)
+
+![生成验证效果图](../previews/mobile-home-cleaning-booking.png)
+
+生成验证：✅ 2026-12-07 通过 — 生成图为家政保洁预约页：深青色顶栏配雪花图标与 Book a Winter Cleaning 白字标题、搜索框 Search cleaning, laundry, tidying、Deep Clean（已选深青）/Kitchen/Bathroom/Laundry 四枚服务 chips、整洁客厅照片大卡片配 Deep Clean · 2 hours 与 $59 及 Book Now 按钮、时间段 Today 2:00 PM 已选、保洁员 Ava 头像配 4.9 星与 128 jobs done、底部 Home/Bookings/Messages/Profile 四栏导航，深青+暖米配色，通过
+
+- 风格：家政、预约、暖色
+- 场景：做上门保洁/家政服务预约 App 时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a mobile home-cleaning booking app screen (portrait phone, soft warm cream background): a deep teal header with the white title 'Book a Winter Cleaning' and a small snowflake icon, a search bar reading 'Search cleaning, laundry, tidying'. Below, a horizontal row of service chips — Deep Clean, Kitchen, Bathroom, Laundry — with Deep Clean selected in teal. A large featured card shows a bright photo of a tidy living room, 'Deep Clean · 2 hours', price '$59', and a teal 'Book Now' button. Below it, a time-slot row with 'Today 2:00 PM' selected, and a cleaner profile row with a friendly avatar, the name 'Ava', 4.9 stars and '128 jobs done'. Bottom navigation: Home, Bookings, Messages, Profile. Short readable English labels only, generous spacing, deep teal and warm cream palette, crisp modern UI.
+```
+
+**中文说明**：家政保洁预约页：深青+暖米配色，服务 chips（深度清洁/厨房/浴室/洗衣），大卡片配 2 小时 $59 与 Book Now，时间段选择+保洁员 Ava 4.9 星 128 单，底部四栏导航。
+## 共享单车 App：站点地图+扫码开锁 (`mobile-bike-sharing`)
+
+![生成验证效果图](../previews/mobile-bike-sharing.png)
+
+生成验证：✅ 2026-12-07 通过 — 生成图为共享单车 App 五步流程：地图首页（Elm & 4th / Mark St 等站点气泡标余量 12/5/8 bikes、Location on · showing stations with bikes available、空站隐藏说明）、站点详情（Elm & 4th Station、12 Bikes Available、$0.18/min、Reserve for $0.18/min、No specific bike needed — assigned when you scan QR）、扫码开锁（Reserved · Ready to unlock、QR 扫描框、Open Camera to Scan QR）、骑行中实时追踪（Ride Active · Bike #4531、08:32/1.4 km/$1.58、End Ride）、还车完成（Ride Complete!、Locked successfully、Ride Summary、Credits deducted $1.58 · Remaining $23.42、Lock failed?/Bike defective? 兜底提示），通过（小瑕疵：Ride Summary 中 Duration 一行重复出现两次）
+
+- 风格：出行、地图、扫码
+- 场景：做共享单车/城市骑行 App 的找车开锁还车流程时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a bike-sharing app around the rider's journey: a map home screen showing nearby stations, highlighting only stations with available bikes when location is shared, and hiding empty ones. Tapping a station shows the number of available bikes and the rate per minute so riders can compare by proximity, price and availability. Accepting a rate reserves a bike at that station (no need to pick a specific bike yet, and no need to be at the station to start). To unlock, the rider scans the QR code on the station hardware to prove presence; the station then assigns and unlocks a specific bike. During the ride show live time, distance and cost. To end, the rider returns the bike to a station slot, the hardware locks it and the ride stops, price is calculated and credits deducted, with clear feedback at every step (unlock success/failure, return confirmation) and graceful handling when a lock fails or a bike is defective. Clean map-first design with strong availability and price transparency.
+```
+
+**中文说明**：共享单车全流程：地图首页只显示有车站点、点站看余量与每分钟价，接受价格即预留，到站扫码开锁，骑行中显示时间里程费用，还车落锁计费扣款，全程状态反馈明确。

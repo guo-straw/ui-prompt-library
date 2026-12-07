@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "categories": [
   "AI产品",
   "SaaS后台",
@@ -2993,6 +2993,119 @@
     "method": "按提示词实际生成 UI 效果图并逐张目检",
     "result": "pass",
     "note": "生成图为大学生直播刷题 QuizFlix：标题+LIVE 徽标、Room: 8472-K9Q、Q 3/10、计时器 00:22；计时选择题（导数题，4 选项，B 已选，+12 pts 计分）；排行榜（you 230 pts 第一、sarah_m 210、dev_22 195）；上题下白板分屏，白板含 Pen / Eraser / Undo、Personal whiteboard · Local only · Never shared、Swipe up to expand whiteboard；底部 Synced via Firebase · Real-time，极简风，通过（小瑕疵：白板手写推导中乘积法则写错：(u·v)′ 写成 u′·v′ + u·v′，应为 u′v + uv′，其余推导与最终答案正确）"
+   }
+  },
+  {
+   "id": "mobile-grocery-delivery",
+   "title": "生鲜配送 App：多店+替换选择+小费",
+   "category": "电商零售",
+   "styles": [
+    "生鲜",
+    "多店铺",
+    "配送"
+   ],
+   "scenario": "做生鲜/超市配送 App 的选店到收货全流程时",
+   "prompt": "Design a grocery delivery app covering the full flow from choosing a store to groceries at the door: multi-store home with search across products, stores and recipes, an active-order banner, and store cards showing delivery times and pickup tags. Storefront with a delivery/pickup/in-store toggle, service fee stated up front, flyer deals and an aisle list from Produce to Pets. Search with brand, sale and sort filters; product pages with unit price, stock level and a nutrition panel. Cart where every line carries a replacement choice (Replace with best match, a specific item, or a refund) plus a note field, a fee summary and a spend-more offer for free delivery. Checkout with a dedicated tip screen ($1–$6 presets, the shopper keeps the whole tip), then order tracking with the shopper's profile. Clean, friendly, grocery-fresh visual language.",
+   "prompt_zh": "生鲜配送全流程：多店首页+按过道浏览+商品营养信息，每件商品带缺货替换选择，购物车含费用明细与免邮凑单，独立小费页，订单跟踪配采购员信息。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-23T08:10:00+08:00",
+   "source": "Whimsical《Grocery Delivery App Wireframe》（https://whimsical.com/templates/grocery-delivery-app-wireframe，已打开页面核对 15 屏线框图内容；提示词按其 Instacart 流程要点原创改写，同类收集，非原作摘录，2026-11-23）",
+   "preview_img": "previews/mobile-grocery-delivery.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-07",
+    "method": "按提示词实际生成 UI 效果图并逐张目检",
+    "result": "pass",
+    "note": "生成图为生鲜配送 App 六屏全流程：多店首页（搜索框、ACTIVE ORDER · Arriving ~18:25、Shopper Miguel on the way、三家店卡片含配送时间与 Pickup available）、店面页（Delivery/Pickup/In-store 三档、Service fee $2.99 前置说明、Flyer Deals、Shop by Aisle 从 Produce 到 Pets）、搜索页（Brand/Sale/Sort 筛选、商品页单价 $4.49 · $0.35/oz、库存 12 available、Nutrition 营养表）、购物车（香蕉/酸面包各带缺货替换选择 Replace with best match / Specific item 与备注栏、费用明细、Spend $6.81 more for FREE delivery 凑单提示）、独立小费页（$1–$6 预设、Miguel will receive 100% of your tip）、订单跟踪（Miguel R. 4.98 星、Shopping at FreshHarvest Market、地图路线、Arriving in ~12 min），通过（小瑕疵：营养表个别数字略有错乱）"
+   }
+  },
+  {
+   "id": "mobile-home-cleaning-booking",
+   "title": "家政保洁预约 App：冬季大扫除",
+   "category": "移动端App",
+   "styles": [
+    "家政",
+    "预约",
+    "暖色"
+   ],
+   "scenario": "做上门保洁/家政服务预约 App 时",
+   "prompt": "Design a mobile home-cleaning booking app screen (portrait phone, soft warm cream background): a deep teal header with the white title 'Book a Winter Cleaning' and a small snowflake icon, a search bar reading 'Search cleaning, laundry, tidying'. Below, a horizontal row of service chips — Deep Clean, Kitchen, Bathroom, Laundry — with Deep Clean selected in teal. A large featured card shows a bright photo of a tidy living room, 'Deep Clean · 2 hours', price '$59', and a teal 'Book Now' button. Below it, a time-slot row with 'Today 2:00 PM' selected, and a cleaner profile row with a friendly avatar, the name 'Ava', 4.9 stars and '128 jobs done'. Bottom navigation: Home, Bookings, Messages, Profile. Short readable English labels only, generous spacing, deep teal and warm cream palette, crisp modern UI.",
+   "prompt_zh": "家政保洁预约页：深青+暖米配色，服务 chips（深度清洁/厨房/浴室/洗衣），大卡片配 2 小时 $59 与 Book Now，时间段选择+保洁员 Ava 4.9 星 128 单，底部四栏导航。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-23T08:10:00+08:00",
+   "source": "MyPrompt《Winter Home Cleaning Booking App Interface Prompt》（https://myprompt.cc/en/prompt/winter-home-cleaning-booking-app-interface-prompt-cmwfqp5e，已打开页面核对提示词原文全文；提示词按原文要点改写，同类收集，非原作摘录，2026-11-23）",
+   "preview_img": "previews/mobile-home-cleaning-booking.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-07",
+    "method": "按提示词实际生成 UI 效果图并逐张目检",
+    "result": "pass",
+    "note": "生成图为家政保洁预约页：深青色顶栏配雪花图标与 Book a Winter Cleaning 白字标题、搜索框 Search cleaning, laundry, tidying、Deep Clean（已选深青）/Kitchen/Bathroom/Laundry 四枚服务 chips、整洁客厅照片大卡片配 Deep Clean · 2 hours 与 $59 及 Book Now 按钮、时间段 Today 2:00 PM 已选、保洁员 Ava 头像配 4.9 星与 128 jobs done、底部 Home/Bookings/Messages/Profile 四栏导航，深青+暖米配色，通过"
+   }
+  },
+  {
+   "id": "mobile-bike-sharing",
+   "title": "共享单车 App：站点地图+扫码开锁",
+   "category": "移动端App",
+   "styles": [
+    "出行",
+    "地图",
+    "扫码"
+   ],
+   "scenario": "做共享单车/城市骑行 App 的找车开锁还车流程时",
+   "prompt": "Design a bike-sharing app around the rider's journey: a map home screen showing nearby stations, highlighting only stations with available bikes when location is shared, and hiding empty ones. Tapping a station shows the number of available bikes and the rate per minute so riders can compare by proximity, price and availability. Accepting a rate reserves a bike at that station (no need to pick a specific bike yet, and no need to be at the station to start). To unlock, the rider scans the QR code on the station hardware to prove presence; the station then assigns and unlocks a specific bike. During the ride show live time, distance and cost. To end, the rider returns the bike to a station slot, the hardware locks it and the ride stops, price is calculated and credits deducted, with clear feedback at every step (unlock success/failure, return confirmation) and graceful handling when a lock fails or a bike is defective. Clean map-first design with strong availability and price transparency.",
+   "prompt_zh": "共享单车全流程：地图首页只显示有车站点、点站看余量与每分钟价，接受价格即预留，到站扫码开锁，骑行中显示时间里程费用，还车落锁计费扣款，全程状态反馈明确。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-23T08:10:00+08:00",
+   "source": "Gistly《Deep Dive into Bike Sharing App User Flow & Domain Model》（https://gist.ly/youtube-summarizer/deep-dive-into-bike-sharing-app-user-flow-domain-model，已打开页面核对用户旅程全文；提示词按其找车/预留/扫码开锁/还车计费流程原创改写，同类收集，非原作摘录，2026-11-23）",
+   "preview_img": "previews/mobile-bike-sharing.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-07",
+    "method": "按提示词实际生成 UI 效果图并逐张目检",
+    "result": "pass",
+    "note": "生成图为共享单车 App 五步流程：地图首页（Elm & 4th / Mark St 等站点气泡标余量 12/5/8 bikes、Location on · showing stations with bikes available、空站隐藏说明）、站点详情（Elm & 4th Station、12 Bikes Available、$0.18/min、Reserve for $0.18/min、No specific bike needed — assigned when you scan QR）、扫码开锁（Reserved · Ready to unlock、QR 扫描框、Open Camera to Scan QR）、骑行中实时追踪（Ride Active · Bike #4531、08:32/1.4 km/$1.58、End Ride）、还车完成（Ride Complete!、Locked successfully、Ride Summary、Credits deducted $1.58 · Remaining $23.42、Lock failed?/Bike defective? 兜底提示），通过（小瑕疵：Ride Summary 中 Duration 一行重复出现两次）"
+   }
+  },
+  {
+   "id": "ai-voice-assistant",
+   "title": "AI 语音助手：四态波形+实时转写",
+   "category": "AI产品",
+   "styles": [
+    "语音助手",
+    "波形",
+    "对话"
+   ],
+   "scenario": "做 AI 语音对话界面，希望听着/想着/说着三种状态一眼分清时",
+   "prompt": "Design an AI voice assistant screen: a large state word (Idle, Listening, Thinking, Speaking) beside a waveform that moves only while it is listening or the assistant is speaking aloud; a transcript log that fills word by word as speech is recognised, so mistakes can be caught and followed in noisy places. The microphone button lights up unmistakably while listening; Mute keeps the reply on screen but still; a speed control sets the speaking rate from 0.75x to 1.5x; an End session button sits in the same place as Start. Support barge-in: speaking while the assistant talks stops its audio immediately. Ask for microphone access only when the user taps the button, explain why first, and show how to allow it if denied; always keep a text input available as an alternative. The waveform is decorative and hidden from assistive technology — the state word and one polite status line carry the meaning; under reduced motion the waveform stops and each line appears whole. When the session ends, show a short summary of turns, length and words.",
+   "prompt_zh": "AI 语音助手屏：Idle/Listening/Thinking/Speaking 四态大字+波形（只在聆听与说话时动）、实时逐词转写可纠错，麦克风按钮点亮态明显、可随时打断插话、支持静音与 0.75–1.5 倍语速；仅在点按时请求麦克风权限、始终保留文字输入，减动效时波形静止整行显示。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-23T09:15:00+08:00",
+   "source": "mobileappdesign.io《Voice assistant UI: how 19 AI apps put a microphone on the chat screen》+ shadcn.io AI 语音助手块 + Stream 语音代理视觉指南（搜索结果原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-23）",
+   "preview_img": "previews/ai-voice-assistant.png",
+   "preview_gif": "previews/ai-voice-assistant.gif",
+   "preview_type": "motion",
+   "verified": {
+    "date": "2026-12-07",
+    "method": "按提示词实际生成 UI 效果图并逐张目检",
+    "result": "pass",
+    "note": "生成图为 AI 语音助手屏：Listening 大字配青色波形、逐词转写日志（weath— 划线纠正为 weather）、点亮的麦克风按钮（Listening... Mic On）、Mute 开关、Speed 0.75x–1.5x 滑杆、End Session 红按钮、文字输入框、麦克风权限说明、Session Summary 汇总栏与 Reduced Motion 注释；GIF（5 秒循环，40 帧，取自真实生成视频前 5 秒）呈现波形持续起伏变化、转写末行逐词打出（t=1 时 You: tomorro、t=4 时已完整为 tomorrow— will it rain?），静态机位无推近，t=1 与 t=4 两帧帧差均值 3.96、6.2% 像素变化，通过（小瑕疵：视频画面为比效果图更紧的裁切，底部 Session Summary 与 Reduced Motion 行被截掉；视频中 Speed 芯片显示 1.5x Normal，效果图为 1.0x Normal）"
    }
   }
  ]

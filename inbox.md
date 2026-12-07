@@ -602,81 +602,6 @@
 
 ## 2026-11-23 · 公开渠道收集（交友滑动/在线考试/生鲜配送/家政预约/共享单车）
 
-### 生鲜配送 App：多店+替换选择+小费 (`mobile-grocery-delivery`)
-
-```json
-{
- "id": "mobile-grocery-delivery",
- "title": "生鲜配送 App：多店+替换选择+小费",
- "category": "电商零售",
- "styles": [
-  "生鲜",
-  "多店铺",
-  "配送"
- ],
- "scenario": "做生鲜/超市配送 App 的选店到收货全流程时",
- "prompt": "Design a grocery delivery app covering the full flow from choosing a store to groceries at the door: multi-store home with search across products, stores and recipes, an active-order banner, and store cards showing delivery times and pickup tags. Storefront with a delivery/pickup/in-store toggle, service fee stated up front, flyer deals and an aisle list from Produce to Pets. Search with brand, sale and sort filters; product pages with unit price, stock level and a nutrition panel. Cart where every line carries a replacement choice (Replace with best match, a specific item, or a refund) plus a note field, a fee summary and a spend-more offer for free delivery. Checkout with a dedicated tip screen ($1–$6 presets, the shopper keeps the whole tip), then order tracking with the shopper's profile. Clean, friendly, grocery-fresh visual language.",
- "prompt_zh": "生鲜配送全流程：多店首页+按过道浏览+商品营养信息，每件商品带缺货替换选择，购物车含费用明细与免邮凑单，独立小费页，订单跟踪配采购员信息。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-23T08:10:00+08:00",
- "source": "Whimsical《Grocery Delivery App Wireframe》（https://whimsical.com/templates/grocery-delivery-app-wireframe，已打开页面核对 15 屏线框图内容；提示词按其 Instacart 流程要点原创改写，同类收集，非原作摘录，2026-11-23）"
-}
-```
-
-### 家政保洁预约 App：冬季大扫除 (`mobile-home-cleaning-booking`)
-
-```json
-{
- "id": "mobile-home-cleaning-booking",
- "title": "家政保洁预约 App：冬季大扫除",
- "category": "移动端App",
- "styles": [
-  "家政",
-  "预约",
-  "暖色"
- ],
- "scenario": "做上门保洁/家政服务预约 App 时",
- "prompt": "Design a mobile home-cleaning booking app screen (portrait phone, soft warm cream background): a deep teal header with the white title 'Book a Winter Cleaning' and a small snowflake icon, a search bar reading 'Search cleaning, laundry, tidying'. Below, a horizontal row of service chips — Deep Clean, Kitchen, Bathroom, Laundry — with Deep Clean selected in teal. A large featured card shows a bright photo of a tidy living room, 'Deep Clean · 2 hours', price '$59', and a teal 'Book Now' button. Below it, a time-slot row with 'Today 2:00 PM' selected, and a cleaner profile row with a friendly avatar, the name 'Ava', 4.9 stars and '128 jobs done'. Bottom navigation: Home, Bookings, Messages, Profile. Short readable English labels only, generous spacing, deep teal and warm cream palette, crisp modern UI.",
- "prompt_zh": "家政保洁预约页：深青+暖米配色，服务 chips（深度清洁/厨房/浴室/洗衣），大卡片配 2 小时 $59 与 Book Now，时间段选择+保洁员 Ava 4.9 星 128 单，底部四栏导航。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-23T08:10:00+08:00",
- "source": "MyPrompt《Winter Home Cleaning Booking App Interface Prompt》（https://myprompt.cc/en/prompt/winter-home-cleaning-booking-app-interface-prompt-cmwfqp5e，已打开页面核对提示词原文全文；提示词按原文要点改写，同类收集，非原作摘录，2026-11-23）"
-}
-```
-
-### 共享单车 App：站点地图+扫码开锁 (`mobile-bike-sharing`)
-
-```json
-{
- "id": "mobile-bike-sharing",
- "title": "共享单车 App：站点地图+扫码开锁",
- "category": "移动端App",
- "styles": [
-  "出行",
-  "地图",
-  "扫码"
- ],
- "scenario": "做共享单车/城市骑行 App 的找车开锁还车流程时",
- "prompt": "Design a bike-sharing app around the rider's journey: a map home screen showing nearby stations, highlighting only stations with available bikes when location is shared, and hiding empty ones. Tapping a station shows the number of available bikes and the rate per minute so riders can compare by proximity, price and availability. Accepting a rate reserves a bike at that station (no need to pick a specific bike yet, and no need to be at the station to start). To unlock, the rider scans the QR code on the station hardware to prove presence; the station then assigns and unlocks a specific bike. During the ride show live time, distance and cost. To end, the rider returns the bike to a station slot, the hardware locks it and the ride stops, price is calculated and credits deducted, with clear feedback at every step (unlock success/failure, return confirmation) and graceful handling when a lock fails or a bike is defective. Clean map-first design with strong availability and price transparency.",
- "prompt_zh": "共享单车全流程：地图首页只显示有车站点、点站看余量与每分钟价，接受价格即预留，到站扫码开锁，骑行中显示时间里程费用，还车落锁计费扣款，全程状态反馈明确。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-23T08:10:00+08:00",
- "source": "Gistly《Deep Dive into Bike Sharing App User Flow & Domain Model》（https://gist.ly/youtube-summarizer/deep-dive-into-bike-sharing-app-user-flow-domain-model，已打开页面核对用户旅程全文；提示词按其找车/预留/扫码开锁/还车计费流程原创改写，同类收集，非原作摘录，2026-11-23）"
-}
-```
-
 来源核对：交友滑动见 Design Lounge 卡片滑动简报、在线考试见 Kaushik Sarkar 转引 prompts.chat 的 QuizFlix 全文提示词、生鲜配送见 Whimsical Instacart 15 屏线框图、家政预约见 MyPrompt 冬季保洁预约提示词原文、共享单车见 Gistly 单车用户旅程深挖，5 个来源页面均于 2026-11-23 已打开全文核对；提示词均按主题原创改写，标注「同类收集，非原作摘录」，只进待验证区。去重说明：交友滑动与待验证区 mobile-pet-adoption-swipe 同为滑动卡片但场景不同（交友 vs 宠物领养）保留；在线考试与正式库 edu-course-lesson-player（课程播放页）场景不同保留；生鲜配送与正式库 mobile-food（外卖点餐）场景不同（多店生鲜采购 vs 单店外卖）保留；家政预约与共享单车在正式库与待验证区均无同场景条目。
 
 ## 2026-11-23 · 公开渠道收集（第二轮：停车找位/航班动态/用药提醒/商品详情页/语音助手/团队权限）
@@ -780,31 +705,6 @@
  ],
  "added_at": "2026-11-23T09:15:00+08:00",
  "source": "aiwebstyle《Product Detail Page》配方（八段顺序与诚实占位规则，搜索结果原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-23）"
-}
-```
-
-### AI 语音助手：四态波形+实时转写 (`ai-voice-assistant`)
-
-```json
-{
- "id": "ai-voice-assistant",
- "title": "AI 语音助手：四态波形+实时转写",
- "category": "AI产品",
- "styles": [
-  "语音助手",
-  "波形",
-  "对话"
- ],
- "scenario": "做 AI 语音对话界面，希望听着/想着/说着三种状态一眼分清时",
- "prompt": "Design an AI voice assistant screen: a large state word (Idle, Listening, Thinking, Speaking) beside a waveform that moves only while it is listening or the assistant is speaking aloud; a transcript log that fills word by word as speech is recognised, so mistakes can be caught and followed in noisy places. The microphone button lights up unmistakably while listening; Mute keeps the reply on screen but still; a speed control sets the speaking rate from 0.75x to 1.5x; an End session button sits in the same place as Start. Support barge-in: speaking while the assistant talks stops its audio immediately. Ask for microphone access only when the user taps the button, explain why first, and show how to allow it if denied; always keep a text input available as an alternative. The waveform is decorative and hidden from assistive technology — the state word and one polite status line carry the meaning; under reduced motion the waveform stops and each line appears whole. When the session ends, show a short summary of turns, length and words.",
- "prompt_zh": "AI 语音助手屏：Idle/Listening/Thinking/Speaking 四态大字+波形（只在聆听与说话时动）、实时逐词转写可纠错，麦克风按钮点亮态明显、可随时打断插话、支持静音与 0.75–1.5 倍语速；仅在点按时请求麦克风权限、始终保留文字输入，减动效时波形静止整行显示。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-23T09:15:00+08:00",
- "source": "mobileappdesign.io《Voice assistant UI: how 19 AI apps put a microphone on the chat screen》+ shadcn.io AI 语音助手块 + Stream 语音代理视觉指南（搜索结果原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-23）"
 }
 ```
 
@@ -4128,5 +4028,260 @@
  ],
  "added_at": "2026-12-06T08:05:00+08:00",
  "source": "Motion Library No.032 字母洗牌 Shuffle Letters（https://motion.kittenjam.com/en/fx/32/，2026-12-06 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+## 2026-12-06 · 公开渠道收集（BrowserMoon Lovable 提示词库 / The Surface Book 风格手册）
+
+- 原文/链接：https://www.browsermoon.com/lovable-prompts（2026-12-06 打开核对：等候名单/作品集/应用落地页三节的页面构成与全站通用设计规则已核实；各节完整提示词原文在站内模板授权后，不可见，按主题原创同类收集）；https://playful-mermaid-5051e5.netlify.app/（2026-12-06 打开核对：十风格对照表、Golden Prompt Formula 八要素、风格混搭 70/30 规则已核实；各风格章节的可粘贴提示词原文未在抓取文本中显示，按主题原创同类收集）
+- 状态：本轮 5 条均为「同类收集，非原作摘录」；与正式库 109 条及待验证区去重（避开已有的 AI 产品落地页、SaaS 定价页、拟态音乐播放器、黏土拟态落地页等同场景同风格条目；fin-portfolio-dashboard 是金融投资组合仪表盘，与设计师作品集网站场景不同）
+- 已处理：5 条进待验证区，待生成验证通过后才移入 prompts.json
+
+#### 等候名单落地页 (`landing-waitlist`)
+
+```json
+{
+ "id": "landing-waitlist",
+ "title": "等候名单落地页",
+ "category": "落地页官网",
+ "styles": [
+  "等候名单",
+  "上线预热",
+  "邮件收集"
+ ],
+ "scenario": "产品上线前要收等候名单、带推荐分享插队时",
+ "prompt": "Build a pre-launch waitlist landing page for [product name], launching [launch date]. Sections in order: 1) Hero with product name, one-line value proposition, launch date and an email capture form with a single input and button; 2) Product preview — one screenshot or short loop showing the core screen; 3) Three benefits, one line each; 4) Referral block: after signup show the user's queue position and a shareable referral link that moves them up the list; 5) Minimal footer. Design rules: one accent color only, generous white space, body text at least 15px, layout works at 375px wide with no horizontal scroll. Build in React with Tailwind CSS, store each signup (email, source page, signup date) in Supabase. Build the first version now, then wait for my feedback. Do not add pages I did not ask for.",
+ "prompt_zh": "等候名单落地页：Hero 一句话价值主张 + 上线日期 + 邮箱收集表单，产品预览、三条卖点、注册后显示排队名次与推荐链接（分享可插队），单强调色、留白充足、375px 不横向滚动，表单接 Supabase 存邮箱/来源/日期。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-06T09:15:00+08:00",
+ "source": "BrowserMoon《Best Lovable Prompts》Waitlist landing page 一节（https://www.browsermoon.com/lovable-prompts，2026-12-06 打开核对页面构成：email capture、product preview、referral share link，以及全站通用规则：单强调色、正文至少 15px、375px 不横向滚动、React + Tailwind + Supabase 存邮箱/来源/日期；完整提示词原文在站内模板授权后、未见原文，同类收集，非原作摘录）"
+}
+```
+
+#### 设计师作品集网站 (`landing-portfolio-designer`)
+
+```json
+{
+ "id": "landing-portfolio-designer",
+ "title": "设计师作品集网站",
+ "category": "落地页官网",
+ "styles": [
+  "作品集",
+  "个人品牌",
+  "案例展示"
+ ],
+ "scenario": "设计师/开发者要做带案例详情页的个人作品集站时",
+ "prompt": "Build a portfolio website for [name], a [role] who wants [type of client or job]. Sections in order: 1) Hero with name, role in one line, and two CTAs — View work and Contact; 2) Selected work grid of 6 projects, each card with cover image, title, one-line outcome and tags; 3) Case study template: clicking a project opens a detail page with problem, process, outcome and 3–5 visuals; 4) About section with photo, short bio and tool stack; 5) Contact section with form (name, email, project type, message) and social links. Design rules: one accent color, generous white space, body text at least 15px, works at 375px wide with no horizontal scroll. Build in React with Tailwind CSS. Build the first version now, then wait for my feedback. Do not add pages I did not ask for.",
+ "prompt_zh": "设计师作品集站：Hero 姓名 + 一句话定位 + 双 CTA，6 个项目网格（封面 + 成果一句话 + 标签），点进案例详情页（问题/过程/成果 + 配图），关于 + 工具栈、联系表单，单强调色、375px 不横向滚动。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-06T09:15:00+08:00",
+ "source": "BrowserMoon《Best Lovable Prompts》Portfolio website 一节（https://www.browsermoon.com/lovable-prompts，2026-12-06 打开核对页面构成：project grid、case study pages、about section、contact form；完整提示词原文在站内模板授权后、未见原文，同类收集，非原作摘录）"
+}
+```
+
+#### 移动应用落地页·3D 手机样机 (`landing-app-3d-mockup`)
+
+```json
+{
+ "id": "landing-app-3d-mockup",
+ "title": "移动应用落地页·3D 手机样机",
+ "category": "落地页官网",
+ "styles": [
+  "应用落地页",
+  "3D 样机",
+  "App Store"
+ ],
+ "scenario": "要给移动 App 做带 3D 手机样机的下载落地页时",
+ "prompt": "Build a landing page for [app name], a mobile app that helps [audience] [main outcome]. Sections in order: 1) Hero with app name, one-line benefit, App Store and Google Play buttons, and a 3D phone mockup floating at a slight angle showing the app's main screen; 2) Feature screens: 3 phone mockups in a row, each with a caption naming one feature; 3) How it works in 3 steps; 4) Reviews: 3 short quotes with names and star ratings; 5) Final download band repeating both store buttons. Design rules: one accent color, generous white space, body text at least 15px, works at 375px wide with no horizontal scroll. Build in React with Tailwind CSS. Build the first version now, then wait for my feedback. Do not add pages I did not ask for.",
+ "prompt_zh": "移动应用落地页：Hero 一句话卖点 + 双商店按钮 + 斜置 3D 手机样机展示主界面，三屏功能展示、三步使用流程、三条带星级评价、结尾下载带，单强调色、375px 不横向滚动。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-06T09:15:00+08:00",
+ "source": "BrowserMoon《Best Lovable Prompts》App landing page 一节（https://www.browsermoon.com/lovable-prompts，2026-12-06 打开核对页面构成：3D phone mockups、feature screens、reviews、App Store and Google Play buttons；完整提示词原文在站内模板授权后、未见原文，同类收集，非原作摘录）"
+}
+```
+
+#### 拟物风落地页 (`style-skeuomorphism`)
+
+```json
+{
+ "id": "style-skeuomorphism",
+ "title": "拟物风落地页",
+ "category": "落地页官网",
+ "styles": [
+  "拟物风",
+  "复古",
+  "质感"
+ ],
+ "scenario": "想给音频工具/计算器/复古手作品牌做逼真质感页面时",
+ "prompt": "You are a senior UI/UX designer and frontend developer. Build a landing page for [product] in a skeuomorphic style: controls and surfaces should look like real physical objects — brushed metal, stitched leather, wood grain, glass dials and chunky toggle switches with real shadows and highlights. Colors: a warm, material palette drawn from the object itself (e.g. dark walnut #3B2A20, brushed steel #9AA3AD, brass accent #C9A227), no flat purple-blue gradient. Typography: one sturdy serif or humanist sans for headings, one readable sans for body. Sections: hero, features, pricing, testimonials, CTA, footer. Interactions: buttons press down with an inset shadow, knobs and dials rotate on drag, cards lift 6px on hover with a 250ms ease. Build textures from CSS gradients and SVG, not heavy images. Output: single HTML file, mobile-first, WCAG AA contrast, respect prefers-reduced-motion. Best for audio apps, calculators, retro and craft brands, and games.",
+ "prompt_zh": "拟物风落地页：按钮/旋钮/开关做成逼真实物（拉丝金属、缝线皮革、木纹、玻璃表盘），带真实阴影高光，按下有内陷阴影、旋钮可拖动旋转，纹理用 CSS 渐变与 SVG 做、不用重图片，暖色材质配色，适合音频工具、计算器、复古手作品牌与游戏。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-06T09:15:00+08:00",
+ "source": "The Surface Book《The Surface Book》（https://playful-mermaid-5051e5.netlify.app/，2026-12-06 打开核对：十风格对照表拟物风定义（Real, tactile, nostalgic；Audio apps, calculators, retro and craft brands, games）、Golden Prompt Formula 八要素、纹理用 CSS 渐变与 SVG 的性能规则已核实；各风格章节的可粘贴提示词原文未在抓取文本中显示，同类收集，非原作摘录）"
+}
+```
+
+#### 极繁主义落地页 (`style-maximalism`)
+
+```json
+{
+ "id": "style-maximalism",
+ "title": "极繁主义落地页",
+ "category": "落地页官网",
+ "styles": [
+  "极繁主义",
+  "撞色",
+  "大胆"
+ ],
+ "scenario": "想给时装/音乐节/娱乐工作室做高能量 loud 页面时",
+ "prompt": "You are a senior UI/UX designer and frontend developer. Build a landing page for [product] in a maximalist style: loud and energetic — clashing saturated colors, oversized display type, layered patterns, stickers, marquees and overlapping collage imagery filling every corner. Colors: three or four saturated hues from one bold palette (e.g. hot pink #FF2E88, acid yellow #FFE600, electric blue #2B4CFF on near-black #111111), no muted neutrals. Typography: one extra-bold display face for huge headlines, one plain sans for body, with solid backing panels behind every block of text so it stays readable. Sections: hero, features, pricing, testimonials, CTA, footer. Interactions: a slow marquee strip, hover states that swap colors, stickers that tilt on hover. Keep layers fewer on mobile and check contrast. Output: single HTML file, mobile-first, WCAG AA contrast, respect prefers-reduced-motion. Best for fashion, festivals, entertainment and studios.",
+ "prompt_zh": "极繁主义落地页：高饱和撞色、超大标题字、层叠图案贴纸、跑马灯与拼贴图塞满画面，每段文字下垫实色底板保证可读，移动端减层，适合时装、音乐节、娱乐工作室。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-06T09:15:00+08:00",
+ "source": "The Surface Book《The Surface Book》（https://playful-mermaid-5051e5.netlify.app/，2026-12-06 打开核对：十风格对照表极繁主义定义（Loud, energetic；Fashion, festivals, entertainment, studios）、文字下垫实色底板与移动端减层的无障碍规则、Golden Prompt Formula 八要素已核实；各风格章节的可粘贴提示词原文未在抓取文本中显示，同类收集，非原作摘录）"
+}
+```
+#### Motion Library：∞ 軌道 Roller Path (`ml-roller-path`)
+
+```json
+{
+ "id": "ml-roller-path",
+ "title": "Motion Library：∞ 軌道 Roller Path",
+ "category": "细节优化",
+ "styles": [
+  "∞ 軌道",
+  "动效",
+  "文字循环"
+ ],
+ "scenario": "想让标题文字沿无限符号轨道首尾相接奔跑、营造欢乐疾走感时（背景装饰/循环待机）",
+ "prompt": "Letters run one after another along a dashed “∞”-shaped track, turning to face their direction of travel, nose to tail like a little convoy. About 4.5 s per lap, fun and fast.",
+ "prompt_zh": "∞ 轨道：每个字沿 ∞ 形虚线轨道依序奔跑、随行进方向转向、首尾相接如小车队，约 4.5 秒绕一圈，欢乐疾走感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-07T08:05:00+08:00",
+ "source": "Motion Library No.031 ∞ 軌道 Roller Path（https://motion.kittenjam.com/en/fx/31/，2026-12-07 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：棋盤翻轉 Checker Words (`ml-checker-words`)
+
+```json
+{
+ "id": "ml-checker-words",
+ "title": "Motion Library：棋盤翻轉 Checker Words",
+ "category": "细节优化",
+ "styles": [
+  "棋盤翻轉",
+  "动效",
+  "背景装饰"
+ ],
+ "scenario": "想用棋盘格翻牌波浪做花纹背景、带节奏感时（背景装饰/循环待机）",
+ "prompt": "The same character fills a 10×4 checkerboard of alternating dark and light squares, flipping around the Y axis from top-left to bottom-right to form a diagonal wave of flipping tiles. About 2.6 s per loop, a patterned background.",
+ "prompt_zh": "棋盘翻转：同一字排成 10×4 棋盘格、深浅方块交错，自左上至右下依 Y 轴翻转、形成斜向翻牌波浪，约 2.6 秒一轮，花纹背景感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-07T08:05:00+08:00",
+ "source": "Motion Library No.030 棋盤翻轉 Checker Words（https://motion.kittenjam.com/en/fx/30/，2026-12-07 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：殘影疾走 Blur Trail (`ml-blur-trail`)
+
+```json
+{
+ "id": "ml-blur-trail",
+ "title": "Motion Library：殘影疾走 Blur Trail",
+ "category": "细节优化",
+ "styles": [
+  "殘影疾走",
+  "动效",
+  "文字进场"
+ ],
+ "scenario": "想让标题带残影高速冲进冲出、营造速度感时（文字进场/转场切换）",
+ "prompt": "The text races in from off-screen left to the center with an italic slant, stops briefly, then dashes out to the right, trailing 4 semi-transparent blurred afterimages while horizontal speed lines flash in the background. About 2.6 s per loop, a sense of speed.",
+ "prompt_zh": "残影疾走：文字自画面左外高速冲进中央带斜体倾斜、短暂停住后冲出右侧，后方拖 4 层半透明模糊残影、背景闪过横向速度线，约 2.6 秒一轮，疾走感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-07T08:05:00+08:00",
+ "source": "Motion Library No.029 殘影疾走 Blur Trail（https://motion.kittenjam.com/en/fx/29/，2026-12-07 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：圓環換字 Rotating Words (`ml-rotating-words`)
+
+```json
+{
+ "id": "ml-rotating-words",
+ "title": "Motion Library：圓環換字 Rotating Words",
+ "category": "细节优化",
+ "styles": [
+  "圓環換字",
+  "动效",
+  "文字切换"
+ ],
+ "scenario": "想在圆环中循环切换单字（如四季/数字/品牌词）时（文字切换/品牌展示）",
+ "prompt": "The character in a central rounded square switches in sequence (e.g. spring → summer → autumn → winter), flipping vertically on each switch, while a ring of text slowly rotates around it. Switches about every 1.3 s.",
+ "prompt_zh": "圆环换字：中央圆角方块内的字依序切换（春→夏→秋→冬）、每次切换上下翻转，周围一圈文字环持续慢转，约 1.3 秒切换一次。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-07T08:05:00+08:00",
+ "source": "Motion Library No.028 圓環換字 Rotating Words（https://motion.kittenjam.com/en/fx/28/，2026-12-07 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：像素溶解 Pixel Dissolve (`ml-pixel-dissolve`)
+
+```json
+{
+ "id": "ml-pixel-dissolve",
+ "title": "Motion Library：像素溶解 Pixel Dissolve",
+ "category": "细节优化",
+ "styles": [
+  "像素溶解",
+  "动效",
+  "文字退场"
+ ],
+ "scenario": "想让文字化成方块溶解消失再复原、带数位感时（文字退场/转场切换）",
+ "prompt": "Small squares cover the text, appearing one by one at random to hide it, then disappearing one by one to reveal it again, with a few accent-colored squares mixed in, like a pixel dissolve. About 3 s per loop, digital.",
+ "prompt_zh": "像素溶解：文字上方覆盖小方格、随机一格格出现把文字遮掉、再一格格消失让文字回来，夹杂少数强调色方块，像像素溶解，约 3 秒一轮，数位感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-07T08:05:00+08:00",
+ "source": "Motion Library No.027 像素溶解 Pixel Dissolve（https://motion.kittenjam.com/en/fx/27/，2026-12-07 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
 }
 ```

@@ -608,106 +608,6 @@
 
 来源核对：停车找位见 Lovable Prompts 智能停车预约系统提示词（搜索/筛选/地图/预约/二维码通行）与 Pramod Mani《Smart Parking Solution》iPARK 案例（搜索结果原文核对）；航班动态见 webdevpuneet《Flight Status Tracker》卡片片段附带的“Prompt to recreate it”原文（航班号/航线/状态 pill/计划与实际时间/航站楼登机口座位、data-status 单一状态源，搜索结果原文核对）与 DesignCode 登机牌模块说明；用药提醒见 mejba.me《Claude/ChatGPT Prompt to Design a Medication Reminder App UI》全文模板（今日时间线/一键确认/余量追踪/照护者视图，搜索结果原文核对）；商品详情页见 aiwebstyle《Product Detail Page》配方（八段顺序、诚实占位规则，搜索结果原文核对）；语音助手见 mobileappdesign.io《Voice assistant UI: how 19 AI apps put a microphone on the chat screen》（19 款 App 三层语音结构，搜索结果原文核对）+ shadcn.io AI 语音助手块（四态 Idle/Listening/Thinking/Speaking、波形只在聆听/说话时动）+ Stream 语音代理视觉指南；团队权限见 justfigma《Team Roles & Permissions UI》与 Humbleteam《B2B SaaS roles and permissions UX》（成员列表/邀请流程/权限矩阵/自定义角色，搜索结果原文核对）。以上 6 条均为库里没有的场景（停车找位与 mobile-ride-hailing-night 打车场景不同；航班动态与 mobile-travel-booking 预订流程不同，是出行当天的状态与登机牌；用药提醒与 mobile-health 日常活动圆环不同，是按时服药管理；商品详情页与 ecom-checkout-flow 结账、ecom-ar-tryon-product 试穿不同，是购买决策页本身；语音助手与 ai-chat-app 文字对话不同，是语音四态界面；团队权限与 saas-settings-master-detail 设置页布局不同，是成员/角色/权限管理功能），提示词均按主题原创改写，标注「同类收集，非原作摘录」，只进待验证区。已与正式库 57 条 + 待验证区 73 条去重，无重复。
 
-### 停车找位 App：地图找位+预约+扫码进出 (`mobile-parking-finder`)
-
-```json
-{
- "id": "mobile-parking-finder",
- "title": "停车找位 App：地图找位+预约+扫码进出",
- "category": "移动端App",
- "styles": [
-  "停车",
-  "地图",
-  "出行"
- ],
- "scenario": "做停车找位/预约 App，希望开车时一眼看清最近最便宜的空位时",
- "prompt": "Design a mobile parking finder app: a map-first home screen showing nearby parking facilities as pins with live availability and price per hour, searchable and filterable by location, distance, price and availability; tapping a pin shows the facility card (spots left, rate, walking distance, open hours) and lets the driver reserve a slot for a date and time with no double bookings; after payment the driver gets a unique QR parking pass for entry and exit; a 'Find my car' view guides the driver back to the parked spot. Keep it driver-safe: minimal text, big touch targets, voice input for the vehicle, icons over words, and only the closest lots shown while driving. Light theme, one blue accent (#1978E5), Inter type, 8px radii, clean minimalist layout.",
- "prompt_zh": "停车找位 App：地图首页显示附近停车场空位与时价、可按位置距离价格筛选，点图钉看余量费率并预约时段，支付后得二维码通行证进出，另有「找回我的车」导航；驾驶场景下字少键大、可语音输入。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-23T09:15:00+08:00",
- "source": "Lovable Prompts 智能停车预约系统提示词 + Pramod Mani《Smart Parking Solution》iPARK 案例（搜索结果原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-23）"
-}
-```
-
-### 航班动态/登机牌：状态卡片+登机牌 (`mobile-flight-status`)
-
-```json
-{
- "id": "mobile-flight-status",
- "title": "航班动态/登机牌：状态卡片+登机牌",
- "category": "移动端App",
- "styles": [
-  "航班",
-  "登机牌",
-  "出行"
- ],
- "scenario": "做航班动态查询或登机牌界面，希望延误、登机口变化一眼可读时",
- "prompt": "Design a flight status tracker card plus a boarding pass: the status card shows the flight number, two airport codes with city names on either end of a route line with an inline SVG plane icon between two dots, and a status pill in the top-right (On Time / Delayed / Boarding / Departed). Below the route, departure and arrival times in two columns, each showing scheduled and actual time — the scheduled time gets a strikethrough and the actual time recolors when the flight is delayed. A meta row shows terminal, gate and seat; the gate value can change independently (reassigned when boarding starts). Drive all state from a single data-status attribute on the outer card so every color change keys off it. The boarding pass below is a clean card: passenger name, flight, gate, seat, date and times, a perforated dotted tear line and a scannable barcode strip. Dark-mode ready, high contrast, tabular numerals for times.",
- "prompt_zh": "航班动态卡+登机牌：航线两端机场代码与城市、飞机图标航线、右上状态 pill（准点/延误/登机/已出发），计划与实际时间并列（延误时计划时间划线、实际时间变色），航站楼/登机口/座位行可独立变更；下方登机牌带虚线撕口与条码，深色模式可用。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-23T09:15:00+08:00",
- "source": "webdevpuneet《Flight Status Tracker》片段附带的复现提示词原文 + DesignCode 登机牌模块说明（搜索结果原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-23）"
-}
-```
-
-### 用药提醒 App：今日时间线+一键确认+余量追踪 (`mobile-medication-reminder`)
-
-```json
-{
- "id": "mobile-medication-reminder",
- "title": "用药提醒 App：今日时间线+一键确认+余量追踪",
- "category": "移动端App",
- "styles": [
-  "用药提醒",
-  "健康",
-  "无障碍"
- ],
- "scenario": "做用药提醒/服药管理 App，用户多为长辈或需同时管多种药时",
- "prompt": "Design a medication reminder app for elderly patients and caregivers managing complex regimens: the home screen is today's schedule as a timeline, color-coded by time of day (morning / noon / evening / night), each dose showing a photo of the pill for visual identification plus name and dosage. One-tap confirmation: large Take / Skip / Snooze buttons (minimum 48px targets) with a satisfying confirmation animation and timestamp logging. Medication setup asks name, dosage, photo, schedule and refill count; a refill tracker counts pills remaining, warns when low and offers a pharmacy quick-call; an interaction checker warns when a new medication conflicts with existing ones. A caregiver view shares adherence reports and missed-dose alerts; history shows an adherence calendar (taken / missed / skipped) exportable as a PDF for doctor visits. Maximum clarity, minimum cognitive load: 18px+ body type, 24px+ headings, high contrast, no thin fonts, no complex setup wizards, no social or gamification features — this is medical, not a game.",
- "prompt_zh": "用药提醒 App：今日时间线按早中晚夜配色、药片照片识别，一键服药/跳过/稍后（≥48px 大按钮、带时间戳记录），余量倒数+药房快捷拨打、药物相互作用警告、照护者视图与可导出 PDF 的服药日历；大字高对比、无游戏化。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-23T09:15:00+08:00",
- "source": "mejba.me《Claude/ChatGPT Prompt to Design a Medication Reminder App UI》全文模板（搜索结果原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-23）"
-}
-```
-
-### 电商商品详情页：图库+购买盒+信任条+评价 (`ecom-product-detail`)
-
-```json
-{
- "id": "ecom-product-detail",
- "title": "电商商品详情页：图库+购买盒+信任条+评价",
- "category": "电商零售",
- "styles": [
-  "商品详情",
-  "电商",
-  "转化"
- ],
- "scenario": "做电商商品详情页，希望购买决策链路一屏讲清、不靠编造的好评撑场时",
- "prompt": "Build a product detail page for one physical product, in exactly this section order — the order is the argument: 1) Breadcrumb, three levels maximum, current page as text not a link. 2) Gallery: four images minimum, including one in use and one showing scale; never auto-advance — a carousel that moves while someone reads is a carousel they will misread; on desktop a sticky left column of stacked images with the buy box scrolling independently on the right, on mobile a horizontal swipe strip with visible dots. 3) Buy box: name, price with tax basis, variant control (size and colour — changing the variant changes the photograph too), quantity stepper, Add to cart, and a delivery date (name the date, not '3-5 business days'); all of it above the fold on a phone. 4) Trust strip, four items maximum, each answerable in one sentence: shipping cost, return window (30 days), warranty, payment methods. 5) Description that absorbs the doubts the buy box could not. 6) Reviews: a summary with a real count, then three reviews with dates — show the three-star review first; never invent a 4.8 average from thousands of reviews, use an honest placeholder instead. 7) Cross-sell. Mobile sticky buy bar past the main CTA fold; accessible custom selectors with visible focus and keyboard routes.",
- "prompt_zh": "商品详情页：面包屑→图库（≥4 张含使用与比例图、不自动轮播）→购买盒（名称/含税价/规格/数量/加购/具体送达日期，手机首屏可见）→信任条（运费/30 天退货/质保/支付方式最多四项）→描述→评价（真实数量、三星评价放第一，不编造高分）→关联推荐。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-23T09:15:00+08:00",
- "source": "aiwebstyle《Product Detail Page》配方（八段顺序与诚实占位规则，搜索结果原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-23）"
-}
-```
-
 ### SaaS 团队角色与权限：成员列表+邀请+权限矩阵 (`saas-team-roles`)
 
 ```json
@@ -4285,3 +4185,261 @@
  "source": "Motion Library No.027 像素溶解 Pixel Dissolve（https://motion.kittenjam.com/en/fx/27/，2026-12-07 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
 }
 ```
+
+## 2026-12-07 · 公开渠道收集（DEV.to 步行导览完整提示词 + Codex Design 落地页提示词组）
+
+- 原文/链接：https://dev.to/pixilens_photography_9050/draw-a-route-line-on-scroll-build-this-walking-tours-site-with-ai-3880（2026-12-07 打开核对：Websiteprompts.ai 原发布步行导览站完整提示词，设计系统色值、字体层级、11 节构成、滚动路线线动效与响应式规则已核实）；https://codexdesign.io/prompts/landing-page（2026-12-07 打开核对：8 条 Codex 落地页提示词，Hero 三方向、功能区真实内容、390px 移动检查、去模板化审稿四节原文已核实）
+- 状态：本轮 5 条均为按统一格式改写整理，非逐字摘录；与正式库 113 条及待验证区逐一去重：滚动路线线与现有落地页条目均不同（唯一用滚动绘线代替地图的签名动效）；Hero 三方向是“同文案三风格并排比选”的方法类提示词，与 landing-ai-product（单 Hero 生成）不同；功能区真实内容是改写类提示词（具体标题+数字+产品小图、禁用彩色圆圈图标），与 landing-bento-grid（版式）不同；390px 移动检查是定稿后检查类提示词，库内无同类；去模板化审稿是“找出 AI 味并修最明显的五处”的审稿类提示词，与 detail-feizhang-deai-four（四条设计规则）角度不同。定价页月/年切换未收：正式库 landing-pricing-saas 已含同款切换与 Most Popular 高亮。
+- 已处理：5 条进待验证区，待生成验证通过后才移入 prompts.json
+
+#### 滚动路线线步行导览站 (`landing-scroll-route-line`)
+
+```json
+{
+ "id": "landing-scroll-route-line",
+ "title": "滚动路线线步行导览站",
+ "category": "落地页官网",
+ "styles": [
+  "滚动路线线",
+  "编辑风",
+  "陶土色"
+ ],
+ "scenario": "本地步行导览/城市漫步类网站，想用随滚动绘出的路线线代替地图展示行程时",
+ "prompt": "Build a single-page walking tours website for a small local tour company in React + Vite + TypeScript + Tailwind CSS + Framer Motion, no component libraries, no map library, no carousel. Design tokens: paper #FAFAF7, ink #1D1B19, one terracotta accent #A6481F, limestone surface #EFE9E2, muted #5C554F; every text color at least 4.5:1 contrast, nothing under 14px; photos 8px radius, nothing else rounded. Typography: Epilogue 800 display clamp(48px, 8vw, 132px) line-height 0.95, Figtree 400 body 18px line-height 1.6. No filled buttons or pills: every call to action is an underlined text link with a 3px terracotta underline and an arrow that moves 4px right on hover. Sections in order: sticky 72px navbar, asymmetric hero with a tall photo covering the right 58% and the display headline overlapping its left edge on a paper background, one big idea sentence with one word in terracotta, three alternating walk rows, then the signature route section: seven stops in a single column with a dotted terracotta line that draws itself down the left as you scroll, a small terracotta circle filling at each stop — it replaces a map. Then a full terracotta meeting-point section with white text, three guide portraits, a staggered four-photo gallery, three stacked quotes, good-to-know facts, and a one-row footer. Motion: hero lines slide up 24px and fade in 0.6s staggered 0.1s, photos fade up 20px on entering view, and respect prefers-reduced-motion by showing the route line complete. Mobile under 768px: hero photo full width first with the heading overlapping its bottom edge by 48px, walk rows stack, guides scroll sideways, gallery becomes one column. Never use gradients, glow, glassmorphism, icon grids, star ratings, or lorem ipsum.",
+ "prompt_zh": "滚动路线线步行导览站：米白纸面 + 炭黑墨色 + 单一陶土强调色，无填充按钮全用下划线文字链接，不对称 Hero 大图占右 58%，七站行程单列排布、左侧一条陶土虚线随滚动自绘、每站圆点逐个点亮代替地图，移动端 Hero 图置顶、标题压图底 48px。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Bolt"
+ ],
+ "added_at": "2026-12-07T09:20:00+08:00",
+ "source": "DEV.to《Draw a Route Line on Scroll: Build This Walking Tours Site with AI》（https://dev.to/pixilens_photography_9050/draw-a-route-line-on-scroll-build-this-walking-tours-site-with-ai-3880，2026-12-07 打开核对全文：原发布于 Websiteprompts.ai 的 Ginnel and Gate 步行导览站完整提示词，设计系统色值、字体层级、11 节构成、滚动路线线动效与响应式规则已核实；本条按统一格式改写整理，非逐字摘录）"
+}
+```
+
+#### Hero 三方向并排比选 (`landing-hero-three-directions`)
+
+```json
+{
+ "id": "landing-hero-three-directions",
+ "title": "Hero 三方向并排比选",
+ "category": "落地页官网",
+ "styles": [
+  "Hero 三方向",
+  "风格对比",
+  "方案比选"
+ ],
+ "scenario": "落地页 Hero 定稿前，想用同一份文案并排比较三种风格方向再选其一时",
+ "prompt": "Design the hero section in three directions, each as its own self-contained HTML file at 1440x900 with inline CSS and system fonts: A — warm and editorial, with a serif headline; B — bold and dark, with one bright accent color and big numbers; C — soft and friendly, with rounded cards and a light gradient. Use the same headline, subheading, and call to action in all three, so you are comparing style rather than copy. Draw any product visuals with HTML and CSS; no external images.",
+ "prompt_zh": "Hero 三方向并排比选：同一份标题、副标题与 CTA，做暖色编辑风、深色大字单强调色、柔和圆角浅渐变三个 1440×900 独立版本，产品图只用 HTML/CSS 手绘、不引外部图片，只比风格不比文案。",
+ "tools": [
+  "Codex",
+  "ChatGPT"
+ ],
+ "added_at": "2026-12-07T09:20:00+08:00",
+ "source": "Codex Design《AI Landing Page Design Prompts for Codex》（https://codexdesign.io/prompts/landing-page，2026-12-07 打开核对：Explore three hero directions 一节原文已核实；按统一格式改写整理）"
+}
+```
+
+#### 功能区真实内容改写 (`landing-features-real-content`)
+
+```json
+{
+ "id": "landing-features-real-content",
+ "title": "功能区真实内容改写",
+ "category": "落地页官网",
+ "styles": [
+  "功能区改写",
+  "真实内容",
+  "去模板化"
+ ],
+ "scenario": "功能区全是“快速、安全、简单”这类空话、想改成有具体细节和产品示意时",
+ "prompt": "Rewrite the features section. Each feature needs a concrete headline that says what the user gets, one sentence with a specific detail or number, and a small UI visual drawn in HTML that shows the feature in use. No icons in colored circles, no one-word headlines.",
+ "prompt_zh": "功能区真实内容改写：每个功能配一句讲清用户所得的具体标题、一句带细节或数字的说明、一个用 HTML 画的产品使用小图；不用彩色圆圈图标、不用单字标题。",
+ "tools": [
+  "Codex",
+  "ChatGPT"
+ ],
+ "added_at": "2026-12-07T09:20:00+08:00",
+ "source": "Codex Design《AI Landing Page Design Prompts for Codex》（https://codexdesign.io/prompts/landing-page，2026-12-07 打开核对：Write a features section with real content 一节原文已核实；按统一格式改写整理）"
+}
+```
+
+#### 落地页 390px 移动端检查 (`landing-mobile-check-390`)
+
+```json
+{
+ "id": "landing-mobile-check-390",
+ "title": "落地页 390px 移动端检查",
+ "category": "落地页官网",
+ "styles": [
+  "移动端检查",
+  "390px",
+  "首屏 CTA"
+ ],
+ "scenario": "落地页桌面版定稿后、要检查 390px 手机版布局是否可用时",
+ "prompt": "Make a 390px-wide version of this page as a separate file. Stack sections in a sensible order, keep the call to action visible without scrolling on the first screen, make every tap target at least 44px tall, and tell me which desktop elements you dropped or simplified and why.",
+ "prompt_zh": "落地页 390px 移动端检查：另存一份 390px 宽版本，章节合理堆叠、首屏不滚动即可看到 CTA、每个可点目标至少 44px 高，并列出删掉或简化了哪些桌面元素及原因。",
+ "tools": [
+  "Codex",
+  "ChatGPT"
+ ],
+ "added_at": "2026-12-07T09:20:00+08:00",
+ "source": "Codex Design《AI Landing Page Design Prompts for Codex》（https://codexdesign.io/prompts/landing-page，2026-12-07 打开核对：Check it on a phone 一节原文已核实；按统一格式改写整理）"
+}
+```
+
+#### 去模板化审稿改版 (`detail-deai-review-fix`)
+
+```json
+{
+ "id": "detail-deai-review-fix",
+ "title": "去模板化审稿改版",
+ "category": "细节优化",
+ "styles": [
+  "去 AI 味",
+  "审稿改版",
+  "模板化修复"
+ ],
+ "scenario": "AI 生成的落地页看着模板化、想找出问题并只修最明显的几处时",
+ "prompt": "Review this page for things that make it look AI-generated or templated: centered everything, gradient blobs, identical card grids, vague copy, too many accent colors. List what you find, then fix the five most noticeable issues and keep everything else the same.",
+ "prompt_zh": "去模板化审稿改版：审一遍页面，找出显 AI 味/模板化的地方（全居中、渐变色块、千篇一律的卡片网格、空洞文案、强调色太多），列出清单后只修最明显的五处、其余保持不动。",
+ "tools": [
+  "Codex",
+  "ChatGPT"
+ ],
+ "added_at": "2026-12-07T09:20:00+08:00",
+ "source": "Codex Design《AI Landing Page Design Prompts for Codex》（https://codexdesign.io/prompts/landing-page，2026-12-07 打开核对：Make it look less templated 一节原文已核实；按统一格式改写整理）"
+}
+```
+
+## 2026-12-08 · Motion Library 收集（5 条进待验证区）
+
+### 本批新增待验证条目（5 条）
+
+#### Motion Library：鐘擺搖晃 Swing Letters (`ml-swing-letters`)
+
+```json
+{
+ "id": "ml-swing-letters",
+ "title": "Motion Library：鐘擺搖晃 Swing Letters",
+ "category": "细节优化",
+ "styles": [
+  "鐘擺搖晃",
+  "动效",
+  "文字循环"
+ ],
+ "scenario": "想让标题字母像钟摆一样左右摇晃、营造慵懒可爱感时（循环待机/品牌标题）",
+ "prompt": "A small dot sits on top of each letter, and the letter swings left and right about ±14° from that point like a pendulum, with letters out of step. About 1.7 s per swing, lazy and cute.",
+ "prompt_zh": "鐘擺搖晃：每个字母顶上一个小点，字母绕点左右摆动约 ±14°、各字母不同步，约 1.7 秒一摆，慵懒可爱。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-08T08:05:00+08:00",
+ "source": "Motion Library No.026 鐘擺搖晃 Swing Letters（https://motion.kittenjam.com/en/fx/26/，2026-12-08 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：卡拉OK小球 Karaoke Ball (`ml-karaoke-ball`)
+
+```json
+{
+ "id": "ml-karaoke-ball",
+ "title": "Motion Library：卡拉OK小球 Karaoke Ball",
+ "category": "细节优化",
+ "styles": [
+  "卡拉OK小球",
+  "动效",
+  "文字循环"
+ ],
+ "scenario": "想让标题像卡拉 OK 字幕一样被光球逐字点亮时（歌词/字幕/强调标题）",
+ "prompt": "A small glowing ball hops along the top of the text to the right, one letter at a time; each letter it lands on lights up from dim with a glow, like karaoke subtitles. About 0.38 s per letter, restarting after the whole line.",
+ "prompt_zh": "卡拉OK小球：发光小球在文字上方逐字往右跳，落到的字从暗淡亮起带光晕，像卡拉 OK 字幕，每字约 0.38 秒，整句跳完重来。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-08T08:05:00+08:00",
+ "source": "Motion Library No.025 卡拉OK小球 Karaoke Ball（https://motion.kittenjam.com/en/fx/25/，2026-12-08 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：文字扇 Text Fan (`ml-text-fan`)
+
+```json
+{
+ "id": "ml-text-fan",
+ "title": "Motion Library：文字扇 Text Fan",
+ "category": "细节优化",
+ "styles": [
+  "文字扇",
+  "动效",
+  "文字进场"
+ ],
+ "scenario": "想让标题字像扇子一样展开登场、带和风感时（Hero 标题/品牌字）",
+ "prompt": "The same character is copied 7 times and stacked, then fans out around a pivot below the character, holds, and folds back. The middle copy is opaque and the others semi-transparent. About 3 s per loop, a Japanese-style entrance.",
+ "prompt_zh": "文字扇：同一字复制 7 份叠在一起，以字下方为轴心扇形展开、停留后再收合，中央不透明、其余半透明，约 3 秒一轮，和风登场感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-08T08:05:00+08:00",
+ "source": "Motion Library No.024 文字扇 Text Fan（https://motion.kittenjam.com/en/fx/24/，2026-12-08 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：字重變粗 Weight Grow (`ml-weight-grow`)
+
+```json
+{
+ "id": "ml-weight-grow",
+ "title": "Motion Library：字重變粗 Weight Grow",
+ "category": "细节优化",
+ "styles": [
+  "字重變粗",
+  "动效",
+  "文字循环"
+ ],
+ "scenario": "想让标题字重由细渐粗再变回、强调变化感时（循环待机/强调标题）",
+ "prompt": "The text slowly goes from the thinnest font weight to the heaviest, holds, then thins back out (requires a variable font). About 3 s per loop, emphasizing change.",
+ "prompt_zh": "字重變粗：文字从极细字重慢慢变到最粗，停留后再变回细字（需可变字重字体），约 3 秒一轮，强调变化感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-08T08:05:00+08:00",
+ "source": "Motion Library No.023 字重變粗 Weight Grow（https://motion.kittenjam.com/en/fx/23/，2026-12-08 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：脈動格子 Word Pulse Grid (`ml-pulse-grid`)
+
+```json
+{
+ "id": "ml-pulse-grid",
+ "title": "Motion Library：脈動格子 Word Pulse Grid",
+ "category": "细节优化",
+ "styles": [
+  "脈動格子",
+  "动效",
+  "背景装饰"
+ ],
+ "scenario": "想让背景文字格随波纹一圈圈脉动起伏时（背景装饰/节奏氛围）",
+ "prompt": "The same character is arranged in an 8×4 grid; ring by ring from the center outward, characters grow and brighten, then shrink and dim, forming a pulsing ripple. About 1.8 s per wave, a rhythmic background.",
+ "prompt_zh": "脈動格子：同一字排成 8×4 格子，从中心往外一圈圈依序放大变亮再缩小变暗，形成脉动波纹，约 1.8 秒一个波，节奏背景感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-08T08:05:00+08:00",
+ "source": "Motion Library No.022 脈動格子 Word Pulse Grid（https://motion.kittenjam.com/en/fx/22/，2026-12-08 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+来源核对：5 条来源页面均已打开详情页核对 AI prompt 英文原文，照录；五页均注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads）；与正式库 117 条 + 待验证区逐一去重：鐘擺搖晃与待验证区 ml-split-rise（逐字升起）、ml-letter-sequence（逐字敲擊）不同，是字母绕顶端点钟摆式摇晃；卡拉OK小球与待验证区 ml-highlight-text（荧光笔）不同，是光球逐字跳动点亮；文字扇与待验证区 ml-kinetic-stack（動態堆疊）不同，是同一字 7 份叠合后扇形展开收合；字重變粗与正式库 detail-tabular-nums（等宽数字防抖动静态规则）角度不同，是可变字重循环粗细变化；脈動格子与待验证区 ml-grid-stagger（格狀擴散，10×5 格子中心向外波纹缩放旋转）不同，是 8×4 格子按圈放大变亮再缩小变暗的脉动波纹、无旋转、作节奏背景。5 条均为动效类、无来源视频，按旧法生成验证；本轮验证额度已用满，5 条留待后续轮次。

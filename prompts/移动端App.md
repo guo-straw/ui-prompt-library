@@ -436,3 +436,57 @@ Design a bike-sharing app around the rider's journey: a map home screen showing 
 ```
 
 **中文说明**：共享单车全流程：地图首页只显示有车站点、点站看余量与每分钟价，接受价格即预留，到站扫码开锁，骑行中显示时间里程费用，还车落锁计费扣款，全程状态反馈明确。
+
+## 停车找位 App：地图找位+预约+扫码进出 (`mobile-parking-finder`)
+
+![生成验证效果图](../previews/mobile-parking-finder.png)
+
+生成验证：✅ 2026-12-08 通过 — 生成图为停车找位 App 地图首页：Driving mode 横幅（3 closest lots shown）、搜索框带语音输入、Filters/Price/Available now 筛选 chips、地图三处 P 图钉标余量与时价（12·$3/hr、22·$4/hr、8·$5/hr）、设施卡片（Downtown Plaza Parking、22 spots left、0.3 mi·5 min walk、Open 24/7、$4/hr、Reserve a slot 选日期时间、No double bookings、Reserve & Pay $8.00、Find my car view、底部 Pass 二维码入口），通过（小瑕疵：地图街道名有个别错字如 PlG9 Ave）
+
+- 风格：停车、地图、出行
+- 场景：做停车找位/预约 App，希望开车时一眼看清最近最便宜的空位时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a mobile parking finder app: a map-first home screen showing nearby parking facilities as pins with live availability and price per hour, searchable and filterable by location, distance, price and availability; tapping a pin shows the facility card (spots left, rate, walking distance, open hours) and lets the driver reserve a slot for a date and time with no double bookings; after payment the driver gets a unique QR parking pass for entry and exit; a 'Find my car' view guides the driver back to the parked spot. Keep it driver-safe: minimal text, big touch targets, voice input for the vehicle, icons over words, and only the closest lots shown while driving. Light theme, one blue accent (#1978E5), Inter type, 8px radii, clean minimalist layout.
+```
+
+**中文说明**：停车找位 App：地图首页显示附近停车场空位与时价、可按位置距离价格筛选，点图钉看余量费率并预约时段，支付后得二维码通行证进出，另有「找回我的车」导航；驾驶场景下字少键大、可语音输入。
+
+## 航班动态/登机牌：状态卡片+登机牌 (`mobile-flight-status`)
+
+![生成验证效果图](../previews/mobile-flight-status.png)
+
+生成验证：✅ 2026-12-08 通过 — 生成图为航班动态卡+登机牌：Delayed 状态 pill、LAX→JFK 航线（城市名+飞机图标+两点虚线）、计划时间划线（08:30/16:45）、实际时间变色（09:10 +40m、17:35 +50m）、Terminal T4/Gate B23（Changed from B21）/Seat 14A、登机牌（乘客 Jordan Lee、航班 AA1842、虚线撕口、条码），通过（小瑕疵：状态卡标题为 Flight Status 未直接写航班号，航班号见登机牌）
+
+- 风格：航班、登机牌、出行
+- 场景：做航班动态查询或登机牌界面，希望延误、登机口变化一眼可读时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a flight status tracker card plus a boarding pass: the status card shows the flight number, two airport codes with city names on either end of a route line with an inline SVG plane icon between two dots, and a status pill in the top-right (On Time / Delayed / Boarding / Departed). Below the route, departure and arrival times in two columns, each showing scheduled and actual time — the scheduled time gets a strikethrough and the actual time recolors when the flight is delayed. A meta row shows terminal, gate and seat; the gate value can change independently (reassigned when boarding starts). Drive all state from a single data-status attribute on the outer card so every color change keys off it. The boarding pass below is a clean card: passenger name, flight, gate, seat, date and times, a perforated dotted tear line and a scannable barcode strip. Dark-mode ready, high contrast, tabular numerals for times.
+```
+
+**中文说明**：航班动态卡+登机牌：航线两端机场代码与城市、飞机图标航线、右上状态 pill（准点/延误/登机/已出发），计划与实际时间并列（延误时计划时间划线、实际时间变色），航站楼/登机口/座位行可独立变更；下方登机牌带虚线撕口与条码，深色模式可用。
+
+## 用药提醒 App：今日时间线+一键确认+余量追踪 (`mobile-medication-reminder`)
+
+![生成验证效果图](../previews/mobile-medication-reminder.png)
+
+生成验证：✅ 2026-12-08 通过 — 生成图为用药提醒 App 今日时间线：MORNING/NOON/EVENING/NIGHT 四段配色、每段药片照片+药名剂量、Take/Skip/Snooze 10min 大按钮、Taken 8:02 AM 时间戳记录、Interaction Checker（Warfarin + Aspirin 警告、Call Pharmacy Now）、照护者视图与服药日历（92% 依从、1 missed dose），通过（小瑕疵：底部服药日历日期数字行略有错位）
+
+- 风格：用药提醒、健康、无障碍
+- 场景：做用药提醒/服药管理 App，用户多为长辈或需同时管多种药时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a medication reminder app for elderly patients and caregivers managing complex regimens: the home screen is today's schedule as a timeline, color-coded by time of day (morning / noon / evening / night), each dose showing a photo of the pill for visual identification plus name and dosage. One-tap confirmation: large Take / Skip / Snooze buttons (minimum 48px targets) with a satisfying confirmation animation and timestamp logging. Medication setup asks name, dosage, photo, schedule and refill count; a refill tracker counts pills remaining, warns when low and offers a pharmacy quick-call; an interaction checker warns when a new medication conflicts with existing ones. A caregiver view shares adherence reports and missed-dose alerts; history shows an adherence calendar (taken / missed / skipped) exportable as a PDF for doctor visits. Maximum clarity, minimum cognitive load: 18px+ body type, 24px+ headings, high contrast, no thin fonts, no complex setup wizards, no social or gamification features — this is medical, not a game.
+```
+
+**中文说明**：用药提醒 App：今日时间线按早中晚夜配色、药片照片识别，一键服药/跳过/稍后（≥48px 大按钮、带时间戳记录），余量倒数+药房快捷拨打、药物相互作用警告、照护者视图与可导出 PDF 的服药日历；大字高对比、无游戏化。

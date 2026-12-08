@@ -608,109 +608,13 @@
 
 来源核对：停车找位见 Lovable Prompts 智能停车预约系统提示词（搜索/筛选/地图/预约/二维码通行）与 Pramod Mani《Smart Parking Solution》iPARK 案例（搜索结果原文核对）；航班动态见 webdevpuneet《Flight Status Tracker》卡片片段附带的“Prompt to recreate it”原文（航班号/航线/状态 pill/计划与实际时间/航站楼登机口座位、data-status 单一状态源，搜索结果原文核对）与 DesignCode 登机牌模块说明；用药提醒见 mejba.me《Claude/ChatGPT Prompt to Design a Medication Reminder App UI》全文模板（今日时间线/一键确认/余量追踪/照护者视图，搜索结果原文核对）；商品详情页见 aiwebstyle《Product Detail Page》配方（八段顺序、诚实占位规则，搜索结果原文核对）；语音助手见 mobileappdesign.io《Voice assistant UI: how 19 AI apps put a microphone on the chat screen》（19 款 App 三层语音结构，搜索结果原文核对）+ shadcn.io AI 语音助手块（四态 Idle/Listening/Thinking/Speaking、波形只在聆听/说话时动）+ Stream 语音代理视觉指南；团队权限见 justfigma《Team Roles & Permissions UI》与 Humbleteam《B2B SaaS roles and permissions UX》（成员列表/邀请流程/权限矩阵/自定义角色，搜索结果原文核对）。以上 6 条均为库里没有的场景（停车找位与 mobile-ride-hailing-night 打车场景不同；航班动态与 mobile-travel-booking 预订流程不同，是出行当天的状态与登机牌；用药提醒与 mobile-health 日常活动圆环不同，是按时服药管理；商品详情页与 ecom-checkout-flow 结账、ecom-ar-tryon-product 试穿不同，是购买决策页本身；语音助手与 ai-chat-app 文字对话不同，是语音四态界面；团队权限与 saas-settings-master-detail 设置页布局不同，是成员/角色/权限管理功能），提示词均按主题原创改写，标注「同类收集，非原作摘录」，只进待验证区。已与正式库 57 条 + 待验证区 73 条去重，无重复。
 
-### SaaS 团队角色与权限：成员列表+邀请+权限矩阵 (`saas-team-roles`)
-
-```json
-{
- "id": "saas-team-roles",
- "title": "SaaS 团队角色与权限：成员列表+邀请+权限矩阵",
- "category": "SaaS后台",
- "styles": [
-  "团队权限",
-  "角色",
-  "后台设置"
- ],
- "scenario": "做 B2B SaaS 的团队成员与权限管理，希望谁能干什么一目了然时",
- "prompt": "Design a B2B SaaS team roles and permissions area under Settings → Team: a member list where each row shows avatar (initials), name and email, a role badge (Owner / Admin / Member / Viewer / Billing), status (Active / Pending with 'Invited 3d ago' / Suspended) and last active, with actions Change role, Resend invite and Remove in an overflow menu. An invite flow in four steps — email(s), role picker with a one-line description per role (default Member), optional message, then a seat check ('Using 8 of 10 seats') that blocks or upsells at the limit. A permissions matrix as a live screen: one row per permission worded as a customer would say it ('Export customer data'), grouped by product area, one column per role with the number of people assigned; cell values in words — Allowed, Not allowed, Own items only, Assigned projects only — never colour alone. Offer custom roles (built on a default role, with grouped permission toggles and search) and preset templates (Billing Admin, Content Editor, Auditor) to duplicate; system roles are view-only. Gate destructive actions (remove member, change to Admin, transfer ownership) with confirmation and re-authentication; add a per-person view answering 'why can she do this?' and log every change to an audit log.",
- "prompt_zh": "团队角色与权限：成员列表（头像/姓名邮箱/角色徽章/待激活与上次活跃/操作菜单）+四步邀请（邮箱/带说明的角色选择/可选留言/席位占用检查）+权限矩阵（按产品区分组、单元格用文字而非仅颜色）+自定义角色与预设模板，危险操作需确认与二次验证并记审计日志。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-23T09:15:00+08:00",
- "source": "justfigma《Team Roles & Permissions UI in Figma》+ Humbleteam《B2B SaaS roles and permissions UX: a design guide》（搜索结果原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-23）"
-}
-```
 
 ## 2026-11-24 · 公开渠道收集（协作文档/电子签名/餐厅扫码点单/表单构建器/播客后期）
 
 来源核对：5 条原文均已打开核对、提示词按要点原创改写（同类收集，非原作摘录）；与正式库 57 条 + 待验证区 79 条逐一去重，无重复（协作文档编辑器与三栏收件箱/数据表格场景不同；电子签名与简历模板场景不同，是签署流程本身；餐厅扫码点单与外卖点餐场景不同，是到店扫码+同桌合单+分账；表单构建器与数据表格/设置页场景不同，是拖拽搭建表单；播客后期制作与播客播放器场景不同，是录音剪辑/去填充词/响度归一/出片流程）。added_at 统一记本轮时间 2026-11-24T08:10:00+08:00。
 
-### 协作文档编辑器：工作区/文件夹/富文本+实时协作 (`saas-doc-editor-collab`)
 
-```json
-{
-  "id": "saas-doc-editor-collab",
-  "title": "协作文档编辑器：工作区/文件夹/富文本+实时协作",
-  "category": "SaaS后台",
-  "styles": [
-    "极简",
-    "协作",
-    "文档"
-  ],
-  "scenario": "10 人小团队的协作文档/知识库，Notion 风格",
-  "prompt": "Design a collaborative document editor for a 10-person team, clean and minimal like Notion: workspaces containing folders containing pages, shown as a collapsible sidebar tree; a rich text editor with H1/H2/H3 headings, bullet and numbered lists, bold, italic, code blocks and blockquotes, plus a slash-command menu and floating format toolbar; live cursors and presence avatars when teammates edit the same page; search across all pages by title and content; page sharing set to private (team only) or public link; each page shows last-edited timestamp and editor name. White background, soft gray text, one restrained accent color, generous whitespace.",
-  "prompt_zh": "协作文档编辑器：工作区→文件夹→页面的侧边树+富文本（标题/列表/代码块/引用）+斜杠菜单+实时光标与在线头像，全文搜索、私有/公开链接分享，Notion 式极简。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-24T08:10:00+08:00",
-  "source": "Blink《How to Build a Document Editor with AI (Notion Alternative in a Weekend)》全文提示词核对改写（工作区/文件夹/页面层级、富文本、搜索、分享、侧边导航、最后编辑信息，2026-11-24）；https://blink.new/blog/how-to-build-document-editor"
-}
-```
 
-### 电子签名工具：上传 PDF 拖字段发签署 (`saas-esignature-send-sign`)
-
-```json
-{
-  "id": "saas-esignature-send-sign",
-  "title": "电子签名工具：上传 PDF 拖字段发签署",
-  "category": "SaaS后台",
-  "styles": [
-    "极简",
-    "效率",
-    "商务"
-  ],
-  "scenario": "自由职业者/小团队每月发少量合同的轻量签署工具",
-  "prompt": "Design a lightweight e-signature tool for freelancers who send a handful of contracts each month: a calm dashboard with one bold 'New Contract' button; after uploading a PDF, drag signature, date and text fields onto the document preview with snapping guides; below the preview, a signer list showing each signer's email and a status pill (Sent, Viewed, Signed); a signing view for recipients that is stripped down to the contract preview, highlighted fields and one big button to sign by typing or drawing. Notion/Linear-inspired style: white space, soft grays, clean typography, subtle shadows, rounded buttons; big tap targets on mobile. Every step should feel obvious and stress-free.",
-  "prompt_zh": "轻量电子签名：上传 PDF 后拖签名/日期字段到预览上，签署人列表带已发送/已查看/已签署状态；对方签署页只留合同预览+高亮字段+一个大签署按钮，Notion/Linear 式冷静清晰。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-24T08:10:00+08:00",
-  "source": "ProvenStartups《DocuSign Forgot the Freelancers》UI Prompt 原文核对改写（New Contract、拖字段、签署人状态列表、极简签署页，2026-11-24）；https://provenstartups.substack.com/p/docusign-forgot-the-freelancers"
-}
-```
-
-### 餐厅扫码点单：桌码认桌+合单+分账 (`ecom-restaurant-qr-order`)
-
-```json
-{
-  "id": "ecom-restaurant-qr-order",
-  "title": "餐厅扫码点单：桌码认桌+合单+分账",
-  "category": "电商零售",
-  "styles": [
-    "移动端",
-    "点餐",
-    "暖色"
-  ],
-  "scenario": "早午餐店/餐厅到店扫码点单，18 张桌",
-  "prompt": "Design a mobile table QR ordering flow for an 18-table brunch cafe: guests scan the QR code on their table, the screen confirms the table number first, then shows the menu in sticky category tabs with dish photos, prices, allergen tags and a sold-out state that greys dishes out; each dish has modifiers (size, spice level, extra toppings, remove an ingredient); orders go to one shared table tab so guests can keep adding items in waves, and the kitchen sees each order with its table number; at the end guests split the bill and pay from their phones. Soft yellow and white design, big tap targets for one-handed use, prices right-aligned in one consistent format.",
-  "prompt_zh": "餐厅扫码点单：扫桌码先确认桌号，分类菜单+菜品图/过敏原标签/售罄置灰，配菜选项齐全；同一桌共用一个合单、厨房按桌号出票，最后分账付款，淡黄暖色、大触控目标。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-24T08:10:00+08:00",
-  "source": "Gappsy《Restaurant Ordering App Prompts》第 4 条 Table QR ordering 原文核对改写（桌码认桌、合单、分账、淡黄配色，2026-11-24）；https://www.gappsy.com/prompts/restaurant-ordering-app/"
-}
-```
 
 ### 在线表单构建器：拖拽字段+条件逻辑 (`saas-form-builder`)
 
@@ -4443,3 +4347,261 @@
 ```
 
 来源核对：5 条来源页面均已打开详情页核对 AI prompt 英文原文，照录；五页均注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads）；与正式库 117 条 + 待验证区逐一去重：鐘擺搖晃与待验证区 ml-split-rise（逐字升起）、ml-letter-sequence（逐字敲擊）不同，是字母绕顶端点钟摆式摇晃；卡拉OK小球与待验证区 ml-highlight-text（荧光笔）不同，是光球逐字跳动点亮；文字扇与待验证区 ml-kinetic-stack（動態堆疊）不同，是同一字 7 份叠合后扇形展开收合；字重變粗与正式库 detail-tabular-nums（等宽数字防抖动静态规则）角度不同，是可变字重循环粗细变化；脈動格子与待验证区 ml-grid-stagger（格狀擴散，10×5 格子中心向外波纹缩放旋转）不同，是 8×4 格子按圈放大变亮再缩小变暗的脉动波纹、无旋转、作节奏背景。5 条均为动效类、无来源视频，按旧法生成验证；本轮验证额度已用满，5 条留待后续轮次。
+
+## 2026-12-08 · 空间收集轮次（股票交易/AA 分账/旅行行程/营养追踪/更新日志）
+
+来源核对：5 条来源页面均于 2026-12-08 直接打开核对原文；提示词均按来源要点原创改写，标注「同类收集，非原作摘录」，不冒充原作逐字摘录；只进待验证区。去重说明：股票交易 App 与正式库 fin-portfolio-dashboard（Web 持仓总览仪表盘）不同，是移动端交易（可 scrub 走势图+K 线+买入流程），与 fin-crypto-wallet-dashboard（加密钱包）资产与流程也不同；AA 分账与正式库 mobile-fintech（通用钱包/记账/理财首页）不同，是群组账本+最少笔数结清，与 mobile-subscription-tracker（订阅续费）也不同；旅行行程与正式库 mobile-travel-booking（预订流程）不同，是逐日规划+路线地图+行李清单，与 mobile-flight-status（航班动态）不同；营养追踪与正式库 mobile-health（日常活动圆环）不同，是饮食记录+宏量目标，与 mobile-recipe-detail（菜谱页）、mobile-gym-workout-logger（训练记录）均不同；更新日志页与正式库 design-system-docs-site（设计系统文档站）是不同页面类型。added_at 统一记本轮时间 2026-12-08T09:13:00+08:00。
+
+#### 股票交易 App (`fin-stock-trading-app`)
+
+```json
+{
+ "id": "fin-stock-trading-app",
+ "title": "股票交易 App",
+ "category": "金融",
+ "styles": [
+  "股票交易",
+  "深色",
+  "数据密集"
+ ],
+ "scenario": "做股票交易/投资 App，要可 scrub 的走势图、K 线与买入流程时",
+ "prompt": "Design a Robinhood-style stock trading app: a big portfolio value over an animated line chart you can scrub with your finger — value and date update live as you drag, with 1D/1W/1M/1Y/ALL range buttons that morph the chart line smoothly, green when up and red when down. Below it, a Stocks list and a Watchlist with sparklines and colored price pills. A stock detail page shows candlesticks and key stats; hide the bottom tab bar there so a Buy bar is the only thing pinned at the bottom. The buy flow runs through an amount pad, an order review and a slide-to-buy confirmation. Dark terminal theme: near-black #0B0E14 background, up green #16C784, down red #EA3943, tabular numerals for all prices, and a single accent blue #3B82F6 for actions. Seed it with realistic sample data so it opens straight into the main experience — no login, onboarding or empty state on first launch.",
+ "prompt_zh": "股票交易 App：可手指 scrub 的资产曲线（数值日期实时跟手、涨绿跌红）、持仓与自选列表带迷你走势、个股 K 线+关键数据、底部只留 Buy 买入条、金额键盘+滑动确认买入，深色终端配色、等宽数字价格。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-08T09:13:00+08:00",
+ "source": "Vibecode Ticker 模板（https://www.vibecodeapp.com/templates/ticker，2026-12-08 打开页面核对 172 词完整提示词原文；另见 VibeFather 股票交易仪表盘设计 token：深色 #0B0E14、涨绿 #16C784、跌红 #EA3943，https://vibefather.ai/templates/stock-trading-dashboard）；提示词按来源要点原创改写，标注「同类收集，非原作摘录」"
+}
+```
+
+#### AA 制分账 App (`mobile-bill-splitter`)
+
+```json
+{
+ "id": "mobile-bill-splitter",
+ "title": "AA 制分账 App",
+ "category": "移动端App",
+ "styles": [
+  "分账",
+  "AA制",
+  "记账"
+ ],
+ "scenario": "和朋友/室友分摊开销，要算清谁欠谁、最少几笔结清时",
+ "prompt": "Build a bill-splitting app for trips and housemates (Splitwise-style): groups with named members; add an expense with who paid, the amount, and a split rule — equally, by exact amounts, or by percentage — with live validation that the shares sum exactly to the total. Store every amount as integer cents so rounding never drifts; equal splits that don't divide evenly hand the leftover cents out one at a time. A group balance screen shows who is owed and who owes, and a settle-up screen lists the fewest transfers needed to clear all balances; record repayments against them. Add a copy-summary button that produces plain text — each person's balance and the transfer list — to paste into the group chat. Mobile-first at 375px, large tap targets for adding an expense at a restaurant table, and a calm, utility-first look: one accent color, tabular numerals for money, balances always summing to exactly zero.",
+ "prompt_zh": "AA 制分账 App：建群组+成员、记账选均分/按金额/按比例（分币用整数分存储、余分逐个补）、余额页+最少笔数结清清单、一键复制纯文本账单发群聊，375px 移动端优先、大点击区。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-08T09:13:00+08:00",
+ "source": "Can I Build《Can AI build a bill-splitting app like Splitwise?》（https://canaibuild.com/build/splitwise-alternative/，2026-12-08 打开页面核对 starter prompt 全文；另见 ShipNative 费用分摊 App 提示词）；提示词按来源要点原创改写，标注「同类收集，非原作摘录」"
+}
+```
+
+#### 旅行行程规划 App (`mobile-travel-itinerary`)
+
+```json
+{
+ "id": "mobile-travel-itinerary",
+ "title": "旅行行程规划 App",
+ "category": "移动端App",
+ "styles": [
+  "旅行行程",
+  "时间线",
+  "地图"
+ ],
+ "scenario": "规划多日旅行，要逐日时间线、路线地图、预算与行李清单合在一起时",
+ "prompt": "Build a travel itinerary planner app: a day-by-day schedule timeline (Day 1–Day 5 pills) where each stop shows time, place, a short description and an expandable booking detail with confirmation reference; travelers can add, edit and reorder stops. Beside the timeline, a route map with markers that highlight in sync when hovering or tapping a stop. Four tabs — Itinerary, Budget, Packing, Places — with a live multi-currency budget tracker against the trip budget and a categorized packing checklist with a progress bar. Sunlit editorial look: warm paper #FDFBF7, deep ocean ink #0F2537, teal #0D9488 for active days and route lines, coral #F97316 for booking badges; serif display type for place names, tabular numerals for times, prices and counts. Mobile uses a fixed bottom tab bar; desktop expands to a sidebar plus split timeline and map.",
+ "prompt_zh": "旅行行程 App：逐日时间线（可增删改排序站点、展开看预订信息）+同步高亮的路线地图、行程/预算/行李/收藏四栏、多币种预算与打包进度条，暖纸+深海墨+青绿的阳光编辑风。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-08T09:13:00+08:00",
+ "source": "VibeFather《Travel Itinerary & Packing App》（https://vibefather.ai/templates/travel-itinerary-packing-app，2026-12-08 打开页面核对设计系统原文；完整提示词为 Pro 付费内容，只按公开设计系统与要点原创改写，标注「同类收集，非原作摘录」；另见 GitHub Gist《Master Prompt for AI Travel Agent》行程左右分栏要点）"
+}
+```
+
+#### 营养/热量追踪 App (`mobile-nutrition-tracker`)
+
+```json
+{
+ "id": "mobile-nutrition-tracker",
+ "title": "营养/热量追踪 App",
+ "category": "移动端App",
+ "styles": [
+  "营养追踪",
+  "热量",
+  "健康"
+ ],
+ "scenario": "记录每天吃了什么、对照热量与三大营养素目标时",
+ "prompt": "Design a nutrition and macro tracking app where logging is fast and today's number is glanceable. Home hero is one combined card: calories remaining as the big number (goal − food + exercise = remaining), a ring for calories and three macro bars — protein, carbs, fat — as eaten / target grams, each macro one fixed color app-wide. A compact day strip (M T W T F S S) sits above the dashboard. A persistent camera-first '+' button logs food by photo, barcode, text or voice; every AI or barcode estimate opens a review screen to confirm or edit items and servings before saving — never auto-save an estimate. Below, the food diary groups compact rows by meal (Breakfast / Lunch / Dinner / Snacks) with per-meal subtotals and swipe-to-delete or copy-to-another-day; after each log, return to the dashboard with the ring and bars visibly animated to their new values.",
+ "prompt_zh": "营养追踪 App：剩余热量大数字+热量环+蛋白/碳水/脂肪三条宏量条合一卡、顶部星期条、拍照/扫码/语音多方式记餐（估算须先确认再保存）、按餐分组的食物日记与滑动操作，记完回首页数字动画更新。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-08T09:13:00+08:00",
+ "source": "Decimal.ai《Macro / food-tracking app UI patterns》（https://app.decimal.ai/skills/jpoindexter-macro-food-app-ui，2026-12-08 打开页面核对模式原文；另见 Can I Build《Can AI build a calorie tracker app like Cal AI?》starter prompt）；提示词按来源要点原创改写，标注「同类收集，非原作摘录」"
+}
+```
+
+#### 产品更新日志页 (`landing-changelog`)
+
+```json
+{
+ "id": "landing-changelog",
+ "title": "产品更新日志页",
+ "category": "落地页官网",
+ "styles": [
+  "更新日志",
+  "编辑风",
+  "深色"
+ ],
+ "scenario": "给产品做公开更新日志页，要版本时间线、每条配前后对比小图时",
+ "prompt": "Design a public changelog page for a product: a dark editorial page with a thin vertical version timeline, newest first, each entry carrying its version number, date, one-line title and a short plain-language line. Beside each entry, a small framed vignette of the real UI change that plays a before-and-after wipe: a divider sweeps left to right, revealing the after state, with BEFORE / AFTER tags riding the divider. The latest entry gets a filled accent node and a LATEST tag; older entries use outlined nodes. Serif type for entry titles, monospace for versions and dates, one accent color only (lime on a dark ink-green page), no emoji, no confetti, no 'New!' badges. Include a 'Subscribe to updates' button in the header and an 'Older releases · N in total' footer line.",
+ "prompt_zh": "更新日志页：深色编辑风、版本时间线倒序、每条配一张真实改动的前后对比小图（分隔线扫过显现新版）、最新版实心节点+LATEST 标记，衬线标题+等宽版本号，单强调色、无 emoji。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-08T09:13:00+08:00",
+ "source": "AI CSS Animations《Changelog Release Notes》（https://www.aicssanimations.com/directory/Motion-Prompts/changelog-release-notes，2026-12-08 打开页面核对完整提示词原文，CC0；原提示词为 10 秒动效序列，本条改写为静态更新日志页面提示词，标注「同类收集，非原作摘录」）"
+}
+```
+
+## 2026-12-09 · Motion Library 新收 5 条（No.021–017）
+
+来源核对：5 条来源页面均于 2026-12-09 打开英文详情页核对 AI prompt 原文，照录；五页均注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考。去重：磁鐵吸附与待验证区 ml-split-rise（逐字升起）、ml-text-squeeze（文字擠壓）不同，是散开模糊后向中心吸附定格；重力翻轉与 ml-swing-letters（鐘擺搖晃）不同，是向上坠落翻面再落回；文字旗幟与 ml-text-ribbon（文字緞帶）不同，是带旗杆的旗面波浪；字母彈跳与 ml-karaoke-ball（卡拉OK小球）不同，是字母本身逐个压扁弹起；水面倒影与正式库/待验证区既有文字动效均不同，是倒影涟漪。5 条均为动效类、无来源视频，按旧法生成验证；本轮验证额度已用满，留待后续轮次。added_at 统一记本轮时间 2026-12-09T08:05:00+08:00。
+
+#### Motion Library：磁鐵吸附 Magnet Pull (`ml-magnet-pull`)
+
+```json
+{
+ "id": "ml-magnet-pull",
+ "title": "Motion Library：磁鐵吸附 Magnet Pull",
+ "category": "细节优化",
+ "styles": [
+  "磁鐵吸附",
+  "动效",
+  "文字循环"
+ ],
+ "scenario": "想让散开的标题字母像被磁铁吸住一样聚拢定格时（Logo/主标题入场）",
+ "prompt": "The text starts widely spread out, blurred and semi-transparent, then accelerates toward the center as if pulled by a magnet, overshoots slightly and snaps into place; it holds, then spreads out again. The last two letters use the accent color. About 2.8 s per loop.",
+ "prompt_zh": "磁鐵吸附：文字先大幅散开、模糊半透明，再像被磁铁拉向中心加速聚拢、轻微过冲后啪地定格，停留后再次散开；最后两个字母用强调色，约 2.8 秒一循环。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-09T08:05:00+08:00",
+ "source": "Motion Library No.021 磁鐵吸附（https://motion.kittenjam.com/en/fx/21/，2026-12-09 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：重力翻轉 Gravity Flip (`ml-gravity-flip`)
+
+```json
+{
+ "id": "ml-gravity-flip",
+ "title": "Motion Library：重力翻轉 Gravity Flip",
+ "category": "细节优化",
+ "styles": [
+  "重力翻轉",
+  "动效",
+  "文字循环"
+ ],
+ "scenario": "想让标题字母像重力反转一样向上坠落翻面、带科幻惊喜感时",
+ "prompt": "Each letter accelerates as it “falls” upward and flips upside down; after a pause it falls back into place, flips upright and bounces slightly on landing, with letters staggered. About 3 s per loop.",
+ "prompt_zh": "重力翻轉：每个字母加速「向上坠落」并翻成倒置，停顿后落回原位、翻正并在落地时轻弹，字母错开，约 3 秒一循环。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-09T08:05:00+08:00",
+ "source": "Motion Library No.020 重力翻轉（https://motion.kittenjam.com/en/fx/20/，2026-12-09 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：文字旗幟 Text Flag (`ml-text-flag`)
+
+```json
+{
+ "id": "ml-text-flag",
+ "title": "Motion Library：文字旗幟 Text Flag",
+ "category": "细节优化",
+ "styles": [
+  "文字旗幟",
+  "动效",
+  "文字循环"
+ ],
+ "scenario": "想让口号文字像旗帜在风中飘扬、营造助威气势时",
+ "prompt": "A flagpole stands to the left of the text; letters turn and skew in 3D one after another, forming the wave of a flag in the wind. About 1.3 s per wave, energetic and rallying.",
+ "prompt_zh": "文字旗幟：文字左侧一根旗杆，字母依次 3D 转动倾斜，形成旗帜迎风飘扬的波浪，约 1.3 秒一波，热烈助威。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-09T08:05:00+08:00",
+ "source": "Motion Library No.019 文字旗幟（https://motion.kittenjam.com/en/fx/19/，2026-12-09 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：字母彈跳 Letter Bounce (`ml-letter-bounce`)
+
+```json
+{
+ "id": "ml-letter-bounce",
+ "title": "Motion Library：字母彈跳 Letter Bounce",
+ "category": "细节优化",
+ "styles": [
+  "字母彈跳",
+  "动效",
+  "文字循环"
+ ],
+ "scenario": "想让标题字母逐个像皮球一样压扁弹起、可爱 MV 感时",
+ "prompt": "One letter at a time squashes, springs up, lands and squashes again, with ball-like squash and stretch. About 2.2 s per loop, a cute music-video feel.",
+ "prompt_zh": "字母彈跳：一次一个字母压扁、弹起、落地再压扁，带皮球式挤压拉伸，约 2.2 秒一循环，可爱 MV 感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-09T08:05:00+08:00",
+ "source": "Motion Library No.018 字母彈跳（https://motion.kittenjam.com/en/fx/18/，2026-12-09 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：水面倒影 Water Reflection (`ml-water-reflection`)
+
+```json
+{
+ "id": "ml-water-reflection",
+ "title": "Motion Library：水面倒影 Water Reflection",
+ "category": "细节优化",
+ "styles": [
+  "水面倒影",
+  "动效",
+  "文字循环"
+ ],
+ "scenario": "想给夜色标题加水面倒影涟漪、安静氛围时",
+ "prompt": "A thin horizontal line sits under the text, with an upside-down reflection below it; the reflection is semi-transparent, fades downward and keeps skewing side to side like ripples, while the text above floats gently. A calm night-scene feel.",
+ "prompt_zh": "水面倒影：文字下方一条细横线，线下是倒置倒影，半透明向下渐隐、持续左右倾斜如涟漪，上方文字轻轻漂浮，安静夜色感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-09T08:05:00+08:00",
+ "source": "Motion Library No.017 水面倒影（https://motion.kittenjam.com/en/fx/17/，2026-12-09 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```

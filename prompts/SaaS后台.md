@@ -201,3 +201,57 @@ Design a modern online meeting tool main page (1440x900, responsive to mobile) i
 ```
 
 **中文说明**：在线会议主页面：中央视频主讲/网格切换+底部悬浮控制条，右侧参与者/聊天双标签栏配实时要点摘要，底部可拖动时间轴带关键时刻标记与 Now 回到直播按钮。
+
+## SaaS 团队角色与权限：成员列表+邀请+权限矩阵 (`saas-team-roles`)
+
+![生成验证效果图](../previews/saas-team-roles.png)
+
+生成验证：✅ 2026-12-09 通过 — 生成图为 Settings/Team 页：成员列表（首字母头像/姓名邮箱/Owner·Admin·Member·Viewer·Billing 角色徽章/Active·Pending Invited 3d ago·Suspended 状态/上次活跃/溢出菜单）、四步邀请抽屉（邮箱/带一行说明的角色选择默认 Member/可选留言/Using 8 of 10 seats 席位检查）、权限矩阵（按 Data & Export 分组、单元格文字 Allowed/Not allowed/Own items only/Assigned projects only）、自定义角色与 Billing Admin/Content Editor/Auditor 模板、系统角色只读说明与 Audit log，通过（小瑕疵：表头 MEMBER 拼为 HEMBER、侧栏 Documentation 拼为 Documuntation、邀请步骤编号重复出现 4、Jake Liu 行状态列多一个 Admin 徽章）
+
+- 风格：团队权限、角色、后台设置
+- 场景：做 B2B SaaS 的团队成员与权限管理，希望谁能干什么一目了然时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a B2B SaaS team roles and permissions area under Settings → Team: a member list where each row shows avatar (initials), name and email, a role badge (Owner / Admin / Member / Viewer / Billing), status (Active / Pending with 'Invited 3d ago' / Suspended) and last active, with actions Change role, Resend invite and Remove in an overflow menu. An invite flow in four steps — email(s), role picker with a one-line description per role (default Member), optional message, then a seat check ('Using 8 of 10 seats') that blocks or upsells at the limit. A permissions matrix as a live screen: one row per permission worded as a customer would say it ('Export customer data'), grouped by product area, one column per role with the number of people assigned; cell values in words — Allowed, Not allowed, Own items only, Assigned projects only — never colour alone. Offer custom roles (built on a default role, with grouped permission toggles and search) and preset templates (Billing Admin, Content Editor, Auditor) to duplicate; system roles are view-only. Gate destructive actions (remove member, change to Admin, transfer ownership) with confirmation and re-authentication; add a per-person view answering 'why can she do this?' and log every change to an audit log.
+```
+
+**中文说明**：团队角色与权限：成员列表（头像/姓名邮箱/角色徽章/待激活与上次活跃/操作菜单）+四步邀请（邮箱/带说明的角色选择/可选留言/席位占用检查）+权限矩阵（按产品区分组、单元格用文字而非仅颜色）+自定义角色与预设模板，危险操作需确认与二次验证并记审计日志。
+
+## 协作文档编辑器：工作区/文件夹/富文本+实时协作 (`saas-doc-editor-collab`)
+
+![生成验证效果图](../previews/saas-doc-editor-collab.png)
+
+生成验证：✅ 2026-12-09 通过 — 生成图为协作文档编辑器：左侧工作区/文件夹/页面可折叠树（Workspace/Product/Q4 Launch Plan 3 editing/Roadmap/Design/Engineering/Private）、富文本正文（H1 标题/Overview/无序与编号列表/JavaScript 代码块/引用块）、斜杠命令菜单（Heading 1/2、Bullet list、Numbered list、Code block、Quote）与浮动格式工具栏、顶部在线头像组与 Sarah is typing 实时光标、全页搜索框、Private·Team only 与 Public link 分享、Last edited 2 min ago·Edited by Alex Morgan，通过（小瑕疵：正文 toolips 拼写应为 tooltips）
+
+- 风格：极简、协作、文档
+- 场景：10 人小团队的协作文档/知识库，Notion 风格
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a collaborative document editor for a 10-person team, clean and minimal like Notion: workspaces containing folders containing pages, shown as a collapsible sidebar tree; a rich text editor with H1/H2/H3 headings, bullet and numbered lists, bold, italic, code blocks and blockquotes, plus a slash-command menu and floating format toolbar; live cursors and presence avatars when teammates edit the same page; search across all pages by title and content; page sharing set to private (team only) or public link; each page shows last-edited timestamp and editor name. White background, soft gray text, one restrained accent color, generous whitespace.
+```
+
+**中文说明**：协作文档编辑器：工作区→文件夹→页面的侧边树+富文本（标题/列表/代码块/引用）+斜杠菜单+实时光标与在线头像，全文搜索、私有/公开链接分享，Notion 式极简。
+
+## 电子签名工具：上传 PDF 拖字段发签署 (`saas-esignature-send-sign`)
+
+![生成验证效果图](../previews/saas-esignature-send-sign.png)
+
+生成验证：✅ 2026-12-09 通过 — 生成图为电子签名工具：New Contract 粗按钮、PDF 文档预览上拖放的 Signature/Date/Text 字段框带 Snapping guides 对齐虚线、右侧 Fields 字段面板、签署人列表三人带 Sent/Viewed/Signed 状态 pill、底部 Recipient Signing View 只留合同预览+高亮签名框+Sign Document — Type or Draw 大按钮，Notion/Linear 式冷静清晰，通过
+
+- 风格：极简、效率、商务
+- 场景：自由职业者/小团队每月发少量合同的轻量签署工具
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a lightweight e-signature tool for freelancers who send a handful of contracts each month: a calm dashboard with one bold 'New Contract' button; after uploading a PDF, drag signature, date and text fields onto the document preview with snapping guides; below the preview, a signer list showing each signer's email and a status pill (Sent, Viewed, Signed); a signing view for recipients that is stripped down to the contract preview, highlighted fields and one big button to sign by typing or drawing. Notion/Linear-inspired style: white space, soft grays, clean typography, subtle shadows, rounded buttons; big tap targets on mobile. Every step should feel obvious and stress-free.
+```
+
+**中文说明**：轻量电子签名：上传 PDF 后拖签名/日期字段到预览上，签署人列表带已发送/已查看/已签署状态；对方签署页只留合同预览+高亮字段+一个大签署按钮，Notion/Linear 式冷静清晰。

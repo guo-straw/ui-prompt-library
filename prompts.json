@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "categories": [
   "AI产品",
   "SaaS后台",
@@ -3330,6 +3330,118 @@
     "method": "按提示词实际生成 UI 效果图并逐张目检",
     "result": "pass",
     "note": "生成图为餐厅扫码点单移动页：顶部 Table 18·Confirmed 先确认桌号（Shared Table·4 guests·Add in waves）、分类 tabs（Popular/Eggs/Pancakes/Drinks/Sides）、菜品卡带照片/价格右对齐/Gluten·Dairy·Nut 过敏原标签/Modifiers 规格辣度去料选项、Shakshuka 售罄整卡置灰带 SOLD OUT、底部合单 Order·3 items·$42.50 与 Split & Pay 分账按钮，淡黄暖色大触控目标，通过"
+   }
+  },
+  {
+   "id": "saas-form-builder",
+   "title": "在线表单构建器：拖拽字段+条件逻辑",
+   "category": "SaaS后台",
+   "styles": [
+    "效率",
+    "拖拽",
+    "模块化"
+   ],
+   "scenario": "个人/小团队用的类 JotForm 表单搭建工具",
+   "prompt": "Design a personal form builder app that rivals JotForm: a three-column workspace — left sidebar with draggable field types (text input, textarea, checkbox, radio, dropdown, date, file upload, rating), center canvas where fields are dropped, reordered and resized, right properties panel for label, placeholder, required and validation rules; templates gallery to start from; conditional logic that shows or hides fields based on earlier answers; live preview toggle (desktop/mobile) and a responses view with a simple table; local-first storage with clear privacy wording. Modern, modular design: clean neutrals, one accent color, clear drag handles and drop indicators, fully responsive and keyboard-accessible.",
+   "prompt_zh": "表单构建器：左侧字段库拖拽到中间画布、右侧属性面板改校验与必填，模板库起步、按答案显示/隐藏字段的条件逻辑，实时预览+回收数据表，本地优先、隐私明确。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-24T08:10:00+08:00",
+   "source": "Kaushik Sarkar《Personal Form Builder App Design: Drag-and-Drop Editor》（转引 prompts.chat 全文提示词）核对改写（拖拽编辑器、模板、条件逻辑、隐私，2026-11-24）；https://www.kaushiksarkar.com/blog/personal-form-builder-app-design-drag-and-drop-editor-with-conditional-logic-mas",
+   "preview_img": "previews/saas-form-builder.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-10",
+    "method": "按提示词实际生成 UI 效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "三栏工作区齐全：左字段库（文本/复选/单选/下拉/日期/上传/评分带拖拽柄）、中画布联系表单带插入虚线与 Drop field here、右属性面板（Label/Placeholder/Required 开关/校验规则/选项），顶栏 Templates/Conditional Logic/Live Preview/Responses 与 Desktop/移动切换均出现。小瑕疵：Textarea 拼作 Tareava、placeholder 拼作 placelolder。"
+   }
+  },
+  {
+   "id": "content-podcast-postproduction",
+   "title": "播客后期制作：录音进、成片出（波形剪口+章节+示范文案）",
+   "category": "内容社交",
+   "styles": [
+    "深色",
+    "音频",
+    "工作室"
+   ],
+   "scenario": "独立播客主每周一期的后期制作：去填充词、响度归一、出成片资料包",
+   "prompt": "Design PodcastPilot, an audio production app for indie podcasters — audio production, not a video editor: upload a raw recording and get a cleaned master plus a publish kit. Episode page centers on a dark studio waveform with cut markers for detected filler words and silences over 1.2 seconds, a bulk 'Accept fillers' button, per-cut accept/reject, and loudness normalization to the show target; the right panel holds the publish kit — show notes, 8-12 chapters, 3 title options and 5 pull quotes, with a Regenerate notes button that does not re-run the audio; episode status flows upload → processing → review → published. Dark studio background, off-white text, one lime accent, mono type for timestamps, Geist-style clean interface.",
+   "prompt_zh": "播客后期制作：上传原始录音，波形上标出填充词/静音剪口可批量接受，响度归一出成片；右侧出 show notes、8-12 章节、3 个标题、5 条金句，深色录音棚风+青柠强调色。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-24T08:10:00+08:00",
+   "source": "Weekend MVP《Raw recording to polished episode — PodcastPilot》AI Prompts to Build This（项目搭建/核心功能两节）核对改写（波形剪口、填充词检测、响度归一、章节与示范文案，2026-11-24）；https://www.weekendmvp.app/ideas/ai-podcast-producer",
+   "preview_img": "previews/content-podcast-postproduction.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-10",
+    "method": "按提示词实际生成 UI 效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "深色录音棚波形居中，填充词（um/uh/you know）与静默段均有标记线，Accept fillers/Accept silences 批量按钮、逐条 Accept/Reject、响度归一 -16 LUFS 目标条齐全；右栏 Publish Kit 含 Show Notes/Chapters/Title Options/Pull Quotes，顶栏 Upload→Processing→Review→Published 状态流出现。小瑕疵：章节只列 5 条（提示词要求 8-12）、标题选项与副题挤在一起。"
+   }
+  },
+  {
+   "id": "landing-devtool-tracebit-brief",
+   "title": "开发者工具落地页：Identity/Structure/Content/Motion/Never 五段式简报",
+   "category": "落地页官网",
+   "styles": [
+    "深色",
+    "开发者工具",
+    "克制"
+   ],
+   "scenario": "面向后端开发者的日志搜索工具单页落地页（以 Tracebit 为示例产品）",
+   "prompt": "Build a single-page landing page for \"Tracebit\", a log search tool for backend developers. Stack: React + Tailwind CSS, one file, responsive down to 360px. IDENTITY: background #0A0A0B, text near-white at 92%, secondary text at 60%; one accent only, #FF5A1F, used for the primary CTA, one highlight per section and focus rings; font Inter, weights 400 and 600 only, JetBrains Mono for code; radius 12px; borders 1px white at 8% opacity. STRUCTURE: (1) sticky nav, wordmark left, 3 links plus accent Start free button right, adds backdrop blur and bottom border after 24px scroll; (2) left-aligned hero, headline clamp(2.75rem, 6vw, 4.75rem), tracking -0.03em, max 8 words, subline max-width 34rem at 60% opacity, primary plus ghost CTA, right side a terminal window showing 6 lines of a log query with one matched line highlighted in the accent; (3) logo row of 6 grey placeholder wordmarks at 40% opacity; (4) features as 3 rows alternating text and visual sides, each visual a bordered panel with a faint 24px grid background; (5) one large testimonial quote in display type with placeholder name clearly marked [CUSTOMER NAME]; (6) pricing with 3 tiers, middle tier elevated with accent border and Most popular tag; (7) FAQ accordion, one item open at a time, 5 questions; (8) final CTA band, then a minimal 2-row footer. CONTENT RULES: use the placeholder copy in [BRACKETS] where real content is needed; do not invent customer names, logos, numbers or reviews. MOTION: sections fade up 16px over 500ms on first entry into view, children stagger 60ms; cards lift 3px on hover; respect prefers-reduced-motion. NEVER: no gradient text, no emoji in headings, no three-icon feature row, no stock illustrations, no carousel, no more than one accent colour, no centred hero.",
+   "prompt_zh": "开发者工具落地页按 Identity/结构/文案规则/动效/Never 五段写简报：深底单强调色、左对齐大标题配终端窗口、交替特性行与三档定价，结尾用禁令兜底不跑偏成通用模板页。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-24T09:20:00+08:00",
+   "source": "AI With Ghost《How to Prompt Any AI Builder for a Landing Page That Doesn't Look AI-Generated》Tracebit 全文示例提示词核对改写（五段式结构、#0A0A0B/#FF5A1F、Inter 400/600、终端窗口、NEVER 禁令，2026-11-24）；https://aiwithghost.com/news/news-how-to-prompt-any-ai-builder-for-a-landing-page-that-doesnt-look-ai-generated-fu/",
+   "preview_img": "previews/landing-devtool-tracebit-brief.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-10",
+    "method": "按提示词实际生成 UI 效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "近黑底 #0A0A0B 感、单一橙色强调：导航 Tracebit+Docs/Pricing/Changelog+Start free，左对齐大标题 Search logs. Resolve faster.、双 CTA，右侧终端 6 行日志查询且 ERROR 匹配行橙色高亮，底部 logo 行出现。小瑕疵：logo 行用了真实品牌名（vercel/stripe/aws/linear/render/fly.io），违背提示词不编造客户 logo 的内容规则，实际使用时须换占位。"
+   }
+  },
+  {
+   "id": "saas-modal-dialog-system",
+   "title": "弹窗与对话框系统：三种尺寸底座+确认框+移动端底部抽屉",
+   "category": "SaaS后台",
+   "styles": [
+    "系统化",
+    "弹窗",
+    "无障碍"
+   ],
+   "scenario": "已有应用里第一次出现确认、编辑或删除弹窗之前，先统一弹窗系统",
+   "prompt": "Design one modal and dialog system for the whole app, before the first confirm, edit or delete dialog is built: a base modal in 3 sizes (small, medium, large) with a shared header, body and footer layout, plus a confirm dialog variant with a clear destructive action; shared rules for focus trapping, Escape to dismiss, click-outside behaviour, and what happens to unsaved input when the dialog closes; on mobile the same dialogs become bottom sheets. Every dialog states its purpose in the title, keeps one primary action, and returns focus to the element that opened it. Clean, calm style: neutral surfaces, one accent colour, 12px radius, subtle shadow, generous padding; no decorative illustration inside dialogs.",
+   "prompt_zh": "全应用只用一套弹窗系统：三种尺寸底座+确认框变体，统一焦点、关闭与未保存输入规则，移动端变底部抽屉，标题说清目的、只留一个主操作。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-24T09:20:00+08:00",
+   "source": "Lovable Prompts《Lovable UI prompts: 14 for screens, empty states and dashboards》Modal & Dialog Component System 卡片核对改写（三种尺寸底座、确认框、焦点/关闭/未保存规则、移动端底部抽屉，2026-11-24）；https://Lovable-prompts.com/prompts/ui-ux",
+   "preview_img": "previews/saas-modal-dialog-system.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-10",
+    "method": "按提示词实际生成 UI 效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "三种尺寸底座并排展示（Small/Medium/Large，各带 Purpose 标题、关闭钮、Cancel+单一主按钮），Confirm Dialog 带红色 Delete 破坏性操作，Mobile Bottom Sheet 带拖拽柄与开关项；中性底、12px 圆角、柔和阴影，无装饰插画。无可见瑕疵。"
    }
   }
  ]

@@ -616,109 +616,13 @@
 
 
 
-### 在线表单构建器：拖拽字段+条件逻辑 (`saas-form-builder`)
 
-```json
-{
-  "id": "saas-form-builder",
-  "title": "在线表单构建器：拖拽字段+条件逻辑",
-  "category": "SaaS后台",
-  "styles": [
-    "效率",
-    "拖拽",
-    "模块化"
-  ],
-  "scenario": "个人/小团队用的类 JotForm 表单搭建工具",
-  "prompt": "Design a personal form builder app that rivals JotForm: a three-column workspace — left sidebar with draggable field types (text input, textarea, checkbox, radio, dropdown, date, file upload, rating), center canvas where fields are dropped, reordered and resized, right properties panel for label, placeholder, required and validation rules; templates gallery to start from; conditional logic that shows or hides fields based on earlier answers; live preview toggle (desktop/mobile) and a responses view with a simple table; local-first storage with clear privacy wording. Modern, modular design: clean neutrals, one accent color, clear drag handles and drop indicators, fully responsive and keyboard-accessible.",
-  "prompt_zh": "表单构建器：左侧字段库拖拽到中间画布、右侧属性面板改校验与必填，模板库起步、按答案显示/隐藏字段的条件逻辑，实时预览+回收数据表，本地优先、隐私明确。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-24T08:10:00+08:00",
-  "source": "Kaushik Sarkar《Personal Form Builder App Design: Drag-and-Drop Editor》（转引 prompts.chat 全文提示词）核对改写（拖拽编辑器、模板、条件逻辑、隐私，2026-11-24）；https://www.kaushiksarkar.com/blog/personal-form-builder-app-design-drag-and-drop-editor-with-conditional-logic-mas"
-}
-```
-
-### 播客后期制作：录音进、成片出（波形剪口+章节+示范文案） (`content-podcast-postproduction`)
-
-```json
-{
-  "id": "content-podcast-postproduction",
-  "title": "播客后期制作：录音进、成片出（波形剪口+章节+示范文案）",
-  "category": "内容社交",
-  "styles": [
-    "深色",
-    "音频",
-    "工作室"
-  ],
-  "scenario": "独立播客主每周一期的后期制作：去填充词、响度归一、出成片资料包",
-  "prompt": "Design PodcastPilot, an audio production app for indie podcasters — audio production, not a video editor: upload a raw recording and get a cleaned master plus a publish kit. Episode page centers on a dark studio waveform with cut markers for detected filler words and silences over 1.2 seconds, a bulk 'Accept fillers' button, per-cut accept/reject, and loudness normalization to the show target; the right panel holds the publish kit — show notes, 8-12 chapters, 3 title options and 5 pull quotes, with a Regenerate notes button that does not re-run the audio; episode status flows upload → processing → review → published. Dark studio background, off-white text, one lime accent, mono type for timestamps, Geist-style clean interface.",
-  "prompt_zh": "播客后期制作：上传原始录音，波形上标出填充词/静音剪口可批量接受，响度归一出成片；右侧出 show notes、8-12 章节、3 个标题、5 条金句，深色录音棚风+青柠强调色。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-24T08:10:00+08:00",
-  "source": "Weekend MVP《Raw recording to polished episode — PodcastPilot》AI Prompts to Build This（项目搭建/核心功能两节）核对改写（波形剪口、填充词检测、响度归一、章节与示范文案，2026-11-24）；https://www.weekendmvp.app/ideas/ai-podcast-producer"
-}
-```
 
 ## 2026-11-24 · 公开渠道收集（AI With Ghost / Lovable Prompts）
 
 来源：两页原文均已打开核对，按统一格式改写，非逐字摘录；与正式库 61 条及待验证区去重（避开已有空状态/骨架屏、设置页、数据看板、登录页、AI 聊天等同场景条目）。本批 5 条先进待验证区，验证通过才进正式库。
 
-### 开发者工具落地页：Identity/Structure/Content/Motion/Never 五段式简报 (`landing-devtool-tracebit-brief`)
 
-```json
-{
-  "id": "landing-devtool-tracebit-brief",
-  "title": "开发者工具落地页：Identity/Structure/Content/Motion/Never 五段式简报",
-  "category": "落地页官网",
-  "styles": [
-    "深色",
-    "开发者工具",
-    "克制"
-  ],
-  "scenario": "面向后端开发者的日志搜索工具单页落地页（以 Tracebit 为示例产品）",
-  "prompt": "Build a single-page landing page for \"Tracebit\", a log search tool for backend developers. Stack: React + Tailwind CSS, one file, responsive down to 360px. IDENTITY: background #0A0A0B, text near-white at 92%, secondary text at 60%; one accent only, #FF5A1F, used for the primary CTA, one highlight per section and focus rings; font Inter, weights 400 and 600 only, JetBrains Mono for code; radius 12px; borders 1px white at 8% opacity. STRUCTURE: (1) sticky nav, wordmark left, 3 links plus accent Start free button right, adds backdrop blur and bottom border after 24px scroll; (2) left-aligned hero, headline clamp(2.75rem, 6vw, 4.75rem), tracking -0.03em, max 8 words, subline max-width 34rem at 60% opacity, primary plus ghost CTA, right side a terminal window showing 6 lines of a log query with one matched line highlighted in the accent; (3) logo row of 6 grey placeholder wordmarks at 40% opacity; (4) features as 3 rows alternating text and visual sides, each visual a bordered panel with a faint 24px grid background; (5) one large testimonial quote in display type with placeholder name clearly marked [CUSTOMER NAME]; (6) pricing with 3 tiers, middle tier elevated with accent border and Most popular tag; (7) FAQ accordion, one item open at a time, 5 questions; (8) final CTA band, then a minimal 2-row footer. CONTENT RULES: use the placeholder copy in [BRACKETS] where real content is needed; do not invent customer names, logos, numbers or reviews. MOTION: sections fade up 16px over 500ms on first entry into view, children stagger 60ms; cards lift 3px on hover; respect prefers-reduced-motion. NEVER: no gradient text, no emoji in headings, no three-icon feature row, no stock illustrations, no carousel, no more than one accent colour, no centred hero.",
-  "prompt_zh": "开发者工具落地页按 Identity/结构/文案规则/动效/Never 五段写简报：深底单强调色、左对齐大标题配终端窗口、交替特性行与三档定价，结尾用禁令兜底不跑偏成通用模板页。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-24T09:20:00+08:00",
-  "source": "AI With Ghost《How to Prompt Any AI Builder for a Landing Page That Doesn't Look AI-Generated》Tracebit 全文示例提示词核对改写（五段式结构、#0A0A0B/#FF5A1F、Inter 400/600、终端窗口、NEVER 禁令，2026-11-24）；https://aiwithghost.com/news/news-how-to-prompt-any-ai-builder-for-a-landing-page-that-doesnt-look-ai-generated-fu/"
-}
-```
-
-### 弹窗与对话框系统：三种尺寸底座+确认框+移动端底部抽屉 (`saas-modal-dialog-system`)
-
-```json
-{
-  "id": "saas-modal-dialog-system",
-  "title": "弹窗与对话框系统：三种尺寸底座+确认框+移动端底部抽屉",
-  "category": "SaaS后台",
-  "styles": [
-    "系统化",
-    "弹窗",
-    "无障碍"
-  ],
-  "scenario": "已有应用里第一次出现确认、编辑或删除弹窗之前，先统一弹窗系统",
-  "prompt": "Design one modal and dialog system for the whole app, before the first confirm, edit or delete dialog is built: a base modal in 3 sizes (small, medium, large) with a shared header, body and footer layout, plus a confirm dialog variant with a clear destructive action; shared rules for focus trapping, Escape to dismiss, click-outside behaviour, and what happens to unsaved input when the dialog closes; on mobile the same dialogs become bottom sheets. Every dialog states its purpose in the title, keeps one primary action, and returns focus to the element that opened it. Clean, calm style: neutral surfaces, one accent colour, 12px radius, subtle shadow, generous padding; no decorative illustration inside dialogs.",
-  "prompt_zh": "全应用只用一套弹窗系统：三种尺寸底座+确认框变体，统一焦点、关闭与未保存输入规则，移动端变底部抽屉，标题说清目的、只留一个主操作。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-24T09:20:00+08:00",
-  "source": "Lovable Prompts《Lovable UI prompts: 14 for screens, empty states and dashboards》Modal & Dialog Component System 卡片核对改写（三种尺寸底座、确认框、焦点/关闭/未保存规则、移动端底部抽屉，2026-11-24）；https://Lovable-prompts.com/prompts/ui-ux"
-}
-```
 
 ### 响应式导航栏：单配置模块+768px 以下抽屉+键盘无障碍 (`saas-responsive-navbar`)
 
@@ -4603,5 +4507,263 @@
  ],
  "added_at": "2026-12-09T08:05:00+08:00",
  "source": "Motion Library No.017 水面倒影（https://motion.kittenjam.com/en/fx/17/，2026-12-09 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+## 2026-12-09 · 空间收集轮次新增（公开渠道核对改写，待验证）
+
+来源：Mejba 兽医预约提示词、Taskade 诊所分诊队列、Digital Alchemy GigBook 示例、Gappsy 预订提示词第 7 条、Lovable Prompts 阅读清单条目，均已打开原文核对后按统一格式改写（阅读清单页只给摘要，正文为同类原创收集，非原作摘录）。与现有正式库及待验证区去重：避开已有宠物领养、医生预约、会议/看板等同场景条目。本轮 5 条先进待验证区，未验证，不进 prompts.json。
+
+#### 宠物医院预约与远程问诊：宠物档案锚点+疫苗倒计时 (`mobile-vet-booking-telemedicine`)
+
+```json
+{
+ "id": "mobile-vet-booking-telemedicine",
+ "title": "宠物医院预约与远程问诊：宠物档案锚点+疫苗倒计时",
+ "category": "移动端App",
+ "styles": [
+  "暖大地色",
+  "圆润字体",
+  "宠物友好"
+ ],
+ "scenario": "多门店宠物医院给焦虑的宠物主人用的预约/问诊 App",
+ "prompt": "Design a mobile app for a multi-location veterinary clinic where the pet profile is the navigation anchor, not a calendar. Home screen: a large pet card at top (photo, name, breed, age, weight, vaccination status pill), a switcher for multi-pet households, and below it three clear actions — Book a visit, Video vet, Vaccines. Booking flow: pick a reason for visit first, then a vet, then available slots with the estimated duration shown on each slot. Telemedicine screen: video call area, a pre-call symptom questionnaire with photo upload for symptoms, and plain-language explanations next to any medical term. Vaccination tracker: due and overdue badges, a countdown to the next due date, reminder toggles and a certificate download button. An emergency banner with the 24-hour hotline and nearest open clinic stays visible on every screen and is never buried in a menu. Warm earth tones — terracotta, forest green, soft gold — on a warm cream background, never clinical white; rounded friendly type at generous sizes, big tap targets, paw-print progress indicators used sparingly. It must feel caring and calm, not like a human medical portal.",
+ "prompt_zh": "宠物医院 App：以宠物档案卡为首页锚点，先选就诊原因再选医生时段，远程问诊带症状问卷与照片上传，疫苗页有到期倒计时与逾期徽章，24 小时急诊横幅常驻；陶土/森绿/柔金暖大地色配圆润字体，不做冷冰冰的人类医疗门户感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-09T09:12:00+08:00",
+ "source": "Mejba《Claude/ChatGPT Prompt to Build a Veterinary Booking & Telemedicine UI》原文核对改写（宠物档案锚点、暖大地色、疫苗倒计时、常驻急诊横幅，2026-12-09）；https://www.mejba.me/prompts/veterinary-booking-telemedicine-ui"
+}
+```
+
+#### 诊所预约分诊队列：按紧急度排序+建议时长 (`saas-clinic-triage-queue`)
+
+```json
+{
+ "id": "saas-clinic-triage-queue",
+ "title": "诊所预约分诊队列：按紧急度排序+建议时长",
+ "category": "SaaS后台",
+ "styles": [
+  "冷静医疗",
+  "队列看板",
+  "状态色克制"
+ ],
+ "scenario": "诊所/治疗机构前台处理预约申请、人工分诊排程",
+ "prompt": "Design a clinic appointment triage console for front-desk staff, built around one shared request queue instead of a plain calendar. Each incoming request shows contact details, the reason for the visit in the patient's own words, preferred times, an urgency flag, and a suggested appointment type with its duration (for example 20-minute review vs 60-minute first consultation) that a human confirms or overrides — the system suggests, a person decides. The queue sorts urgent requests to the top and shows wait time per request, with a small stat strip for median wait by urgency category so a quietly growing routine queue is visible. Provide three views of the same data: a board (New, Triaged, Booked, Seen), a table sorted by urgency with reason and wait time, and a week calendar filtered by clinician. Confirming a booking sends preparation instructions tied to the appointment type (fasting notes, what to bring, arrival time), plus a day-before reminder; a recall list surfaces patients due for review. The request form itself states plainly where to go for anything genuinely urgent — this queue is not an emergency channel. Calm clinical UI: white and soft gray surfaces, one teal accent, urgency shown with small colored dots and text labels (never color alone), tabular numbers for times and waits, dense but readable rows.",
+ "prompt_zh": "诊所分诊后台：所有预约申请进一条共享队列，按紧急度排序并显示等待时长，系统按就诊原因建议预约类型与时长、由人确认；看板/表格/按医生周历三视图，确认时自动带就诊前准备说明与复诊召回名单，白灰+一抹青绿、紧急度用色点加文字双编码。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-09T09:12:00+08:00",
+ "source": "Taskade《Sort Clinic Appointment Requests by Urgency》原文核对改写（紧急度队列、建议类型与时长、三视图、准备说明、召回名单，2026-12-09）；https://www.taskade.com/prompts/booking-and-scheduling/clinic-appointment-request-scheduler"
+}
+```
+
+#### 独立乐手 GigBook：演出/收款/歌单深色账本 (`mobile-gigbook-musician`)
+
+```json
+{
+ "id": "mobile-gigbook-musician",
+ "title": "独立乐手 GigBook：演出/收款/歌单深色账本",
+ "category": "移动端App",
+ "styles": [
+  "深色",
+  "高对比",
+  "移动优先"
+ ],
+ "scenario": "每月演 4–10 场的独立乐手在手机上管演出与收入",
+ "prompt": "Design a mobile-first gig tracker for independent musicians who play 4 to 10 shows a month. Screens: Dashboard, Gig list, Gig detail, Setlists, Settings. The dashboard leads with this month's total earnings in one huge number, then the next gig card (venue, date, load-in time, pay) and a short list of unpaid gigs with a one-tap Mark paid action. Each gig has venue, date, pay, and a status (Confirmed, Played, Paid, Cancelled) shown as a small pill; the gig list groups by month with a monthly subtotal. Setlists are ordered song lists that can be attached to a gig, with drag handles and total runtime. Bold dark mode: near-black background, one bright accent color used only for the primary action and the earnings number, strong condensed headings, high-contrast text, tabular numbers for all money. Every screen must work at 375px wide with no sideways scrolling and tap targets at least 44px, then scale up to desktop. Include honest empty states (No gigs yet — add your first show), consistent buttons, cards and form fields across screens, and no fake testimonials, fake user counts or lorem ipsum.",
+ "prompt_zh": "乐手演出账本：仪表盘以本月总收入大数字领衔，下一场演出卡与未收款一键标记，演出按月分组带小计，歌单可拖拽排序并挂到演出上；近黑深色+单一亮色强调、等宽金额数字，375px 移动优先、大触控目标。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-09T09:12:00+08:00",
+ "source": "Digital Alchemy Lovable Prompt Generator 示例 GigBook 原文核对改写（演出/收款/歌单、深色、375px 移动优先、空状态，2026-12-09）；https://digitalalchemy.dev/tools/lovable-prompt-generator"
+}
+```
+
+#### 共享办公会议室：日视图网格+会员额度 (`saas-coworking-meeting-rooms`)
+
+```json
+{
+ "id": "saas-coworking-meeting-rooms",
+ "title": "共享办公会议室：日视图网格+会员额度",
+ "category": "SaaS后台",
+ "styles": [
+  "日历网格",
+  "会员额度",
+  "清爽商务"
+ ],
+ "scenario": "共享办公空间 3 间会议室（4/8/12 人）会员与访客预订",
+ "prompt": "Design a meeting-room booking app for a coworking space with three rooms seating 4, 8 and 12 people. The main screen is a day-view grid: one column per room with its capacity in the column header, half-hour rows from 8:00 to 20:00, existing bookings filled in with the organiser name and meeting title, and free slots clearly tappable. Booking is by the half hour; selecting a range opens a small panel showing duration, who it is for, and the price logic spelled out before confirming — members get 4 free hours a month, then $15/hour, non-members pay $25/hour by card — with the member's remaining free allowance shown as a progress bar (for example 2.5 of 4 hours used). Members can cancel up to one hour before; after that the cancel button explains why it is disabled instead of just greying out. A date strip on top switches days, and a My bookings list shows upcoming reservations with room, time and cost. Clean business style: white background, hairline grid lines, one indigo accent for the selected range and primary button, booked blocks in soft gray with the organiser's initials, tabular numbers for times and prices, and a compact layout that still works on a phone at the room door.",
+ "prompt_zh": "共享办公会议室预订：日视图网格三列对应 4/8/12 人会议室、半小时一行，已订块显示组织者，选时段时先讲清会员每月 4 小时免费额度（带用量进度条）与访客价，提前 1 小时可取消；白底细网格线+单一靛蓝强调、等宽时间价格。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-09T09:12:00+08:00",
+ "source": "Gappsy《Booking App Prompts》第 7 条 Meeting room hire at a coworking space 原文核对改写（3 间会议室、会员额度、日视图网格、取消规则，2026-12-09）；https://www.gappsy.com/prompts/booking-app/"
+}
+```
+
+#### 私人阅读清单：粘贴链接收藏+放弃状态+每周重温 (`content-reading-list-tracker`)
+
+```json
+{
+ "id": "content-reading-list-tracker",
+ "title": "私人阅读清单：粘贴链接收藏+放弃状态+每周重温",
+ "category": "效率工具",
+ "styles": [
+  "极简",
+  "编辑风",
+  "单栏列表"
+ ],
+ "scenario": "个人稍后读清单，想对抗囤积不读",
+ "prompt": "Design a private reading-list tracker that fights hoarding instead of encouraging it. Adding is one field: paste a URL and the title, site name and estimated read time fill in automatically. The list is a single calm column grouped by status — To read, Reading, Finished, Abandoned — where Abandoned is a first-class, guilt-free status with its own quiet section, not a delete. Finishing an item asks for one line: your takeaway, shown under the title in italic. Once a week a Weekly pick card at the top resurfaces 3 stale items (saved over a month ago, still unread) with Read now or Let it go actions, so old saves get a decision instead of sinking. Each row shows title, source, read time, saved date and a subtle age indicator that warms as an item gets stale; search and a source filter sit above the list. Editorial minimal style: warm paper background, serif display for titles, small caps muted labels for metadata, hairline dividers instead of cards, one restrained accent for the weekly pick, generous line height, and a small stats line (finished this month, average days to finish) in tabular numbers. No streaks, no badges, no social feed — it is a private tool.",
+ "prompt_zh": "私人阅读清单：粘贴链接自动补标题/来源/阅读时长，按待读/在读/读完/放弃分组且放弃是无负担的正式状态，读完要写一句收获，每周卡片捞回 3 篇积压旧文逼你做决定；暖纸底+衬线标题+细分隔线的编辑极简风，无打卡无徽章。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-09T09:12:00+08:00",
+ "source": "Lovable Prompts《App Builder Prompts》Reading List Tracker 条目核对改写（粘贴 URL 抓标题、放弃状态、读完写收获、每周捞 3 篇积压，2026-12-09；页面只给条目摘要，提示词正文为同类原创收集，非原作摘录）；https://lovable-prompts.com/prompts/app-builder"
+}
+```
+
+## 2026-12-10 · Motion Library 收集（5 条进待验证区）
+
+来源：Motion Library 英文详情页（https://motion.kittenjam.com/en/fx/16/、/fx/15/、/fx/14/、/fx/13/、/fx/12/，2026-12-10 打开详情页核对 AI prompt 英文原文，照录；五页均注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理，预览为复刻；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）。与正式库 125 条 + 待验证区逐一去重：環形文字与 ml-rotating-words 圓環換字不同（双环整圈旋转 vs 圆环内换词）、漸層流動与 ml-aurora-gradient 流動光暈不同（字内渐变流动 vs 背景光晕）、亂碼解碼与 ml-shuffle-letters 字母洗牌不同（乱码解码成正文 vs 字母重排）、放大鏡与 ml-spotlight-grid 聚光網格不同（镜内放大变色 vs 聚光照亮网格），多米諾骨牌字无同类。5 条均为动效类、无来源视频，按旧法生成验证；本轮验证额度已用满，5 条留待后续轮次。added_at 统一记本轮时间 2026-12-10T08:05:00+08:00。候选：No.011 留待下轮。
+
+#### Motion Library：環形文字 Circle Text (`ml-circle-text`)
+
+```json
+{
+ "id": "ml-circle-text",
+ "title": "Motion Library：環形文字 Circle Text",
+ "category": "细节优化",
+ "styles": [
+  "动效",
+  "文字",
+  "循环"
+ ],
+ "scenario": "Logo/品牌装饰：双环文字反向旋转",
+ "prompt": "Two rings of text: the outer ring turns slowly clockwise and the inner ring faster counterclockwise, each in a different tone. About 9 s per turn for the outer ring and 6 s for the inner, a hypnotic logo feel.",
+ "prompt_zh": "双环文字：外环约 9 秒一圈顺时针慢转、内环约 6 秒一圈逆时针快转，两环不同色调，催眠感的 Logo 氛围。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-10T08:05:00+08:00",
+ "source": "Motion Library No.016（https://motion.kittenjam.com/en/fx/16/，2026-12-10 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：漸層流動 Gradient Flow (`ml-gradient-flow`)
+
+```json
+{
+ "id": "ml-gradient-flow",
+ "title": "Motion Library：漸層流動 Gradient Flow",
+ "category": "细节优化",
+ "styles": [
+  "动效",
+  "文字",
+  "渐变"
+ ],
+ "scenario": "大标题/Hero：渐变在字内流动",
+ "prompt": "The text is filled with a multi-color gradient that keeps flowing from left to right inside the letters. Big bold type, about 3 s per cycle, a stylish headline.",
+ "prompt_zh": "文字填充多色渐变并在字内持续从左向右流动，大号粗体、约 3 秒一个循环，时髦大标题感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-10T08:05:00+08:00",
+ "source": "Motion Library No.015（https://motion.kittenjam.com/en/fx/15/，2026-12-10 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：多米諾骨牌字 Domino Letters (`ml-domino-letters`)
+
+```json
+{
+ "id": "ml-domino-letters",
+ "title": "Motion Library：多米諾骨牌字 Domino Letters",
+ "category": "细节优化",
+ "styles": [
+  "动效",
+  "文字",
+  "幽默"
+ ],
+ "scenario": "强调/退场：字母像骨牌依次倒下",
+ "prompt": "Pivoting on their bottom-right corner, letters fall to the right one after another by about 72°, toppling like dominoes, then stand back up together after a pause. A floor line sits under the text. About 3.2 s per loop.",
+ "prompt_zh": "字母以右下角为轴依次向右倒约 72°，像多米诺骨牌连锁倒下，停顿后一起站回；文字下方有一条地面线，约 3.2 秒一个循环。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-10T08:05:00+08:00",
+ "source": "Motion Library No.014（https://motion.kittenjam.com/en/fx/14/，2026-12-10 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：亂碼解碼 Scramble Decode (`ml-scramble-decode`)
+
+```json
+{
+ "id": "ml-scramble-decode",
+ "title": "Motion Library：亂碼解碼 Scramble Decode",
+ "category": "细节优化",
+ "styles": [
+  "动效",
+  "文字",
+  "科幻"
+ ],
+ "scenario": "大标题/数据入场：乱码逐字解码成正文",
+ "prompt": "The text starts as constantly changing gibberish (katakana, symbols, numbers), then decodes letter by letter from left to right into the real text in the accent color; it holds, then starts over. Pixel bitmap font, a hacker sci-fi feel.",
+ "prompt_zh": "文字先是不断变化的乱码（片假名/符号/数字），再从左到右逐字解码成强调色的正文，停留后重来；像素点阵字体，黑客科幻感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-10T08:05:00+08:00",
+ "source": "Motion Library No.013（https://motion.kittenjam.com/en/fx/13/，2026-12-10 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+#### Motion Library：放大鏡 Magnifier Lens (`ml-magnifier-lens`)
+
+```json
+{
+ "id": "ml-magnifier-lens",
+ "title": "Motion Library：放大鏡 Magnifier Lens",
+ "category": "细节优化",
+ "styles": [
+  "动效",
+  "文字",
+  "强调"
+ ],
+ "scenario": "讲解/发现感：放大镜在文字上来回扫",
+ "prompt": "A round magnifying glass with a handle moves back and forth over the text; inside the lens the text is enlarged about 1.5× and switches to the accent color, while text outside the lens is faded. About 6 s back and forth, an explainer / discovery feel.",
+ "prompt_zh": "带柄圆形放大镜在文字上来回移动，镜内文字放大约 1.5 倍并变强调色，镜外文字淡化；约 6 秒往返，讲解/发现感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-10T08:05:00+08:00",
+ "source": "Motion Library No.012（https://motion.kittenjam.com/en/fx/12/，2026-12-10 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
 }
 ```

@@ -255,3 +255,39 @@ Design a lightweight e-signature tool for freelancers who send a handful of cont
 ```
 
 **中文说明**：轻量电子签名：上传 PDF 后拖签名/日期字段到预览上，签署人列表带已发送/已查看/已签署状态；对方签署页只留合同预览+高亮字段+一个大签署按钮，Notion/Linear 式冷静清晰。
+
+## 在线表单构建器：拖拽字段+条件逻辑 (`saas-form-builder`)
+
+![生成验证效果图](../previews/saas-form-builder.png)
+
+生成验证：✅ 2026-12-10 通过 — 三栏工作区齐全：左字段库（文本/复选/单选/下拉/日期/上传/评分带拖拽柄）、中画布联系表单带插入虚线与 Drop field here、右属性面板（Label/Placeholder/Required 开关/校验规则/选项），顶栏 Templates/Conditional Logic/Live Preview/Responses 与 Desktop/移动切换均出现。小瑕疵：Textarea 拼作 Tareava、placeholder 拼作 placelolder。
+
+- 风格：效率 / 拖拽 / 模块化
+- 场景：个人/小团队用的类 JotForm 表单搭建工具
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a personal form builder app that rivals JotForm: a three-column workspace — left sidebar with draggable field types (text input, textarea, checkbox, radio, dropdown, date, file upload, rating), center canvas where fields are dropped, reordered and resized, right properties panel for label, placeholder, required and validation rules; templates gallery to start from; conditional logic that shows or hides fields based on earlier answers; live preview toggle (desktop/mobile) and a responses view with a simple table; local-first storage with clear privacy wording. Modern, modular design: clean neutrals, one accent color, clear drag handles and drop indicators, fully responsive and keyboard-accessible.
+```
+
+**中文说明**：表单构建器：左侧字段库拖拽到中间画布、右侧属性面板改校验与必填，模板库起步、按答案显示/隐藏字段的条件逻辑，实时预览+回收数据表，本地优先、隐私明确。
+
+## 弹窗与对话框系统：三种尺寸底座+确认框+移动端底部抽屉 (`saas-modal-dialog-system`)
+
+![生成验证效果图](../previews/saas-modal-dialog-system.png)
+
+生成验证：✅ 2026-12-10 通过 — 三种尺寸底座并排展示（Small/Medium/Large，各带 Purpose 标题、关闭钮、Cancel+单一主按钮），Confirm Dialog 带红色 Delete 破坏性操作，Mobile Bottom Sheet 带拖拽柄与开关项；中性底、12px 圆角、柔和阴影，无装饰插画。无可见瑕疵。
+
+- 风格：系统化 / 弹窗 / 无障碍
+- 场景：已有应用里第一次出现确认、编辑或删除弹窗之前，先统一弹窗系统
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design one modal and dialog system for the whole app, before the first confirm, edit or delete dialog is built: a base modal in 3 sizes (small, medium, large) with a shared header, body and footer layout, plus a confirm dialog variant with a clear destructive action; shared rules for focus trapping, Escape to dismiss, click-outside behaviour, and what happens to unsaved input when the dialog closes; on mobile the same dialogs become bottom sheets. Every dialog states its purpose in the title, keeps one primary action, and returns focus to the element that opened it. Clean, calm style: neutral surfaces, one accent colour, 12px radius, subtle shadow, generous padding; no decorative illustration inside dialogs.
+```
+
+**中文说明**：全应用只用一套弹窗系统：三种尺寸底座+确认框变体，统一焦点、关闭与未保存输入规则，移动端变底部抽屉，标题说清目的、只留一个主操作。

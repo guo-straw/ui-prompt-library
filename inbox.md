@@ -624,109 +624,9 @@
 
 
 
-### 响应式导航栏：单配置模块+768px 以下抽屉+键盘无障碍 (`saas-responsive-navbar`)
-
-```json
-{
-  "id": "saas-responsive-navbar",
-  "title": "响应式导航栏：单配置模块+768px 以下抽屉+键盘无障碍",
-  "category": "SaaS后台",
-  "styles": [
-    "导航",
-    "响应式",
-    "无障碍"
-  ],
-  "scenario": "新项目先搭的页面框架：服务端渲染导航，之后所有功能页继承它",
-  "prompt": "Build a responsive navbar for a web app from one config module, as the first piece of the app shell before any feature screen: desktop shows the logo left, navigation links centre and user actions right, with the active page shown by underline and heavier weight; below 768px it becomes a mobile Sheet drawer with the same links and actions; the navbar is server-rendered, sticky, and fully keyboard and screen-reader accessible with visible focus states and proper aria labels. Clean minimal style: neutral background, one accent colour, 8px spacing grid, 48px bar height on desktop; no hamburger on desktop, no duplicated navigation in the footer.",
-  "prompt_zh": "先搭响应式导航再做功能页：单配置模块驱动桌面导航与 768px 以下抽屉，当前页以下划线+加粗标示，全键盘与读屏无障碍。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-24T09:20:00+08:00",
-  "source": "Lovable Prompts《Lovable UI prompts: 14 for screens, empty states and dashboards》Responsive Navbar Builder 卡片核对改写（单配置模块、768px 以下 Sheet、当前态下划线+加粗、键盘与读屏支持，2026-11-24）；https://Lovable-prompts.com/prompts/ui-ux"
-}
-```
-
-### 文件上传+打标签：拖拽上传、五种文件状态、可检索标签库 (`saas-file-upload-tagging`)
-
-```json
-{
-  "id": "saas-file-upload-tagging",
-  "title": "文件上传+打标签：拖拽上传、五种文件状态、可检索标签库",
-  "category": "SaaS后台",
-  "styles": [
-    "文件",
-    "拖拽",
-    "标签"
-  ],
-  "scenario": "用户把自己的文件带进应用的个人资料库/素材库",
-  "prompt": "Design a file upload and tagging UI for a personal library: drag-and-drop uploads into a private per-user bucket, with five named file states shown clearly — queued, uploading with progress, processing, ready, and failed with a retry action; server-side checks for file type and size with plain-language error messages; after upload, files get normalised tags from a shared tag list so the library can be filtered by tag, type and date; a list view shows thumbnail, name, size, upload date and tags, with search across file names and tags. Clean, calm style: neutral surfaces, one accent colour, clear drop zone with a dashed border, generous spacing; no fake sample files.",
-  "prompt_zh": "文件上传加标签：拖拽进个人私有空间，五种状态（排队/上传中/处理中/就绪/失败可重试）一目了然，服务端校验类型大小，统一标签库供筛选检索。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-24T09:20:00+08:00",
-  "source": "Lovable Prompts《Lovable UI prompts: 14 for screens, empty states and dashboards》File Upload + Tagging UI 卡片核对改写（拖拽上传、私有空间、五种文件状态、服务端类型大小校验、规范化标签筛选，2026-11-24）；https://Lovable-prompts.com/prompts/ui-ux"
-}
-```
-
-### SEO 元标签编辑器：导入站点地图+实时搜索结果预览+重复标记 (`saas-seo-meta-editor`)
-
-```json
-{
-  "id": "saas-seo-meta-editor",
-  "title": "SEO 元标签编辑器：导入站点地图+实时搜索结果预览+重复标记",
-  "category": "SaaS后台",
-  "styles": [
-    "SEO",
-    "编辑器",
-    "效率"
-  ],
-  "scenario": "上线前给待发布页面写标题与描述的内部工具",
-  "prompt": "Design an internal SEO meta tag editor for page titles and meta descriptions: import pages from a sitemap, edit title and description per page with live character and pixel-width clipping shown against a realistic search-result preview; flag duplicate titles and descriptions across pages, warn when a title is too long or too short, and keep a revision history per page so earlier versions can be restored; export the finished set as CSV or JSON. Clean, efficient style: two-column layout with the page list left and the editor plus live preview right, neutral surfaces, one accent colour, mono type for pixel counts, clear save state; no invented rankings or traffic numbers.",
-  "prompt_zh": "SEO 元标签内部编辑器：导入站点地图逐页改标题描述，实时搜索结果预览+像素宽度截断提示，重复标题标记、可回滚修订历史，导出 CSV/JSON。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-24T09:20:00+08:00",
-  "source": "Lovable Prompts《Lovable UI prompts: 14 for screens, empty states and dashboards》SEO Meta Tag Generator UI 卡片核对改写（站点地图导入、实时搜索结果预览、像素宽度截断、重复标记、修订历史、CSV/JSON 导出，2026-11-24）；https://Lovable-prompts.com/prompts/ui-ux"
-}
-```
-
 ## 2026-11-25 · 公开渠道收集（Lovable Prompts / VibeFather / DocsBot / Taskade / Vibecode）
 
 来源：五页原文均已打开核对，按统一格式改写，非逐字摘录；与正式库 65 条及待验证区去重（客服工单、婚礼邀请、儿童早教、面试安排、学生规划均为库里没有的新场景；学生规划与待验证区单日程/单番茄钟条目场景不同，已在来源行注明）。本批 5 条先进待验证区，验证通过才进正式库。
-
-### 客服工单系统：表单+邮件进线、四态流转、一键认领 (`saas-support-ticketing`)
-
-```json
-{
- "id": "saas-support-ticketing",
- "title": "客服工单系统：表单+邮件进线、四态流转、一键认领",
- "category": "SaaS后台",
- "styles": [
-  "客服",
-  "工单",
-  "系统化"
- ],
- "scenario": "2-15 人客服团队处理来自表单与邮件的客户请求，需要每单有人负责、不丢失时",
- "prompt": "Build a customer support ticketing tool for a team of 2 to 15 agents. Intake: requests arrive from a web form and a forwarded email address and become tickets with a status and an owner — no request gets lost between agents. Lifecycle: new, open, waiting on customer, resolved; replying changes status automatically and waiting on customer pauses the response clock; replying to a resolved ticket reopens it. Assignment: one owner per ticket, an unassigned queue visible to all, one-click Claim. Replies and internal notes: replies email the requester; internal notes render in a separate yellow block and can never be sent to the requester. Metrics: first-response and resolution time per agent and overall, with a soft target per priority highlighted on breach. Clean, calm style: neutral surfaces, one accent colour, clear status chips, generous spacing; the ticket list, the ticket detail with its reply thread, and the metrics view must all read from the same ticket records.",
- "prompt_zh": "客服工单系统：表单与邮件进线自动成单、新建/处理中/等客户/已解决四态流转、一单一人+待认领队列一键认领、内部备注黄色块永不外发、首响与解决时长按优先级设目标并标出超期。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-25T08:15:00+08:00",
- "source": "Lovable Prompts《Lovable App Builder Prompts: 30 Full Apps and the Best Practices》Customer Support Ticketing Tool 卡片核对改写（表单+邮件进线、四态流转、一键认领、内部备注不外发、首响/解决时长指标，2026-11-25）；https://Lovable-prompts.com/prompts/app-builder"
-}
-```
 
 ### 婚礼邀请与 RSVP 单页：象牙底+衬线名+倒计时+四章故事 (`landing-wedding-rsvp`)
 
@@ -4765,5 +4665,289 @@
  ],
  "added_at": "2026-12-10T08:05:00+08:00",
  "source": "Motion Library No.012（https://motion.kittenjam.com/en/fx/12/，2026-12-10 打开详情页核对 AI prompt 英文原文，照录；页面注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
+}
+```
+
+## 2026-12-10 · 空间收集轮次新增（公开渠道同类收集，待验证）
+
+来源核对：6 条均于 2026-12-10 经 web 搜索核对公开渠道主题要点（VibeFather/Nasaq 功能开关、JustFigma/Levelrail 状态页、Mythex/VibeFather 闪卡、Irshad/Behance 洗衣取送、OpenDesign 展览微站、Skill.Fish/Persona 焦点无障碍），只按主题原创改写，标注「同类收集，非原作摘录」，未逐字摘录来源提示词。去重：与正式库及待验证区既有 id/场景+风格均不重复（功能开关/状态页为库内未有 SaaS 场景；闪卡区别于语言学习与课程播放；洗衣区别于家政预约与外卖配送；展览微站区别于作品集与婚礼 RSVP；键盘焦点区别于对比度无障碍 detail-contrast-a11y，是焦点环与焦点管理专项）。6 条均无来源视频，按旧法生成验证；本轮只进待验证区，不写 prompts.json。added_at 统一记本轮时间 2026-12-10T09:12:17+08:00。
+
+#### 功能开关灰度发布控制台 (`saas-feature-flag-console`)
+
+```json
+{
+ "id": "saas-feature-flag-console",
+ "title": "功能开关灰度发布控制台",
+ "category": "SaaS后台",
+ "styles": [
+  "开发者工具",
+  "高密度",
+  "深色侧边栏"
+ ],
+ "scenario": "发布工程：按环境灰度、定向规则与一键熔断",
+ "prompt": "Design a feature-flag rollout console for a release-engineering team, 1440px desktop. Dark obsidian left rail (Flags, Segments, Audit, Settings); main area splits into a flag inventory list and a rollout inspector. Each flag row: monospace key chip (e.g. checkout_v2), environment badges color-coded by risk (Production crimson, Staging amber, Development indigo), rollout percentage bar with tabular numbers, a 14-day evaluation sparkline, last-changed-by avatar and time. Inspector tabs: Environments (one switch + percentage slider per environment, slider commits on release, not on every drag step), Targeting (ordered rule builder — region / plan tier / beta cohort, first match wins, each rule serves a named variant), Variants (weights that must sum to 100%, with a live split bar), History (audit timeline). A guarded Kill switch button in the header: clicking opens a confirmation modal requiring a reason, then a danger banner with Restore replaces it. Production toggles always confirm before applying. Light canvas #F4F6FA, white panels, 8px card radius, indigo #4F46E5 primary, JetBrains Mono for keys/percentages/JSON, Inter for UI text, an SDK evaluation sandbox panel showing syntax-tinted JSON resolution trace. No gradients, no decorative illustration.",
+ "prompt_zh": "发布工程控制台：深色侧栏+开关清单/灰度检查器双栏，环境按风险配色、百分比滑杆松手才生效、定向规则首条命中、变体权重和为100%、熔断需填原因并可恢复。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-10T09:12:17+08:00",
+ "source": "同类收集，非原作摘录：VibeFather《Feature Flag Rollout Control Console》模板页与 Nasaq FeatureFlagDetail 文档（环境开关/滑杆、定向规则、变体权重、熔断填原因、审计历史，2026-12-10 搜索核对主题要点后原创改写）；https://vibefather.ai/templates/feature-flag-rollout-control-console ；https://docs.nasaqui.com/components/feature-flag-detail"
+}
+```
+
+#### 公开服务状态页（事故时间线） (`saas-status-page-public`)
+
+```json
+{
+ "id": "saas-status-page-public",
+ "title": "公开服务状态页（事故时间线）",
+ "category": "SaaS后台",
+ "styles": [
+  "极简",
+  "可信赖",
+  "状态色"
+ ],
+ "scenario": "SaaS 对外状态页：组件健康、90 天可用率与事故更新",
+ "prompt": "Design a public status page for a SaaS product, single column max-width 880px, calm and trustworthy, works in light and dark mode. Top: product logo left, Subscribe button right (email / RSS / webhook choices in a small popover). Below, one overall banner whose color and wording reflect the worst component state — 'All systems operational' green, degraded amber, partial outage orange, major outage red, maintenance blue — and it must never claim all-clear while an incident is open. Component groups (API, Dashboard, Webhooks, File exports) each row: name, current status written as text next to its colored dot (never color alone), 90 daily uptime bars (one bar per day, worst-incident color that day, blue for maintenance, grey for no data) with hover tooltip showing date and level, and the 90-day uptime percentage in tabular numbers underneath. Active incident card: title, impact badge, started time and live duration, then a vertical timeline of updates in order — Investigating, Identified, Monitoring, Resolved — each timestamped in UTC with relative time. Scheduled maintenance gets its own separate section so planned work never reads as an outage. Footer: past-incidents archive link, RSS and status.json links. Semantic status color tokens, 1px borders instead of shadows, generous whitespace, no marketing copy, no charts beyond the uptime bars.",
+ "prompt_zh": "对外状态页：顶部订阅入口、最差组件决定横幅文案、组件行带90天可用率条（状态必有文字不只靠颜色）、事故按排查→定位→监控→恢复时间线、维护单独分区。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-10T09:12:17+08:00",
+ "source": "同类收集，非原作摘录：JustFigma《Customer Incident Status Page UI》与 Levelrail 公开状态页文档（组件分组、90 天条、事故四阶段、维护分区、状态文字+颜色双编码，2026-12-10 搜索核对主题要点后原创改写）；https://justfigma.com/designing-customer-incident-status-page-and-communication-ui-in-figma/ ；https://docs.levelrail.com/status-page"
+}
+```
+
+#### 间隔重复闪卡复习 (`edu-flashcard-review`)
+
+```json
+{
+ "id": "edu-flashcard-review",
+ "title": "间隔重复闪卡复习",
+ "category": "在线教育",
+ "styles": [
+  "纸卡质感",
+  "暖色",
+  "专注"
+ ],
+ "scenario": "背单词/备考：翻卡自评四档与今日到期队列",
+ "prompt": "Design a spaced-repetition flashcard review app, phone-first (390px) with a warm paper-card feel: cream canvas #FAF9F5, white cards, one terracotta accent, Fraunces for card fronts and Plus Jakarta Sans for UI. Home: deck list where each deck shows cards due today as a bold count, a daily-goal progress ring, and a 28-day consistency heatmap. Review screen is the hero: a large card that flips in 3D (preserve-3d, backface-visibility) on tap or Spacebar — front shows the word/question with a small pronunciation speaker button, back shows answer, example sentence and a muted hint line. Before flipping, only one 'Show answer' button; after flipping, four big rating buttons in a row — Again / Hard / Good / Easy — each labeled with the real next interval it will schedule (e.g. <10m, 1d, 3d, 7d) computed from SM-2-style rules, color-coded from red to green but always with text labels. Top bar: session progress (12/40), remaining new vs review counts, close button. Keyboard: 1-4 rate, Space flips. Under prefers-reduced-motion the flip becomes an instant crossfade. Empty state when nothing is due: calm illustration-free message with tomorrow's due count and a 'study ahead' secondary button. No fake phone frame, no gamified confetti.",
+ "prompt_zh": "暖纸卡风闪卡复习：牌组列表带今日到期数与目标环，3D翻卡后四档自评按钮各自标真实下次间隔，键盘1-4评分，减少动效时翻卡改淡入淡出。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-10T09:12:17+08:00",
+ "source": "同类收集，非原作摘录：Mythex《How to Build a Flashcard App》与 VibeFather《Flashcard Language Learning App》模板页（四档评分与间隔、到期队列、3D 翻卡、目标环/热力图、reduced-motion 降级，2026-12-10 搜索核对主题要点后原创改写）；https://mythex.ai/guides/how-to-build-a-flashcard-app ；https://vibefather.ai/templates/flashcard-language-learning-app"
+}
+```
+
+#### 洗衣上门取送 App (`mobile-laundry-pickup`)
+
+```json
+{
+ "id": "mobile-laundry-pickup",
+ "title": "洗衣上门取送 App",
+ "category": "移动端App",
+ "styles": [
+  "清新蓝",
+  "圆角卡片",
+  "服务型"
+ ],
+ "scenario": "O2O 洗衣：选服务、按件计价、预约取送时段",
+ "prompt": "Design a laundry pickup-and-delivery app home + booking flow, 390px mobile, fresh service look: clear blue #51A7D9 primary, warm yellow #FFCA42 only for offers/badges, pale blue-white surfaces #F4FBFF, Poppins, rounded 16px cards, generous whitespace. Home: greeting + current address row, a live order status card when an order is in progress (Picked up → Washing → Out for delivery stepper with ETA), service category tiles (Wash & Fold per-kg, Dry Clean per-item, Ironing, Shoe Care) each with starting price, and nearby providers with rating, turnaround time and distance. Booking is one decision per step with a persistent progress header (Service → Items → Schedule → Pay): item picker with quantity steppers and per-item prices (shirt, suit, dress, duvet), a sticky basket bar showing item count and running total in tabular numbers; schedule step offers pickup and delivery date chips plus 2-hour time-slot grid, with unavailable slots visibly disabled and a note when express 24h is chosen (+40% fee shown inline); special-instructions field with quick chips (stain treatment, fragrance-free, fold vs hang). Price summary always itemized — service, express fee, delivery, discount — never a single mystery total. Bottom tab bar: Home, Orders, Offers, Profile. Every primary action is one full-width button; no carousel banners.",
+ "prompt_zh": "清新蓝洗衣取送：首页带在途订单步进卡与服务类目价，预约四步一屏一决策，按件计价+常驻购物篮总价，取送时段网格、加急费明示、费用逐项拆分。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor",
+  "即梦"
+ ],
+ "added_at": "2026-12-10T09:12:17+08:00",
+ "source": "同类收集，非原作摘录：Irshad《Laundry App》案例页与 Behance《Laundry Service App UI Design》（服务/按件/取送/支付分步、蓝黄配色、状态追踪、特殊说明，2026-12-10 搜索核对主题要点后原创改写）；https://www.byirshad.com/case-study/laundry-app-design.html ；https://www.behance.net/gallery/170819147/Laundry-Service-App-UI-Design"
+}
+```
+
+#### 美术馆展览微站 (`landing-exhibition-microsite`)
+
+```json
+{
+ "id": "landing-exhibition-microsite",
+ "title": "美术馆展览微站",
+ "category": "落地页官网",
+ "styles": [
+  "编辑排版",
+  "暖奶油色",
+  "安静"
+ ],
+ "scenario": "展览专题页：策展叙事、重点作品与参观信息",
+ "prompt": "Design an exhibition microsite for a small museum show, editorial and quiet: warm cream background, muted olive and terracotta accents, a serif display face for the exhibition title paired with a neutral sans for captions, calm vertical rhythm with large section spacing. Hero: exhibition title set huge across two lines, dates and venue in a small caps meta row, one full-bleed artwork image with its caption and credit line attached directly beneath (title, artist, year, medium) — credits never separated from images. Then a short curatorial statement in a narrow 640px column, visually distinct from factual details. Featured works: an asymmetric grid keeping each photograph at its original aspect ratio (no forced cropping), each with title/year/medium caption and a one-line curatorial note in italic. Visiting section as a plain fact table: opening hours, ticket prices, address, transport, accessibility notes, last-entry time — scannable in five seconds. A curator credits block and a simple 'Plan your visit' button that scrolls to the visiting table. No autoplay video, no parallax, no ticket-sales urgency badges; images carry descriptive alt text and captions stay readable at 390px.",
+ "prompt_zh": "安静编辑风展览微站：奶油底+橄榄/陶土色，巨字标题配全幅作品且图注署名紧贴图片，作品网格保留原比例，参观信息做成五秒可扫的事实表。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-10T09:12:17+08:00",
+ "source": "同类收集，非原作摘录：OpenDesign《Exhibition Microsite Design Prompt》（展览概念/重点作品/参观信息/策展署名、暖奶油+橄榄+陶土、图注与版权紧贴作品，2026-12-10 搜索核对主题要点后原创改写）；https://open-design.ai/prompts/exhibition-microsite/"
+}
+```
+
+#### 键盘焦点环细节（focus-visible） (`detail-keyboard-focus-visible`)
+
+```json
+{
+ "id": "detail-keyboard-focus-visible",
+ "title": "键盘焦点环细节（focus-visible）",
+ "category": "细节优化",
+ "styles": [
+  "无障碍",
+  "细节",
+  "系统级"
+ ],
+ "scenario": "给已有界面补齐键盘导航：焦点可见、顺序合理、关闭回焦",
+ "prompt": "Refine this interface for keyboard users without changing its visual design. Define the focus indicator once, globally: every focusable element gets the same :focus-visible style — a 2px solid outline in the accent color with 2px offset, following the element's border-radius, never removed for cleanliness and never shown on mouse click. Audit the tab order so it follows the visual reading order; add a skip-to-content link as the first tab stop. Menus, listboxes and tab bars: arrow keys move within the widget, Home/End jump to first/last, Escape closes the top layer, and closing any menu, dialog or sheet returns focus to the element that opened it. Modal dialogs trap focus while open; non-modal panels must not. Sticky headers must never obscure the focused element (scroll-margin-top on focus targets). Touch targets at least 44x44px on mobile and 24px minimum on desktop — expand the hit area invisibly when the visual control is smaller. Tooltips and popovers open on focus, not hover only; nothing essential is hover-only. Respect prefers-reduced-motion: transitions collapse to instant state changes at the token level, keeping every state change but removing travel. Verify with a keyboard-only pass through the main task and report any stop where focus is invisible, trapped or lost.",
+ "prompt_zh": "不改视觉只补键盘体验：全局统一2px焦点环（仅键盘触发）、Tab顺序贴合视觉、菜单方向键与Esc、弹窗关后回焦、粘性头不遮焦点、触控区≥44px、减少动效时只留状态变化。",
+ "tools": [
+  "Cursor",
+  "v0",
+  "Lovable"
+ ],
+ "added_at": "2026-12-10T09:12:17+08:00",
+ "source": "同类收集，非原作摘录：Skill.Fish《UI/UX Accessibility & Performance Guidelines》与 Persona Design System 无障碍页（focus-visible 全局定义、焦点管理/回焦、目标尺寸、reduced-motion 令牌级降级，2026-12-10 搜索核对主题要点后原创改写）；https://www.skill.fish/skill/ui-ux-accessibility-performance-guidelines ；https://pds.withpersona.com/foundations/accessibility"
+}
+```
+
+## 2026-12-11 · Motion Library 收集（5 条进待验证区）
+
+来源：Motion Library 英文详情页（https://motion.kittenjam.com/en/fx/11/、/fx/10/、/fx/9/、/fx/7/、/fx/6/，2026-12-11 打开详情页核对 AI prompt 英文原文，照录；五页均注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads），名称与描述来自原作者整理，预览为复刻；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考；中文详情页 /zh/fx/N/ 均返回 404，本批标题为英文名直译）。与正式库 129 条 + 待验证区逐一去重：字母雨与正式库 wearable-watchface-matrix（Matrix 数字雨表盘）不同（整块背景假名雨柱、无表盘信息）、定格抖動与待验证区 ml-jitter-settle（抖動平復，抖动后落定的入场）不同（本条为持续逐帧跳变的 idle loop）、波浪字与待验证区 ml-elastic-wave（彈性波浪拉伸，文字整体拉伸）不同（本条逐字依次起伏+左右轻摆、双色交替）、萬花筒文字与待验证区 ml-text-spiral（文字螺旋）不同（本条同一词 12 份放射状花形排列、整体慢转+各自呼吸）、心跳脈衝与待验证区 ml-pulse-grid（脈動格子，8×4 格子脉动）不同（本条为文字本身心跳式两次缩放+同心涟漪）；另 No.008 倒數砸落 Number Slam 已于 2026-11-30 收过（ml-number-slam），本轮跳过、改收 No.006。5 条均为动效类、无来源视频，按旧法生成验证；本轮验证额度已用满，5 条留待后续轮次。added_at 统一记本轮时间 2026-12-11T08:05:00+08:00。候选：No.005 留待下轮。
+
+#### Motion Library：字母雨 Letter Rain (`ml-letter-rain`)
+
+```json
+{
+ "id": "ml-letter-rain",
+ "title": "Motion Library：字母雨 Letter Rain",
+ "category": "细节优化",
+ "styles": [
+  "背景",
+  "动效",
+  "幻想"
+ ],
+ "scenario": "页面需要幻想氛围背景装饰、整块假名雨持续下落时",
+ "prompt": "The whole block's background is filled with vertical columns of kana characters falling continuously like rain, each column at its own speed (about 3–5 s to fall); a few columns use the accent color and the rest a low-contrast tone. A fantasy background.",
+ "prompt_zh": "字母雨：整块背景竖排假名雨柱持续下落、各列速度不同、少数强调色、约 3–5 秒一落，幻想氛围背景。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-11T08:05:00+08:00",
+ "source": "Motion Library No.011 字母雨 Letter Rain（https://motion.kittenjam.com/en/fx/11/，2026-12-11 打开英文详情页核对 AI prompt 英文原文，照录；该页注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads）；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考；中文详情页 /zh/fx/11/ 返回 404，标题为英文名直译）"
+}
+```
+
+#### Motion Library：定格抖動 Stop Motion (`ml-stop-motion`)
+
+```json
+{
+ "id": "ml-stop-motion",
+ "title": "Motion Library：定格抖動 Stop Motion",
+ "category": "细节优化",
+ "styles": [
+  "文字",
+  "动效",
+  "手作"
+ ],
+ "scenario": "标题想带手作玩具感的逐帧抖动时",
+ "prompt": "Each letter jitters and rotates slightly at random in discrete frame-by-frame jumps (like stop-motion, no smooth transitions), each on its own rhythm. About a 0.9 s loop, handmade and toy-like.",
+ "prompt_zh": "定格抖動：每个字母以离散逐帧跳变随机轻微抖动旋转、无平滑过渡、各字母节奏不同，约 0.9 秒循环、手作玩具感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-11T08:05:00+08:00",
+ "source": "Motion Library No.010 定格抖動 Stop Motion（https://motion.kittenjam.com/en/fx/10/，2026-12-11 打开英文详情页核对 AI prompt 英文原文，照录；该页注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads）；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考；中文详情页 /zh/fx/10/ 返回 404，标题为英文名直译）"
+}
+```
+
+#### Motion Library：波浪字 Wave Letters (`ml-wave-letters`)
+
+```json
+{
+ "id": "ml-wave-letters",
+ "title": "Motion Library：波浪字 Wave Letters",
+ "category": "细节优化",
+ "styles": [
+  "文字",
+  "动效",
+  "标题"
+ ],
+ "scenario": "Hero 大标题想要轻松夏日感的波浪起伏时",
+ "prompt": "Letters rise and fall in sequence with a slight side-to-side sway, forming a continuous flowing wave; letters can alternate between two tones. About 1.4 s per wave, relaxed and summery.",
+ "prompt_zh": "波浪字：字母依次起伏、轻微左右摇摆、连成流动波浪，可双色交替，约 1.4 秒一波、轻松夏日感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-11T08:05:00+08:00",
+ "source": "Motion Library No.009 波浪字 Wave Letters（https://motion.kittenjam.com/en/fx/9/，2026-12-11 打开英文详情页核对 AI prompt 英文原文，照录；该页注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads）；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考；中文详情页 /zh/fx/9/ 返回 404，标题为英文名直译）"
+}
+```
+
+#### Motion Library：萬花筒文字 Text Kaleido (`ml-text-kaleido`)
+
+```json
+{
+ "id": "ml-text-kaleido",
+ "title": "Motion Library：萬花筒文字 Text Kaleido",
+ "category": "细节优化",
+ "styles": [
+  "文字",
+  "动效",
+  "品牌"
+ ],
+ "scenario": "品牌词/Logo 想做旋转万花筒装饰时",
+ "prompt": "The same word is copied 12 times and arranged radially around the center like a flower; the whole thing rotates slowly while each copy breathes in and out, creating a kaleidoscope. Neighboring copies alternate between a darker and a lighter tone. About 7 s per rotation.",
+ "prompt_zh": "萬花筒文字：同一词复制 12 份放射状排成花形、整体慢转、每份呼吸缩放、相邻深浅交替，约 7 秒一转。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-11T08:05:00+08:00",
+ "source": "Motion Library No.007 萬花筒文字 Text Kaleido（https://motion.kittenjam.com/en/fx/7/，2026-12-11 打开英文详情页核对 AI prompt 英文原文，照录；该页注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads）；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考；中文详情页 /zh/fx/7/ 返回 404，标题为英文名直译）"
+}
+```
+
+#### Motion Library：心跳脈衝 Heartbeat Zoom (`ml-heartbeat-zoom`)
+
+```json
+{
+ "id": "ml-heartbeat-zoom",
+ "title": "Motion Library：心跳脈衝 Heartbeat Zoom",
+ "category": "细节优化",
+ "styles": [
+  "文字",
+  "动效",
+  "强调"
+ ],
+ "scenario": "想让关键词像心跳一样搏动强调时",
+ "prompt": "Like a heartbeat, the text scales up twice in a quick “ba-dum” and returns to size; each beat sends out two circular ripples from the center that fade away. About 1.3 s per beat.",
+ "prompt_zh": "心跳脈衝：文字像心跳般快速两次放大回弹、每跳自中心扩散两圈渐隐涟漪，约 1.3 秒一跳。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-11T08:05:00+08:00",
+ "source": "Motion Library No.006 心跳脈衝 Heartbeat Zoom（https://motion.kittenjam.com/en/fx/6/，2026-12-11 打开英文详情页核对 AI prompt 英文原文，照录；该页注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads）；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考；中文详情页 /zh/fx/6/ 返回 404，标题为英文名直译）"
 }
 ```

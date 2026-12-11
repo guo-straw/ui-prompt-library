@@ -291,3 +291,75 @@ Design one modal and dialog system for the whole app, before the first confirm, 
 ```
 
 **中文说明**：全应用只用一套弹窗系统：三种尺寸底座+确认框变体，统一焦点、关闭与未保存输入规则，移动端变底部抽屉，标题说清目的、只留一个主操作。
+
+## 响应式导航栏：单配置模块+768px 以下抽屉+键盘无障碍 (`saas-responsive-navbar`)
+
+![生成验证效果图](../previews/saas-responsive-navbar.png)
+
+生成验证：✅ 2026-12-11 通过 — 桌面导航 logo 左/链接居中/操作右，Dashboard 下划线+加粗为当前页；手机 mockup 展示 Sheet 抽屉同链接+Account 区；底部标注 Desktop 1440px / Mobile 375px、Sticky、aria-label。瑕疵：抽屉顶部 Product 与关闭 X 轻微重叠；底部标注一行拼写 Server-rentered；桌面内容区为空白占位卡（导航壳本身无功能页）。
+
+- 风格：导航 / 响应式 / 无障碍
+- 场景：新项目先搭的页面框架：服务端渲染导航，之后所有功能页继承它
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Build a responsive navbar for a web app from one config module, as the first piece of the app shell before any feature screen: desktop shows the logo left, navigation links centre and user actions right, with the active page shown by underline and heavier weight; below 768px it becomes a mobile Sheet drawer with the same links and actions; the navbar is server-rendered, sticky, and fully keyboard and screen-reader accessible with visible focus states and proper aria labels. Clean minimal style: neutral background, one accent colour, 8px spacing grid, 48px bar height on desktop; no hamburger on desktop, no duplicated navigation in the footer.
+```
+
+**中文说明**：先搭响应式导航再做功能页：单配置模块驱动桌面导航与 768px 以下抽屉，当前页以下划线+加粗标示，全键盘与读屏无障碍。
+
+## 文件上传+打标签：拖拽上传、五种文件状态、可检索标签库 (`saas-file-upload-tagging`)
+
+![生成验证效果图](../previews/saas-file-upload-tagging.png)
+
+生成验证：✅ 2026-12-11 通过 — 虚线拖拽区+私有空间+100MB 与类型说明；服务端校验横幅；五种状态齐全（排队/上传中 45% 进度条/处理中/就绪/失败带 Retry）；列表含缩略图/名称/大小/日期/标签/状态，文件名与标签搜索+三组筛选，规范化标签 chips。瑕疵：失败行拼写 Unsuplorted；状态区 5 个文件而列表只列 3 个、「Showing 3 of 3 files」计数不一致；提示词要求不放示例文件，图里仍有示例文件。
+
+- 风格：文件 / 拖拽 / 标签
+- 场景：用户把自己的文件带进应用的个人资料库/素材库
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a file upload and tagging UI for a personal library: drag-and-drop uploads into a private per-user bucket, with five named file states shown clearly — queued, uploading with progress, processing, ready, and failed with a retry action; server-side checks for file type and size with plain-language error messages; after upload, files get normalised tags from a shared tag list so the library can be filtered by tag, type and date; a list view shows thumbnail, name, size, upload date and tags, with search across file names and tags. Clean, calm style: neutral surfaces, one accent colour, clear drop zone with a dashed border, generous spacing; no fake sample files.
+```
+
+**中文说明**：文件上传加标签：拖拽进个人私有空间，五种状态（排队/上传中/处理中/就绪/失败可重试）一目了然，服务端校验类型大小，统一标签库供筛选检索。
+
+## SEO 元标签编辑器：导入站点地图+实时搜索结果预览+重复标记 (`saas-seo-meta-editor`)
+
+![生成验证效果图](../previews/saas-seo-meta-editor.png)
+
+生成验证：✅ 2026-12-11 通过 — 左页列表 4 页（sitemap.xml 导入），重复标题/描述标记、过长 72/60 与过短 22/30 警告；右编辑器含字符与像素宽度（58/60·523/600px，103/160·512/920px，等宽数字）、实时搜索结果预览+截断提示、修订历史 v3/v2/v1 带 Restore、导入/导出 CSV/JSON 与 Saved 状态。瑕疵：修订历史底部 v1 行被截断。
+
+- 风格：SEO / 编辑器 / 效率
+- 场景：上线前给待发布页面写标题与描述的内部工具
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design an internal SEO meta tag editor for page titles and meta descriptions: import pages from a sitemap, edit title and description per page with live character and pixel-width clipping shown against a realistic search-result preview; flag duplicate titles and descriptions across pages, warn when a title is too long or too short, and keep a revision history per page so earlier versions can be restored; export the finished set as CSV or JSON. Clean, efficient style: two-column layout with the page list left and the editor plus live preview right, neutral surfaces, one accent colour, mono type for pixel counts, clear save state; no invented rankings or traffic numbers.
+```
+
+**中文说明**：SEO 元标签内部编辑器：导入站点地图逐页改标题描述，实时搜索结果预览+像素宽度截断提示，重复标题标记、可回滚修订历史，导出 CSV/JSON。
+
+## 客服工单系统：表单+邮件进线、四态流转、一键认领 (`saas-support-ticketing`)
+
+![生成验证效果图](../previews/saas-support-ticketing.png)
+
+生成验证：✅ 2026-12-11 通过 — 三栏布局——左工单列表（Unassigned (2) 队列、#1247 等客户带 Claim、#1248 新建、已解决 #1246）、中 #1247 详情（等客户状态、P2、邮件进线、SLA 暂停说明、客户消息、黄色内部备注块“仅客服可见·不发给客户”、客服回复、回复框注明将邮件发送、Add internal note/Send reply）、右 Metrics（首响 18m 超 15m 目标·Breach、解决 4.2h 超 4h·Breach、分客服 FRT/RT、按优先级目标）。瑕疵：内部备注两处拼写 checkackend、whilce；底部目标行 P15m 应为 P2 15m。
+
+- 风格：客服 / 工单 / 系统化
+- 场景：2-15 人客服团队处理来自表单与邮件的客户请求，需要每单有人负责、不丢失时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Build a customer support ticketing tool for a team of 2 to 15 agents. Intake: requests arrive from a web form and a forwarded email address and become tickets with a status and an owner — no request gets lost between agents. Lifecycle: new, open, waiting on customer, resolved; replying changes status automatically and waiting on customer pauses the response clock; replying to a resolved ticket reopens it. Assignment: one owner per ticket, an unassigned queue visible to all, one-click Claim. Replies and internal notes: replies email the requester; internal notes render in a separate yellow block and can never be sent to the requester. Metrics: first-response and resolution time per agent and overall, with a soft target per priority highlighted on breach. Clean, calm style: neutral surfaces, one accent colour, clear status chips, generous spacing; the ticket list, the ticket detail with its reply thread, and the metrics view must all read from the same ticket records.
+```
+
+**中文说明**：客服工单系统：表单与邮件进线自动成单、新建/处理中/等客户/已解决四态流转、一单一人+待认领队列一键认领、内部备注黄色块永不外发、首响与解决时长按优先级设目标并标出超期。

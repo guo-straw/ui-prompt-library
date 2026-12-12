@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "categories": [
   "AI产品",
   "SaaS后台",
@@ -3554,6 +3554,118 @@
     "method": "按提示词实际生成 UI 效果图并目检（无来源视频，旧法生成验证）",
     "result": "pass",
     "note": "三栏布局——左工单列表（Unassigned (2) 队列、#1247 等客户带 Claim、#1248 新建、已解决 #1246）、中 #1247 详情（等客户状态、P2、邮件进线、SLA 暂停说明、客户消息、黄色内部备注块“仅客服可见·不发给客户”、客服回复、回复框注明将邮件发送、Add internal note/Send reply）、右 Metrics（首响 18m 超 15m 目标·Breach、解决 4.2h 超 4h·Breach、分客服 FRT/RT、按优先级目标）。瑕疵：内部备注两处拼写 checkackend、whilce；底部目标行 P15m 应为 P2 15m。"
+   }
+  },
+  {
+   "id": "landing-wedding-rsvp",
+   "title": "婚礼邀请与 RSVP 单页：象牙底+衬线名+倒计时+四章故事",
+   "category": "落地页官网",
+   "styles": [
+    "婚礼",
+    "邀请",
+    "优雅衬线"
+   ],
+   "scenario": "做婚礼邀请单页：宾客从群聊点开链接，三分钟内知道时间地点并完成 RSVP 时",
+   "prompt": "Build a single-page wedding invitation and RSVP website. Hero: the couple's names in an elegant serif over an ivory background with a live countdown to the wedding date. Sections: a four-chapter love story, the schedule of the day as a vertical timeline, travel and stay notes for guests, an RSVP form (attending, party size, meal choice, dietary notes, one song request) that saves a thank-you card in the browser with a change-your-answer link, a guest FAQ, and registry placeholder cards. Palette: ivory and warm paper with sage and deep olive accents and one blush tone for hearts and highlights; Gilda Display for names and headings, Jost for body. All copy lives in one content file so the couple, venue, city and date can be swapped without touching layout. Mobile-first: most guests open the link from a group chat on a phone; within ten seconds a visitor knows who, where and when, and within two minutes they have answered the RSVP. Warm, personal, lightly funny tone; short paragraphs with concrete details (times, walking minutes, menu names).",
+   "prompt_zh": "婚礼邀请单页：象牙底+优雅衬线大名+实时倒计时、四章爱情故事、当日流程竖时间线、交通住宿、RSVP 表单（出席/人数/餐食/忌口/点歌）本地保存感谢卡可改答案、FAQ 与礼单占位卡，文案集中一处可换新人场地日期。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-25T08:15:00+08:00",
+   "source": "VibeFather《Wedding Invitation and RSVP Website》模板全文核对改写（象牙底、Gilda Display 衬线、倒计时、四章故事、竖时间线、RSVP 本地保存感谢卡，2026-11-25）；https://vibefather.ai/templates/wedding-invitation-and-rsvp-website",
+   "preview_img": "previews/landing-wedding-rsvp.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-12",
+    "method": "按提示词实际生成 UI 效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "象牙底+衬线大名 Emma & Oliver、日期地点、28天倒计时四格、四章爱情故事卡、当日流程竖时间线（4:00–10:30）、Travel & Parking、RSVP 表单（出席/人数/餐食/忌口/点歌）+可改答案说明、Registry 三卡齐全。瑕疵：Where to Stay 小块文字重叠乱码、Travel 卡部分文字截断；无独立 FAQ 区（页脚仅 RSVP 截止）。"
+   }
+  },
+  {
+   "id": "mobile-kids-learning",
+   "title": "儿童早教学习 App：拼音/数学/阅读游戏+星球按钮+家长面板",
+   "category": "移动端App",
+   "styles": [
+    "儿童早教",
+    "游戏化",
+    "太空"
+   ],
+   "scenario": "给 7-11 岁孩子做拼音、数学、拼写、阅读练习 App，学起来像游戏、家长能看进度时",
+   "prompt": "Design a fun, colorful, mobile-first kids learning app for ages 7-11, covering math, phonics, spelling, writing and reading comprehension, where learning feels like a game. Home screen: a playful mascot squad in a space setting with four big star-shaped subject buttons. Grade selector: four planet-shaped buttons for grades 2 to 5 leading to rocket-shaped subject buttons. Practice screens: math missions with space-themed quizzes (e.g. count-the-planets multiplication), phonics quizzes with read-aloud pronunciation, spelling games, sentence building and reading logs. Progress: a space travel-log calendar and a mastery galaxy chart; badges unlock rewards. Parent dashboard (password-protected) shows the same progress. Visual system: bright blue main colour with pink, sunshine yellow and grass green accents on a light lavender starry background; rounded playful fonts; every touch target big enough for small fingers; cheerful sound feedback for correct and wrong answers. Use only original mascot characters, no copyrighted characters.",
+   "prompt_zh": "儿童早教 App：7-11 岁数学/拼音/拼写/阅读游戏化练习，星形科目键+星球年级键+火箭科目键、太空旅行日志与掌握星系进度、徽章奖励、密码保护家长面板，大按钮+圆润字体+亮蓝粉黄绿配色。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "即梦"
+   ],
+   "added_at": "2026-11-25T08:15:00+08:00",
+   "source": "DocsBot《Stitch-Inspired Kids Learning Website》全文提示词核对改写（原提示词为 Stitch 风格灵感、明确不使用迪士尼原角色，本条按通用太空小伙伴形象改写；星形/星球/火箭按钮、拼音发音、家长面板，2026-11-25）；https://docsbot.ai/prompts/education/stitch-inspired-kids-learning-website",
+   "preview_img": "previews/mobile-kids-learning.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-12",
+    "method": "按提示词实际生成 UI 效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "太空吉祥物小队、星形四科目键（Math/Phonics/Spelling/Reading）、星球年级键 Grade2-5、火箭科目、Count the Planets 数学题（7个行星选 C)6 正确）、旅行日志日历+Mastery Galaxy、徽章、PIN 家长面板齐全。瑕疵：日历星期重复 Wed/Fri、日期重复；右上 Parent 标签拼写乱码 PA..DARD；Galaxy 一词被星标隔断。"
+   }
+  },
+  {
+   "id": "saas-interview-scheduling",
+   "title": "面试安排：候选人选时段锁定+确认+面试官简报+评分卡",
+   "category": "SaaS后台",
+   "styles": [
+    "招聘",
+    "日程",
+    "自动化"
+   ],
+   "scenario": "招聘协调员不用邮件来回约面试：给候选人几个面试官已确认的时段、选定即锁定并自动通知时",
+   "prompt": "Build an interview scheduling app. For each candidate and stage, offer a short list of times the interview panel has confirmed they can make, let the candidate pick one, and lock that slot while releasing the others. Send confirmations with the meeting link to the candidate and the panel; email each interviewer their brief (the candidate's CV and the stage-specific questions) the evening before, and prompt them for a scorecard an hour after the interview. Views: a board moving candidates through Slots Offered, Confirmed, Interviewed, Decided; a calendar of every confirmed interview across all open roles; a table of stage, panel, slot and scorecard status side by side. Automations: choosing a slot confirms to all parties and creates calendar entries; a candidate who has not chosen within 48 hours gets a nudge; a 'none of these work' option returns their constraints instead of starting an email thread. Clean, professional style: neutral surfaces, one accent colour, clear status chips, readable tables; every record carries its role, stage, panel and time zone.",
+   "prompt_zh": "面试安排：每位候选人每轮只给面试官已确认的几个时段、选定即锁定其余释放、自动发确认与会议链接、前一晚发面试官简报（简历+本轮问题）、面后一小时催评分卡，看板/日历/表格三视图，48 小时未选自动提醒。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-25T08:15:00+08:00",
+   "source": "Taskade《Interview Slot Scheduling Prompt for 2026》全文核对改写（候选人选时段锁定、自动确认、面试官简报、面后评分卡、看板/日历/表格三视图，2026-11-25）；https://www.taskade.com/prompts/booking-and-scheduling/interview-slot-confirmation-scheduler",
+   "preview_img": "previews/saas-interview-scheduling.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-12",
+    "method": "按提示词实际生成 UI 效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "看板 Slots Offered/Confirmed/Interviewed/Decided、候选人选时段锁定释放其余、None of these work、48小时提醒、确认日历、阶段/面板/时段/评分卡表格、自动化规则、面试官简报（CV+本轮问题）+面后1小时评分卡齐全。瑕疵：Interviewed 列重复出现两列（David Park 卡标 Confirmed 却在 Interviewed 列下）；日历数字乱序；表格 Slot 列错位。"
+   }
+  },
+  {
+   "id": "mobile-student-planner",
+   "title": "学生课表规划 App：今日课程+周课表+作业考试+番茄钟+成绩",
+   "category": "移动端App",
+   "styles": [
+    "学生规划",
+    "课表",
+    "学习"
+   ],
+   "scenario": "给中学生做课表+作业+考试+专注+成绩一体化的学习规划 App 时",
+   "prompt": "Design a student planner app for high-school students. Home: a greeting with the student's name and date, pill chips switching between Classes, Exams and Tasks Due, today's classes as photo cards with subject in coloured condensed caps, topic, time and an Up Next / Tasks Due pill, plus a tickable daily study plan with a progress bar. Calendar: a day timeline (hour grid with a now-line), a month grid, and a Monday-Friday timetable of solid coloured blocks. Activities: tasks grouped Overdue / Today / Tomorrow / This Week / Later with a progress line and subtasks, exams with countdowns and scores, clubs and events. Focus: a dark screen with a glowing ring timer (focus and break modes) that logs sessions. Profile: stats tiles, a weekly focus bar chart, subjects with letter grades and a grade calculator. An AI study coach reads the planner and proposes study blocks on the calendar. Visual system: light pale-blue UI with white cards, brand blue #1E5BFF, bright cyan #1CE3F0 for selected chips and progress, navy #14197A headings; subject names in heavy condensed caps in the subject's colour.",
+   "prompt_zh": "学生规划 App：首页今日课程照片卡+待办药丸+可勾选学习计划、日历（日时间线/月视图/周一至周五课表）、作业按截止分组+考试倒计时与分数、深色番茄钟、成绩计算器、AI 学习教练排学习块，浅蓝底+品牌蓝+亮青。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-25T08:15:00+08:00",
+   "source": "Vibecode《MyStudyLife Clone: Student planner App Template》全文提示词核对改写（今日课程卡、周课表、作业分组、考试倒计时、番茄钟、成绩计算器、AI 教练，2026-11-25）；https://www.vibecodeapp.com/templates/mystudylife — 与待验证区 mobile-calendar-schedule（单日程）、mobile-pomodoro-timer（单番茄钟）不同，本条为课表+作业+考试+专注+成绩一体化学生规划 App",
+   "preview_img": "previews/mobile-student-planner.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-12",
+    "method": "按提示词实际生成 UI 效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "五屏：首页问候+Classes/Exams/Tasks Due 药丸+今日课程照片卡+Up Next+可勾选学习计划60%、日历月视图+日时间线 now-line+周一至周五课表、Activities 按 Overdue/Today/Tomorrow 分组+考试倒计时、深色番茄钟发光环24:18、Profile 统计+周专注图+科目成绩+AI Study Coach 齐全。瑕疵：月历日期乱序（Meek1、17后接9等）；Focus 屏 Pause/End 按钮重复两组；Subjects 拼作 Subjucts。"
    }
   }
  ]

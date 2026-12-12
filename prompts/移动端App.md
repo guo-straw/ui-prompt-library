@@ -490,3 +490,39 @@ Design a medication reminder app for elderly patients and caregivers managing co
 ```
 
 **中文说明**：用药提醒 App：今日时间线按早中晚夜配色、药片照片识别，一键服药/跳过/稍后（≥48px 大按钮、带时间戳记录），余量倒数+药房快捷拨打、药物相互作用警告、照护者视图与可导出 PDF 的服药日历；大字高对比、无游戏化。
+
+## 儿童早教学习 App：拼音/数学/阅读游戏+星球按钮+家长面板 (`mobile-kids-learning`)
+
+![生成验证效果图](../previews/mobile-kids-learning.png)
+
+生成验证：✅ 2026-12-12 通过 — 太空吉祥物小队、星形四科目键（Math/Phonics/Spelling/Reading）、星球年级键 Grade2-5、火箭科目、Count the Planets 数学题（7个行星选 C)6 正确）、旅行日志日历+Mastery Galaxy、徽章、PIN 家长面板齐全。瑕疵：日历星期重复 Wed/Fri、日期重复；右上 Parent 标签拼写乱码 PA..DARD；Galaxy 一词被星标隔断。
+
+- 风格：儿童早教、游戏化、太空
+- 场景：给 7-11 岁孩子做拼音、数学、拼写、阅读练习 App，学起来像游戏、家长能看进度时
+- 适用工具：v0、Lovable、即梦
+
+**EN prompt（复制用）**
+
+```
+Design a fun, colorful, mobile-first kids learning app for ages 7-11, covering math, phonics, spelling, writing and reading comprehension, where learning feels like a game. Home screen: a playful mascot squad in a space setting with four big star-shaped subject buttons. Grade selector: four planet-shaped buttons for grades 2 to 5 leading to rocket-shaped subject buttons. Practice screens: math missions with space-themed quizzes (e.g. count-the-planets multiplication), phonics quizzes with read-aloud pronunciation, spelling games, sentence building and reading logs. Progress: a space travel-log calendar and a mastery galaxy chart; badges unlock rewards. Parent dashboard (password-protected) shows the same progress. Visual system: bright blue main colour with pink, sunshine yellow and grass green accents on a light lavender starry background; rounded playful fonts; every touch target big enough for small fingers; cheerful sound feedback for correct and wrong answers. Use only original mascot characters, no copyrighted characters.
+```
+
+**中文说明**：儿童早教 App：7-11 岁数学/拼音/拼写/阅读游戏化练习，星形科目键+星球年级键+火箭科目键、太空旅行日志与掌握星系进度、徽章奖励、密码保护家长面板，大按钮+圆润字体+亮蓝粉黄绿配色。
+
+## 学生课表规划 App：今日课程+周课表+作业考试+番茄钟+成绩 (`mobile-student-planner`)
+
+![生成验证效果图](../previews/mobile-student-planner.png)
+
+生成验证：✅ 2026-12-12 通过 — 五屏：首页问候+Classes/Exams/Tasks Due 药丸+今日课程照片卡+Up Next+可勾选学习计划60%、日历月视图+日时间线 now-line+周一至周五课表、Activities 按 Overdue/Today/Tomorrow 分组+考试倒计时、深色番茄钟发光环24:18、Profile 统计+周专注图+科目成绩+AI Study Coach 齐全。瑕疵：月历日期乱序（Meek1、17后接9等）；Focus 屏 Pause/End 按钮重复两组；Subjects 拼作 Subjucts。
+
+- 风格：学生规划、课表、学习
+- 场景：给中学生做课表+作业+考试+专注+成绩一体化的学习规划 App 时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a student planner app for high-school students. Home: a greeting with the student's name and date, pill chips switching between Classes, Exams and Tasks Due, today's classes as photo cards with subject in coloured condensed caps, topic, time and an Up Next / Tasks Due pill, plus a tickable daily study plan with a progress bar. Calendar: a day timeline (hour grid with a now-line), a month grid, and a Monday-Friday timetable of solid coloured blocks. Activities: tasks grouped Overdue / Today / Tomorrow / This Week / Later with a progress line and subtasks, exams with countdowns and scores, clubs and events. Focus: a dark screen with a glowing ring timer (focus and break modes) that logs sessions. Profile: stats tiles, a weekly focus bar chart, subjects with letter grades and a grade calculator. An AI study coach reads the planner and proposes study blocks on the calendar. Visual system: light pale-blue UI with white cards, brand blue #1E5BFF, bright cyan #1CE3F0 for selected chips and progress, navy #14197A headings; subject names in heavy condensed caps in the subject's colour.
+```
+
+**中文说明**：学生规划 App：首页今日课程照片卡+待办药丸+可勾选学习计划、日历（日时间线/月视图/周一至周五课表）、作业按截止分组+考试倒计时与分数、深色番茄钟、成绩计算器、AI 学习教练排学习块，浅蓝底+品牌蓝+亮青。

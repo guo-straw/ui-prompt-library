@@ -363,3 +363,21 @@ Build a customer support ticketing tool for a team of 2 to 15 agents. Intake: re
 ```
 
 **中文说明**：客服工单系统：表单与邮件进线自动成单、新建/处理中/等客户/已解决四态流转、一单一人+待认领队列一键认领、内部备注黄色块永不外发、首响与解决时长按优先级设目标并标出超期。
+
+## 面试安排：候选人选时段锁定+确认+面试官简报+评分卡 (`saas-interview-scheduling`)
+
+![生成验证效果图](../previews/saas-interview-scheduling.png)
+
+生成验证：✅ 2026-12-12 通过 — 看板 Slots Offered/Confirmed/Interviewed/Decided、候选人选时段锁定释放其余、None of these work、48小时提醒、确认日历、阶段/面板/时段/评分卡表格、自动化规则、面试官简报（CV+本轮问题）+面后1小时评分卡齐全。瑕疵：Interviewed 列重复出现两列（David Park 卡标 Confirmed 却在 Interviewed 列下）；日历数字乱序；表格 Slot 列错位。
+
+- 风格：招聘、日程、自动化
+- 场景：招聘协调员不用邮件来回约面试：给候选人几个面试官已确认的时段、选定即锁定并自动通知时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Build an interview scheduling app. For each candidate and stage, offer a short list of times the interview panel has confirmed they can make, let the candidate pick one, and lock that slot while releasing the others. Send confirmations with the meeting link to the candidate and the panel; email each interviewer their brief (the candidate's CV and the stage-specific questions) the evening before, and prompt them for a scorecard an hour after the interview. Views: a board moving candidates through Slots Offered, Confirmed, Interviewed, Decided; a calendar of every confirmed interview across all open roles; a table of stage, panel, slot and scorecard status side by side. Automations: choosing a slot confirms to all parties and creates calendar entries; a candidate who has not chosen within 48 hours gets a nudge; a 'none of these work' option returns their constraints instead of starting an email thread. Clean, professional style: neutral surfaces, one accent colour, clear status chips, readable tables; every record carries its role, stage, panel and time zone.
+```
+
+**中文说明**：面试安排：每位候选人每轮只给面试官已确认的几个时段、选定即锁定其余释放、自动发确认与会议链接、前一晚发面试官简报（简历+本轮问题）、面后一小时催评分卡，看板/日历/表格三视图，48 小时未选自动提醒。

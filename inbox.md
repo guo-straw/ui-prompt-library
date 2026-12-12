@@ -628,105 +628,9 @@
 
 来源：五页原文均已打开核对，按统一格式改写，非逐字摘录；与正式库 65 条及待验证区去重（客服工单、婚礼邀请、儿童早教、面试安排、学生规划均为库里没有的新场景；学生规划与待验证区单日程/单番茄钟条目场景不同，已在来源行注明）。本批 5 条先进待验证区，验证通过才进正式库。
 
-### 婚礼邀请与 RSVP 单页：象牙底+衬线名+倒计时+四章故事 (`landing-wedding-rsvp`)
 
-```json
-{
- "id": "landing-wedding-rsvp",
- "title": "婚礼邀请与 RSVP 单页：象牙底+衬线名+倒计时+四章故事",
- "category": "落地页官网",
- "styles": [
-  "婚礼",
-  "邀请",
-  "优雅衬线"
- ],
- "scenario": "做婚礼邀请单页：宾客从群聊点开链接，三分钟内知道时间地点并完成 RSVP 时",
- "prompt": "Build a single-page wedding invitation and RSVP website. Hero: the couple's names in an elegant serif over an ivory background with a live countdown to the wedding date. Sections: a four-chapter love story, the schedule of the day as a vertical timeline, travel and stay notes for guests, an RSVP form (attending, party size, meal choice, dietary notes, one song request) that saves a thank-you card in the browser with a change-your-answer link, a guest FAQ, and registry placeholder cards. Palette: ivory and warm paper with sage and deep olive accents and one blush tone for hearts and highlights; Gilda Display for names and headings, Jost for body. All copy lives in one content file so the couple, venue, city and date can be swapped without touching layout. Mobile-first: most guests open the link from a group chat on a phone; within ten seconds a visitor knows who, where and when, and within two minutes they have answered the RSVP. Warm, personal, lightly funny tone; short paragraphs with concrete details (times, walking minutes, menu names).",
- "prompt_zh": "婚礼邀请单页：象牙底+优雅衬线大名+实时倒计时、四章爱情故事、当日流程竖时间线、交通住宿、RSVP 表单（出席/人数/餐食/忌口/点歌）本地保存感谢卡可改答案、FAQ 与礼单占位卡，文案集中一处可换新人场地日期。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-25T08:15:00+08:00",
- "source": "VibeFather《Wedding Invitation and RSVP Website》模板全文核对改写（象牙底、Gilda Display 衬线、倒计时、四章故事、竖时间线、RSVP 本地保存感谢卡，2026-11-25）；https://vibefather.ai/templates/wedding-invitation-and-rsvp-website"
-}
-```
 
-### 儿童早教学习 App：拼音/数学/阅读游戏+星球按钮+家长面板 (`mobile-kids-learning`)
 
-```json
-{
- "id": "mobile-kids-learning",
- "title": "儿童早教学习 App：拼音/数学/阅读游戏+星球按钮+家长面板",
- "category": "移动端App",
- "styles": [
-  "儿童早教",
-  "游戏化",
-  "太空"
- ],
- "scenario": "给 7-11 岁孩子做拼音、数学、拼写、阅读练习 App，学起来像游戏、家长能看进度时",
- "prompt": "Design a fun, colorful, mobile-first kids learning app for ages 7-11, covering math, phonics, spelling, writing and reading comprehension, where learning feels like a game. Home screen: a playful mascot squad in a space setting with four big star-shaped subject buttons. Grade selector: four planet-shaped buttons for grades 2 to 5 leading to rocket-shaped subject buttons. Practice screens: math missions with space-themed quizzes (e.g. count-the-planets multiplication), phonics quizzes with read-aloud pronunciation, spelling games, sentence building and reading logs. Progress: a space travel-log calendar and a mastery galaxy chart; badges unlock rewards. Parent dashboard (password-protected) shows the same progress. Visual system: bright blue main colour with pink, sunshine yellow and grass green accents on a light lavender starry background; rounded playful fonts; every touch target big enough for small fingers; cheerful sound feedback for correct and wrong answers. Use only original mascot characters, no copyrighted characters.",
- "prompt_zh": "儿童早教 App：7-11 岁数学/拼音/拼写/阅读游戏化练习，星形科目键+星球年级键+火箭科目键、太空旅行日志与掌握星系进度、徽章奖励、密码保护家长面板，大按钮+圆润字体+亮蓝粉黄绿配色。",
- "tools": [
-  "v0",
-  "Lovable",
-  "即梦"
- ],
- "added_at": "2026-11-25T08:15:00+08:00",
- "source": "DocsBot《Stitch-Inspired Kids Learning Website》全文提示词核对改写（原提示词为 Stitch 风格灵感、明确不使用迪士尼原角色，本条按通用太空小伙伴形象改写；星形/星球/火箭按钮、拼音发音、家长面板，2026-11-25）；https://docsbot.ai/prompts/education/stitch-inspired-kids-learning-website"
-}
-```
-
-### 面试安排：候选人选时段锁定+确认+面试官简报+评分卡 (`saas-interview-scheduling`)
-
-```json
-{
- "id": "saas-interview-scheduling",
- "title": "面试安排：候选人选时段锁定+确认+面试官简报+评分卡",
- "category": "SaaS后台",
- "styles": [
-  "招聘",
-  "日程",
-  "自动化"
- ],
- "scenario": "招聘协调员不用邮件来回约面试：给候选人几个面试官已确认的时段、选定即锁定并自动通知时",
- "prompt": "Build an interview scheduling app. For each candidate and stage, offer a short list of times the interview panel has confirmed they can make, let the candidate pick one, and lock that slot while releasing the others. Send confirmations with the meeting link to the candidate and the panel; email each interviewer their brief (the candidate's CV and the stage-specific questions) the evening before, and prompt them for a scorecard an hour after the interview. Views: a board moving candidates through Slots Offered, Confirmed, Interviewed, Decided; a calendar of every confirmed interview across all open roles; a table of stage, panel, slot and scorecard status side by side. Automations: choosing a slot confirms to all parties and creates calendar entries; a candidate who has not chosen within 48 hours gets a nudge; a 'none of these work' option returns their constraints instead of starting an email thread. Clean, professional style: neutral surfaces, one accent colour, clear status chips, readable tables; every record carries its role, stage, panel and time zone.",
- "prompt_zh": "面试安排：每位候选人每轮只给面试官已确认的几个时段、选定即锁定其余释放、自动发确认与会议链接、前一晚发面试官简报（简历+本轮问题）、面后一小时催评分卡，看板/日历/表格三视图，48 小时未选自动提醒。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-25T08:15:00+08:00",
- "source": "Taskade《Interview Slot Scheduling Prompt for 2026》全文核对改写（候选人选时段锁定、自动确认、面试官简报、面后评分卡、看板/日历/表格三视图，2026-11-25）；https://www.taskade.com/prompts/booking-and-scheduling/interview-slot-confirmation-scheduler"
-}
-```
-
-### 学生课表规划 App：今日课程+周课表+作业考试+番茄钟+成绩 (`mobile-student-planner`)
-
-```json
-{
- "id": "mobile-student-planner",
- "title": "学生课表规划 App：今日课程+周课表+作业考试+番茄钟+成绩",
- "category": "移动端App",
- "styles": [
-  "学生规划",
-  "课表",
-  "学习"
- ],
- "scenario": "给中学生做课表+作业+考试+专注+成绩一体化的学习规划 App 时",
- "prompt": "Design a student planner app for high-school students. Home: a greeting with the student's name and date, pill chips switching between Classes, Exams and Tasks Due, today's classes as photo cards with subject in coloured condensed caps, topic, time and an Up Next / Tasks Due pill, plus a tickable daily study plan with a progress bar. Calendar: a day timeline (hour grid with a now-line), a month grid, and a Monday-Friday timetable of solid coloured blocks. Activities: tasks grouped Overdue / Today / Tomorrow / This Week / Later with a progress line and subtasks, exams with countdowns and scores, clubs and events. Focus: a dark screen with a glowing ring timer (focus and break modes) that logs sessions. Profile: stats tiles, a weekly focus bar chart, subjects with letter grades and a grade calculator. An AI study coach reads the planner and proposes study blocks on the calendar. Visual system: light pale-blue UI with white cards, brand blue #1E5BFF, bright cyan #1CE3F0 for selected chips and progress, navy #14197A headings; subject names in heavy condensed caps in the subject's colour.",
- "prompt_zh": "学生规划 App：首页今日课程照片卡+待办药丸+可勾选学习计划、日历（日时间线/月视图/周一至周五课表）、作业按截止分组+考试倒计时与分数、深色番茄钟、成绩计算器、AI 学习教练排学习块，浅蓝底+品牌蓝+亮青。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-11-25T08:15:00+08:00",
- "source": "Vibecode《MyStudyLife Clone: Student planner App Template》全文提示词核对改写（今日课程卡、周课表、作业分组、考试倒计时、番茄钟、成绩计算器、AI 教练，2026-11-25）；https://www.vibecodeapp.com/templates/mystudylife — 与待验证区 mobile-calendar-schedule（单日程）、mobile-pomodoro-timer（单番茄钟）不同，本条为课表+作业+考试+专注+成绩一体化学生规划 App"
-}
-```
 
 ## 2026-11-25 · 公开渠道收集（直播电商/医生预约/投资组合/外卖追踪/心情日记）
 
@@ -4949,5 +4853,263 @@
  ],
  "added_at": "2026-12-11T08:05:00+08:00",
  "source": "Motion Library No.006 心跳脈衝 Heartbeat Zoom（https://motion.kittenjam.com/en/fx/6/，2026-12-11 打开英文详情页核对 AI prompt 英文原文，照录；该页注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads）；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考；中文详情页 /zh/fx/6/ 返回 404，标题为英文名直译）"
+}
+```
+
+## 2026-12-11 · 空间收集轮次新增（公开渠道同类收集，待验证）
+
+来源核对：6 条均于 2026-12-11 经 web 搜索核对公开渠道主题要点（Lovable Academy/RapidDev 销售线索看板、Devpost AI Wrong-Answer Notebook 与 Missnote/SuturedNotes 错题复习、design.dev 与 aiwebstyle 会议活动落地页、RapidDev v0 众筹模板与 IAS 众筹页设计、Sleek Tally 时间追踪与 OpenDesign 工时报表、aicssanimations 智能手表活动表盘与 Arc UI 活动圆环组件），只按主题原创改写，标注「同类收集，非原作摘录」，未逐字摘录来源提示词。去重：与正式库及待验证区既有 id/场景+风格均不重复（CRM 看板区别于通用 saas-kanban，是销售阶段/金额/成交日期专项；错题本区别于 edu-flashcard-review 闪卡，是按知识点归因+1/3/7/15 天间隔复习；会议落地页区别于 landing-exhibition-microsite 展览微站，是演讲者/日程/票档海报风；众筹页为库内未有场景；时间追踪区别于 mobile-pomodoro-timer 番茄钟，是计费工时+周工时表+审批；活动圆环表盘区别于 wearable-watchface-matrix 数字雨表盘）。6 条均无来源视频，按旧法生成验证；本轮只进待验证区，不写 prompts.json。added_at 统一记本轮时间 2026-12-11T09:12:17+08:00。
+
+#### 销售线索跟进看板（CRM Pipeline） (`saas-crm-pipeline-kanban`)
+
+```json
+{
+ "id": "saas-crm-pipeline-kanban",
+ "title": "销售线索跟进看板（CRM Pipeline）",
+ "category": "SaaS后台",
+ "styles": [
+  "极简",
+  "高密度",
+  "专业"
+ ],
+ "scenario": "销售团队：按阶段拖动商机、盯紧本月成交",
+ "prompt": "Design a CRM pipeline tracker for a small sales team, 1440px desktop, light minimalist theme. Top summary bar: total pipeline value, number of open deals, weighted forecast and deals closing this month, all in tabular numbers. Below, a Kanban board with five columns — Lead, Qualified, Proposal, Negotiation, Closed Won / Lost — each column header showing stage count and summed deal value. Deal cards show company name, contact avatar, deal value in bold, expected close date (red when overdue), stage badge and a small probability bar; drag a card between columns to change stage with an optimistic snap. Clicking a card opens a right-side detail sheet: contact info, linked deals, and a chronological activity feed (calls, emails, meetings, notes) with a quick log-a-call box at the bottom. Left sidebar: Pipeline, Contacts, Activities, Reports. Inter font, white cards on a #F4F6FA canvas, 8px radius, indigo #4F46E5 primary, green for won, grey-red for lost, subtle 1px borders instead of shadows, no decorative illustration.",
+ "prompt_zh": "销售线索看板：顶部总商机/加权预测/本月成交汇总，五阶段看板拖卡改阶段，卡片带金额/预计成交日/概率条，点开右侧抽屉看联系人、关联商机与跟进时间线。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-11T09:12:17+08:00",
+ "source": "同类收集，非原作摘录：Lovable Academy《CRM & pipeline tracker》与 RapidDev《Build a CRM System in Lovable》（看板五阶段、商机卡金额/成交日、右侧联系人抽屉+跟进时间线、顶部汇总条，2026-12-11 搜索核对主题要点后原创改写）；https://academy.lovable.app/academy/what-to-build/crm-and-pipeline-tracker ；https://rapidevelopers.com/how-to-build-lovable/crm-system"
+}
+```
+
+#### AI 错题本：按知识点归因+间隔复习 (`edu-wrong-question-notebook`)
+
+```json
+{
+ "id": "edu-wrong-question-notebook",
+ "title": "AI 错题本：按知识点归因+间隔复习",
+ "category": "在线教育",
+ "styles": [
+  "纸感",
+  "暖色",
+  "专注"
+ ],
+ "scenario": "备考学生：把做错的题收进一本会自动提醒复习的错题本",
+ "prompt": "Design a wrong-answer notebook app for exam-prep students, mobile-first 390px, warm paper-like theme. Home shows today's review queue as a count ring ('12 due today') above a subject breakdown (Math 5, Physics 4, English 3). Each mistake card: the question (photo or text), the student's wrong answer struck through next to the correct answer, a short step-by-step explanation of why it was wrong, and a mistake-type tag — didn't know, calculation slip, careless, ran out of time. Review flow: one question per screen, answer again on a blank ruled page, then rate yourself; correct three times in a row retires the question, a wrong answer restarts it tomorrow on a 1 / 3 / 7 / 15-day spaced schedule. Stats page: open vs learned counts per subject and a bar chart of mistake types so the student sees what keeps tripping them up. Add-question flow: snap a photo of the test paper, drag the frame to fit the question, pick subject and mark the correct answer. Warm cream #FAF6EF background, ink #1E1B16 text, one coral #E85D3D accent for due items, serif headings with a clean sans body, 12px card radius, no gradients, no gamified badges.",
+ "prompt_zh": "备考错题本：今日待复习计数环+分科统计，错题卡并排错答与正解并标错因类型，答对三次才毕业、答错次日重来、1/3/7/15 天间隔推送，拍照框选即可收题。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-11T09:12:17+08:00",
+ "source": "同类收集，非原作摘录：Devpost《AI Wrong-Answer Notebook》（按知识点分类、1/3/7/15 天间隔、错因分步讲解）与 Missnote / SuturedNotes 错题队列（拍照收题、三次答对毕业、按科目与错因统计，2026-12-11 搜索核对主题要点后原创改写）；https://devpost.com/software/ai-wrong-answer-notebook ；https://suturednotes.com/features/mistake-review-queue ；https://apps.apple.com/mu/app/missnote-mistake-journal/id6755079356"
+}
+```
+
+#### 会议活动落地页（海报风） (`landing-conference-event`)
+
+```json
+{
+ "id": "landing-conference-event",
+ "title": "会议活动落地页（海报风）",
+ "category": "落地页官网",
+ "styles": [
+  "海报风",
+  "大字排版",
+  "撞色"
+ ],
+ "scenario": "两日单轨技术会议：首屏四要素+演讲者+日程+票档",
+ "prompt": "Design a loud poster-style landing page for 'Signal 27', a two-day single-track front-end conference in Lisbon, desktop-first responsive. Full-bleed color bands, no gradients: cobalt #1F3BFF, cream #F4F1EA, ink #0E0E10, coral #FF7A59 accent. Hero: the four facts above the fold at 16px or larger — event name, date with timezone, city and venue, one sentence on what happens — plus a live countdown to doors-open, a solid cream pill 'Get tickets' button, and a rotating circular sticker ('ONE TRACK · 24 TALKS · 600 PEOPLE'). Speakers section: 8 speakers in a 4-column grid, square portrait blocks with initials, name and role underneath. Schedule: day tabs (Day 1 / Day 2), each talk row with start time in venue timezone, duration, title and speaker, scannable in under 30 seconds. Tickets: three tiers with price, what is included and remaining quantity, sold-out tier shown struck through, not hidden. Then sponsors logo cloud and an FAQ covering cost, refunds, recording, accessibility and remote attendance. Enormous uppercase display type (condensed, tight tracking), square corners everywhere, 2px solid ink rules, mono font for every date and price, register button repeated three times — hero, after schedule, footer. No stock photos, no SaaS-style feature grid.",
+ "prompt_zh": "会议海报风落地页：钴蓝+奶油+墨色全幅色块，首屏四要素+实时倒计时+旋转贴纸，8 位演讲者网格、两日日程标签页、三档票价（含售罄划线），报名按钮出现三次。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-11T09:12:17+08:00",
+ "source": "同类收集，非原作摘录：design.dev《Event Landing Page》（Signal 27  gig 海报风、倒计时、日程标签、票档）与 aiwebstyle《Launch / Event Page》配方（首屏四要素、三次报名、带时区日程、五问 FAQ，2026-12-11 搜索核对主题要点后原创改写）；https://design.dev/templates/landing-pages/event-landing-page/ ；https://www.aiwebstyle.com/recipes/launch-page.html"
+}
+```
+
+#### 众筹 campaign 页：目标进度+回报档位 (`landing-crowdfunding-campaign`)
+
+```json
+{
+ "id": "landing-crowdfunding-campaign",
+ "title": "众筹 campaign 页：目标进度+回报档位",
+ "category": "落地页官网",
+ "styles": [
+  "信任感",
+  "暖色",
+  "单列叙事"
+ ],
+ "scenario": "创作者众筹新产品：先证明可交付，再请人支持",
+ "prompt": "Design a rewards crowdfunding campaign page for a maker's new hardware product, mobile-first single column (most backers read on a phone, one hand). Order is the argument, top to bottom: hero image plus a one-sentence definition of what it is; a short product video placed high; the problem in the backer's own words; three benefits, each with its own image or 3-second GIF loop, never a bullet list; how it works with an exploded or cutaway view; specs with real numbers, weights, materials and a scale reference; a comparison against the alternatives including doing nothing. Funding card pinned near the top on desktop and as a sticky bottom bar on mobile: animated progress bar of amount raised vs goal, backers count, days remaining, percent funded in tabular numbers, and a clear all-or-nothing line above the Back button. Reward tiers as visual cards (max six): a small thank-you tier, the main product tier labelled Best Value, a bundle tier and one high anchor tier that makes the main tier look reasonable — each with price, what is in the box as an image, quantity limit and estimated delivery month. Then a production timeline, the team with faces and names, an honest Risks and challenges section naming real risks and how each is managed, FAQ answering the real objections, and a Recent backers feed (avatar, name, pledge amount). Warm neutral canvas, one confident accent, generous whitespace, no text baked into images, thumb-sized tap targets on every tier card.",
+ "prompt_zh": "众筹销售信式长页：首屏一句话定义+视频，三大卖点各配图或动图、规格给真数，筹款卡带进度条/人数/剩余天数与全有或全无说明，回报档卡片化、主档标最值，风险与交付时间线写实在。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-11T09:12:17+08:00",
+ "source": "同类收集，非原作摘录：RapidDev《V0 Crowdfunding Page Template》（CampaignHero/筹款进度条/回报档卡/最新支持者/FAQ）与 IAS《How to Design a Kickstarter Page That Sells》（销售信式章节顺序、单列拇指阅读、回报档设计、风险作信任资产，2026-12-11 搜索核对主题要点后原创改写）；http://rapidevelopers.com/v0-template/community-crowdfunding ；https://iascreative.com/blog/kickstarter-campaign-page-design"
+}
+```
+
+#### 自由职业时间追踪：计时+周工时表+审批 (`efficiency-time-tracker`)
+
+```json
+{
+ "id": "efficiency-time-tracker",
+ "title": "自由职业时间追踪：计时+周工时表+审批",
+ "category": "效率工具",
+ "styles": [
+  "账本风",
+  "等宽数字",
+  "高密度"
+ ],
+ "scenario": "按小时计费的自由职业者：记时、算钱、交工时表",
+ "prompt": "Design a time tracking app for freelancers billing by the hour, mobile-first 390px, graph-paper ledger aesthetic. Timer home: a giant monospace running counter, project selector, and a signature running-clock pill docked at the top — pulsing lime dot, active project name, ticking counter. Entries log: date-grouped tracked blocks with project tags and durations right-aligned in a tabular column, daily total per day. Projects view: active clients with hours logged against each budget as thin horizontal bars. Reports: total tracked and billable hours on top, a per-day bar chart with today highlighted, and a billable vs non-billable split with percentages. Timesheet: a weekly grid of projects against days with hours in each cell, daily total row and week navigation arrows; submitting the week locks editing, and a reviewer returning it must give a reason before it unlocks. Profile: hourly rate, currency and rounding rule fields, integration toggles for Linear, Notion and QuickBooks. Warm white #FAF8F3 background, ink #1A1C1E text, one lime #C4F042 accent, JetBrains Mono for all numbers and times, Inter for labels, hairline grid lines, 8px radius, no gradients, no decorative illustration.",
+ "prompt_zh": "自由职业计时账本：顶部运行中时钟胶囊+巨型等宽计时器，按日分组的工时记录、客户预算条、计费/非计费拆分报表，周工时表提交即锁定、退回须填理由。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-11T09:12:17+08:00",
+ "source": "同类收集，非原作摘录：Sleek《Time Tracking App UI Design Template》（Tally：计时首页/工时记录/客户预算条/报表/周工时表六屏、账本风配色）与 uicookies《Hourledger》（工时表提交锁定、退回须填理由、审批快照，2026-12-11 搜索核对主题要点后原创改写）；https://sleek.design/templates/time-tracking-app ；https://uicookies.com/downloads/hourledger/"
+}
+```
+
+#### 智能手表活动圆环表盘 (`wearable-activity-rings-face`)
+
+```json
+{
+ "id": "wearable-activity-rings-face",
+ "title": "智能手表活动圆环表盘",
+ "category": "智能穿戴",
+ "styles": [
+  "深色",
+  "OLED",
+  "极简"
+ ],
+ "scenario": "智能手表表盘：一眼看清今日活动三环与心率",
+ "prompt": "Design a smartwatch activity face for a 700×860 OLED display, pure black #000000 canvas — black pixels stay off, saturated color carries the information. Top: huge condensed time with seconds beside it in fixed-width cells, date and weekday, weather and a battery arc. Middle: three concentric activity rings (outer radius 170, 40px wide, 6px gaps, round caps) — Energy rose #FF4F6D, Workout amber #FFB020, Steps periwinkle #7B8CFF, each over a faint 18% track of its hue — filling clockwise from 12 o'clock, each ring closing exactly on 100% with a single soft ripple; beside them, readouts in matching ring colors with current vs goal values (e.g. 402 / 540 kcal). Bottom: a heart panel with a drawn heart, current bpm in large numerals, and the last minute of readings as a scrolling rose line. Values count up together with their rings, never spinning; seconds tick once per second; bpm updates every 0.8s and the heart pulses at the current rate in scale only, never brightness. Always-on rest state at 45% brightness with seconds and trace hidden; waking is a 0.4s brightness ramp with a 2% scale-up. Every number also exists as text next to its ring for screen readers (SVG marked aria-hidden). No gradients, no watch-case chrome, no extra complications.",
+ "prompt_zh": "OLED 纯黑表盘：大号凝缩时间+秒数，红/琥珀/蓝紫三环自 12 点顺时针闭合、达标时泛一圈涟漪，旁附数值与目标，底部心率折线随心跳缩放，常亮态 45% 亮度、抬腕 0.4 秒唤醒。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-11T09:12:17+08:00",
+ "source": "同类收集，非原作摘录：aicssanimations《Smartwatch Activity Face》（纯黑 OLED、三环闭合涟漪、心率折线、常亮唤醒）与 Arc UI《Activity rings》（同心环超 100% 第二圈、周切换、图例切换，2026-12-11 搜索核对主题要点后原创改写）；https://www.aicssanimations.com/directory/Motion-Prompts/smartwatch-activity-face ；https://uiarc.dev/components/activity-rings"
+}
+```
+
+## 2026-12-12 · Motion Library 收集（4 条进待验证区）
+
+来源：Motion Library 英文详情页（https://motion.kittenjam.com/en/fx/5/、/fx/4/、/fx/3/、/fx/2/，2026-12-12 打开详情页核对 AI prompt 英文原文，照录；四页均注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads）；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考；标题为英文名直译）。去重：与正式库及待验证区逐一比对，崩解（粒子飘散）与 ml-pixel-dissolve 像素溶解、ml-crumble-down 崩塌不同，爆炸飞散与 ml-word-burst 词爆不同，硬币翻跳与 ml-letter-bounce 字母弹跳不同，激光切字无同类；No.001 Lightning Strike 已收过（ml-lightning-strike），本轮跳过。4 条均为动效类、无来源视频，按旧法生成验证；本轮验证额度已用满，留待后续。added_at 统一记 2026-12-12T08:05:00+08:00。
+
+#### Motion Library：文字崩解 Disintegrate (`ml-disintegrate`)
+
+```json
+{
+ "id": "ml-disintegrate",
+ "title": "Motion Library：文字崩解 Disintegrate",
+ "category": "细节优化",
+ "styles": [
+  "文字动效",
+  "退场",
+  "粒子"
+ ],
+ "scenario": "标题需要戏剧化消失退场、逐字化为粒子飘散时",
+ "prompt": "Letter by letter from left to right, the text blurs, drifts up and to the right and fades out, while lots of small square particles float away around it; after it disappears it fades back in. About 3 s per loop, dramatic.",
+ "prompt_zh": "文字崩解：逐字从左到右模糊、向右上漂移淡出，周围大量小方形粒子飘散，消失后淡回，约3秒循环，戏剧感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-12T08:05:00+08:00",
+ "source": "Motion Library No.005 文字崩解 Disintegrate（https://motion.kittenjam.com/en/fx/5/，2026-12-12 打开英文详情页核对 AI prompt 英文原文，照录；该页注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads）；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考；标题为英文名直译）"
+}
+```
+
+#### Motion Library：文字爆炸飞散 Explode Out (`ml-explode-out`)
+
+```json
+{
+ "id": "ml-explode-out",
+ "title": "Motion Library：文字爆炸飞散 Explode Out",
+ "category": "细节优化",
+ "styles": [
+  "文字动效",
+  "退场",
+  "冲击"
+ ],
+ "scenario": "标题需要高冲击爆炸退场、字母四散再重组时",
+ "prompt": "The text swells slightly to build up energy, then each letter flies off in a random direction, spinning, shrinking and fading out; after a pause they fly back and reassemble. Letters can alternate between the main and accent colors. About 2.8 s per loop, high impact.",
+ "prompt_zh": "文字爆炸飞散：先微微膨胀蓄力，字母随机方向飞散旋转缩小淡出，停顿后飞回重组，主色与强调色交替，约2.8秒循环。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-12T08:05:00+08:00",
+ "source": "Motion Library No.004 文字爆炸飞散 Explode Out（https://motion.kittenjam.com/en/fx/4/，2026-12-12 打开英文详情页核对 AI prompt 英文原文，照录；该页注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads）；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考；标题为英文名直译）"
+}
+```
+
+#### Motion Library：硬币翻跳 Coin Flip (`ml-coin-flip`)
+
+```json
+{
+ "id": "ml-coin-flip",
+ "title": "Motion Library：硬币翻跳 Coin Flip",
+ "category": "细节优化",
+ "styles": [
+  "文字动效",
+  "待机循环",
+  "游戏化"
+ ],
+ "scenario": "标题需要轻快游戏化待机动效、字母像硬币翻跳时",
+ "prompt": "Each letter flips twice around the Y axis like a coin while jumping up, then bounces once more after landing, with a delay of about 0.14 s between letters. About 2.4 s per loop, light and playful.",
+ "prompt_zh": "硬币翻跳：逐字绕Y轴翻转两次并跳起、落地再弹一次，字母间延迟约0.14秒，约2.4秒循环，轻快俏皮。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-12T08:05:00+08:00",
+ "source": "Motion Library No.003 硬币翻跳 Coin Flip（https://motion.kittenjam.com/en/fx/3/，2026-12-12 打开英文详情页核对 AI prompt 英文原文，照录；该页注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads）；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考；标题为英文名直译）"
+}
+```
+
+#### Motion Library：激光切字 Laser Cut (`ml-laser-cut`)
+
+```json
+{
+ "id": "ml-laser-cut",
+ "title": "Motion Library：激光切字 Laser Cut",
+ "category": "细节优化",
+ "styles": [
+  "文字动效",
+  "科幻",
+  "标题"
+ ],
+ "scenario": "科幻标题需要激光横切、上下半错位再合拢时",
+ "prompt": "A glowing laser line sweeps quickly from left to right across the middle of the text; once it passes, the top half shifts up-left and the bottom half down-right with a slight tilt, holds for a moment, then rejoins. About 2.6 s per loop, crisp and sci-fi.",
+ "prompt_zh": "激光切字：发光激光线自左向右横扫文字中线，上半向左上、下半向右下微倾错位，停顿后合拢，约2.6秒循环，科幻利落。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-12T08:05:00+08:00",
+ "source": "Motion Library No.002 激光切字 Laser Cut（https://motion.kittenjam.com/en/fx/2/，2026-12-12 打开英文详情页核对 AI prompt 英文原文，照录；该页注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads）；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考；标题为英文名直译）"
 }
 ```

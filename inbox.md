@@ -636,105 +636,9 @@
 
 来源核对：直播电商见 Vibefather《Live Shopping Stream Page》模板简报与 GPT Image Hub 直播间 UI 提示词（搜索结果原文）；医生预约见 GenDesigns《The Ultimate AI Design Prompt Library》第 90 条（搜索结果原文）；投资组合见 Design Lounge《Portfolio dashboard》构建简报（搜索结果原文）；外卖追踪见 Design Lounge《Phone order tracking》构建简报（搜索结果原文）；心情日记见 Mejba《Claude Prompt to Design a Mood & Diary Journal App Interface》（搜索结果原文）。以上 5 条均为库里没有的场景（直播带货、医生挂号、投资组合仪表盘、外卖订单追踪、私密心情日记），只进待验证区；提示词按来源要点原创改写，标注「同类收集，非原作摘录」，不冒充原作逐字摘录。已与正式库 65 条 + 待验证区去重：医生预约与 mobile-health（运动记录/健康数据）不同，是选科室-医生-时段的挂号流程；外卖追踪与 mobile-food（点餐首页）不同，是下单后的地图+ETA 追踪屏；投资组合与 mobile-fintech（钱包/记账首页）及 banking-web（银行门户）不同，是持仓/配置/调仓的券商仪表盘；心情日记与 mobile-meditation-app（冥想）不同，是情绪记录+日历+趋势洞察。
 
-### 直播电商：主播画面+商品卡+聊天同屏 (`ecom-live-shopping-stream`)
 
-```json
-{
-  "id": "ecom-live-shopping-stream",
-  "title": "直播电商：主播画面+商品卡+聊天同屏",
-  "category": "电商零售",
-  "styles": [
-    "直播电商",
-    "直播间",
-    "带货"
-  ],
-  "scenario": "做直播带货/直播购物界面，需要主播画面+商品卡+聊天同屏时",
-  "prompt": "Design a mobile live-shopping stream interface (9:16): a full-bleed host video stage with the host presenting the product; top bar with host avatar, name, follower count, a Follow button, live viewer count and a ranking badge; floating gift hearts and a red-envelope countdown chip; a scrolling chat column bottom-left with short viewer messages and purchase alerts ('user_6789 just bought'); two stacked product cards bottom-right — the featured product with a 'Now presenting' badge, price, discount and Buy button, plus a secondary product; a bottom input bar ('Say something…') with emoji, cart, gift, share and more icons. Keep text legible over video with scrim gradients, make the Buy action thumb-reachable, and keep chat from covering the product cards.",
-  "prompt_zh": "直播带货界面：全屏主播画面+顶栏主播信息与观看人数、礼物红包浮层、左下滚动聊天与下单提醒、右下双商品卡（正在讲解+次推）、底部输入栏与购物车，文字用渐变罩保证可读、购买按钮在拇指区。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-25T09:30:00+08:00",
-  "source": "Vibefather《Live Shopping Stream Page》模板简报 + GPT Image Hub 直播间 UI 提示词（搜索结果原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-25）；https://vibefather.ai/templates/live-shopping-stream-page 与 https://www.gptimagehub.com/library/e-commerce-livestream-shopping-ui-mockup"
-}
-```
 
-### 医生预约挂号：选科室+医生卡+7 天时段网格 (`mobile-doctor-appointment`)
 
-```json
-{
-  "id": "mobile-doctor-appointment",
-  "title": "医生预约挂号：选科室+医生卡+7 天时段网格",
-  "category": "移动端App",
-  "styles": [
-    "医疗",
-    "预约",
-    "挂号"
-  ],
-  "scenario": "做医生预约/挂号 App，需要选科室、医生、日期时段时",
-  "prompt": "Design an iOS doctor appointment booking app: a specialty dropdown at the top, then a doctor list of cards — photo, name, specialty, star rating and next available time. Tapping a doctor opens a booking sheet: a 7-day calendar strip, a time-slot grid where available slots are tinted and booked ones are gray, and a summary line of the selected doctor, date and time. One primary 'Book Appointment' button, an insurance note below it, and a confirmation state with Add to calendar. Professional blue and white palette, large tap targets, clear empty-day handling when no slots are free.",
-  "prompt_zh": "医生预约 App：顶部选科室、医生卡（照片/姓名/科室/评分/最近可约时间）、7 天日历条+时段网格（可约着色、已约置灰）、选中汇总行+预约主按钮与保险提示、确认态可加入日历，专业蓝白、大点击区。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-25T09:30:00+08:00",
-  "source": "GenDesigns《The Ultimate AI Design Prompt Library: 100+ Copy-Paste Prompts for Mobile & Web UI (2026)》第 90 条医生预约提示词（搜索结果原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-25）；https://gendesigns.ai/blog/ai-design-prompt-library-100-prompts"
-}
-```
-
-### 投资组合仪表盘：总资产+可 scrub 走势+配置环+调仓卡 (`fin-portfolio-dashboard`)
-
-```json
-{
-  "id": "fin-portfolio-dashboard",
-  "title": "投资组合仪表盘：总资产+可 scrub 走势+配置环+调仓卡",
-  "category": "金融",
-  "styles": [
-    "投资组合",
-    "仪表盘",
-    "深色"
-  ],
-  "scenario": "做券商/基金投资组合仪表盘，需要总资产、走势、持仓与调仓时",
-  "prompt": "Design a calm investment portfolio dashboard for a brokerage account: a 64px serif total portfolio value at the top, range tabs (1D, 1W, 1M, 3M, YTD, 1Y, ALL) over a scrubbable value chart with a hover readout of date, value and change since range start, and a dashed baseline at the range start value; an allocation ring with a legend that dims other segments on hover; a rebalance card naming the exact dollar move with a 'Preview the trade' toggle that previews the after-trade mix in place; below, a holdings table with weight bars, quantities and gain/loss. Sage-grey ground, one deep-pine accent, green for gains and red only when something actually fell — the mood of a private bank statement, not a trading terminal.",
-  "prompt_zh": "投资组合仪表盘：64px 衬线总资产大数字、可 scrub 的走势图+区间切换与虚线基线、配置环形图+图例悬停联动、写明具体金额的调仓卡（预览交易后配比）、持仓表带权重条，鼠尾草灰底+深松绿单强调色，私人银行对账单气质而非交易终端。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-25T09:30:00+08:00",
-  "source": "Design Lounge《Portfolio dashboard》构建简报（搜索结果原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-25）；https://www.designlounge.live/p/fintech-portfolio-dashboard"
-}
-```
-
-### 外卖订单追踪：地图骑手+42px 大字 ETA+四步进度 (`mobile-delivery-tracking`)
-
-```json
-{
-  "id": "mobile-delivery-tracking",
-  "title": "外卖订单追踪：地图骑手+42px 大字 ETA+四步进度",
-  "category": "移动端App",
-  "styles": [
-    "外卖",
-    "配送追踪",
-    "地图"
-  ],
-  "scenario": "做外卖/快递订单追踪页，需要地图+骑手位置+ETA 倒计时时",
-  "prompt": "Design a food delivery order-tracking screen: the top half is a flat stylized map with a thick frame, a courier dot riding a route from restaurant to home — driven part solid, remaining part dotted; the courier dot glides forward and the ETA counts down in real time. Below the map, the answer is the biggest thing on screen in 42px type: arrival clock time on one line, minutes remaining in the brand color on the next. A four-step progress bar — Confirmed, Preparing, On the way, Delivered — with the current step pulsing; a courier card with avatar initials, name, call and message buttons; a folding order summary and a 'Help with this order' link. Loud food-packaging look: cream paper, tomato red, near-black ink, heavy rounded type, 20px corners, no glass or blur.",
-  "prompt_zh": "外卖订单追踪页：上半扁平地图+骑手圆点沿路线滑行（已走实线、未走虚线）、42px 大字 ETA（到达时刻+剩余分钟）、四步进度条当前步脉冲、骑手卡（电话/消息）+可折叠订单小票，奶油纸+番茄红+近黑墨水的包装风大字设计。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-25T09:30:00+08:00",
-  "source": "Design Lounge《Phone order tracking》构建简报（搜索结果原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-25）；https://www.designlounge.live/p/phone-order-tracking"
-}
-```
 
 ### 心情日记 App：每日提示+情绪选择+情绪日历+趋势洞察 (`mobile-mood-journal`)
 
@@ -5111,5 +5015,243 @@
  ],
  "added_at": "2026-12-12T08:05:00+08:00",
  "source": "Motion Library No.002 激光切字 Laser Cut（https://motion.kittenjam.com/en/fx/2/，2026-12-12 打开英文详情页核对 AI prompt 英文原文，照录；该页注明参考来源 @ai_yunon_ai「40 text motion effects」（Threads）；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考；标题为英文名直译）"
+}
+```
+
+## 2026-12-12 · 公开渠道同类收集（5 条进待验证区）
+
+来源：公开渠道主题页（API 密钥管理、RAG 引用 UX、尺码合身工具、公交实时发车、家庭能源流向，2026-12-12 搜索核对主题要点后原创改写，均为同类收集、非原作摘录；各条 source 内附链接）。去重：与正式库及待验证区逐一比对，API 密钥台与 saas-team-roles/saas-settings 等设置类不同，RAG 引用证据与 ai-chat-app/ai-prompt-playground 不同，尺码合身与 ecom-product-detail 的尺码 chips、ecom-returns-refund 不同，公交发车牌与 mobile-map-navigation/mobile-flight-status 不同，能源流向与 smart-home-dashboard 的房间设备总控不同。5 条均无来源视频，按旧法生成验证；本轮只收集，留待后续验证。added_at 统一记 2026-12-12T09:12:17+08:00。
+
+#### API 密钥管理台：只显示一次的密钥与权限范围 (`saas-api-keys-console`)
+
+```json
+{
+ "id": "saas-api-keys-console",
+ "title": "API 密钥管理台：只显示一次的密钥与权限范围",
+ "category": "SaaS后台",
+ "styles": [
+  "开发者工具",
+  "安全",
+  "浅色",
+  "等宽字体"
+ ],
+ "scenario": "SaaS 设置页：创建、轮换、吊销 API 密钥而不泄露密钥",
+ "prompt": "Design an API keys settings page for a developer SaaS, 1280px desktop, light canvas #F7F8FA with white panels, 8px radius, Inter for UI and JetBrains Mono for every key string. Header: title 'API keys', one line 'Keys give your code access to this workspace. Keep them out of the browser.', and a primary Create key button that disables with a reason when the plan cap of 10 active keys is reached. The list is scannable rows, not cards: name (Production server, Staging, Analytics export), masked key chip like sk_live_••••4f2a, scope badges (Read, Write), created date, last used as relative time ('3 hours ago', 'Never' in amber), expiry, and a row menu with Roll, Rename, Revoke. Create opens an inline row at the top of the list (rows below glide down): name field, scope toggles with plain-language explanations ('Read — list and fetch records', 'Write — create and change records, spends credits'), at least one scope required, expiry choices 30 / 90 / 365 days / never. On create, the full secret rises in once inside that same row, pre-selected, with a Copy button and the warning 'Copy it now — you will not see it again'; Done folds the secret away leaving only the masked chip, and the secret never appears in a toast, URL or storage. Rolling opens the new secret in the same row while the old key stays listed underneath counting down its 24-hour grace expiry. Revoke asks for confirmation naming the key and warning that running integrations will fail on the next request, in red; a failed create keeps the typed name and scopes and shows the server message inline. Empty state: 'No keys yet. Create one to call the API from your server.' No gradients, no decorative illustration.",
+ "prompt_zh": "API 密钥台：行式列表带掩码芯片、权限徽标与最近使用时间，创建时选权限范围与有效期，完整密钥只在原行显示一次、复制后折叠成掩码，轮换保留旧钥匙 24 小时倒计时，吊销需点名确认。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-12T09:12:17+08:00",
+ "source": "同类收集，非原作摘录：Hairline UI《Free API keys screen for React and shadcn/ui》（密钥只显示一次、折叠成掩码芯片、创建时选 scopes、轮换无空档、吊销先确认）与 Wingo UI《API Key Management UI: Create, Show Once, Roll, Revoke》（可扫读列表、一次性揭示、限额警告，2026-12-12 搜索核对主题要点后原创改写）；https://hairlineui.com/ui/api-keys ；https://wingo-ui.com/blog/api-key-management-ui"
+}
+```
+
+#### RAG 引用证据面板：逐句出处与原文高亮 (`ai-rag-citation-evidence`)
+
+```json
+{
+ "id": "ai-rag-citation-evidence",
+ "title": "RAG 引用证据面板：逐句出处与原文高亮",
+ "category": "AI产品",
+ "styles": [
+  "可信",
+  "文档阅读",
+  "浅色",
+  "双栏"
+ ],
+ "scenario": "知识库问答：每句结论都能点开核对原文出处",
+ "prompt": "Design a grounded AI answer screen for an internal knowledge base, desktop two columns: answer on the left (max 720px reading width), evidence panel on the right (380px, sticky). Every generated sentence that came from a retrieved passage ends with a small numbered citation chip; chip color encodes retrieval confidence — green high, amber borderline — but always paired with the number so color is never the only signal. Sentences with no source get a faint dashed underline and a 'No source' tag, never a fake chip. Clicking a chip highlights the sentence, scrolls the evidence panel to that source card, and flashes the exact cited span highlighted inside a short excerpt of surrounding text; each card shows document name, section, last-edited date, owner, and a freshness banner when the document has not been edited in 18 months or its owner has left. The same document cited four times is one card with four highlighted spans, not four cards. Above the answer: a source-count line ('Based on 6 sources · 2 borderline') and filters for All / Borderline only / Freshness-flagged / Uncited. Hovering a chip shows a fast preview card (title + cited span) without a click; copying the answer keeps citations as bracketed numbers in the copied text. Calm document look: warm white ground, serif answer body at 17px/1.65, one deep-teal accent, hairline dividers instead of card shadows, visible focus rings, full keyboard path from chip to evidence card and back.",
+ "prompt_zh": "RAG 引用证据：逐句编号芯片按置信度着色、无出处句子虚线下划线，点开右侧证据卡高亮原文片段并标新鲜度，同文档多处引用合并成一张卡，可按存疑/过期/无出处筛选。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-12T09:12:17+08:00",
+ "source": "同类收集，非原作摘录：AYDesign《AI RAG citation UX design patterns for 2026》（行内引用标记、侧栏来源面板、信任/新鲜度徽标、深链到原文段落）与 PursuitAgent《Citation UI: three designs we tried, two we kept》（逐句芯片置信度色带、证据卡按文档分组、新鲜度横幅、复制保留引用，2026-12-12 搜索核对主题要点后原创改写）；https://www.aydesign.ai/blog/ai-rag-citation-ux-design-patterns-2026 ；https://www.pursuitagent.com/resources/blog/citation-ui-case-studies"
+}
+```
+
+#### 尺码合身推荐：贴着尺码选择器的三问向导 (`ecom-size-fit-finder`)
+
+```json
+{
+ "id": "ecom-size-fit-finder",
+ "title": "尺码合身推荐：贴着尺码选择器的三问向导",
+ "category": "电商零售",
+ "styles": [
+  "时尚电商",
+  "转化优化",
+  "浅色",
+  "移动优先"
+ ],
+ "scenario": "服装商品页选尺码时：用最少输入给出可信的尺码建议",
+ "prompt": "Design a size fit finder embedded in a fashion product page, mobile-first 390px, placed directly beside the size selector — never hidden in a help page or footer link. Entry is one quiet line under the size chips: 'Not sure? Find your size in 20 seconds'. Tapping opens a bottom sheet with at most three questions, one per step, each skippable with a visible Skip: usual size in this brand, height, and fit preference (Slim / Regular / Relaxed as three tappable silhouettes); every field explains in one line why it is asked and the result still appears if steps are skipped. The result leads with the answer, not the form: a large recommended size ('Size M'), a confidence indicator in words plus a segmented bar (High / Medium / Low, never a bare percentage alone), and two or three plain fit notes localized to the body ('True at the waist, generous at the bust', 'Sleeves run long'). Back it with proof: '82% of shoppers with your profile kept size M' with the sample size shown, plus a 'Why this size?' expander revealing the inputs used and the garment's key measurements for M vs L side by side. The recommended size chip on the product page gets a small 'Recommended' marker but stays fully changeable; choosing a different size shows one gentle line ('Between sizes — L gives a relaxed fit') and never blocks checkout. No photo upload required, no account wall, measurements editable and deletable in one tap with a privacy note. Clean retail look: white ground, black text, one warm accent only for the recommendation, tabular numerals for measurements, 44px touch targets.",
+ "prompt_zh": "尺码合身推荐：入口贴在尺码 chips 旁，三问底部弹层可跳过，结果先给大号推荐尺码+文字置信度+局部合身说明，附同类买家留存率与「为什么」展开，改选其他尺码只轻提示不拦截。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-12T09:12:17+08:00",
+ "source": "同类收集，非原作摘录：Ecom Design Pro《Fit Finder UX to Reduce Returns》（工具贴近尺码选择器、最少输入且可跳过、用评价与买家画像作证）与 Cleverence《Cut E-commerce Returns with AI Fit Visualization》（推荐尺码+置信区间+局部合身热区说明、无照片路径，2026-12-12 搜索核对主题要点后原创改写）；https://ecomdesignpro.com/fit-finder-ux/ ；https://www.cleverence.com/articles/business-blogs/reducing-high-return-rates-with-ai-fit-visualization-2719/"
+}
+```
+
+#### 公共交通实时发车牌：倒计时与延误警示 (`mobile-transit-departures`)
+
+```json
+{
+ "id": "mobile-transit-departures",
+ "title": "公共交通实时发车牌：倒计时与延误警示",
+ "category": "移动端App",
+ "styles": [
+  "出行",
+  "深色",
+  "大字号",
+  "实时数据"
+ ],
+ "scenario": "通勤查车：打开就看到下一班还有几分钟、是否延误",
+ "prompt": "Design a public-transit live departures app, 390px mobile, dark station-board look: near-black #101216 ground, off-white text, one amber accent reserved for alerts, tabular numerals everywhere so countdowns never jitter. Home answers one question first: the nearest stop name with walking minutes, then its next departures as large rows — line badge in the line's own color, destination, and time shown as a countdown for the next 10 minutes ('3 min', pulsing dot when live GPS-based) switching to clock time beyond that ('08:42'), with platform/bay on the right. Delayed rows show the scheduled time struck through beside the revised time and a '+6 min' tag; cancelled rows stay visible, dimmed, labeled Cancelled — never silently removed. A disruption banner sits above the list only when it affects a shown line, one sentence plus 'See alternatives' that swaps in the next workable connection with its transfer walking time. Saved trips pin to the top with per-trip alert settings (days, minutes-before, delay threshold) edited in one sheet; favorite stops and lines are one tap from any row. Data honesty: a small 'Updated 12s ago' line, and when the feed is stale over 2 minutes the countdowns freeze, turn grey and read 'Live times unavailable — showing timetable'. Bottom tabs: Departures, Trips, Lines, Alerts. Minimum 16px body text, 44px rows, works one-handed with gloves: no swipe-only actions, every action also a visible button.",
+ "prompt_zh": "公交实时发车牌：深色站牌风，首屏即最近站点下一班倒计时（10 分钟内分钟数、以外钟点），延误划掉原时刻、取消不消失，扰动横幅给替代换乘，数据过期自动冻结并声明改看时刻表。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-12T09:12:17+08:00",
+ "source": "同类收集，非原作摘录：PlaySignage《Public Transport Departure Board》（实时时刻、延误与取消、分钟倒计时与钟点切换、站台显示）与 Mobilitéit app 介绍（收藏行程、按天/提前量/延误阈值的扰动提醒）及 Publit 开源公交 App（附近站点实时分钟、换乘余量提醒，2026-12-12 搜索核对主题要点后原创改写）；https://playsignage.com/support/public-transport/ ；https://www.mobiliteit.lu/en/fares-and-practical-information/the-mobiliteit-app/ ；https://github.com/elija-7580/Publit"
+}
+```
+
+#### 家庭能源流向：光伏、电池、电网与用电一屏看清 (`smart-home-energy-flow`)
+
+```json
+{
+ "id": "smart-home-energy-flow",
+ "title": "家庭能源流向：光伏、电池、电网与用电一屏看清",
+ "category": "智能家居",
+ "styles": [
+  "数据可视化",
+  "深色",
+  "墙面屏",
+  "实时"
+ ],
+ "scenario": "带光伏与储能的家庭：电从哪来、往哪去、还剩多少",
+ "prompt": "Design a home energy flow dashboard for a house with rooftop solar and a battery, usable on a wall panel (1280px) and collapsing to a phone column. Put the home at the center, not the equipment: a house node in the middle with four satellite nodes — Solar (top), Battery (bottom), Grid (left), EV charger (right) — connected by flow lines whose animated dashes move in the actual direction of power and whose thickness scales with kW; each line is labeled with its current value in tabular numerals (e.g. Solar → Home 3.2 kW, Grid → Home 0.4 kW) so direction never depends on animation alone. The battery node shows state of charge as a ring plus 'full by 15:40' or 'empty by 23:10' at the current rate; the grid node flips its label between Importing and Exporting with today's bought vs sold kWh. One plain-language status sentence headlines the screen ('Solar is covering the house and charging the battery'), derived from the real flow state, with an honest 'Energy flow unavailable' state when meter data is missing instead of a frozen pretty picture. Below: today's totals strip (generated, consumed, self-sufficiency %), a 24-hour stacked area chart of solar vs consumption with battery charge shading, and at most three contextual saving suggestions tied to live data ('Run the dishwasher now — surplus solar for the next 2 hours') each with Dismiss. Dark slate ground #12161C, solar amber, battery green, grid blue, home white; color always paired with labels and arrows. Respect prefers-reduced-motion by freezing dash animation while keeping arrows and values.",
+ "prompt_zh": "家庭能源流向：以家为中心，光伏/电池/电网/充电桩四节点连线方向与粗细随实时功率，电池环显电量与充满/耗尽时刻，顶部一句人话状态，数据缺失如实报不可用，下附今日总量、24 小时图与至多三条省电建议。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-12T09:12:17+08:00",
+ "source": "同类收集，非原作摘录：Cathy Peng《Home Energy Management System》案例（以家为中心的实时流向、八种能源流状态、2–3 条情境化省电建议）与 PicoPixel《Energy Flow Dashboard》模板（电网—逆变器—家庭负载流向线、电池电量、汇总条，2026-12-12 搜索核对主题要点后原创改写）；https://cathypeng.me/case-6 ；https://picopixel.io/templates/energy-flow-dashboard/"
+}
+```
+
+## 2026-12-13 · 公开渠道收集（Avalonia / Superdesign / Mejba / agskills）
+
+来源核对：充电桩触屏见 Avalonia《Volthavn · EV Charging Kiosk》一句话提示词案例；收据邮件见 Superdesign《Editorial Serif Receipt Email》与 we.inc 订单确认清单；发票生成器见 Mejba《Invoice & Billing Tool Interface Generator》与 VibeFather 模板说明；赛车车库见 agskills《Build a custom car garage》。以上 4 条均为库里没有的场景（站端充电触屏、订单收据邮件、开票工具、赛车改装车库），只进待验证区；提示词按来源要点原创改写，标注「同类收集，非原作摘录」，不冒充原作逐字摘录。已与正式库 137 条 + 待验证区去重：充电桩触屏与 mobile-ev-charging-finder（找桩）不同，收据邮件与 email-transactional（欢迎/验证）不同。
+
+### 公共充电桩触屏：双枪选择+电池环+充电曲线 (`car-ev-charging-kiosk`)
+
+```json
+{
+ "id": "car-ev-charging-kiosk",
+ "title": "公共充电桩触屏：双枪选择+电池环+充电曲线",
+ "category": "车机出行",
+ "styles": [
+  "充电桩",
+  "公共触屏",
+  "斯堪的纳维亚"
+ ],
+ "scenario": "做公共充电站自助触屏，需要选枪、付款、看充电进度时",
+ "prompt": "Design a public EV charging kiosk touchscreen, not a dashboard: saturated ultramarine ground, warm cream type, acid-green accents, oversized geometric shapes and heavy sans headlines with tabular numerals, Scandinavian industrial feel. Welcome screen shows station availability, current price per kWh and one huge 'Start charging' invitation beside an illustrated station with two independently selectable connectors, each labeled Available, Occupied or Unavailable in words as well as color. Guide the driver step by step — connector, plug in, charge limit and payment — with one instruction and one giant touch target per screen, never a sidebar or card grid. The live charging screen centers an enormous battery ring around a top-down car silhouette whose battery segments light up as charge rises; around it, in asymmetric poster type rather than cards: percent, current kW, kWh delivered, minutes remaining, cost so far and estimated range added. An expandable charging curve shows power over the session with a tappable readout. End state: a receipt screen with total energy, total cost, duration and a 'Done' that resets to welcome for the next driver. Every state must be readable from two meters away in daylight.",
+ "prompt_zh": "公共充电桩触屏：群青底+奶油字+酸绿强调的斯堪的纳维亚海报风，欢迎屏双枪状态一目了然，引导式选枪/插枪/限额/付款一步一屏，充电屏以俯视车身外的大电池环为中心，功率/电量/剩余时间/费用/续航用大字排布，附可展开充电曲线与结束小票。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-13T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：Avalonia《Volthavn · EV Charging Kiosk》一句话提示词案例（群青/奶油/酸绿、双枪可选、电池环绕俯视车身、充电曲线，2026-12-13 搜索核对要点后原创改写）；https://avaloniaui.net/ai/one-shots/ev-charging-kiosk — 与正式库 mobile-ev-charging-finder（找桩 App）不同，本条为站端自助触屏"
+}
+```
+
+### 编辑风订单收据邮件：衬线标题+点线价格行 (`email-receipt-editorial`)
+
+```json
+{
+ "id": "email-receipt-editorial",
+ "title": "编辑风订单收据邮件：衬线标题+点线价格行",
+ "category": "邮件模板",
+ "styles": [
+  "交易邮件",
+  "编辑风",
+  "衬线"
+ ],
+ "scenario": "做电商订单确认/收据邮件，想摆脱默认模板感时",
+ "prompt": "Design a premium editorial order-confirmation receipt email in a centered 600px column on warm paper, ink text with a single deep-navy accent, condensed all-caps wordmark and a small order number at the top. A serif 'Thank you for your order' headline and one short greeting line, then a button pair: solid navy 'View your order' and outline 'Visit our store'. Order summary section with a serif ship-status subhead ('Preparing to ship — arrives Friday'), itemized rows each with a bordered thumbnail, product name, variant and quantity line, and a dotted leader line running to a right-aligned price; then a right-aligned subtotal / shipping / large Total block where the total is the biggest number in the email. Below, a two-column shipping and billing address grid, a shipping-method line, and an italic 'Have a question?' help prompt with a contact link. Footer with a serif tagline, two link columns and fine print. No promotional banners, no countdowns — it is a receipt first; every price right-aligned in tabular figures, subject line carries the order number.",
+ "prompt_zh": "编辑风收据邮件：600px 居中栏、暖纸底+深海军蓝单强调，压缩大写字标+订单号、衬线感谢标题、实心/描边双按钮，商品行缩略图+点线引到右对齐价格，小计/运费/大号总计，收货与账单地址双栏，页脚衬线标语；无促销横幅，收据优先。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-13T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：Superdesign《Editorial Serif Receipt Email》（600px 栏、衬线标题、点线价格行、地址双栏）与 we.inc 订单确认邮件清单（订单号/明细/总计/地址/求助入口、交易邮件不放促销，2026-12-13 搜索核对要点后原创改写）；https://superdesign.dev/library/editorial-serif-receipt-email ；https://we.inc/guides/order-confirmation-email-template — 与正式库 email-transactional（欢迎/验证）不同，本条为订单收据"
+}
+```
+
+### 发票生成器：左编辑右实时预览+状态色 (`doc-invoice-generator`)
+
+```json
+{
+ "id": "doc-invoice-generator",
+ "title": "发票生成器：左编辑右实时预览+状态色",
+ "category": "效率工具",
+ "styles": [
+  "发票",
+  "自由职业",
+  "实时预览"
+ ],
+ "scenario": "给自由职业者做开票工具，需要编辑与打印预览同屏时",
+ "prompt": "Design a single-page invoice generator for freelancers, no account wall and no marketing hero — the invoice itself is the first-screen anchor. Left column is one scrollable editor: issuer and client details, invoice number, issue and due dates, line items that can be added, removed and drag-reordered (description, quantity, rate), tax and a fixed-or-percentage discount, notes and payment instructions. Right column is a live A4-like document preview on crisp white over a warm grey canvas; every keystroke updates line totals, subtotal, tax and grand total in place, amounts in tabular monospace, document headings in a quiet serif. A status system runs through list and document alike: draft blue, sent amber, paid green, overdue red, always labeled in words. Include a currency selector that reformats amounts without pretending to convert them, saved clients for reuse, local draft persistence, and print styles that isolate the invoice sheet for PDF. On mobile the two columns become Edit / Preview tabs. Never hide the tax calculation, never split creation into a wizard, never require a client record before the first invoice can exist.",
+ "prompt_zh": "发票生成器：左栏一页滚完的编辑器（开票方/客户/明细可拖拽排序/税/折扣/付款说明），右栏 A4 实时预览逐字更新金额，状态色草稿蓝/已发琥珀/已付绿/逾期红且带文字，币种只换格式不假装换算，本地存草稿与客户，打印只出票面；手机端编辑/预览双 tab。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-13T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：Mejba《Invoice & Billing Tool Interface Generator》（状态色、单页表单、实时总计、反模式清单）与 VibeFather《Invoice Generator Tool》（左编辑右预览、暖灰画布+白票面、币种不换算，2026-12-13 搜索核对要点后原创改写）；https://www.mejba.me/prompts/invoice-billing-tool-interface-generator"
+}
+```
+
+### 赛车游戏车库：喷漆/轮毂改装+应用取消回滚 (`game-racing-garage`)
+
+```json
+{
+ "id": "game-racing-garage",
+ "title": "赛车游戏车库：喷漆/轮毂改装+应用取消回滚",
+ "category": "游戏娱乐",
+ "styles": [
+  "赛车游戏",
+  "改装",
+  "车库"
+ ],
+ "scenario": "做赛车游戏车库改装界面，需要预览、应用与回滚时",
+ "prompt": "Design an in-game racing garage customization screen: one car center-stage in a lit paint bay under a broad overhead strip light, fitted entirely in frame with its contact shadow, slowly turntable-rotating with a visible stop control. Left rail lists part categories — Paint, Wheels, Accessories — showing only parts compatible with this car; selecting Paint opens finish swatches (solid, metallic, satin, pearl) each previewed live on the car under fixed exposure so finishes compare honestly, with the finish name and price on the swatch. Wheels show two or more rim designs as thumbnails; swapping preserves ride height and the inspector camera aims at the selected axle, then restores the previous view on close. A spec strip under the car updates top speed, acceleration, grip and weight as parts change, deltas shown in green or red with signs. Draft state is explicit: changes stage on the visible car but nothing is saved until Apply; Cancel restores the exact saved loadout, Factory resets to model defaults, and the player's currency balance and total build cost stay pinned top-right. Dark neutral bay, one accent color, big controller-friendly focus states.",
+ "prompt_zh": "赛车车库改装：车在喷漆间灯带下居中转台展示（可停），左栏只列兼容部件，喷漆四种质感固定曝光实时预览、轮毂切换保持车高并切到轮轴视角，底部性能条随改装增减变色；改动先暂存，Apply 才保存、Cancel 回滚、Factory 恢复原厂，余额与总价常驻右上。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-13T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：agskills《Build a custom car garage》（兼容部件、质感固定曝光对比、轮毂保持车高、暂存/应用/取消/原厂回滚，2026-12-13 搜索核对要点后原创改写）；https://www.agskills.dev/MengTo/Skills/build-custom-car-garages"
 }
 ```

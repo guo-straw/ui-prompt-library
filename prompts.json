@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "categories": [
   "AI产品",
   "SaaS后台",
@@ -3666,6 +3666,118 @@
     "method": "按提示词实际生成 UI 效果图并目检（无来源视频，旧法生成验证）",
     "result": "pass",
     "note": "五屏：首页问候+Classes/Exams/Tasks Due 药丸+今日课程照片卡+Up Next+可勾选学习计划60%、日历月视图+日时间线 now-line+周一至周五课表、Activities 按 Overdue/Today/Tomorrow 分组+考试倒计时、深色番茄钟发光环24:18、Profile 统计+周专注图+科目成绩+AI Study Coach 齐全。瑕疵：月历日期乱序（Meek1、17后接9等）；Focus 屏 Pause/End 按钮重复两组；Subjects 拼作 Subjucts。"
+   }
+  },
+  {
+   "id": "ecom-live-shopping-stream",
+   "title": "直播电商：主播画面+商品卡+聊天同屏",
+   "category": "电商零售",
+   "styles": [
+    "直播电商",
+    "直播间",
+    "带货"
+   ],
+   "scenario": "做直播带货/直播购物界面，需要主播画面+商品卡+聊天同屏时",
+   "prompt": "Design a mobile live-shopping stream interface (9:16): a full-bleed host video stage with the host presenting the product; top bar with host avatar, name, follower count, a Follow button, live viewer count and a ranking badge; floating gift hearts and a red-envelope countdown chip; a scrolling chat column bottom-left with short viewer messages and purchase alerts ('user_6789 just bought'); two stacked product cards bottom-right — the featured product with a 'Now presenting' badge, price, discount and Buy button, plus a secondary product; a bottom input bar ('Say something…') with emoji, cart, gift, share and more icons. Keep text legible over video with scrim gradients, make the Buy action thumb-reachable, and keep chat from covering the product cards.",
+   "prompt_zh": "直播带货界面：全屏主播画面+顶栏主播信息与观看人数、礼物红包浮层、左下滚动聊天与下单提醒、右下双商品卡（正在讲解+次推）、底部输入栏与购物车，文字用渐变罩保证可读、购买按钮在拇指区。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-25T09:30:00+08:00",
+   "source": "Vibefather《Live Shopping Stream Page》模板简报 + GPT Image Hub 直播间 UI 提示词（搜索结果原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-25）；https://vibefather.ai/templates/live-shopping-stream-page 与 https://www.gptimagehub.com/library/e-commerce-livestream-shopping-ui-mockup",
+   "preview_img": "previews/ecom-live-shopping-stream.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-13",
+    "method": "按提示词实际生成 UI 效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "全屏主播手持精华液、顶栏头像/Ava Chen/125.6K followers/Follow/12.4K watching/Top 3 Live/Red Envelope 00:12、右侧爱心礼物浮层、左下聊天含 user_6789 just bought、右下双商品卡（Now presenting $28.50/-37% OFF/Buy 与次推 $16.00）、底部 Say something 输入栏与购物车/礼物/分享图标齐全，文字在深色罩上可读。瑕疵：聊天列底部两条为模糊重复。"
+   }
+  },
+  {
+   "id": "mobile-doctor-appointment",
+   "title": "医生预约挂号：选科室+医生卡+7 天时段网格",
+   "category": "移动端App",
+   "styles": [
+    "医疗",
+    "预约",
+    "挂号"
+   ],
+   "scenario": "做医生预约/挂号 App，需要选科室、医生、日期时段时",
+   "prompt": "Design an iOS doctor appointment booking app: a specialty dropdown at the top, then a doctor list of cards — photo, name, specialty, star rating and next available time. Tapping a doctor opens a booking sheet: a 7-day calendar strip, a time-slot grid where available slots are tinted and booked ones are gray, and a summary line of the selected doctor, date and time. One primary 'Book Appointment' button, an insurance note below it, and a confirmation state with Add to calendar. Professional blue and white palette, large tap targets, clear empty-day handling when no slots are free.",
+   "prompt_zh": "医生预约 App：顶部选科室、医生卡（照片/姓名/科室/评分/最近可约时间）、7 天日历条+时段网格（可约着色、已约置灰）、选中汇总行+预约主按钮与保险提示、确认态可加入日历，专业蓝白、大点击区。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-25T09:30:00+08:00",
+   "source": "GenDesigns《The Ultimate AI Design Prompt Library: 100+ Copy-Paste Prompts for Mobile & Web UI (2026)》第 90 条医生预约提示词（搜索结果原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-25）；https://gendesigns.ai/blog/ai-design-prompt-library-100-prompts",
+   "preview_img": "previews/mobile-doctor-appointment.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-13",
+    "method": "按提示词实际生成 UI 效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "科室下拉 Cardiology、医生卡（照片/姓名/科室/星级评分/最近可约时间）、预约弹层 7 天日历条、时段网格可约描边/已约置灰带锁、选中汇总行、Book Appointment 主按钮、保险提示与确认态 Add to calendar 齐全，蓝白大点击区。瑕疵：选了 Cardiology 后列表仍混有 Neurology/Pediatrics 医生。"
+   }
+  },
+  {
+   "id": "fin-portfolio-dashboard",
+   "title": "投资组合仪表盘：总资产+可 scrub 走势+配置环+调仓卡",
+   "category": "金融",
+   "styles": [
+    "投资组合",
+    "仪表盘",
+    "深色"
+   ],
+   "scenario": "做券商/基金投资组合仪表盘，需要总资产、走势、持仓与调仓时",
+   "prompt": "Design a calm investment portfolio dashboard for a brokerage account: a 64px serif total portfolio value at the top, range tabs (1D, 1W, 1M, 3M, YTD, 1Y, ALL) over a scrubbable value chart with a hover readout of date, value and change since range start, and a dashed baseline at the range start value; an allocation ring with a legend that dims other segments on hover; a rebalance card naming the exact dollar move with a 'Preview the trade' toggle that previews the after-trade mix in place; below, a holdings table with weight bars, quantities and gain/loss. Sage-grey ground, one deep-pine accent, green for gains and red only when something actually fell — the mood of a private bank statement, not a trading terminal.",
+   "prompt_zh": "投资组合仪表盘：64px 衬线总资产大数字、可 scrub 的走势图+区间切换与虚线基线、配置环形图+图例悬停联动、写明具体金额的调仓卡（预览交易后配比）、持仓表带权重条，鼠尾草灰底+深松绿单强调色，私人银行对账单气质而非交易终端。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-25T09:30:00+08:00",
+   "source": "Design Lounge《Portfolio dashboard》构建简报（搜索结果原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-25）；https://www.designlounge.live/p/fintech-portfolio-dashboard",
+   "preview_img": "previews/fin-portfolio-dashboard.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-13",
+    "method": "按提示词实际生成 UI 效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "衬线总资产 $1,247,382.19、区间 tabs 1D–ALL、可 scrub 走势图带 hover 读数与虚线基线、配置环+图例（Equities 48% 等）、调仓卡写明 Move $12,400 并带 Preview the trade 开关与交易后配比、持仓表带权重条/数量/涨跌，鼠尾草灰+深松绿。瑕疵：横轴 Aug 27 重复；交易后配比小字略重叠；权重百分比与条形重叠。"
+   }
+  },
+  {
+   "id": "mobile-delivery-tracking",
+   "title": "外卖订单追踪：地图骑手+42px 大字 ETA+四步进度",
+   "category": "移动端App",
+   "styles": [
+    "外卖",
+    "配送追踪",
+    "地图"
+   ],
+   "scenario": "做外卖/快递订单追踪页，需要地图+骑手位置+ETA 倒计时时",
+   "prompt": "Design a food delivery order-tracking screen: the top half is a flat stylized map with a thick frame, a courier dot riding a route from restaurant to home — driven part solid, remaining part dotted; the courier dot glides forward and the ETA counts down in real time. Below the map, the answer is the biggest thing on screen in 42px type: arrival clock time on one line, minutes remaining in the brand color on the next. A four-step progress bar — Confirmed, Preparing, On the way, Delivered — with the current step pulsing; a courier card with avatar initials, name, call and message buttons; a folding order summary and a 'Help with this order' link. Loud food-packaging look: cream paper, tomato red, near-black ink, heavy rounded type, 20px corners, no glass or blur.",
+   "prompt_zh": "外卖订单追踪页：上半扁平地图+骑手圆点沿路线滑行（已走实线、未走虚线）、42px 大字 ETA（到达时刻+剩余分钟）、四步进度条当前步脉冲、骑手卡（电话/消息）+可折叠订单小票，奶油纸+番茄红+近黑墨水的包装风大字设计。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-25T09:30:00+08:00",
+   "source": "Design Lounge《Phone order tracking》构建简报（搜索结果原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-25）；https://www.designlounge.live/p/phone-order-tracking",
+   "preview_img": "previews/mobile-delivery-tracking.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-13",
+    "method": "按提示词实际生成 UI 效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "上半扁平地图厚红框、餐厅到 Home 路线已走实线/未走虚线、骑手图标在途、大字 Arriving at 7:12pm + 红色 12 min remaining、四步进度 Confirmed/Preparing/On the way/Delivered 当前步高亮、骑手卡 JA/Jordan Alvarez/Call/Message、可折叠订单小票与 Help with this order，奶油纸+番茄红包装风。瑕疵：骑手为图标而非圆点，动效（滑行/倒计时/脉冲）静态图未呈现。"
    }
   }
  ]

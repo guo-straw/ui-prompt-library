@@ -526,3 +526,39 @@ Design a student planner app for high-school students. Home: a greeting with the
 ```
 
 **中文说明**：学生规划 App：首页今日课程照片卡+待办药丸+可勾选学习计划、日历（日时间线/月视图/周一至周五课表）、作业按截止分组+考试倒计时与分数、深色番茄钟、成绩计算器、AI 学习教练排学习块，浅蓝底+品牌蓝+亮青。
+
+## 医生预约挂号：选科室+医生卡+7 天时段网格 (`mobile-doctor-appointment`)
+
+![生成验证效果图](../previews/mobile-doctor-appointment.png)
+
+生成验证：✅ 2026-12-13 通过 — 科室下拉 Cardiology、医生卡（照片/姓名/科室/星级评分/最近可约时间）、预约弹层 7 天日历条、时段网格可约描边/已约置灰带锁、选中汇总行、Book Appointment 主按钮、保险提示与确认态 Add to calendar 齐全，蓝白大点击区。瑕疵：选了 Cardiology 后列表仍混有 Neurology/Pediatrics 医生。
+
+- 风格：医疗、预约、挂号
+- 场景：做医生预约/挂号 App，需要选科室、医生、日期时段时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design an iOS doctor appointment booking app: a specialty dropdown at the top, then a doctor list of cards — photo, name, specialty, star rating and next available time. Tapping a doctor opens a booking sheet: a 7-day calendar strip, a time-slot grid where available slots are tinted and booked ones are gray, and a summary line of the selected doctor, date and time. One primary 'Book Appointment' button, an insurance note below it, and a confirmation state with Add to calendar. Professional blue and white palette, large tap targets, clear empty-day handling when no slots are free.
+```
+
+**中文说明**：医生预约 App：顶部选科室、医生卡（照片/姓名/科室/评分/最近可约时间）、7 天日历条+时段网格（可约着色、已约置灰）、选中汇总行+预约主按钮与保险提示、确认态可加入日历，专业蓝白、大点击区。
+
+## 外卖订单追踪：地图骑手+42px 大字 ETA+四步进度 (`mobile-delivery-tracking`)
+
+![生成验证效果图](../previews/mobile-delivery-tracking.png)
+
+生成验证：✅ 2026-12-13 通过 — 上半扁平地图厚红框、餐厅到 Home 路线已走实线/未走虚线、骑手图标在途、大字 Arriving at 7:12pm + 红色 12 min remaining、四步进度 Confirmed/Preparing/On the way/Delivered 当前步高亮、骑手卡 JA/Jordan Alvarez/Call/Message、可折叠订单小票与 Help with this order，奶油纸+番茄红包装风。瑕疵：骑手为图标而非圆点，动效（滑行/倒计时/脉冲）静态图未呈现。
+
+- 风格：外卖、配送追踪、地图
+- 场景：做外卖/快递订单追踪页，需要地图+骑手位置+ETA 倒计时时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a food delivery order-tracking screen: the top half is a flat stylized map with a thick frame, a courier dot riding a route from restaurant to home — driven part solid, remaining part dotted; the courier dot glides forward and the ETA counts down in real time. Below the map, the answer is the biggest thing on screen in 42px type: arrival clock time on one line, minutes remaining in the brand color on the next. A four-step progress bar — Confirmed, Preparing, On the way, Delivered — with the current step pulsing; a courier card with avatar initials, name, call and message buttons; a folding order summary and a 'Help with this order' link. Loud food-packaging look: cream paper, tomato red, near-black ink, heavy rounded type, 20px corners, no glass or blur.
+```
+
+**中文说明**：外卖订单追踪页：上半扁平地图+骑手圆点沿路线滑行（已走实线、未走虚线）、42px 大字 ETA（到达时刻+剩余分钟）、四步进度条当前步脉冲、骑手卡（电话/消息）+可折叠订单小票，奶油纸+番茄红+近黑墨水的包装风大字设计。

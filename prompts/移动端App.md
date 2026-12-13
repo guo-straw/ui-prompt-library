@@ -562,3 +562,39 @@ Design a food delivery order-tracking screen: the top half is a flat stylized ma
 ```
 
 **中文说明**：外卖订单追踪页：上半扁平地图+骑手圆点沿路线滑行（已走实线、未走虚线）、42px 大字 ETA（到达时刻+剩余分钟）、四步进度条当前步脉冲、骑手卡（电话/消息）+可折叠订单小票，奶油纸+番茄红+近黑墨水的包装风大字设计。
+
+## 心情日记 App：每日提示+情绪选择+情绪日历+趋势洞察 (`mobile-mood-journal`)
+
+![生成验证效果图](../previews/mobile-mood-journal.png)
+
+生成验证：✅ 2026-12-14 通过 — 三屏：首页晨间意图每日提示+Skip、表情情绪量表 Mood: Calm、标签、照片记忆与富文本、Save entry；日历月视图情绪色点+点选回读条目+7 天墨迹 streak；洞察 30 天趋势折线、常用标签、写作频率、感恩三件事与感恩罐，本地优先/加密/生物锁与无社交无广告标注齐全，暖纸+手写标题。瑕疵：日历日期重复乱序（2、5、9、18 等重复）、写作频率周行字形乱码、streak 带火焰图标略游戏化、日历屏底部 Home 仍高亮。
+
+- 风格：心情日记、心理健康、日记
+- 场景：做私密心情日记/情绪记录 App，需要每日打卡、情绪日历与趋势洞察时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a private mood journal and diary app for young adults seeking self-reflection: home opens with a time-aware daily prompt (morning intention, evening reflection, skippable), then a mood selector on a gentle emoji scale with soft animation, tags (grateful, anxious, happy…), an optional photo memory and a rich-text entry. A calendar month view shows mood-colored dots per day — tap to reread that entry — with a gentle ink-fill streak indicator. An insights tab shows mood trends over time as a line chart, most common tags and writing frequency; a gratitude section offers a daily 'three things' prompt and a gratitude jar that fills over time. Local-first with optional encrypted cloud backup, biometric lock, warm paper textures, soft ink colors, handwriting-inspired headers with a clean serif body and generous line height. No social features, no gamification of feelings, no ads, no unencrypted sync.
+```
+
+**中文说明**：心情日记 App：按时段的每日提示（晨间意图/晚间反思、可跳过）、表情情绪选择+标签+照片记忆与富文本、月历按情绪着色打点可回读、趋势折线图+常用标签+感恩罐，本地优先+加密备份+生物锁，暖纸质感+墨色+手写风标题，禁社交/禁情绪游戏化/禁广告。
+
+## 跑步运动追踪 App：实时配速+路线回放 (`mobile-running-tracker`)
+
+![生成验证效果图](../previews/mobile-running-tracker.png)
+
+生成验证：✅ 2026-12-14 通过 — 三屏：Record 深色地图珊瑚橙路线+LIVE、超大 4:32 PACE/KM、Elapsed/Distance/Calories 三数、Pause/Stop 大按钮；Run Summary 路线图、每公里分段表、海拔剖面、配速曲线、成就徽章；Activities 好友动态路线缩略图+距离/配速/时长+Kudos，深黑+珊瑚橙只用于实时数据与成就。瑕疵：海拔图横轴 0 重复、Record 顶栏头像图标压住标题栏。
+
+- 风格：运动追踪、跑步、深色、数据仪表
+- 场景：做跑步 App，需要实时记录、配速分段与跑后路线回放时
+- 适用工具：v0、Lovable、即梦
+
+**EN prompt（复制用）**
+
+```
+Design a running tracker app (390x844): a Record screen with a live GPS route drawing itself on a dark map as you run, huge current pace in condensed bold numerals (Barlow Condensed style), elapsed time, distance and calories in a row below, and a big pause/stop control in the thumb zone; a run-summary screen with the full route map, per-kilometre splits table, elevation profile, pace-over-time chart and achievements badges; an Activities feed of friends' runs with route thumbnails, distance/pace/time stats and Kudos buttons that pop on tap. Deep near-black background #0D0D0F, coral-orange primary #FF5733 reserved for live data, actions and achievements only, carbon-fibre-like dark cards with razor-thin borders, Inter body text, energetic and precise like a Garmin watch face brought to life as a full app.
+```
+
+**中文说明**：跑步追踪 App：记录屏实时 GPS 路线自绘+超大当前配速数字、跑后总结含每公里分段表与海拔曲线、好友跑步动态带路线缩略图与 Kudos 点赞，深黑底+珊瑚橙只用于实时数据与成就。

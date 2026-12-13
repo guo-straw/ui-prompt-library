@@ -640,112 +640,13 @@
 
 
 
-### 心情日记 App：每日提示+情绪选择+情绪日历+趋势洞察 (`mobile-mood-journal`)
-
-```json
-{
-  "id": "mobile-mood-journal",
-  "title": "心情日记 App：每日提示+情绪选择+情绪日历+趋势洞察",
-  "category": "移动端App",
-  "styles": [
-    "心情日记",
-    "心理健康",
-    "日记"
-  ],
-  "scenario": "做私密心情日记/情绪记录 App，需要每日打卡、情绪日历与趋势洞察时",
-  "prompt": "Design a private mood journal and diary app for young adults seeking self-reflection: home opens with a time-aware daily prompt (morning intention, evening reflection, skippable), then a mood selector on a gentle emoji scale with soft animation, tags (grateful, anxious, happy…), an optional photo memory and a rich-text entry. A calendar month view shows mood-colored dots per day — tap to reread that entry — with a gentle ink-fill streak indicator. An insights tab shows mood trends over time as a line chart, most common tags and writing frequency; a gratitude section offers a daily 'three things' prompt and a gratitude jar that fills over time. Local-first with optional encrypted cloud backup, biometric lock, warm paper textures, soft ink colors, handwriting-inspired headers with a clean serif body and generous line height. No social features, no gamification of feelings, no ads, no unencrypted sync.",
-  "prompt_zh": "心情日记 App：按时段的每日提示（晨间意图/晚间反思、可跳过）、表情情绪选择+标签+照片记忆与富文本、月历按情绪着色打点可回读、趋势折线图+常用标签+感恩罐，本地优先+加密备份+生物锁，暖纸质感+墨色+手写风标题，禁社交/禁情绪游戏化/禁广告。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-25T09:30:00+08:00",
-  "source": "Mejba《Claude Prompt to Design a Mood & Diary Journal App Interface》（搜索结果原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-25）；https://www.mejba.me/prompts/mood-diary-journal-app-interface"
-}
-```
 
 ## 2026-11-26 · 公开渠道收集（跑步追踪/DAW/视频剪辑/设计系统文档站/保险理赔）
 
 来源核对：跑步追踪见 Firevibe《Running Tracker》模板页（已打开原文核对：6 屏结构、深色+珊瑚橙 #FF5733、Barlow Condensed 数字、路线自绘动效）+ Vibecode Strava 克隆提示词；DAW 见 FlowState《Interface Overview》（已打开原文核对：走带条/音轨列表/时间线/底部四面板）+ audio-ui.dev DAW 组件库；视频剪辑见 JSBits《Design a Video Trimmer / Timeline Editor》（已打开原文核对：预览+胶片条时间线+入出点手柄+缩放+J/K/L/逐帧+多轨分割重排+导出）+ CapCut 官方 AI 视频工作流；设计系统文档站见 DesignZig《UI Design System & Component Library Generator》（已打开原文核对：原则/token/组件结构/文档要求/技术规范/治理五节模板，改写为文档站 UI 生成提示词）+ Lenka Studio Storybook 8 搭建；保险理赔见 webdevpuneet《Insurance Claim Status Card》（已打开原文核对：四步 stepper 三态区分、可折叠时间线、金额置顶）+ Topcoder Firefly 理赔门户与 State Farm 理赔追踪改版案例。以上 5 条均为库里没有的场景（跑步追踪/音乐制作/视频剪辑/设计系统文档站/保险理赔），只进待验证区；提示词按来源要点原创改写，标注「同类收集，非原作摘录」。设计系统文档站为新分类「设计系统」。已与正式库 69 条 + 待验证区去重无重复（跑步追踪与 mobile-health 的通用健康总览、DAW 与 music-player 的播放器、视频剪辑与播客后期的纯音频剪辑、设计系统文档站与 detail-* 单条规则、保险理赔与 banking-web/mobile-fintech 的银行/钱包首页场景均不同）。
 
-#### 跑步运动追踪 App：实时配速+路线回放 (`mobile-running-tracker`)
 
-```json
-{
-  "id": "mobile-running-tracker",
-  "title": "跑步运动追踪 App：实时配速+路线回放",
-  "category": "移动端App",
-  "styles": [
-    "运动追踪",
-    "跑步",
-    "深色",
-    "数据仪表"
-  ],
-  "scenario": "做跑步 App，需要实时记录、配速分段与跑后路线回放时",
-  "prompt": "Design a running tracker app (390x844): a Record screen with a live GPS route drawing itself on a dark map as you run, huge current pace in condensed bold numerals (Barlow Condensed style), elapsed time, distance and calories in a row below, and a big pause/stop control in the thumb zone; a run-summary screen with the full route map, per-kilometre splits table, elevation profile, pace-over-time chart and achievements badges; an Activities feed of friends' runs with route thumbnails, distance/pace/time stats and Kudos buttons that pop on tap. Deep near-black background #0D0D0F, coral-orange primary #FF5733 reserved for live data, actions and achievements only, carbon-fibre-like dark cards with razor-thin borders, Inter body text, energetic and precise like a Garmin watch face brought to life as a full app.",
-  "prompt_zh": "跑步追踪 App：记录屏实时 GPS 路线自绘+超大当前配速数字、跑后总结含每公里分段表与海拔曲线、好友跑步动态带路线缩略图与 Kudos 点赞，深黑底+珊瑚橙只用于实时数据与成就。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "即梦"
-  ],
-  "source": "Firevibe《Running Tracker》模板页（已打开原文核对：6 屏结构、深色+珊瑚橙 #FF5733、Barlow Condensed 数字、路线自绘动效；提示词按主题原创改写，同类收集，非原作摘录，2026-11-26）+ Vibecode Strava 克隆提示词（搜索结果核对：活动动态、路线回放、分段成绩）",
-  "added_at": "2026-11-26T08:30:00+08:00"
-}
-```
 
-#### 音乐制作 DAW：多轨时间线+混音台 (`daw-music-studio`)
-
-```json
-{
-  "id": "daw-music-studio",
-  "title": "音乐制作 DAW：多轨时间线+混音台",
-  "category": "内容社交",
-  "styles": [
-    "音乐制作",
-    "DAW",
-    "深色",
-    "专业工具"
-  ],
-  "scenario": "做音乐制作/编曲工具，需要多轨编排、鼓机与混音台同屏时",
-  "prompt": "Design a desktop DAW (digital audio workstation) interface: top transport bar with play/stop/record, loop toggle, BPM readout (click to change 40-300), 4/4 time signature and metronome toggle; left track list with track name, M/S/R buttons (mute, solo, record-arm) and volume slider per track; centre timeline with a bars-and-beats ruler, white playhead, audio clips shown as waveforms on a beat grid, and a yellow-orange loop region; bottom tabbed panel with four tabs — Drums (16-pad drum machine with step sequencer and swing control), Mixer (channel strips with fader, pan, 3-band EQ, reverb/delay sends and a master channel with limiter), Samples (search samples by description, drag onto the timeline) and Vocal (autotune with key selection, compression, EQ and preset chains). Dark studio theme, one warm amber accent for the playhead and record-armed tracks, dense but organised like Ableton/FL Studio, every control reachable without nested menus.",
-  "prompt_zh": "音乐制作 DAW：顶部走带条（播放/录音/循环/BPM/节拍器）、左侧音轨列表（静音/独奏/待命+音量）、中央波形时间线、底部鼓机/混音台/采样库/人声链四标签面板，深色录音棚风、琥珀色只标播放头与录音轨。",
-  "tools": [
-    "v0",
-    "Cursor",
-    "Lovable"
-  ],
-  "source": "FlowState DAW《Interface Overview》（已打开原文核对：走带条/音轨列表/时间线/底部四面板结构与各面板细节；提示词按主题原创改写，同类收集，非原作摘录，2026-11-26）+ audio-ui.dev DAW 组件库（搜索结果核对：编排时间线、钢琴卷帘、混音台通道条）",
-  "added_at": "2026-11-26T08:30:00+08:00"
-}
-```
-
-#### 视频剪辑时间线：预览+胶片条+多轨 (`video-editor-timeline`)
-
-```json
-{
-  "id": "video-editor-timeline",
-  "title": "视频剪辑时间线：预览+胶片条+多轨",
-  "category": "内容社交",
-  "styles": [
-    "视频剪辑",
-    "时间线",
-    "创作工具",
-    "深色"
-  ],
-  "scenario": "做视频剪辑工具，需要预览、裁剪与多轨时间线同屏时",
-  "prompt": "Design a video editor interface (desktop, CapCut/Premiere style): top-left media bin with imported clips as thumbnails; centre video preview with transport controls (play/pause, J/K/L shuttle, frame step, timecode readout); bottom multi-track timeline with a time ruler, a thumbnail filmstrip under each video clip, a playhead synced to playback, draggable in/out trim handles on every clip, and separate tracks for video, audio, text/captions and transitions; a right panel switching between Effects, Transitions, Text, Stickers and Audio. Support split, reorder, delete and ripple edit on clips, zoom on the timeline (pixels-per-second), keyboard shortcuts shown in tooltips, and an Export button with resolution, frame rate and format options. Dark editing theme, one accent colour for the playhead and selected clip, precise and professional like a real NLE, no decorative gradients.",
-  "prompt_zh": "视频剪辑器：左侧素材箱、中央预览+走带/逐帧/时间码、底部多轨时间线（标尺+缩略图胶片条+入出点手柄+视频/音频/字幕/转场分轨）、右侧特效面板，支持分割/重排/波纹编辑与缩放导出，深色专业剪辑风。",
-  "tools": [
-    "v0",
-    "Cursor",
-    "Lovable"
-  ],
-  "source": "JSBits《Design a Video Trimmer / Timeline Editor》（已打开原文核对：预览+胶片条时间线+入出点手柄+缩放+J/K/L/逐帧+多轨分割重排+导出；提示词按主题原创改写，同类收集，非原作摘录，2026-11-26）+ CapCut 官方 AI 视频工作流与 Dreamina 非线性编辑器（搜索结果核对：时间线卡片、字幕/音乐面板、片段自由裁剪重排）",
-  "added_at": "2026-11-26T08:30:00+08:00"
-}
-```
 
 #### 设计系统组件文档站：导航+展示+代码 (`design-system-docs-site`)
 
@@ -5253,5 +5154,247 @@
  ],
  "added_at": "2026-12-13T08:10:00+08:00",
  "source": "同类收集，非原作摘录：agskills《Build a custom car garage》（兼容部件、质感固定曝光对比、轮毂保持车高、暂存/应用/取消/原厂回滚，2026-12-13 搜索核对要点后原创改写）；https://www.agskills.dev/MengTo/Skills/build-custom-car-garages"
+}
+```
+
+## 2026-12-13 第二轮 · 公开渠道收集（VP0/CodeAustral / ZTABS/Wareflux / FOTOhub/BeartIMAGE / Sofia·Pittsburgh FIDS / UIReady/Neural Studio Lab）
+
+来源核对：后厨 KDS、仓储拣货手持端、照片调色面板、机场航班大屏、报销审批 5 个场景均为库里没有的类型，只进待验证区；提示词按来源要点原创改写，标注「同类收集，非原作摘录」，不冒充原作逐字摘录。已与正式库 137 条 + 待验证区去重：KDS 与客人扫码点单不同，调色与视频时间线不同，FIDS 与手机查航班不同。
+
+### 后厨出餐屏 KDS：票据老化变色+全天汇总+误触召回 (`saas-kitchen-display-kds`)
+
+```json
+{
+ "id": "saas-kitchen-display-kds",
+ "title": "后厨出餐屏 KDS：票据老化变色+全天汇总+误触召回",
+ "category": "SaaS后台",
+ "styles": [
+  "后厨",
+  "大字号",
+  "实时票据",
+  "高对比"
+ ],
+ "scenario": "餐厅后厨/出餐口：戴手套、油手、余光扫屏时按单出餐",
+ "prompt": "Design a restaurant kitchen display system (KDS) for a wall-mounted 1920x1080 screen read from two meters by gloved cooks, dark charcoal ground, huge grotesque type, no decoration. Tickets run left to right in firing order as tall columns, each headed by order number, table or channel (Dine-in T12 / Takeaway / Delivery), covers and an age timer in tabular numerals. Color encodes time only: neutral under 8 minutes, amber header from 8, red header plus the word LATE past the 12-minute target — never color alone. Inside a ticket, items are grouped by course; modifiers are louder than items ('NO onion', 'extra spicy') and allergy lines sit in a red band under the header that cannot be dismissed or truncated. Tapping an item row strikes it done; tapping the ticket header bumps the whole ticket, with an 8-second Undo banner and a Recall list for the shift's bumped tickets. A right rail shows all-day counts aggregated across open tickets ('8x fries', '5x burger') updating live as items bump, so a station cook batches from one number. The expo view is a toggle: one card per order showing each station's part (Grill done, Fry waiting, Salad done) and turning Ready only when the last part bumps. Voided items after firing stay visible struck through with a double-tone alert the cook must acknowledge before the ticket can bump. Course 2 stays locked with its fire time until course 1 is bumped. Every touch target is a whole row or header, minimum 64px tall; a reconnecting banner appears instead of silently freezing when the feed drops.",
+ "prompt_zh": "后厨 KDS：票据按开火顺序排成高列，计时到点整票头变琥珀/红并写 LATE，过敏行红带不可关、备注比菜名更醒目，点行划掉、点头出单带 8 秒撤销与召回，右栏全天汇总数（8x 薯条），出餐口视图看各站进度全齐才 Ready，退菜划线加双音提醒须确认。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-13T09:12:16+08:00",
+ "source": "同类收集，非原作摘录：VP0《Restaurant Kitchen Display System (KDS) UI Guide》（余光可读、整票变色、全天汇总、备注最醒目）与 CodeAustral《Kitchen Display Systems: Architecture and UX for Speed》（bump/recall 词表、两米可读、颜色只表时间）及 ordered.work KDS 页（Due/Late 文字+颜色、退菜确认、出餐口一单多站，2026-12-13 搜索核对要点后原创改写）；https://vp0.com/blogs/restaurant-kitchen-display-system-kds-ui ；https://codeaustral.com/blog/kitchen-display-system-kds-guide ；https://www.ordered.work/apps/kds.html — 与 ecom-restaurant-qr-order（客人扫码点单）不同，本条为后厨出餐屏"
+}
+```
+
+### 仓储拣货手持端：一屏一任务+扫码确认+异常分流 (`mobile-warehouse-picking-handheld`)
+
+```json
+{
+ "id": "mobile-warehouse-picking-handheld",
+ "title": "仓储拣货手持端：一屏一任务+扫码确认+异常分流",
+ "category": "移动端App",
+ "styles": [
+  "仓储",
+  "手持终端",
+  "扫码",
+  "高对比"
+ ],
+ "scenario": "仓库拣货员戴手套持 PDA：走到货位、扫码、确认数量、处理缺货",
+ "prompt": "Design a warehouse picking app for a 5-inch rugged handheld scanner used one-handed with gloves under bright warehouse light: white ground, near-black text, one safety-orange accent, minimum 56px touch targets, no hover-only or swipe-only actions. One task per screen, answering one question: a giant location code first ('Aisle 07 · Rack B · Bin 14' in 40px tabular type), then the item photo, name, SKU and the quantity to pick as the second-largest number. The flow is scan-gated in order — scan the bin, then scan the item — and the Confirm pick button stays disabled with its reason ('Scan the bin label first') until both scans match; a wrong scan blocks progress with a full-width red banner naming what was scanned versus what was expected, plus a distinct error buzz, never a silent beep. Quantity confirmation uses a big stepper prefilled with the required count; picking fewer opens the short-pick path in place: pick the rest from another bin, split the order, or raise an exception. A persistent Exception button in the footer offers empty bin, damaged item, wrong item in bin — each a dedicated recovery screen that tells the picker what happens next and who resolves it (shift lead), then loads the next task instead of dead-ending. A slim top bar shows progress ('Task 14 of 38'), the tote/container to drop into, and connectivity: when Wi-Fi drops, a banner says work is cached on device and will sync, with the unsynced count. Success, warning and error each have a different tone and vibration pattern; manual code entry exists only as a controlled fallback behind a long-press. The next stop's location previews at the bottom so the picker starts walking while confirming.",
+ "prompt_zh": "仓储拣货手持端：一屏一任务，货位码 40px 最大、数量次大，先扫货位再扫商品才解锁确认，扫错全宽红幅写清扫到了什么对期望什么，少拣就地分流（换位/拆单/报异常），页脚常驻异常入口（空位/破损/错货）并说明谁处理，断网明示本地缓存待同步数，底部预告下一站。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-13T09:12:16+08:00",
+ "source": "同类收集，非原作摘录：ZTABS《UI/UX Design for Warehousing & Fulfillment》（一屏一问一确认、异常恢复、戴手套约束）与 Wareflux 手持 WMS 页（扫码才可确认、44px 目标、成功/警告/错误不同声振、断网缓存）及 Pocket App《Warehouse Picking App Features》（扫货位再扫商品、少拣分流、异常清单，2026-12-13 搜索核对要点后原创改写）；https://ztabs.co/services/ui-ux-design-for-warehousing-fulfillment ；https://www.wareflux.net/mobile-app.html ；https://blog.pocketapp.co.uk/blog/warehouse-picking-app-features"
+}
+```
+
+### 照片调色面板：直方图+曲线+HSL 八色与前后对比 (`tool-photo-color-grading`)
+
+```json
+{
+ "id": "tool-photo-color-grading",
+ "title": "照片调色面板：直方图+曲线+HSL 八色与前后对比",
+ "category": "效率工具",
+ "styles": [
+  "照片编辑",
+  "深色",
+  "专业工具",
+  "滑杆面板"
+ ],
+ "scenario": "做网页照片编辑器调色页：曝光、白平衡、曲线与单色调整同屏",
+ "prompt": "Design a photo color-grading workspace, desktop 1440px, neutral dark grey chrome (#1E1E1E panels on #141414) so the photo is the only saturated thing on screen. Center canvas holds the photo on a checker-free matte with zoom percentage and a hold-to-compare original (hold the eye button or press backslash; a split-compare slider is the alternative). The right panel is 320px and starts with a live RGB histogram with clipping indicators — triangles that light up when highlights or shadows clip, clickable to overlay the clipped areas in red/blue on the photo. Below, grouped sliders with numeric fields: Light (Exposure, Contrast, Highlights, Shadows, Whites, Blacks), Color (Temp with a blue-to-amber track, Tint green-to-magenta, Vibrance, Saturation), each slider showing a center detent at zero, double-click or clicking its value resets it, and a dot marks any group containing changes. A Curves section shows a square tone-curve graph over a faint histogram with Master / Red / Green / Blue channel tabs; click adds a point, drag reshapes, double-click removes, endpoints stay pinned horizontally but can lift for a faded-film black. An HSL mixer offers eight color bands (Red, Orange, Yellow, Green, Aqua, Blue, Purple, Magenta) as a row of swatches; selecting one reveals its Hue / Saturation / Luminance sliders and holding Alt isolates that hue in color against greyscale. A preset strip of thumbnail looks applies at adjustable strength, and every change previews live but only commits on Apply, which adds a History step; Reset returns the panel, not the whole photo. Top bar: file name, undo/redo, before/after, Export. On mobile the right panel becomes a bottom sheet with the photo pinned above it. No gradients in the chrome, no decorative color — color belongs to the image.",
+ "prompt_zh": "照片调色台：中性深灰外壳只让照片有颜色，右栏 320px 先放带裁切警告的 RGB 直方图（点亮可叠加显示过曝/死黑区域），光线/色彩滑杆带中点吸附与双击复位，曲线图叠淡直方图可切 RGB 通道加点拖拽，HSL 八色带选一色调色相/饱和/明度，预设可调强度，改动实时预览、Apply 才进历史，按住看原图或分割对比。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-13T09:12:16+08:00",
+ "source": "同类收集，非原作摘录：FOTOhub《Photo editor: colour, filters, text and export》（直方图置顶、Light/Color/Detail 分组、HSL 八色、预览后 Apply、点值复位）与 BeartIMAGE Creative Studio 说明（按住眼睛/分割对比、双击滑杆复位、曲线加点拖拽、移动端底部弹层，2026-12-13 搜索核对要点后原创改写）；https://www.fotohub.app/fh/guide/photo-editor-adjustments-and-export ；https://www.beartimage.com/how-to-use/ — 与 video-editor-timeline（视频时间线）不同，本条为静态照片调色"
+}
+```
+
+### 机场航班大屏 FIDS：状态优先+计划/预计双时刻 (`datav-airport-fids-board`)
+
+```json
+{
+ "id": "datav-airport-fids-board",
+ "title": "机场航班大屏 FIDS：状态优先+计划/预计双时刻",
+ "category": "数据大屏",
+ "styles": [
+  "公共大屏",
+  "远距离可读",
+  "深色",
+  "实时数据"
+ ],
+ "scenario": "航站楼出发大屏：旅客走动中一眼找到航班、登机口与状态",
+ "prompt": "Design an airport departures flight information display (FIDS) for a 1920x1080 terminal screen read while walking, deep navy-black ground, off-white text, tabular numerals, one row per flight with generous row height and hairline dividers — a calm table, not a card grid. Sort by departure time, not destination. Each row leads with destination in the largest type, then flight number with a small stylized airline tailfin mark, scheduled time, gate in a fixed right-side column that never moves or shrinks, and a status label in a consistent position: On time (quiet), Boarding (green), Final call (amber), Delayed (amber with the revised expected time beside the struck-through scheduled time — both shown only when they differ), Cancelled (red, row stays visible and dimmed, never removed), Gate changed (the new gate flashes once, then holds, with 'was B12' in small type). Color supports the status but the word always carries it, safe for color-vision deficiency and glare. Add a 'minutes to boarding' figure for flights within the hour, since that is what passengers actually need. Header: 'Departures', terminal, a live clock, and page indicator when the list paginates — paging is predictable and calm, rows never reflow or resize when a status changes, updates fade in place without flashing or jumping. A single alert strip appears above the list only for terminal-wide disruptions, one sentence, no scrolling ticker. Include the arrivals variant logic in the same system: origin, scheduled vs expected, baggage belt column. Minimum type size stays legible at ten meters; no advertising, no weather widget, no decorative imagery.",
+ "prompt_zh": "机场出发大屏：按出发时刻排序的安静表格，目的地最大、登机口固定右列永不缩，状态词永远在场（颜色只辅助），延误时计划时刻划线与预计时刻并排、取消行保留变暗、换登机口闪一次并注原口，一小时内显示距登机分钟数，分页可预期、更新原地淡入不跳行，顶部仅全楼扰动时出现一句警示条。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-13T09:12:16+08:00",
+ "source": "同类收集，非原作摘录：Sofia Airport FIDS 设计案例（目的地与状态优先、计划/预计仅不同时并排、颜色辅助文字承载）与 Pittsburgh Airport FIDS 案例（按出发时刻排序、尾翼标记、距登机分钟数、平静过渡，2026-12-13 搜索核对要点后原创改写）；https://www.churkov.bg/sofia-airport-fids ；https://www.mombartz.com/projects/pittsburgh-airport — 与 mobile-flight-status（个人手机查航班）不同，本条为航站楼公共大屏"
+}
+```
+
+### 报销审批：票据原件与 OCR 字段并排+政策违规分级 (`saas-expense-approval`)
+
+```json
+{
+ "id": "saas-expense-approval",
+ "title": "报销审批：票据原件与 OCR 字段并排+政策违规分级",
+ "category": "SaaS后台",
+ "styles": [
+  "财务审批",
+  "OCR",
+  "双栏核对",
+  "浅色"
+ ],
+ "scenario": "员工报销与主管审批：核对票据、政策违规与金额来源",
+ "prompt": "Design an expense report approval screen for a company finance tool, desktop 1280px, light canvas, white panels, tabular numerals for every amount. Left column is the report: submitter, period, total as the largest number, and line items as rows (date, merchant, category, amount, receipt thumbnail). Selecting a line opens the evidence view on the right: the original receipt image large, with the extracted fields beside it — merchant, date, total, tax, currency — each field tagged with its provenance: 'Read from receipt' with a confidence level, or 'Typed by employee', and clicking a field highlights the exact region of the receipt it was read from. If OCR and the employee disagree (receipt reads 48.20, employee typed 43.20), both values show side by side with the receipt region highlighted; the employee's value is never silently overwritten by a later extraction. Policy checks run as a visible list, not a hidden gate: passed checks collapse to one quiet line, violations are graded — hard blocks (over absolute cap, missing receipt above threshold) in red that prevent submission with the rule quoted, soft warnings (over per-item limit, older than 60 days, possible duplicate with vendor+amount+date match) in amber that the approver can override with a written reason. The approval chain is a horizontal stepper (Manager, then Finance above a threshold) showing who approved, when, and their note. Approver actions are Approve, Reject with required note, and Ask a question, which returns the report to the submitter with the question attached to the specific line. Draft state is labeled honestly: 'Saved on this device' versus 'Submitted for approval' are different banners, and an offline draft survives a weak connection without duplicating on retry. No decorative illustration, no green checkmark confetti — it is an audit surface.",
+ "prompt_zh": "报销审批：左栏报告与明细行、总计最大，右栏票据原件大图与 OCR 字段并排，每字段标来源（票据识别带置信度/员工手填）且可点亮票据对应区域，识别与手填不一致时双值并列不静默覆盖；政策检查分级，硬拦截红字引规则、软警告琥珀可由审批人写理由放行，审批链步进条显谁批何时，驳回必填备注、提问挂到具体明细行，草稿与已提交横幅严格区分。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-13T09:12:16+08:00",
+ "source": "同类收集，非原作摘录：UIReady《Design an Expense-Management Interface》（票据是证据、提取是建议、字段来源、离线草稿与已提交措辞区分）与 Neural Studio Lab 报销工作流参考设计（原件与提取值并排、政策清单、批准/驳回/提问）及 raghavgarg 报销 API 文（用户值可覆盖 OCR、OCR 永不覆盖用户值，2026-12-13 搜索核对要点后原创改写）；https://uiready.dev/system-design/expense-management-interface ；https://neuralstudiolab.com/resources/teardown-expense-reports.html ；https://www.raghavgarg.dev/blog/designing-an-expense-api-provenance/"
+}
+```
+
+## 2026-12-14 · 公开渠道收集（BridgeRx/UX Signal / Librarika/Engineering Atlas / VibeFather/Linkbase / Gen UI Kit/Concur）
+
+来源核对：药房续方、公共图书馆借阅预约、博物馆特展分时票、火车选座 4 个场景均为库里没有的类型，只进待验证区；提示词按来源要点原创改写，标注「同类收集，非原作摘录」，不冒充原作逐字摘录。已与正式库 141 条 + 待验证区去重：续方与服药提醒不同，博物馆与会议活动落地页不同，火车选座与航班值机不同。
+
+### 药房续方 App：先说清能不能续+状态代替电话 (`mobile-pharmacy-refill`)
+
+```json
+{
+ "id": "mobile-pharmacy-refill",
+ "title": "药房续方 App：先说清能不能续+状态代替电话",
+ "category": "移动端App",
+ "styles": [
+  "药房",
+  "续方",
+  "大字号",
+  "状态色"
+ ],
+ "scenario": "长期服药患者在手机上续方：先确认资格与阻塞原因，再选自提/配送并跟踪进度",
+ "prompt": "Design a pharmacy prescription-refill app for older patients on a phone, quiet off-white ground, deep green ink, nothing meaningful below 15pt, touch targets 48pt or larger. Home leads with what matters today — a prescription ready for pickup, with pharmacy name, closing time and how long it will be held — then large shortcuts for Refills and Message pharmacy. The prescriptions list separates three jobs most apps mash together: the inventory (medicine, strength, for whom, days of supply left as an absolute day count with a supply bar that turns amber-red at 10 days or less), eligibility right now, and order progress. Every card states its eligibility in plain words before any Refill button appears: 'Ready to request', 'Too early — can request from 12 Dec', 'Needs a new prescription from your clinician' with a message-the-clinician action, 'Out of stock here — estimated Thursday, or transfer to a named nearby store', or 'Insurance issue' with a short reason; duplicate requests and no-refills-left are blocked before they reach the pharmacy, never after. Status replaces the phone call: never a bare 'In progress' — each state says what happened, what happens next and whether the patient must act (request received with expected review time, insurance check, waiting on clinician, out of stock with transfer option, ready for pickup with location/hours/hold-until, cancelled with one next step). Colour always means the same thing: green ready, purple refill in progress, coral needs attention, grey done — and the word always carries it too. The refill button shows its real state (idle, sending, confirmed) and the refills-left count only decrements after the pharmacy confirms. Family accounts are switchable, controlled medicines note the ID check at pickup, and notifications never put medicine names on the lock screen.",
+ "prompt_zh": "药房续方 App：首页先放今天最重要的事（可取药+保留到几点），处方卡把库存/现在能不能续/订单进度三件事分开，续方按钮出现前先用大白话写清资格（可续/太早到几号/需医生新处方/缺货可转店/保险问题），状态永不只写“处理中”而是写发生了什么+下一步+要不要你动手，颜色全 App 同义（绿可取/紫进行中/珊瑚需注意/灰完成）且文字同步承载，余量用绝对天数+低余量变色条，按钮三态真实反映发送与确认。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-14T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：BridgeRx Patient App 案例（颜色即状态、大字号、Ready/Refills/Picked Up 三页签、重复与无剩余续方提前拦截）与 UX Signal Studio《Pharmacy Refill UX》（按钮前先说阻塞、状态代替电话、缺货诚实）及 webdevpuneet 续方卡（余量绝对天数、按钮三态、确认后才扣次数，2026-12-14 搜索核对要点后原创改写）；https://www.elizabethsokolova.com/portfolio/bridgerx ；https://www.uxsignalstudio.com/blog/pharmacy-refill-ux ；https://webdevpuneet.com/ui-snippets/prescription-refill-card/ — 与 mobile-medication-reminder（服药提醒）不同，本条为药房续方资格与进度"
+}
+```
+
+### 公共图书馆 App：书目与副本分开+预约队列位置 (`mobile-library-holds`)
+
+```json
+{
+ "id": "mobile-library-holds",
+ "title": "公共图书馆 App：书目与副本分开+预约队列位置",
+ "category": "移动端App",
+ "styles": [
+  "图书馆",
+  "借阅",
+  "预约队列",
+  "纸感"
+ ],
+ "scenario": "读者查馆藏、预约热门书、看借阅到期与取书期限时",
+ "prompt": "Design a public library member app that keeps the title and the copy visibly separate, because readers wait for a title but borrow a physical copy. Home shows four honest numbers first — active checkouts, overdue items, holds ready for pickup, balance due — with ready holds above everything else, each naming the pickup shelf and the exact collect-by date, and what happens if it passes (the copy goes to the next reader). Catalogue search by title, author or ISBN; a title page lists its copies one by one with barcode-level state in words: 'On shelf · Central, Fiction FIC-3', 'On loan · due 28 Dec', 'On hold shelf for another reader', 'In repair' — availability is counted from copies, never a single boolean on the book. Placing a hold joins the title's first-come queue and immediately shows your position ('You are 3rd of 5') with an honest estimate basis, plus suspend-until for holidays so a ready hold does not expire while you travel. My Loans lists each loan with due date in large type, renewals used of the limit, and a Renew button that explains itself when refused: 'Cannot renew — another reader is waiting' or 'Overdue — return or pay the capped fine first', never a dead grey button. Fines show the daily rate, the cap, and the borrowing-block threshold before they bite. Scan-barcode self-checkout, branch switcher, and notifications for hold-ready and due-soon; warm paper ground, ink navy text, one library-red accent reserved for overdue and collect-by urgency, serif display for titles with a clean sans for data, tabular numerals for every date and amount.",
+ "prompt_zh": "公共图书馆 App：把书目与实体副本分开呈现，首页先给在借/逾期/待取/欠费四个实数，待取预约置顶并写清取书架与最晚取书日（过期给下一位），书目页逐副本列状态（在架位置/借出到期/为他人保留/维修中），预约即显示队列位置并可暂停到某日，续借被拒时写明原因（有人在等/已逾期），罚款写清日费率、封顶与停借门槛，纸感底+墨蓝+图书馆红只标逾期与取书紧迫。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-14T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：Librarika 会员 App 手册（首页四数、Ready for Pickup、目录/我的借阅/预约队列位置/暂停预约）与 Engineering Atlas 图书馆流通系统（书目与副本分离、预约取书窗口过期顺延、有人等待不可续借、罚款封顶与停借门槛，2026-12-14 搜索核对要点后原创改写）；https://docs.librarika.com/en/latest/app-members/ ；https://engineering-atlas.hogivano.dev/l/lld/design-library-management-system/"
+}
+```
+
+### 博物馆特展页：展品先行+分时票余量说清 (`landing-museum-timed-ticket`)
+
+```json
+{
+ "id": "landing-museum-timed-ticket",
+ "title": "博物馆特展页：展品先行+分时票余量说清",
+ "category": "落地页官网",
+ "styles": [
+  "博物馆",
+  "画廊白",
+  "衬线大标题",
+  "分时预约"
+ ],
+ "scenario": "博物馆/美术馆特展官网：先看展品，再订分时入场票",
+ "prompt": "Design a one-page museum exhibition site, gallery-white ground (#FAF8F3), near-black ink, hairline rules, one museum-blue accent, an oversized serif show title over one striking object photograph, mono type for times and labels. Slow the visitor down first: six object highlights on neutral grey backdrops with soft museum light, each opening an inline inspection view where the image zooms and pans by dragging, with zoom controls and reset, and a caption that says what to look for rather than repeating the label. Then the visit block in the order of the visit itself: today's opening hours with an 'open now / last entry 45 minutes before closing' line, how long a visit takes, step-free entrance and getting here, and only then booking. The timed-ticket picker shows weekday chips and entry slots with honest availability states in words — Available, Limited, Sold out — never colour alone; each slot states whether you may stay beyond the entry window, ticket types carry their age rules beside the price (adult, concession, child with the age range), and the total updates before any payment step. A sold-out slot offers the nearest alternatives instead of a dead end. Below: a four-event programme (talks, late opening, family workshop) each with its own booking link so visitors never re-choose what they already picked, and a small shop teaser. Unhurried reveals, no carousel autoplay, no pop-up newsletter before the ticket picker, and the booking button always says exactly what it opens: 'Book a time to visit'.",
+ "prompt_zh": "博物馆特展单页：画廊白+超大衬线展名+单件展品主图，六件展品可点开拖拽缩放细看并配“看什么”说明，参观信息按到访顺序排（今日开放/最晚入场/时长/无障碍入口/交通），分时票用星期 chips+时段并以文字写清余量（有票/少量/售罄，不只靠颜色）、能否久留、票种年龄规则与总价在付款前可见，售罄给最近替代时段，活动各自带订票链接。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-14T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：VibeFather《Museum Exhibition Website》模板（画廊白、衬线大标题、展品缩放细看、分时票 picker、活动与商店）与 Linkbase 博物馆参观信息页（按到访顺序、展览卡各自订票链接）及 Webnus 分时入场表单（余量状态、票种年龄规则、到达与久留说明，2026-12-14 搜索核对要点后原创改写）；https://vibefather.ai/templates/museum-exhibition-website ；https://linkbase.fyi/blog/museum-visitor-information ；https://webnus.net/wordpress-booking-form-examples/ — 与 landing-conference-event（会议活动落地页）不同，本条为展品细看+分时入场"
+}
+```
+
+### 火车选座：真实车厢图+同行人逐个落座 (`mobile-train-seat-booking`)
+
+```json
+{
+ "id": "mobile-train-seat-booking",
+ "title": "火车选座：真实车厢图+同行人逐个落座",
+ "category": "移动端App",
+ "styles": [
+  "火车",
+  "选座",
+  "车厢图",
+  "深色"
+ ],
+ "scenario": "手机订火车票选座：看车厢布局、给同行人逐个选座、确认加价",
+ "prompt": "Design a mobile train seat-booking flow (393x852) built on the real carriage layout, never an invented grid. The seat map is the carriage seen from above: direction of travel marked at the top, rows front to back, seats left to right with the aisle as a true gap so columns line up, coach chips to jump between cars while keeping picks, and a legend with only the states this train needs — available, taken (disabled, faded, state in the seat's name), blocked, your current pick. Tapping a free seat pins it and a bottom sheet shows its features and price before commitment: window or aisle, forward or backward facing, table bay, power socket, near luggage rack or quiet coach, and any extra charge in the same line as the seat number. With several passengers, passenger buttons in the footer show who you are picking for and each person's seat; a pick advances to the next passenger without a seat, tapping another passenger's seat swaps the two, and the footer states the chosen seats large, the total extra charge, and one quiet line on whether you are together in one row. Filters come before the map for people who cannot use it spatially — window, forward-facing, table, step-free access — and the same seats are fully keyboard and screen-reader navigable as a grid, moving between available seats and skipping aisles and taken seats, with picks announced. Availability carries a fetched-at time and goes stale honestly ('Seat map updated 2 min ago — rechecking before payment'), and payment is never taken before the final seat list and total are confirmed. Deep near-black surfaces, one lime accent for the train mode and selected seats, frosted sheet over the map, tabular numerals for times, prices and seat numbers.",
+ "prompt_zh": "火车选座：按真实车厢俯视图选座（行进方向在上、过道为真间隔、车厢 chips 切换保留已选），点座先在底部弹层看清靠窗/朝向/桌位/电源/行李架与加价再确认，多人时页脚乘客按钮逐个落座、可互换并明示是否同排与加价合计，空间图之外给靠窗/朝前/桌位/无障碍筛选且座位图键盘与读屏可达，余座数据带更新时间、过期明说，付款前再确认座位清单与总价。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-14T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：Gen UI Kit Seat Map 组件（真实布局、过道 gap、同行人逐个落座与互换、图例、键盘网格与读屏、数据新鲜度）与 SAP Concur 无障碍铁路订票案例（空间图+渐进详情、筛选优先）及 Wayline 旅行订票套件（真实座位图、深色+模式强调色，2026-12-14 搜索核对要点后原创改写）；https://gen-ui-kit.vercel.app/docs/components/seat-map ；https://tadnatsuhara.com/case-rail-booking.html ；https://themeforest.net/item/wayline-bus-train-and-flight-booking-app-ui-kit-figma-template/66227815 — 与 mobile-flight-checkin（航班值机选座）不同，本条为火车车厢图与同行人落座"
 }
 ```

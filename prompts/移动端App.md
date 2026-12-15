@@ -598,3 +598,21 @@ Design a running tracker app (390x844): a Record screen with a live GPS route dr
 ```
 
 **中文说明**：跑步追踪 App：记录屏实时 GPS 路线自绘+超大当前配速数字、跑后总结含每公里分段表与海拔曲线、好友跑步动态带路线缩略图与 Kudos 点赞，深黑底+珊瑚橙只用于实时数据与成就。
+
+## 户外徒步路线详情：三数分栏+海拔填色+路况一行 (`mobile-hiking-trail`)
+
+![生成验证效果图](../previews/mobile-hiking-trail.png)
+
+生成验证：✅ 2026-12-15 通过 — 全宽森林步道大图、Ridge Creek Loop 大标题+评分/难度/环线/可带狗一行，三数分栏（5.2 mi/980 ft/2h 30m），海拔填色形状+峰顶 Ridge Summit 3,120 ft+起终点海拔，路况一行警示（雨后泥泞），Start Hike 主按钮+收藏/分享圆钮，米白+森林绿。无明显瑕疵。
+
+- 风格：徒步、户外、路线详情、地图
+- 场景：做徒步/户外 App 的路线详情页，用户出门前要快速判断这条线今天能不能走时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a hiking trail detail screen that answers 'is this the right trail today' in one glance: a full-width trail photo with the trail name in 24px bold and one quiet line under it (rating, difficulty, loop type, dogs allowed); three numbers a hiker compares between trails — distance, elevation gain and estimated time — each in its own column at 20px semibold with a small label beneath; an elevation profile drawn as a filled shape (light forest green fill, darker line on top, summit named with its height, start/end elevations at the bottom corners) instead of a thin grey line; conditions collapsed to a single 44px row with a chevron that warns about the one thing that matters today (e.g. mud after rain); one 48px Start Hike primary button plus two 48px circular secondary buttons (bookmark, share). Warm ivory background, forest green (#1F5E3B) accent, outdoor photography, generous spacing, large tap targets, offline-friendly — the facts a hiker came for must never be the smallest text on the page.
+```
+
+**中文说明**：徒步路线详情页：大图+24px 粗体路线名、三数分栏（里程/爬升/用时 20px 半粗体各占一列）、海拔画成填色形状并标出峰顶高度、路况缩成一行 44px 警示条、48px 开始徒步主按钮，米白+森林绿户外配色，关键数字绝不做成最小字。

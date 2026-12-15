@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "categories": [
   "AI产品",
   "SaaS后台",
@@ -18,7 +18,8 @@
   "简历文档",
   "在线教育",
   "效率工具",
-  "智能穿戴"
+  "智能穿戴",
+  "设计系统"
  ],
  "prompts": [
   {
@@ -3893,6 +3894,122 @@
     "method": "按提示词实际生成 UI 效果图并目检（无来源视频，旧法生成验证）",
     "result": "pass",
     "note": "左侧素材箱缩略图+搜索/分类，中央城市预览+时间码+J/K/L/逐帧走带，底部多轨时间线（标尺、胶片条、播放头、入出点手柄、Dissolve 转场、字幕轨、双音频波形轨、Split/Delete/Zoom/Snap 与 Ripple Edit 开关），右侧 Effects/Transitions/Text/Stickers/Audio 面板与导出分辨率/帧率/格式，深色专业剪辑风+青色强调。瑕疵：V1 轨标签与字幕轨标识挤叠、时间码格式非常规。"
+   }
+  },
+  {
+   "id": "design-system-docs-site",
+   "title": "设计系统组件文档站：导航+展示+代码",
+   "category": "设计系统",
+   "styles": [
+    "设计系统",
+    "组件文档",
+    "文档站",
+    "Storybook"
+   ],
+   "scenario": "给团队做设计系统文档站，需要组件展示、token 表与代码片段同站时",
+   "prompt": "Design a design-system documentation website: left sidebar navigation grouped into Foundations (Color, Typography, Spacing, Icons, Elevation), Components (Button, Input, Card, Modal, Table, Toast) and Patterns (Forms, Navigation, Data display), with a search box at the top and the current page highlighted; main content shows one component per page — a live interactive preview with variant and state switchers (default, hover, active, disabled, error), a props table (name, type, default, description), a Do and Don't usage section with paired good/bad examples, and a copyable code snippet tab (React / Vue / plain HTML) with a copy button; a Tokens page displays the color palette with hex values and WCAG contrast ratios, the type scale and the spacing scale as swatch tables. Light theme, one brand accent, generous whitespace, monospace for code, clear hierarchy like Storybook docs or shadcn/ui — the site itself must demonstrate the system it documents.",
+   "prompt_zh": "设计系统文档站：左侧分组导航（基础/组件/模式）+搜索、每组件一页（实时预览+五态切换、属性表、Do/Don't 正反示例、可复制代码片段）、token 页展示色板对比度与字阶间距，站本身就是系统的示范。",
+   "tools": [
+    "v0",
+    "Cursor",
+    "Lovable"
+   ],
+   "source": "DesignZig《UI Design System & Component Library Generator》（已打开原文核对：原则/token/组件结构/文档要求/技术规范/治理五节模板；提示词按模板要点原创改写为文档站 UI 生成提示词，同类收集，非原作摘录，2026-11-26）+ Lenka Studio《Storybook 8 组件库搭建》与 Strapi《Storybook + Next.js 设计系统》（搜索结果核对：autodocs、Controls 面板、MDX 文档页）",
+   "added_at": "2026-11-26T08:30:00+08:00",
+   "preview_img": "previews/design-system-docs-site.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-15",
+    "method": "按提示词实际生成 UI 效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "左侧 Foundations/Components/Patterns 分组导航+搜索、Button 高亮，实时预览 Variant/State 五态切换与五态按钮排，Props 表（Name/Type/Default/Description）、Do/Don't 正反示例、React/Vue/HTML 代码 tab+Copy，浅色单强调色。瑕疵：代码片段文字有挤叠乱码；Tokens 页未同屏展示（在导航内）。"
+   }
+  },
+  {
+   "id": "fin-insurance-claim-tracker",
+   "title": "保险理赔进度追踪：四步 stepper+时间线",
+   "category": "金融",
+   "styles": [
+    "保险理赔",
+    "进度追踪",
+    "Stepper",
+    "信任感"
+   ],
+   "scenario": "做保险理赔追踪页，用户只想一眼知道理赔到哪一步、还差什么时",
+   "prompt": "Design an insurance claim tracking page: top card shows claim number, claim type (e.g. auto collision), filed date and the claim amount in large green numerals; below it a connected four-step stepper (Submitted → Under Review → Approved → Paid) where the line between two steps only fills in once the earlier step is complete, a completed step gets a filled dot, the current step gets a hollow dot with a soft glow halo — approved-but-not-yet-paid must look clearly different from paid; a 'Pending actions' inbox lists what the claimant still owes (upload photos, choose repair shop, confirm payout method), each marked Required or Recommended in words, not colour alone; a collapsible timeline below (closed by default, expands with a smooth max-height transition) holds the dated event history (assigned adjuster, inspection completed, approval); a message-the-adjuster button and an estimated completion date for the current step. Calm trustworthy palette (white, deep green or indigo accent), large readable text, no jargon, designed so the two questions 'how much' and 'how far along' are answered in the first half-second.",
+   "prompt_zh": "保险理赔追踪页：顶部理赔单号/类型/金额、四步 stepper（连接线只随已完成步骤填色、进行中为空心光晕）、待办收件箱（必填/推荐用文字标明）、默认收起的日期事件时间线、联系理赔员入口与当前步骤预计完成日，金额与进度半秒内可读。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "source": "webdevpuneet《Insurance Claim Status Card》（已打开原文核对：四步 stepper 三态区分、可折叠时间线、金额置顶、页面自带重建提示词亦已核对；提示词按要点原创改写并扩展为完整追踪页，同类收集，非原作摘录，2026-11-26）+ Topcoder《Firefly Insurance Claims Status Portal》与 State Farm 理赔追踪改版案例（搜索结果核对：待办收件箱、理赔员沟通、任务可见性）",
+   "added_at": "2026-11-26T08:30:00+08:00",
+   "preview_img": "previews/fin-insurance-claim-tracker.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-15",
+    "method": "按提示词实际生成 UI 效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "顶部理赔单号/类型/立案日+绿色大字金额 $4,720.00，四步 stepper（已完成实心勾、当前 Approved 空心光晕、Paid 灰空心，连接线随完成填色），Pending actions 三项 Required/Recommended 文字标注，Timeline (3 events) 折叠态、联系理赔员按钮与预计完成日。瑕疵：stepper 标签上下重复一遍。"
+   }
+  },
+  {
+   "id": "mobile-hiking-trail",
+   "title": "户外徒步路线详情：三数分栏+海拔填色+路况一行",
+   "category": "移动端App",
+   "styles": [
+    "徒步",
+    "户外",
+    "路线详情",
+    "地图"
+   ],
+   "scenario": "做徒步/户外 App 的路线详情页，用户出门前要快速判断这条线今天能不能走时",
+   "prompt": "Design a hiking trail detail screen that answers 'is this the right trail today' in one glance: a full-width trail photo with the trail name in 24px bold and one quiet line under it (rating, difficulty, loop type, dogs allowed); three numbers a hiker compares between trails — distance, elevation gain and estimated time — each in its own column at 20px semibold with a small label beneath; an elevation profile drawn as a filled shape (light forest green fill, darker line on top, summit named with its height, start/end elevations at the bottom corners) instead of a thin grey line; conditions collapsed to a single 44px row with a chevron that warns about the one thing that matters today (e.g. mud after rain); one 48px Start Hike primary button plus two 48px circular secondary buttons (bookmark, share). Warm ivory background, forest green (#1F5E3B) accent, outdoor photography, generous spacing, large tap targets, offline-friendly — the facts a hiker came for must never be the smallest text on the page.",
+   "prompt_zh": "徒步路线详情页：大图+24px 粗体路线名、三数分栏（里程/爬升/用时 20px 半粗体各占一列）、海拔画成填色形状并标出峰顶高度、路况缩成一行 44px 警示条、48px 开始徒步主按钮，米白+森林绿户外配色，关键数字绝不做成最小字。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "source": "Brainy《Hiking Trail App Design: Trail Page Before and After》（搜索结果原文核对：三数分栏、海拔填色形状、路况一行、48px 开始按钮；提示词按要点原创改写，同类收集，非原作摘录，2026-11-26）+ open-design.ai《Offline Hiking Journal》提示词（搜索结果核对：离线记录/同步队列、三屏结构）",
+   "added_at": "2026-11-26T09:12:00+08:00",
+   "preview_img": "previews/mobile-hiking-trail.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-15",
+    "method": "按提示词实际生成 UI 效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "全宽森林步道大图、Ridge Creek Loop 大标题+评分/难度/环线/可带狗一行，三数分栏（5.2 mi/980 ft/2h 30m），海拔填色形状+峰顶 Ridge Summit 3,120 ft+起终点海拔，路况一行警示（雨后泥泞），Start Hike 主按钮+收藏/分享圆钮，米白+森林绿。无明显瑕疵。"
+   }
+  },
+  {
+   "id": "saas-gantt-chart",
+   "title": "甘特图项目时间线：阶段分栏+依赖+关键路径",
+   "category": "SaaS后台",
+   "styles": [
+    "甘特图",
+    "项目管理",
+    "时间线",
+    "依赖"
+   ],
+   "scenario": "做项目管理工具的时间线/甘特图视图，需要阶段、依赖与关键路径同屏时",
+   "prompt": "Design a Gantt chart project timeline view: left task list grouped into phases (Research, Design, Development, QA, Launch) with owner avatars and progress bars per task; right timeline grid with one row per task, one column per week, bars coloured per phase and a today line cutting across; dependencies drawn as arrows between bars, blocked tasks flagged in red with a short risk note; milestones as diamonds at phase ends; a critical-path toggle that highlights the chain of tasks that decides the launch date; a top bar to switch week/month zoom, filter by team (Engineering, Design, Marketing, QA) and show a mini progress summary (X of Y tasks done, N days to launch). When a date slips, dependent bars shift automatically and at-risk items surface in a side panel with suggested buffer time. Clean SaaS look, one accent colour per phase, readable at 100+ tasks without horizontal scrolling chaos — freeze the task list while the timeline scrolls.",
+   "prompt_zh": "甘特图时间线：左侧阶段分组任务表（负责人+进度条）、右侧周列时间网格（阶段配色条+今日线）、依赖箭头与阻塞标红、里程碑菱形、关键路径开关、顶部周/月缩放与团队筛选，日期一拖依赖自动顺延、风险项进侧栏提示缓冲期。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "source": "Routine《5 Prompts to Build a Gantt Chart With AI》（搜索结果原文核对：阶段/依赖/风险点/多团队配色/里程碑 KPI 五条分工提示词；提示词按要点原创改写，同类收集，非原作摘录，2026-11-26）+ Techpresso《30 Claude Prompts That Build Gantt Charts》（搜索结果核对：多冲刺交付、依赖与评审里程碑、关键路径）",
+   "added_at": "2026-11-26T09:12:00+08:00",
+   "preview_img": "previews/saas-gantt-chart.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-15",
+    "method": "按提示词实际生成 UI 效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "左侧阶段分组任务表（负责人头像+进度条、BLOCKED 红色风险注），右侧周列网格阶段配色条+Today 红线+依赖箭头+里程碑菱形，顶部 Week/Month、团队筛选、8 of 12 汇总、Critical Path 开关（金色高亮链）。瑕疵：Week 6 列重复、行号重复、QA 阶段被裁切。"
    }
   }
  ]

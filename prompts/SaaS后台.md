@@ -381,3 +381,21 @@ Build an interview scheduling app. For each candidate and stage, offer a short l
 ```
 
 **中文说明**：面试安排：每位候选人每轮只给面试官已确认的几个时段、选定即锁定其余释放、自动发确认与会议链接、前一晚发面试官简报（简历+本轮问题）、面后一小时催评分卡，看板/日历/表格三视图，48 小时未选自动提醒。
+
+## 甘特图项目时间线：阶段分栏+依赖+关键路径 (`saas-gantt-chart`)
+
+![生成验证效果图](../previews/saas-gantt-chart.png)
+
+生成验证：✅ 2026-12-15 通过 — 左侧阶段分组任务表（负责人头像+进度条、BLOCKED 红色风险注），右侧周列网格阶段配色条+Today 红线+依赖箭头+里程碑菱形，顶部 Week/Month、团队筛选、8 of 12 汇总、Critical Path 开关（金色高亮链）。瑕疵：Week 6 列重复、行号重复、QA 阶段被裁切。
+
+- 风格：甘特图、项目管理、时间线、依赖
+- 场景：做项目管理工具的时间线/甘特图视图，需要阶段、依赖与关键路径同屏时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a Gantt chart project timeline view: left task list grouped into phases (Research, Design, Development, QA, Launch) with owner avatars and progress bars per task; right timeline grid with one row per task, one column per week, bars coloured per phase and a today line cutting across; dependencies drawn as arrows between bars, blocked tasks flagged in red with a short risk note; milestones as diamonds at phase ends; a critical-path toggle that highlights the chain of tasks that decides the launch date; a top bar to switch week/month zoom, filter by team (Engineering, Design, Marketing, QA) and show a mini progress summary (X of Y tasks done, N days to launch). When a date slips, dependent bars shift automatically and at-risk items surface in a side panel with suggested buffer time. Clean SaaS look, one accent colour per phase, readable at 100+ tasks without horizontal scrolling chaos — freeze the task list while the timeline scrolls.
+```
+
+**中文说明**：甘特图时间线：左侧阶段分组任务表（负责人+进度条）、右侧周列时间网格（阶段配色条+今日线）、依赖箭头与阻塞标红、里程碑菱形、关键路径开关、顶部周/月缩放与团队筛选，日期一拖依赖自动顺延、风险项进侧栏提示缓冲期。

@@ -648,113 +648,13 @@
 
 
 
-#### 设计系统组件文档站：导航+展示+代码 (`design-system-docs-site`)
 
-```json
-{
-  "id": "design-system-docs-site",
-  "title": "设计系统组件文档站：导航+展示+代码",
-  "category": "设计系统",
-  "styles": [
-    "设计系统",
-    "组件文档",
-    "文档站",
-    "Storybook"
-  ],
-  "scenario": "给团队做设计系统文档站，需要组件展示、token 表与代码片段同站时",
-  "prompt": "Design a design-system documentation website: left sidebar navigation grouped into Foundations (Color, Typography, Spacing, Icons, Elevation), Components (Button, Input, Card, Modal, Table, Toast) and Patterns (Forms, Navigation, Data display), with a search box at the top and the current page highlighted; main content shows one component per page — a live interactive preview with variant and state switchers (default, hover, active, disabled, error), a props table (name, type, default, description), a Do and Don't usage section with paired good/bad examples, and a copyable code snippet tab (React / Vue / plain HTML) with a copy button; a Tokens page displays the color palette with hex values and WCAG contrast ratios, the type scale and the spacing scale as swatch tables. Light theme, one brand accent, generous whitespace, monospace for code, clear hierarchy like Storybook docs or shadcn/ui — the site itself must demonstrate the system it documents.",
-  "prompt_zh": "设计系统文档站：左侧分组导航（基础/组件/模式）+搜索、每组件一页（实时预览+五态切换、属性表、Do/Don't 正反示例、可复制代码片段）、token 页展示色板对比度与字阶间距，站本身就是系统的示范。",
-  "tools": [
-    "v0",
-    "Cursor",
-    "Lovable"
-  ],
-  "source": "DesignZig《UI Design System & Component Library Generator》（已打开原文核对：原则/token/组件结构/文档要求/技术规范/治理五节模板；提示词按模板要点原创改写为文档站 UI 生成提示词，同类收集，非原作摘录，2026-11-26）+ Lenka Studio《Storybook 8 组件库搭建》与 Strapi《Storybook + Next.js 设计系统》（搜索结果核对：autodocs、Controls 面板、MDX 文档页）",
-  "added_at": "2026-11-26T08:30:00+08:00"
-}
-```
-
-#### 保险理赔进度追踪：四步 stepper+时间线 (`fin-insurance-claim-tracker`)
-
-```json
-{
-  "id": "fin-insurance-claim-tracker",
-  "title": "保险理赔进度追踪：四步 stepper+时间线",
-  "category": "金融",
-  "styles": [
-    "保险理赔",
-    "进度追踪",
-    "Stepper",
-    "信任感"
-  ],
-  "scenario": "做保险理赔追踪页，用户只想一眼知道理赔到哪一步、还差什么时",
-  "prompt": "Design an insurance claim tracking page: top card shows claim number, claim type (e.g. auto collision), filed date and the claim amount in large green numerals; below it a connected four-step stepper (Submitted → Under Review → Approved → Paid) where the line between two steps only fills in once the earlier step is complete, a completed step gets a filled dot, the current step gets a hollow dot with a soft glow halo — approved-but-not-yet-paid must look clearly different from paid; a 'Pending actions' inbox lists what the claimant still owes (upload photos, choose repair shop, confirm payout method), each marked Required or Recommended in words, not colour alone; a collapsible timeline below (closed by default, expands with a smooth max-height transition) holds the dated event history (assigned adjuster, inspection completed, approval); a message-the-adjuster button and an estimated completion date for the current step. Calm trustworthy palette (white, deep green or indigo accent), large readable text, no jargon, designed so the two questions 'how much' and 'how far along' are answered in the first half-second.",
-  "prompt_zh": "保险理赔追踪页：顶部理赔单号/类型/金额、四步 stepper（连接线只随已完成步骤填色、进行中为空心光晕）、待办收件箱（必填/推荐用文字标明）、默认收起的日期事件时间线、联系理赔员入口与当前步骤预计完成日，金额与进度半秒内可读。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "source": "webdevpuneet《Insurance Claim Status Card》（已打开原文核对：四步 stepper 三态区分、可折叠时间线、金额置顶、页面自带重建提示词亦已核对；提示词按要点原创改写并扩展为完整追踪页，同类收集，非原作摘录，2026-11-26）+ Topcoder《Firefly Insurance Claims Status Portal》与 State Farm 理赔追踪改版案例（搜索结果核对：待办收件箱、理赔员沟通、任务可见性）",
-  "added_at": "2026-11-26T08:30:00+08:00"
-}
-```
 
 ## 2026-11-26 · 公开渠道收集（空间 09:12 轮次：徒步路线/甘特图/退货售后/植物养护/帮助中心）
 
 来源核对：徒步路线见 Brainy《Hiking Trail App Design: Trail Page Before and After》（三数分栏、海拔填色、路况一行、48px 开始按钮）与 open-design.ai《Offline Hiking Journal》提示词（搜索结果原文核对）；甘特图见 Routine《5 Prompts to Build a Gantt Chart With AI》（五条分工提示词）与 Techpresso《30 Claude Prompts That Build Gantt Charts》（搜索结果原文核对）；退货售后见 Snill《Build a Returns and RMA App》（六态生命周期、原因即数据）与 webdevpuneet《Return Label Generator》（两态卡片、原因下拉+按件勾选、确认页下一步，搜索结果原文核对）；植物养护见 blog.vibecoder.me《Build a Plant Watering Schedule App With AI》（四功能区四条提示词）与 MyPrompt 植物养护提醒 App UI 提示词、Crisp Leafwise 模板（搜索结果原文核对）；帮助中心见 VibeFather《Help Center Knowledge Base》模板（搜索优先首页+六分类+文章页目录/投票/相关文章）与 VibeWeek《In-Product Help Center & Knowledge Base》（搜索结果原文核对）。以上 5 条均为库里没有的页面/功能类型，只进待验证区；提示词按来源要点原创改写，标注「同类收集，非原作摘录」，不冒充原作逐字摘录。已与正式库 69 条 + 待验证区 92 条逐一去重：徒步路线与 mobile-running-tracker（跑步运动数据追踪）不同，是路线发现+海拔剖面+当日路况的出门前决策页；甘特图与 saas-kanban（看板列间拖拽）不同，是时间线+依赖+里程碑+关键路径视图；退货售后与 ecom-checkout-flow（下单到支付）不同，是售后退货流程；植物养护与 mobile-medication-reminder（用药提醒）同为提醒模式但场景不同（植物档案/浇水周期/养护日志/生长照片）；帮助中心与 saas-support-ticketing（工单人工处理）不同，是自助文档+AI 问答+转人工的帮助中心。
 
-#### 户外徒步路线详情：三数分栏+海拔填色+路况一行 (`mobile-hiking-trail`)
 
-```json
-{
-  "id": "mobile-hiking-trail",
-  "title": "户外徒步路线详情：三数分栏+海拔填色+路况一行",
-  "category": "移动端App",
-  "styles": [
-    "徒步",
-    "户外",
-    "路线详情",
-    "地图"
-  ],
-  "scenario": "做徒步/户外 App 的路线详情页，用户出门前要快速判断这条线今天能不能走时",
-  "prompt": "Design a hiking trail detail screen that answers 'is this the right trail today' in one glance: a full-width trail photo with the trail name in 24px bold and one quiet line under it (rating, difficulty, loop type, dogs allowed); three numbers a hiker compares between trails — distance, elevation gain and estimated time — each in its own column at 20px semibold with a small label beneath; an elevation profile drawn as a filled shape (light forest green fill, darker line on top, summit named with its height, start/end elevations at the bottom corners) instead of a thin grey line; conditions collapsed to a single 44px row with a chevron that warns about the one thing that matters today (e.g. mud after rain); one 48px Start Hike primary button plus two 48px circular secondary buttons (bookmark, share). Warm ivory background, forest green (#1F5E3B) accent, outdoor photography, generous spacing, large tap targets, offline-friendly — the facts a hiker came for must never be the smallest text on the page.",
-  "prompt_zh": "徒步路线详情页：大图+24px 粗体路线名、三数分栏（里程/爬升/用时 20px 半粗体各占一列）、海拔画成填色形状并标出峰顶高度、路况缩成一行 44px 警示条、48px 开始徒步主按钮，米白+森林绿户外配色，关键数字绝不做成最小字。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "source": "Brainy《Hiking Trail App Design: Trail Page Before and After》（搜索结果原文核对：三数分栏、海拔填色形状、路况一行、48px 开始按钮；提示词按要点原创改写，同类收集，非原作摘录，2026-11-26）+ open-design.ai《Offline Hiking Journal》提示词（搜索结果核对：离线记录/同步队列、三屏结构）",
-  "added_at": "2026-11-26T09:12:00+08:00"
-}
-```
-
-#### 甘特图项目时间线：阶段分栏+依赖+关键路径 (`saas-gantt-chart`)
-
-```json
-{
-  "id": "saas-gantt-chart",
-  "title": "甘特图项目时间线：阶段分栏+依赖+关键路径",
-  "category": "SaaS后台",
-  "styles": [
-    "甘特图",
-    "项目管理",
-    "时间线",
-    "依赖"
-  ],
-  "scenario": "做项目管理工具的时间线/甘特图视图，需要阶段、依赖与关键路径同屏时",
-  "prompt": "Design a Gantt chart project timeline view: left task list grouped into phases (Research, Design, Development, QA, Launch) with owner avatars and progress bars per task; right timeline grid with one row per task, one column per week, bars coloured per phase and a today line cutting across; dependencies drawn as arrows between bars, blocked tasks flagged in red with a short risk note; milestones as diamonds at phase ends; a critical-path toggle that highlights the chain of tasks that decides the launch date; a top bar to switch week/month zoom, filter by team (Engineering, Design, Marketing, QA) and show a mini progress summary (X of Y tasks done, N days to launch). When a date slips, dependent bars shift automatically and at-risk items surface in a side panel with suggested buffer time. Clean SaaS look, one accent colour per phase, readable at 100+ tasks without horizontal scrolling chaos — freeze the task list while the timeline scrolls.",
-  "prompt_zh": "甘特图时间线：左侧阶段分组任务表（负责人+进度条）、右侧周列时间网格（阶段配色条+今日线）、依赖箭头与阻塞标红、里程碑菱形、关键路径开关、顶部周/月缩放与团队筛选，日期一拖依赖自动顺延、风险项进侧栏提示缓冲期。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "source": "Routine《5 Prompts to Build a Gantt Chart With AI》（搜索结果原文核对：阶段/依赖/风险点/多团队配色/里程碑 KPI 五条分工提示词；提示词按要点原创改写，同类收集，非原作摘录，2026-11-26）+ Techpresso《30 Claude Prompts That Build Gantt Charts》（搜索结果核对：多冲刺交付、依赖与评审里程碑、关键路径）",
-  "added_at": "2026-11-26T09:12:00+08:00"
-}
-```
 
 #### 电商退货/售后：原因即数据+六态生命周期 (`ecom-returns-refund`)
 
@@ -5398,3 +5298,244 @@
  "source": "同类收集，非原作摘录：Gen UI Kit Seat Map 组件（真实布局、过道 gap、同行人逐个落座与互换、图例、键盘网格与读屏、数据新鲜度）与 SAP Concur 无障碍铁路订票案例（空间图+渐进详情、筛选优先）及 Wayline 旅行订票套件（真实座位图、深色+模式强调色，2026-12-14 搜索核对要点后原创改写）；https://gen-ui-kit.vercel.app/docs/components/seat-map ；https://tadnatsuhara.com/case-rail-booking.html ；https://themeforest.net/item/wayline-bus-train-and-flight-booking-app-ui-kit-figma-template/66227815 — 与 mobile-flight-checkin（航班值机选座）不同，本条为火车车厢图与同行人落座"
 }
 ```
+
+## 2026-12-14 · 公开渠道收集第二轮（Sekin/OneUptime / Pixel Aware/Huxly / Lucy Jonas/Mein Blut / Converterer/Accessible Data Interfaces / Tendwell/Agnotic）
+
+来源核对：故障指挥、租客报修、献血资格、打印报表排版、托育日报 5 个场景均为库里没有的类型，只进待验证区；提示词按来源要点原创改写，标注「同类收集，非原作摘录」，不冒充原作逐字摘录。已与正式库 141 条 + 待验证区去重：故障指挥与对外状态页/实时运维大盘不同，献血与医生预约不同，打印排版与数据报告页不同，托育日报与儿童早教不同。
+
+### 故障指挥台：事实/假设分开+首15分钟决策 (`saas-incident-command`)
+
+```json
+{
+ "added_at": "2026-12-14T09:12:16+08:00",
+ "category": "SaaS后台",
+ "id": "saas-incident-command",
+ "prompt": "Design an incident command workspace for an on-call responder, desktop 1440px, dark slate surfaces, one red reserved for confirmed user impact, amber for hypotheses, tabular numerals and absolute timestamps with timezone on every panel. A pinned header answers without scrolling: what is affected, severity, who holds incident command, when it began, current status, and the one pending decision. The first screen is ordered as decisions, not metrics: user impact first (error ratio and affected journeys/regions/tenants), then scope split by region, operation and stable-vs-canary revision on one shared time range so panels cannot fake correlations, then what changed near onset — deploys, flag flips and config changes as markers linking to immutable revision, actor and rollback owner — then direct dependency health ordered by critical journey, each row naming its owner and escalation path. Four kinds of statement get four visual treatments everywhere and are never mixed: observed facts link to the metric/log/trace behind them, AI hypotheses are labelled 'Possible cause' with supporting and contrary evidence plus verification steps, historical incidents are marked 'not the current incident', and proposed actions state what they change, the evidence, the required approver and status; anything that changes production needs an explicit authorization step. 'No data', 'zero traffic' and 'zero errors' are three different states, never one blank chart. A runbook rail is a decision procedure for 3 a.m.: what this alert means in user terms, two or three confirm checks with copy-paste queries, safe reversible mitigations in preference order (roll back, shift traffic, kill-switch flag, scale out), and escalation rules with clocks ('15 min without a cause -> platform on-call', 'suspected data loss -> stop writes, page database owner'). Acknowledge, escalate and declare-resolved are distinct actions with who/when recorded into a timeline that becomes the postmortem draft. No wall of every metric, no decorative glow.",
+ "prompt_zh": "故障指挥台：置顶头先答影响什么/严重度/指挥者/开始时间/状态/待决事项，首屏按决策顺序排（用户影响→范围拆分同时间轴→发病前变更标记链回滚负责人→依赖健康带升级路径），事实/假设/历史/拟议动作四种说法四种视觉且永不混排，假设标“可能原因”带正反证据与验证步，改生产需显式授权，无数据/零流量/零错误三态分开，右侧 runbook 是凌晨3点决策程序（含义/确认检查/可逆缓解顺序/带时钟的升级规则）。",
+ "scenario": "线上故障值班：先判用户影响与范围，再决定回滚/扩容/升级",
+ "source": "同类收集，非原作摘录：Sekin《Designing an AI Incident Monitoring UI》（事实/假设/历史/拟议动作四分、置顶头六问、改生产需授权）与 OneUptime《First-15-Minutes Incident Dashboard》（影响/范围/变更/依赖/安全下一步的决策顺序、同时间范围、无数据≠零）及 Engineering Atlas 值班 runbook（决策程序、可逆缓解、带时限升级，2026-12-14 搜索核对要点后原创改写）；https://sekin.in/building-the-opssentry-frontend-designing-an-ai-incident-monitoring-interface-with-hindsight-memory/ ；https://oneuptime.com/blog/post/2026-08-06-first-15-minutes-incident-dashboard/view ；https://engineering-atlas.hogivano.dev/l/sd/dashboards-runbooks/ — 与 saas-status-page-public（对外状态页）/saas-realtime-ops-dashboard（实时运维大盘）不同，本条为故障指挥决策面",
+ "styles": [
+  "故障响应",
+  "值班",
+  "深色",
+  "时间线"
+ ],
+ "title": "故障指挥台：事实/假设分开+首15分钟决策",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ]
+}
+```
+
+### 租客报修 App：先拍照选房间+状态卡不消失 (`mobile-tenant-maintenance`)
+
+```json
+{
+ "added_at": "2026-12-14T09:12:16+08:00",
+ "category": "移动端App",
+ "id": "mobile-tenant-maintenance",
+ "prompt": "Design a tenant maintenance-request app (390x844) that feels like sending a text, not filling a database, warm off-white ground, ink navy text, one trustworthy teal accent, large tap targets. Reporting takes under a minute in four steps: tap the room on a simple unit map (Kitchen, Bathroom, Living room, Bedroom) instead of choosing from 20+ category dropdowns, say what is wrong in your own words with photo or video first and text optional, answer permission to enter as a required yes/no (no opens a calendar for a visit window), then a tap-to-answer safety check — pets in the unit, children present, water or electrical hazard — before submit. The unit is pre-filled from the tenancy ('Unit 2A · Active' tag on every step), never re-asked. A visible emergency phone link sits outside the ordinary queue for flooding, no heat in winter or a security risk, labelled as emergencies only. After submitting, the tenant lands on a live status card that never disappears: request id, plain-language state, who owns the next step and what they are waiting for — New (manager triaging), Waiting for you (needs access details), Assigned, Scheduled with date and time window and who will attend, Waiting for parts with an updated estimate, Completed awaiting your confirmation — each state explains why it is waiting, not just a coloured label, and shows the expected next update time. Photos are labelled by stage (your photo of the problem vs the vendor's completion photo) with retake and upload-retry, internal notes are never shown to the tenant, everyone on the lease sees the same ticket so nobody double-reports, and a finished repair can be reopened with history intact instead of starting over. Notifications say what changed, not everything that happened.",
+ "prompt_zh": "租客报修 App：四步一分钟内报完（点户型图选房间代替20+下拉分类、拍照优先+自己话描述、是否允许入户必填且选否开日历选时段、提交前点选宠物/儿童/水电隐患），户号自动带入每步可见，紧急电话与普通队列分开，提交后落到不消失的实时状态卡（每状态写清谁负责下一步、在等什么、预计下次更新），照片按阶段标注（你拍的问题/师傅的完工照），同租约人共享同一工单防重复报，完工可带历史重开。",
+ "scenario": "租客在手机上报漏水/电器故障，并跟踪维修进度与上门时间",
+ "source": "同类收集，非原作摘录：Pixel Aware Resident Portal 案例（房间网格、用自己的话、照片/视频、实时状态卡、入户许可与安全点选、紧急电话）与 Huxly《How to Build a Maintenance Request App》（状态模型写清谁负责下一步、等件状态、照片按阶段与受众标注、内部备注不外露）及 Mohammed Shiroz 报修系统文（拍照优先、图标分类、状态机时间线、完工确认/重开，2026-12-14 搜索核对要点后原创改写）；https://www.pixelaware.design/work/resident-portal ；https://www.huxly.app/blog/build-maintenance-request-app-property-managers ；https://www.mohammedshiroz.com/blog/designing-a-maintenance-request-system-tenants-actually-use",
+ "styles": [
+  "报修",
+  "租客",
+  "状态卡",
+  "照片优先"
+ ],
+ "title": "租客报修 App：先拍照选房间+状态卡不消失",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ]
+}
+```
+
+### 献血 App：先筛资格再约时段+延期说清日期 (`mobile-blood-donation-eligibility`)
+
+```json
+{
+ "added_at": "2026-12-14T09:12:16+08:00",
+ "category": "移动端App",
+ "id": "mobile-blood-donation-eligibility",
+ "prompt": "Design a blood-donation app (390x844) whose first job is preventing a wasted journey: donors find out before travelling whether they can give, clean white ground, deep red used sparingly for the donation action and low-stock notices, generous type, nothing alarmist. Home leads with your status in one line — eligible now, or 'You can give again from 14 Feb' computed from your last donation type (whole blood, plasma and platelets have different intervals, so the date is derived, never a flat rule) — plus any genuinely low blood-group stock near you stated plainly, not as a guilt banner. The eligibility check is one question per screen with large yes/no buttons and a progress count, covering age, weight, recent tattoo or piercing, travel in the relevant window, medication, recent illness or procedures, and pregnancy-related questions only where relevant; answers are mandatory, editable before submit, and sensitive answers stay private. The result is honest in three grades: likely eligible (book a slot), needs a conversation with staff (say which answer triggered it), or deferred until a named date with the reason in plain words and a reminder set for when eligibility returns — never a bare 'not eligible'. Booking follows eligibility, not before it: donation type with honest duration (whole blood about 45 minutes, plasma longer, platelets longest), nearby centres and slots, and a confirmation that says how to prepare (eat, hydrate, bring ID). A pre-donation questionnaire completed in the app is valid for a stated window (e.g. 48 hours) and presented at the centre as a QR code so staff review answers instead of re-asking; after donating, the record shows donation history, next eligible date, and lab results when ready with an expected timeframe. No streaks, no leaderboard pressure, no sharing prompts on medical results.",
+ "prompt_zh": "献血 App：首要任务是防白跑——首页一行说清现在能不能献或“2月14日起可再献”（按上次献血类型推算间隔，全血/血浆/血小板各不同），资格自查一屏一题大按钮（年龄/体重/纹身/旅行窗口/用药/近期手术，相关才问孕产题），结果分三档（大概率可献去约时段/需与工作人员谈并指明哪题触发/延期到具体日期+原因+到期提醒），先筛资格再选类型（标真实时长）与时段，问卷48小时有效以二维码到场出示免重问，献后看记录/下次可献日/检验结果预计时间。",
+ "scenario": "献血者预约前先自查资格，避免到现场被延期白跑一趟",
+ "source": "同类收集，非原作摘录：Lucy Jonas NHS GiveBlood 改版案例（防白跑、资格预筛、预约前几天自动核查、一屏一题）与 Mein Blut 献血 App 研究（问卷48小时有效+二维码出示、献后检验结果与献血证）及 Kell BioTech 献血者管理（按献血类型推算下次可献日、临时延期写明可返回日期、一屏一题大按钮、敏感题隐私，2026-12-14 搜索核对要点后原创改写）；https://www.lucyjonas.com/post/cutting-down-wasted-journeys ；https://d-nb.info/1314239309/34 ；https://kellbiotech.com/donor-management-software — 与 mobile-doctor-appointment（医生预约）不同，本条为献血资格筛查与延期管理",
+ "styles": [
+  "献血",
+  "资格筛查",
+  "问卷",
+  "克制红"
+ ],
+ "title": "献血 App：先筛资格再约时段+延期说清日期",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ]
+}
+```
+
+### 细节优化：打印/导出报表排版（分页与表头重复） (`detail-print-report-layout`)
+
+```json
+{
+ "added_at": "2026-12-14T09:12:16+08:00",
+ "category": "细节优化",
+ "id": "detail-print-report-layout",
+ "prompt": "Refine this dashboard/report page so its printed and PDF form looks designed, not like a screenshot of the screen. Add a print stylesheet: set @page to A4 with real margins and a running header/footer in the margin area (report title, period, generated-at time, page context); hide all interactive chrome in print — nav, toolbars, filters, pagination, row actions, chat widgets, hover-only controls. Control fragmentation deliberately: each major section starts on a new page, headings never orphan at a page bottom (break-after: avoid), chart-plus-caption and table rows never split across pages (break-inside: avoid), paragraphs keep at least three lines together (orphans/widows). Long tables repeat their header row on every page via a real thead with display: table-header-group, and totals live in tfoot; if the screen table was restyled with flex/block for responsiveness, restore native table display types inside @media print or pagination silently breaks. Undo screen scroll containers so every row prints, not just the visible slice, and never print a virtualized grid as-is — render all rows for print or route to a print-optimised view. Status must survive losing background colour: browsers drop backgrounds by default, so every status also carries its word and a border, never colour alone. Expand link URLs after the link text where the destination matters on paper, right-align numerals with tabular figures, drop to an ink-friendly palette (black on white, hairline rules, one accent kept only where it carries meaning with print-color-adjust: exact), and add a print-only caption line stating what this printout is, its filters and sort order, hidden on screen. Verify in print preview: no clipped right edge on wide tables (switch those sections to landscape), no stranded heading, header row present on page two.",
+ "prompt_zh": "打印报表细节：@page 定 A4 边距与页边运行头（标题/周期/生成时间），打印时隐藏导航/工具栏/筛选/行操作等交互件，分页刻意控制（大节新起一页、标题不孤悬页底、图表与表格行不跨页劈开、段落至少留三行），长表用真 thead 每页重复表头、合计进 tfoot，响应式改过 display 的表格在打印里恢复原生表格语义，解开滚动容器让所有行都印（虚拟列表不直接印），状态不靠底色（浏览器默认丢背景）必须带文字+边框，链接在纸面展开 URL，数字右对齐等宽，另加仅打印可见的说明行（这是什么报表/筛选/排序），宽表转横向防右缘裁切。",
+ "scenario": "后台报表/对账单需要打印或导出 PDF 时，让纸面版是设计过的而不是截图",
+ "source": "同类收集，非原作摘录：Converterer《Styling pages for PDF output》（隐藏交互件、break 控制、thead 重复、@page 边距、孤行控制）与 Accessible Data Interfaces 打印表格指南（状态不靠颜色、解开滚动容器、虚拟网格不直接印、仅打印说明行）及 HTML PATH 打印表格（恢复原生表格 display 否则分页失效、链接 URL 展开，2026-12-14 搜索核对要点后原创改写）；https://www.converterer.com/docs/website-capture/styling-for-pdf/ ；https://www.accessible-data-interfaces.com/accessible-data-tables-grid-systems/data-export-and-print/print-stylesheets-for-data-tables/ ；https://htmlpath.com/04-tables/chapter-18/print-friendly-tables.html — 与 datav-report（数据报告页）不同，本条为同一页面的纸面/PDF 形态细节",
+ "styles": [
+  "打印样式",
+  "分页",
+  "表格",
+  "PDF导出"
+ ],
+ "title": "细节优化：打印/导出报表排版（分页与表头重复）",
+ "tools": [
+  "Cursor",
+  "v0",
+  "Lovable"
+ ]
+}
+```
+
+### 托育家长端：今日日报+接送授权硬拦截 (`mobile-childcare-daily-report`)
+
+```json
+{
+ "added_at": "2026-12-14T09:12:16+08:00",
+ "category": "移动端App",
+ "id": "mobile-childcare-daily-report",
+ "prompt": "Design a childcare parent app (390x844) paired with one-tap staff logging, soft warm ground, rounded type, calm green accent, photos large but never a social feed. The parent's home answers 'how is my child today' in seconds: checked in at what time and by whom, then a chronological day timeline built from events staff record once — meals with how much was eaten (all / some / none) against the posted menu with allergens tagged, nap start and end with total duration, diaper or potty changes, activities, and a short teacher note — ending in a daily report at pickup with consented photos. Supplies run as quiet counts (diapers, wipes, spare clothes, formula) with a low-supply message before they run out, not after. Allergy and medical notes are pinned where staff log meals, and a child with a matching allergy is flagged at logging time, not in a settings page. Pickup is the highest-risk moment and is designed as a hard stop, not a dismissible warning: every arrival and departure is a signed, timestamped event tied to a named adult, release checks run against the child's authorized pickup list, an adult not on the list stops the release and alerts the director, and custody restrictions are visible only to staff who release children. Photos are tagged to the children in them and shared only with families of tagged children whose consent covers sharing; a group photo never reaches a family whose child is not in it. Everything staff log works offline at the 8 a.m. door rush and syncs later, with allergies and pickup lists readable offline; incident reports are read and signed by families in the app. Parents can message the room, report an absence and request schedule changes, with a clear line between what is instant and what needs staff approval. No public likes, no streaks, no child data in notifications beyond 'daily report ready'.",
+ "prompt_zh": "托育家长端：首页秒答“孩子今天怎么样”（几点谁送入园），老师一次记录生成全天时间线（餐食吃多少对照带过敏原标注的菜单、午睡起止与总时长、换尿布/如厕、活动、老师一句话），接园时汇总成带授权照片的日报；用品余量（尿布/湿巾/备用衣/奶粉）低量提前提醒，过敏信息钉在记餐处当场标红；接送是硬拦截（每次接送绑定具名成人签名留痕、对照授权名单、名单外成人停止放行并通知园长、监护限制仅放行老师可见），照片按入镜儿童打标仅分享给已授权家庭，晨间高峰离线可记后同步，事故报告家长在 App 内阅读签署。",
+ "scenario": "家长看孩子在园一天的吃睡与照片，老师一键记录、接送核验授权",
+ "source": "同类收集，非原作摘录：Tendwell Care 托育 App（一键记录吃睡换尿布、菜单过敏原标红、用品余量、日报+照片、离线记录）与 Agnotic 托育软件文（接送签名留痕、授权名单硬拦截通知园长、照片按儿童打标与授权分享、记录一次生成日报）及 Koder 托育 App 指南（即时操作与需审批的界线、角色权限，2026-12-14 搜索核对要点后原创改写）；https://tendwellcare.app ；https://www.agnotic.com/blogs/childcare-apps ；https://koder.ai/blog/create-mobile-app-childcare-scheduling-updates — 与 mobile-kids-learning（儿童早教学习）不同，本条为托育在园日报与接送授权",
+ "styles": [
+  "托育",
+  "家长端",
+  "日报",
+  "接送授权"
+ ],
+ "title": "托育家长端：今日日报+接送授权硬拦截",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ]
+}
+```
+
+## 2026-12-15 收集（公开渠道同类收集，待验证）
+
+### 仓储循环盘点：盲盘扫码+差异复核 (`saas-warehouse-cycle-count`)
+
+```json
+{
+ "added_at": "2026-12-15T08:10:00+08:00",
+ "category": "SaaS后台",
+ "id": "saas-warehouse-cycle-count",
+ "prompt": "Design a warehouse cycle-counting app (tablet/handheld first): a count task list by zone and bin (e.g. B-04-02) with progress per zone; the counting screen is blind by default — expected quantities stay hidden while counting so the counter records what is actually there, not what the system says. One scan screen handles camera or Bluetooth/HID scanner input with torch toggle, continuous scanning, beep/haptic confirmation, and pack-level barcodes (scanning a 24-unit case adds 24, with the pack size shown before it posts). Current item, bin, counted quantity and session total stay visible, with undo for the last scan and quantity edit for damaged units; unknown barcodes go to a review queue instead of vanishing. Everything works offline with a visible pending/acknowledged/rejected sync queue and a stable transaction id per count event so retries never double-post. Finishing a bin shows counted vs expected only then, variances above a threshold require a recount or supervisor approval with a reason code before any stock adjustment posts — a count is evidence, not an automatic overwrite. Large tap targets, high contrast for warehouse light, sound and vibration feedback, screen stays awake during a session.",
+ "prompt_zh": "仓储循环盘点：按区/库位派任务、默认盲盘（盘点时隐藏系统数，防照抄）、一屏扫码兼容相机与蓝牙枪+整箱码按包装数累加+未知码进复核队列、全程离线带待同步/已确认/被拒队列与防重复提交的事务号、盘完才揭示差异且超阈值须复盘或主管带原因码审批才调整库存。",
+ "scenario": "仓管按库位循环盘点，扫码计数后由主管复核差异再调整库存",
+ "source": "同类收集，非原作摘录：Actiknow 仓储扫码与 ERP 集成文（扫码是观察、过账才改库存、盲盘与差异审批、离线队列与事务号防重、当前物料/库位/累计数常显+撤销）与 Netiva 条码库存（整箱码按 units-per-scan 累加、未知码队列、库位标签）及 Stock Count 应用（盲盘隐藏预期数、连续扫描+手电、蓝牙扫描枪、声音震动反馈，2026-12-15 搜索核对要点后原创改写）；https://developerlabs.actiknow.com/custom-software-development/barcode-inventory-app-erp-integration/ ；https://netiva.ai/build/barcode-inventory-app-builder ；https://apps.apple.com/in/app/stock-count-barcode-counter/id6811347918 — 与 mobile-warehouse-picking-handheld（拣货）不同，本条为盘点与差异复核",
+ "styles": [
+  "盘点",
+  "扫码",
+  "离线",
+  "盲盘"
+ ],
+ "title": "仓储循环盘点：盲盘扫码+差异复核",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ]
+}
+```
+
+### 电车车队场站：今晚充电计划对发车时刻 (`saas-ev-fleet-depot`)
+
+```json
+{
+ "added_at": "2026-12-15T08:10:00+08:00",
+ "category": "SaaS后台",
+ "id": "saas-ev-fleet-depot",
+ "prompt": "Design a depot command centre for an electric delivery fleet (desktop 1440, office-light with a dark ops mode for the live map): the unit of the interface is a van with a departure time, not a charger. The core screen is tonight's charging plan as a Gantt — one row per van, charging sessions as bars against each van's departure marker, a now-line, peak-tariff hours shaded, and the site grid cap (e.g. 900 kW) drawn as a load curve that must stay under the cap line. A subtitle answers the night in one line ('9 of 10 vans reach target'), with late-risk and no-free-bay vans flagged in place, not buried in a report. Charger bays mirror the physical depot (depot → zone → charger) with one consistent status colour set — available, charging, faulted, not connected — across map, layout and list; drilling into a charger shows connectors, sessions, logs and diagnostics. KPI row in big numerals: charging now, starting at, late risk, faults, available bays; a selected van tooltip shows return state-of-charge, target SoC and energy cost per delivery. Load management proposes schedule shifts when the cap would break, stating which van moves and what it costs. Vector-drawn map and charts only, no stock photos; charge green for actions, lime only for data.",
+ "prompt_zh": "电车车队场站指挥台：界面单位是“带发车时刻的车”不是充电桩，核心屏是今晚充电甘特（每车一行、充电条对发车标记、当前时刻线、峰时电价阴影、电网容量上限画成负荷曲线不得越线），副标题一句话答今晚（9/10 台达标）且迟到风险/无桩车辆原地标红，桩位按场站→区→桩镜像物理布局且状态色全站一致，超容时给出挪哪台车、代价多少的调度建议。",
+ "scenario": "夜班主管排 40 台电车在 12 个充电桩上的充电顺序，保证每台按时发车且不超电网容量",
+ "source": "同类收集，非原作摘录：Omnisense Voltyard 案例（单位是带发车时刻的车、今晚计划甘特对发车标记、峰时阴影+电网容量线、一句话副标题与风险原地标记、每单能耗成本）与 Tirex Fleet CSMS（场站→区→桩空间层级、状态色一致、负荷管理保容量、告警优先，2026-12-15 搜索核对要点后原创改写）；https://www.omnisense.dev/case/voltyard/ ；https://ananyapurohit.framer.website/works/tirex-fleet-csms — 与 car-ev-charging-kiosk（公共充电桩触屏）/mobile-ev-charging-finder（找桩）不同，本条为车队场站调度",
+ "styles": [
+  "车队",
+  "充电调度",
+  "甘特",
+  "场站"
+ ],
+ "title": "电车车队场站：今晚充电计划对发车时刻",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ]
+}
+```
+
+### 装修追踪：预算三拆+照片时间线+报价对比 (`mobile-home-renovation-tracker`)
+
+```json
+{
+ "added_at": "2026-12-15T08:10:00+08:00",
+ "category": "移动端App",
+ "id": "mobile-home-renovation-tracker",
+ "prompt": "Design a home-renovation tracker app (390x844) for an owner mid-renovation, warm paper ground, ink text, one clay accent, photos large. A project opens with the running total against budget on day one — budget vs actual as one bar with on-track / using-reserve / over-budget stated in words, and every payment split into materials, labour and contractor so the three never blur. Work is grouped by phase and room (demolition, electrics before plaster, kitchen, bathroom) with tasks in dependency order, percent done per phase, and the next five deadlines with overdue counted. A dated photo timeline is pinned to the project — before, during, and behind-the-wall shots — with side-by-side before/after comparison, captured in the room and filed to the phase it belongs to. Quotes compare side by side (price, deposit, warranty, expiry with an 'expiring soon' badge); accepting a quote adds its cost straight into the budget. Items and shopping lists carry price and shop and feed the running total; contracts, receipts and paint codes live as documents on the project, not in a drawer. Share the project with a partner or contractor so everyone sees the same tasks, costs and photos; export a polished PDF report with a cover photo. Works fully offline on site.",
+ "prompt_zh": "装修追踪 App：项目一开就是预算对实际的运行总额（状态用文字说清在轨/动用预备金/超支），每笔付款拆材料/人工/承包商三账不混，工序按阶段与房间依赖排序（水电在抹灰前）带各阶段进度与下五个截止日，照片按日期钉进时间线（施工前/中/墙内）可前后对比，报价并排比（价/定金/保修/到期提醒）接受即入预算，合同收据油漆色号都挂在项目上，可共享给家人或工长并导出带封面照的 PDF。",
+ "scenario": "业主自己盯装修：钱花到哪、工期到哪步、报价选哪家",
+ "source": "同类收集，非原作摘录：Home Stories 装修追踪（运行总额三拆材料/人工/承包商、阶段任务依赖顺序、照片时间线与前后对比、共享与 PDF 导出、离线）与 Home Renovation Planner（预算预估/约定/实际/已付四数、预备金状态、报价并排比与接受入预算、到期提醒，2026-12-15 搜索核对要点后原创改写）；https://home-stories.12f.dk/ ；https://www.etsy.com/listing/4596774682/home-renovation-planner-app-remodel — 与 mobile-tenant-maintenance（租客报修）不同，本条为业主自装全程追踪",
+ "styles": [
+  "装修",
+  "预算",
+  "照片时间线",
+  "报价"
+ ],
+ "title": "装修追踪：预算三拆+照片时间线+报价对比",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ]
+}
+```
+
+### 社区工具借阅：可用日历+押金+逾期费明算 (`mobile-tool-library-lending`)
+
+```json
+{
+ "added_at": "2026-12-15T08:10:00+08:00",
+ "category": "移动端App",
+ "id": "mobile-tool-library-lending",
+ "prompt": "Design a community tool-lending app (390x844), off-white ground, workshop orange accent, dark graphite text, utilitarian icons. The catalogue answers 'is it free when I need it' before anyone travels: each tool (drill, ladder, pressure washer, garden tools) shows photo, specs, deposit and daily late fee up front, with live availability — available, reserved, out — as labelled pills, never colour alone. Opening a tool shows its availability calendar with reserved ranges blocked; picking free dates is a conflict-checked reservation (one tool, one borrower at a time) and the confirmation states pickup window, deposit and due date in plain words. My loans track the full lifecycle with timestamps — reserved, picked up, due, returned, inspected — counting down to the due date, with reminders before, not only after. At pickup a volunteer records the deposit and a condition note with photos; on return the tool is inspected against those photos, the deposit released, and any late fee computed automatically and shown as days × daily rate, not a mystery total. Requested dates stay visibly separate from accepted bookings, and a member-reported return stays separate from owner-confirmed return. Empty states suggest the nearest available alternative tool or date.",
+ "prompt_zh": "社区工具借阅 App：目录先答“你要的那天有没有”再让人出门，每件工具明示押金与日逾期费、可用状态带文字标签，详情页可用日历封锁已订区间且预约做冲突校验（一工具一借用人），我的借阅走完预约→取走→到期→归还→验收五态带时间戳与到期倒计时，取走时志愿者记押金与带照片的状况、归还对照验收退押金，逾期费按天数×日费明算展示，申请日期与已确认预约、会员自报归还与馆方确认归还分开显示。",
+ "scenario": "社区居民借电钻梯子等偶尔用一次的工具，先看哪天有再预约",
+ "source": "同类收集，非原作摘录：Projectech 社区工具借阅（可用日历封锁已订区间、冲突校验预约、五态借阅生命周期、押金与逾期费明示自动计算、取还状况记录）与 OpenDesign 工具借阅提示词（申请与确认分开、自报归还与确认归还分开、米白+工坊橙+石墨配色，2026-12-15 搜索核对要点后原创改写）；https://projectech.in/projects/community-tool-lending-library-portal/ ；https://open-design.ai/prompts/community-tool-lending-app/ — 与 mobile-library-holds（公共图书馆图书预约）不同，本条为实物工具借阅",
+ "styles": [
+  "工具借阅",
+  "日历",
+  "押金",
+  "社区"
+ ],
+ "title": "社区工具借阅：可用日历+押金+逾期费明算",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ]
+}
+```
+

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "categories": [
   "AI产品",
   "SaaS后台",
@@ -4010,6 +4010,122 @@
     "method": "按提示词实际生成 UI 效果图并目检（无来源视频，旧法生成验证）",
     "result": "pass",
     "note": "左侧阶段分组任务表（负责人头像+进度条、BLOCKED 红色风险注），右侧周列网格阶段配色条+Today 红线+依赖箭头+里程碑菱形，顶部 Week/Month、团队筛选、8 of 12 汇总、Critical Path 开关（金色高亮链）。瑕疵：Week 6 列重复、行号重复、QA 阶段被裁切。"
+   }
+  },
+  {
+   "id": "ecom-returns-refund",
+   "title": "电商退货/售后：原因即数据+六态生命周期",
+   "category": "电商零售",
+   "styles": [
+    "退货",
+    "售后",
+    "RMA",
+    "流程"
+   ],
+   "scenario": "做电商售后退货页或商家退货管理后台，需要从申请到退款全程可查时",
+   "prompt": "Design a product returns flow as two connected views. Customer side: start from the order, pick the items to return with a checkbox list (whole row clickable, size/quantity shown per item), choose a required reason from a short list (faulty, wrong item, changed mind, damaged, never arrived) and state the wanted outcome (refund, exchange or store credit) — the reason is stored as data, not a free-text note, so the shop can answer 'why are people returning this product'. Before submitting, show the policy branch: within the return window gets a label, final-sale items explain the exclusion and offer human help, damaged items ask for a photo and route to review. After submitting, a confirmation card shows the return number in large tabular numerals, a QR code or printable label, and numbered next steps (pack, drop off, refund timeline). Merchant side: a returns register with six states kept apart — requested, authorised, received, refunded, replaced, rejected — a waiting-to-be-received queue the warehouse cares about, and a return-rate-by-reason summary. Only a supervisor can reject. Clean, calm, honest copy: never promise a refund the policy does not allow.",
+   "prompt_zh": "退货售后双面：用户侧从订单勾选退货商品+必选原因（原因存为数据）+选退款/换货/积分、按政策分支（在窗期内给面单、最终清仓品说明排除、破损要照片转人工），确认卡给退货号+二维码面单+分步指引；商家侧六态登记簿（申请/授权/已收/已退款/已换货/已拒绝）+待收队列+按原因退货率，拒绝仅主管可操作。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "source": "Snill《Build a Returns and RMA App — One Prompt, 48 Seconds》（搜索结果原文核对：六态生命周期、原因即数据、待收队列、仅主管可拒绝；提示词按要点原创改写，同类收集，非原作摘录，2026-11-26）+ webdevpuneet《Return Label Generator》（搜索结果核对：两态一卡片、原因下拉+按件勾选、确认页下一步）",
+   "added_at": "2026-11-26T09:12:00+08:00",
+   "preview_img": "previews/ecom-returns-refund.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-16",
+    "method": "按提示词实际生成 UI 效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "客户侧勾选退货商品（尺码/数量）+必选原因（Faulty 已选、reason=\"faulty\" 存为数据）+退款/换货/积分三选一+政策分支说明，确认卡大字退货号 RMA-2025-0847+二维码面单+Pack/Drop off/Refund timeline 三步；商家侧六态登记（Requested/Authorised/Received/Refunded/Replaced/Rejected）+Waiting to be received 队列+按原因退货率条形图+Reject 仅主管可操作。瑕疵：客户侧原因 chips 未同屏列出 never arrived（商家侧汇总中有）。"
+   }
+  },
+  {
+   "id": "mobile-plant-care",
+   "title": "植物养护 App：今日待浇+一键记浇水+紧急度配色",
+   "category": "移动端App",
+   "styles": [
+    "植物养护",
+    "提醒",
+    "生活方式",
+    "绿色"
+   ],
+   "scenario": "做植物养护/浇水提醒 App，家里植物总因浇水不规律养死时",
+   "prompt": "Design a plant care app in a fresh green and cream palette: top greeting ('Good morning, Mia') with a small leaf avatar; a hero card with a monstera photo and a circular progress ring labelled 'Water in 2 days' plus a green 'Water Now' button; below, a 'Today's care' list of plant rows — each with a small round thumbnail, plant nickname, and the next action with its time window (e.g. 'Water today, Evening') — sorted by urgency with colour coding (red overdue, yellow due today, green upcoming); one tap on a plant logs the watering and moves its next date on, and a quick-action menu offers Water, Fertilize, Repot, Prune and Mist; a plant detail page shows its schedule, a care-history timeline and a strip of growth photos over time; a calendar tab shows the next fourteen days of care. A care-tip card reads 'Care tip: Rotate plants weekly for even growth'. Bottom tab bar: Home, Plants, Reminders, Profile. Clean spacing, rounded cards, real plant photos, legible short labels — and state plainly that schedules are user-supplied, not plant diagnoses.",
+   "prompt_zh": "植物养护 App：问候+头像、主卡大图+浇水倒计时圆环+立即浇水按钮、今日养护列表按紧急度配色排序（逾期红/今日黄/将至绿）、一键记浇水自动顺延下次日期、详情页含养护时间线与生长照片、14 天养护日历，提醒是用户自定日程而非植物诊断。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "source": "blog.vibecoder.me《Build a Plant Watering Schedule App With AI》（搜索结果原文核对：植物档案/智能提醒/养护日志/推送四功能区与四条提示词；提示词按要点原创改写，同类收集，非原作摘录，2026-11-26）+ MyPrompt 植物养护提醒 App UI 提示词（搜索结果核对：问候区/倒计时圆环/今日养护列表/养护小贴士）+ Crisp Leafwise 模板（搜索结果核对：共享养护、今日列表一键记录、生长照片）",
+   "added_at": "2026-11-26T09:12:00+08:00",
+   "preview_img": "previews/mobile-plant-care.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-16",
+    "method": "按提示词实际生成 UI 效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "问候 Good morning, Mia+龟背竹头像，主卡龟背竹大图+Water in 2 days 倒计时圆环+Water Now 按钮，Today's care 列表按紧急度配色（Overdue 红/Due today 黄/Upcoming 绿）带时间窗，Quick actions 五项（Water/Fertilize/Repot/Prune/Mist），养护小贴士卡与 Home/Plants/Reminders/Profile 底栏齐全。无明显瑕疵。"
+   }
+  },
+  {
+   "id": "saas-help-center-kb",
+   "title": "帮助中心/知识库：搜索优先+六分类+文章页目录",
+   "category": "SaaS后台",
+   "styles": [
+    "帮助中心",
+    "知识库",
+    "搜索优先",
+    "自助服务"
+   ],
+   "scenario": "给 SaaS 产品做帮助中心，用户带着问题来、想 30 秒内找到答案时",
+   "prompt": "Design a help center / knowledge base for a SaaS product, search-first: a home page with one large instant-search card at the top (focused within five seconds of arrival), a six-category grid below it with article counts per category, and a popular-articles strip; category pages list their articles with the search kept in context; article pages use a sticky table-of-contents rail, short skimmable sections with numbered steps in plain words, a 'Was this helpful?' vote with a thank-you state, related articles, and a contact-support panel that says honestly what happens next. Add an in-product '?' button in the app header that opens the same knowledge base as a slide-in sidebar (380-420px) with contextual article suggestions based on the page the user is on, plus AI-powered Q&A over the docs that cites its sources and falls back to ticket creation when uncertain. Calm utility look: warm white ground, ink text, one dependable blue accent, hairlines instead of heavy cards. Every article earns its place by being skimmable — a slightly annoyed customer mid-task should reach the step they need within thirty seconds, or a human in two clicks.",
+   "prompt_zh": "帮助中心：搜索优先首页（大搜索框+六分类网格带文章数+热门文章）、分类页保留搜索上下文、文章页吸顶目录+可扫读分步正文+有用投票+相关文章+联系客服面板；产品内「?」按钮滑出同库侧栏并按当前页推荐文章，AI 问答引用来源、不确定时转工单，暖白底+墨字+一抹蓝的冷静工具风。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "source": "VibeFather《Help Center Knowledge Base》模板（搜索结果原文核对：搜索优先首页+六分类+文章页目录/投票/相关文章/联系面板；提示词按要点原创改写，同类收集，非原作摘录，2026-11-26）+ VibeWeek《In-Product Help Center & Knowledge Base》（搜索结果核对：产品内「?」侧栏、上下文推荐、AI 问答+来源引用、转人工兜底）",
+   "added_at": "2026-11-26T09:12:00+08:00",
+   "preview_img": "previews/saas-help-center-kb.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-16",
+    "method": "按提示词实际生成 UI 效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "搜索优先首页（How can we help? 大搜索框+即时结果+热门词 chips）、六分类网格各带文章数、Popular articles 榜；右侧文章页吸顶目录（ON THIS PAGE）、编号分步正文、Was this helpful? 投票+感谢态、Related articles 与联系客服面板，暖白底+墨字+一抹蓝。瑕疵：产品内「?」侧栏与 AI 问答未同屏呈现。"
+   }
+  },
+  {
+   "id": "ml-typewriter",
+   "title": "Motion Library：打字机 Typewriter",
+   "category": "细节优化",
+   "styles": [
+    "打字机",
+    "文字动效",
+    "循环切换"
+   ],
+   "scenario": "标题/hero 文字想逐字打出再换句时",
+   "prompt": "文字像打字機一樣一個字一個字出現在兩行，後面有閃爍的游標，打完停留後再快速逐字刪除，換成下一句繼續打。明體字、第二行較淡，打字約每字 0.14 秒。",
+   "prompt_zh": "打字机文字动效：两行文字逐字打出、闪烁光标、停留后逐字删除换下一句，明体字、第二行较淡，每字约 0.14 秒。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-27T08:15:00+08:00",
+   "source": "Motion Library No.064 打字機 Typewriter（https://kittenjam-motion-library.vercel.app/fx/64/，2026-11-27 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；参考来源 @ai_tjb「文字動態效果」；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-typewriter.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-typewriter.gif",
+   "verified": {
+    "date": "2026-12-16",
+    "method": "按提示词实际生成 UI 效果图并目检（无来源视频，旧法生成验证）；动效 GIF 按提示词程序逐帧渲染逐字打出/删除",
+    "result": "pass",
+    "note": "两行明体字（首行深色 Design that types itself.、次行较淡 One character at a time.）+行尾闪烁光标+0.14s/字注脚；GIF 按提示词程序逐帧渲染：逐字打出（约 0.14s/字）→停留光标闪烁→快速逐字删除→换下一句继续打，真实呈现打字机动效、非静态推近。瑕疵：效果图左上 logo 小字略有 AI 生成痕迹。"
    }
   }
  ]

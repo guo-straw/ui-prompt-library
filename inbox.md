@@ -656,113 +656,14 @@
 
 
 
-#### 电商退货/售后：原因即数据+六态生命周期 (`ecom-returns-refund`)
-
-```json
-{
-  "id": "ecom-returns-refund",
-  "title": "电商退货/售后：原因即数据+六态生命周期",
-  "category": "电商零售",
-  "styles": [
-    "退货",
-    "售后",
-    "RMA",
-    "流程"
-  ],
-  "scenario": "做电商售后退货页或商家退货管理后台，需要从申请到退款全程可查时",
-  "prompt": "Design a product returns flow as two connected views. Customer side: start from the order, pick the items to return with a checkbox list (whole row clickable, size/quantity shown per item), choose a required reason from a short list (faulty, wrong item, changed mind, damaged, never arrived) and state the wanted outcome (refund, exchange or store credit) — the reason is stored as data, not a free-text note, so the shop can answer 'why are people returning this product'. Before submitting, show the policy branch: within the return window gets a label, final-sale items explain the exclusion and offer human help, damaged items ask for a photo and route to review. After submitting, a confirmation card shows the return number in large tabular numerals, a QR code or printable label, and numbered next steps (pack, drop off, refund timeline). Merchant side: a returns register with six states kept apart — requested, authorised, received, refunded, replaced, rejected — a waiting-to-be-received queue the warehouse cares about, and a return-rate-by-reason summary. Only a supervisor can reject. Clean, calm, honest copy: never promise a refund the policy does not allow.",
-  "prompt_zh": "退货售后双面：用户侧从订单勾选退货商品+必选原因（原因存为数据）+选退款/换货/积分、按政策分支（在窗期内给面单、最终清仓品说明排除、破损要照片转人工），确认卡给退货号+二维码面单+分步指引；商家侧六态登记簿（申请/授权/已收/已退款/已换货/已拒绝）+待收队列+按原因退货率，拒绝仅主管可操作。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "source": "Snill《Build a Returns and RMA App — One Prompt, 48 Seconds》（搜索结果原文核对：六态生命周期、原因即数据、待收队列、仅主管可拒绝；提示词按要点原创改写，同类收集，非原作摘录，2026-11-26）+ webdevpuneet《Return Label Generator》（搜索结果核对：两态一卡片、原因下拉+按件勾选、确认页下一步）",
-  "added_at": "2026-11-26T09:12:00+08:00"
-}
-```
-
-#### 植物养护 App：今日待浇+一键记浇水+紧急度配色 (`mobile-plant-care`)
-
-```json
-{
-  "id": "mobile-plant-care",
-  "title": "植物养护 App：今日待浇+一键记浇水+紧急度配色",
-  "category": "移动端App",
-  "styles": [
-    "植物养护",
-    "提醒",
-    "生活方式",
-    "绿色"
-  ],
-  "scenario": "做植物养护/浇水提醒 App，家里植物总因浇水不规律养死时",
-  "prompt": "Design a plant care app in a fresh green and cream palette: top greeting ('Good morning, Mia') with a small leaf avatar; a hero card with a monstera photo and a circular progress ring labelled 'Water in 2 days' plus a green 'Water Now' button; below, a 'Today's care' list of plant rows — each with a small round thumbnail, plant nickname, and the next action with its time window (e.g. 'Water today, Evening') — sorted by urgency with colour coding (red overdue, yellow due today, green upcoming); one tap on a plant logs the watering and moves its next date on, and a quick-action menu offers Water, Fertilize, Repot, Prune and Mist; a plant detail page shows its schedule, a care-history timeline and a strip of growth photos over time; a calendar tab shows the next fourteen days of care. A care-tip card reads 'Care tip: Rotate plants weekly for even growth'. Bottom tab bar: Home, Plants, Reminders, Profile. Clean spacing, rounded cards, real plant photos, legible short labels — and state plainly that schedules are user-supplied, not plant diagnoses.",
-  "prompt_zh": "植物养护 App：问候+头像、主卡大图+浇水倒计时圆环+立即浇水按钮、今日养护列表按紧急度配色排序（逾期红/今日黄/将至绿）、一键记浇水自动顺延下次日期、详情页含养护时间线与生长照片、14 天养护日历，提醒是用户自定日程而非植物诊断。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "source": "blog.vibecoder.me《Build a Plant Watering Schedule App With AI》（搜索结果原文核对：植物档案/智能提醒/养护日志/推送四功能区与四条提示词；提示词按要点原创改写，同类收集，非原作摘录，2026-11-26）+ MyPrompt 植物养护提醒 App UI 提示词（搜索结果核对：问候区/倒计时圆环/今日养护列表/养护小贴士）+ Crisp Leafwise 模板（搜索结果核对：共享养护、今日列表一键记录、生长照片）",
-  "added_at": "2026-11-26T09:12:00+08:00"
-}
-```
-
-#### 帮助中心/知识库：搜索优先+六分类+文章页目录 (`saas-help-center-kb`)
-
-```json
-{
-  "id": "saas-help-center-kb",
-  "title": "帮助中心/知识库：搜索优先+六分类+文章页目录",
-  "category": "SaaS后台",
-  "styles": [
-    "帮助中心",
-    "知识库",
-    "搜索优先",
-    "自助服务"
-  ],
-  "scenario": "给 SaaS 产品做帮助中心，用户带着问题来、想 30 秒内找到答案时",
-  "prompt": "Design a help center / knowledge base for a SaaS product, search-first: a home page with one large instant-search card at the top (focused within five seconds of arrival), a six-category grid below it with article counts per category, and a popular-articles strip; category pages list their articles with the search kept in context; article pages use a sticky table-of-contents rail, short skimmable sections with numbered steps in plain words, a 'Was this helpful?' vote with a thank-you state, related articles, and a contact-support panel that says honestly what happens next. Add an in-product '?' button in the app header that opens the same knowledge base as a slide-in sidebar (380-420px) with contextual article suggestions based on the page the user is on, plus AI-powered Q&A over the docs that cites its sources and falls back to ticket creation when uncertain. Calm utility look: warm white ground, ink text, one dependable blue accent, hairlines instead of heavy cards. Every article earns its place by being skimmable — a slightly annoyed customer mid-task should reach the step they need within thirty seconds, or a human in two clicks.",
-  "prompt_zh": "帮助中心：搜索优先首页（大搜索框+六分类网格带文章数+热门文章）、分类页保留搜索上下文、文章页吸顶目录+可扫读分步正文+有用投票+相关文章+联系客服面板；产品内「?」按钮滑出同库侧栏并按当前页推荐文章，AI 问答引用来源、不确定时转工单，暖白底+墨字+一抹蓝的冷静工具风。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "source": "VibeFather《Help Center Knowledge Base》模板（搜索结果原文核对：搜索优先首页+六分类+文章页目录/投票/相关文章/联系面板；提示词按要点原创改写，同类收集，非原作摘录，2026-11-26）+ VibeWeek《In-Product Help Center & Knowledge Base》（搜索结果核对：产品内「?」侧栏、上下文推荐、AI 问答+来源引用、转人工兜底）",
-  "added_at": "2026-11-26T09:12:00+08:00"
-}
-```
-
+#
+#
+#
 ## 2026-11-27 · Motion Library 试收（8 候选，7 条进待验证区，1 条去重未收）
 
 来源核对：Motion Library（https://kittenjam-motion-library.vercel.app/，2026-11-26 已批准为常驻收集来源）站上 8 个候选均已找到对应卡片并点「複製 AI 提示詞」取原文；提示词原文均为繁体中文，照录未改写。去重：按 id 与「场景+风格」与正式库 73 条 + 待验证区 93 条逐一比对——柔和上浮 Gentle Fade Up（No.125）与正式库 detail-staggered-entrance（错开入场：区块元素依次淡入上浮、间隔约 100ms、无弹跳）同场景同风格，仅参数级差异，按规则不重复收；其余 7 条无重复。7 条均为动效类、无来源视频，按旧法生成验证；本轮验证额度已用满（日历/结账/个人主页/404），7 条留待后续轮次验证。
 
-#### Motion Library：打字机 Typewriter (`ml-typewriter`)
-
-```json
-{
-  "id": "ml-typewriter",
-  "title": "Motion Library：打字机 Typewriter",
-  "category": "细节优化",
-  "styles": [
-    "打字机",
-    "文字动效",
-    "循环切换"
-  ],
-  "scenario": "标题/hero 文字想逐字打出再换句时",
-  "prompt": "文字像打字機一樣一個字一個字出現在兩行，後面有閃爍的游標，打完停留後再快速逐字刪除，換成下一句繼續打。明體字、第二行較淡，打字約每字 0.14 秒。",
-  "prompt_zh": "打字机文字动效：两行文字逐字打出、闪烁光标、停留后逐字删除换下一句，明体字、第二行较淡，每字约 0.14 秒。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-27T08:15:00+08:00",
-  "source": "Motion Library No.064 打字機 Typewriter（https://kittenjam-motion-library.vercel.app/fx/64/，2026-11-27 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；参考来源 @ai_tjb「文字動態效果」；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
-
+#
 #### Motion Library：霓虹呼吸按钮 Neon Glow Button (`ml-neon-glow-button`)
 
 ```json
@@ -5539,3 +5440,239 @@
 }
 ```
 
+
+## 2026-12-15 收集（公开渠道同类收集，待验证，第二轮）
+
+### 滑雪场雪况：海拔三档+缆车状态带时间戳 (`mobile-ski-resort-conditions`)
+
+```json
+{
+ "added_at": "2026-12-15T09:12:00+08:00",
+ "category": "移动端App",
+ "id": "mobile-ski-resort-conditions",
+ "prompt": "Design a ski resort conditions app (390x844) that answers 'is today worth it, and which part of the mountain' before any scrolling: the resort opens on its real mountain photo with live lift status and the operator's own timestamp ('updated 08:42 by resort ops', never a silent stale number), summit snowfall for Today / 3 days / 7 days as three big numerals, then a Base / Mid / Summit elevation switcher that re-reads temperature, wind and new snow per elevation with visual snowfall bars. Below, lifts and pistes list with open / on-hold / closed as labelled pills (never colour alone), each lift showing wait time and each piste its difficulty, grooming state (groomed last night / ungroomed) and surface condition in words (powder, packed, icy). Add a one-tap on-mountain mode: oversized temperature, sky condition and resort local time over a high-contrast deep-navy canvas, giant tap targets usable with gloves, next-hours wind and temperature at a glance, direct buttons to Lifts and Pistes. Light mode must stay legible in bright snow glare; dark mode uses deep navy, not pure black, for checking the snow report before sunrise. Closed terrain is visibly hatched on the trail map, not just greyed.",
+ "prompt_zh": "滑雪场雪况 App：打开先答今天值不值得去——雪场实景大图+缆车实时状态带运营方时间戳（不给无声的过期数字）、山顶今日/3天/7天降雪三数、山脚/山腰/山顶海拔切换重读温度风速新雪，缆车与雪道开/暂缓/关带文字标签并标排队时长、压雪状态与雪面（粉雪/压实/冰面），一键山上模式大字高对比、手套可点，浅色防雪地眩光、深色用深海军蓝不刺眼，关闭区域在雪道图上打斜纹而非仅变灰。",
+ "scenario": "滑雪者出门前判断今天值不值得上山、山上哪段能滑时",
+ "source": "同类收集，非原作摘录：Skinow 改版文（雪场实景图开场、缆车状态带运营方时间戳、今日/3天/7天山顶降雪、海拔切换与降雪条、Ski mode 大字高对比+大点按区、浅色防眩光/深海军蓝深色）与 nxtConcepts 雪道图（雪道缆车动态状态、悬停提示含雪面与压雪状态、缆车排队时长）及 Slopes（实时缆车雪道状态、雪况，2026-12-15 搜索核对要点后原创改写）；https://skinow.au/blog/a-new-skinow-apps-and-web-beta ；https://nxtconcepts.com/services/our-software/interactive-trail-map ；https://apps.apple.com/us/app/slopes-ski-snowboard/id643351983?platform=ipad — 与 mobile-hiking-trail（徒步路线详情）/mobile-weather-app（通用天气）不同，本条为雪场运营状态",
+ "styles": [
+  "滑雪",
+  "雪况",
+  "缆车状态",
+  "户外"
+ ],
+ "title": "滑雪场雪况：海拔三档+缆车状态带时间戳",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ]
+}
+```
+
+### 减少动效：位移换淡入、反馈不消失 (`detail-reduced-motion`)
+
+```json
+{
+ "added_at": "2026-12-15T09:12:00+08:00",
+ "category": "细节优化",
+ "id": "detail-reduced-motion",
+ "prompt": "Refine this interface's motion for people who asked their OS for reduced motion, without removing feedback. Treat reduced as the baseline: write the calm version first and layer richer animation only inside @media (prefers-reduced-motion: no-preference), so a forgotten rule fails safe (no animation) instead of harming. In the reduced variant, replace displacement, scaling, rotation and parallax with cross-fades and colour changes that carry the same information — a panel that slid in from the right now fades in, a deleted row fades and collapses its height briefly instead of vanishing, page transitions become 150-200ms opacity swaps. Shorten durations rather than zeroing them, and keep a near-zero (0.01ms) global safety net only as a backstop so transitionend listeners still fire. Auto-playing carousels, marquees, hero videos and skeleton shimmer stop or become static under reduce, and anything moving longer than 5 seconds gets a visible pause/stop control regardless of the OS setting; nothing flashes more than three times per second, ever. Smooth scrolling becomes instant jumps. Add an in-page motion toggle (Full / Reduced) that overrides the OS signal both ways and persists. Verify by toggling the OS setting and walking the main task: every state change must still be perceivable, nothing may jump-cut without explanation.",
+ "prompt_zh": "减少动效改造：以平静版为基线、丰富动效只写进 no-preference 媒体查询（漏写时失效方向是无动效而非伤人），减少模式下位移/缩放/旋转/视差换成交叉淡入与颜色变化传达同一信息、时长缩短不归零、全局 0.01ms 兜底保证 transitionend 仍触发，自动轮播/跑马灯/骨架闪光停下或静止、超 5 秒的运动给可见暂停钮、闪烁永不超过每秒三次，平滑滚动变瞬跳，并加站内动效开关可双向覆盖系统设置。",
+ "scenario": "给已有动效的界面补减少动效模式，又不想把反馈一起删掉时",
+ "source": "同类收集，非原作摘录：Code Sprout《Accessible Motion》（前庭与闪烁风险、WCAG 2.2.2/2.3.1/2.3.3、位移换淡入、两种组织方式与全局兜底）与 Modern Framework Accessibility《Reduced Motion》（motion-safe 默认、交叉淡入变体保留反馈、驯服自动轮播视差骨架）及 Tidewave 指南（0.01ms 安全网会误删有益反馈、reduce 不是 no motion，2026-12-15 搜索核对要点后原创改写）；https://code-sprout.laxmi.solutions/css/css-accessible-motion ；https://www.modern-framework-accessibility.com/core-accessibility-principles-for-modern-frameworks/reduced-motion-and-animation-accessibility ；https://tidewave.net/blog/how-to-respect-prefers-reduced-motion-for-accessible-animations — 与 detail-motion-four（动效技巧）/detail-micro-interaction（微交互）不同，本条为动效的无障碍降级规则",
+ "styles": [
+  "无障碍",
+  "动效",
+  "prefers-reduced-motion",
+  "WCAG"
+ ],
+ "title": "减少动效：位移换淡入、反馈不消失",
+ "tools": [
+  "Cursor",
+  "v0",
+  "Lovable"
+ ]
+}
+```
+
+### 工地协同：RFI 球在谁手里+缺陷清单验收关单 (`saas-construction-rfi-punchlist`)
+
+```json
+{
+ "added_at": "2026-12-15T09:12:00+08:00",
+ "category": "SaaS后台",
+ "id": "saas-construction-rfi-punchlist",
+ "prompt": "Design a construction project workspace (desktop 1440 + field tablet) where paperwork lives with the drawings it is about. Three registers share one shell: RFIs (numbered RFI-001 with no gaps, each pinned to the exact drawing sheet it questions), Submittals (numbered by spec section, e.g. 09 91 23) and Punch list (each item a defect at a location on a plan, created in seconds on a walkthrough: title, location, photo, done — no draft ceremony). Every item shows a 'ball in court' column naming whose action is pending right now — assignee while open, author once answered — plus owner, due date and overdue highlighting; the log header carries average response time so slow answerers are visible. Submittals move open → under review → approved / approved as noted / revise & resubmit / rejected, with automatic revision numbering per resubmission cycle. A punch item the responsible trade marks complete does NOT close: it moves to ready-for-review and only closes when the inspecting team verifies it against the original photo. Field capture is offline-first with glare-readable type and glove-sized targets; sync states (draft on device / submitted / acknowledged) stay visibly separate from approval states. Filter the punch list by trade and export that trade's PDF to hand over; safety-priority items sort above cosmetic ones so they never hide.",
+ "prompt_zh": "工地协同工作台：文书长在它所指的图纸上，RFI（连续编号、钉到具体图纸页）、送审（按规范章节编号）、缺陷清单（平面图上某位置的缺陷、巡场几秒记一条）三本台账共用一壳，每条都有“球在谁手里”列明示当前等谁动作+责任人+到期日+逾期高亮、台账头显示平均响应时长，送审走批准/带意见批准/修改重报/驳回并自动编修订号，缺陷由责任方标完成不等于关单、须验收方对照原照片核实才关闭，现场离线优先、强光可读、手套可点，同步状态与审批状态分开显示，可按工种筛选导出 PDF、安全类永远排在观感类前面。",
+ "scenario": "总包与分包在图纸上提问题、记缺陷，需要看清每件事卡在谁手里时",
+ "source": "同类收集，非原作摘录：ArchiveView RFI/送审/缺陷清单发布文（文书与图纸同处、RFI 连续编号与 ball-in-court、送审按规范章节编号与四态审批+修订号、缺陷快速记录与验收才关单、按工种导出 PDF、安全优先）与 ZTABS 建筑 UX（离线优先、眩光手套大目标、同步与审批阶段分离、90 秒日报，2026-12-15 搜索核对要点后原创改写）；https://archiveview.com/blog/rfis-submittals-punch-lists-now-in-archiveview ；https://ztabs.co/services/ui-ux-design-for-construction — 与 saas-kanban（通用看板）/mobile-tenant-maintenance（租客报修）不同，本条为施工三台账与责任流转",
+ "styles": [
+  "建筑施工",
+  "RFI",
+  "缺陷清单",
+  "现场"
+ ],
+ "title": "工地协同：RFI 球在谁手里+缺陷清单验收关单",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ]
+}
+```
+
+### 家庭摄像头：事件时间线+活动区内外分开 (`smart-home-camera-timeline`)
+
+```json
+{
+ "added_at": "2026-12-15T09:12:00+08:00",
+ "category": "智能家居",
+ "id": "smart-home-camera-timeline",
+ "prompt": "Design a home camera app (phone + desktop web) built around finding the moment, not watching feeds. Home is a live grid of camera tiles, each with name, timestamp and detection chips (person / vehicle / pet / package) in words, a privacy badge per camera, and an HD/SD switch for slow links; a camera detecting motion right now is outlined and its tile subtitle says what in plain language ('Person at front door, 2 min ago'). Tapping a camera opens playback with an event timeline beside or below the player: dots and bars mark motion/sound events, events inside your activity zones are solid and labelled, events outside zones are dimmed dots you can hide with one toggle, and dark gaps honestly show where no recording exists instead of pretending continuous coverage. Timeline scale switches HR / MIN / SEC so clustered events separate when zoomed; hovering or long-pressing an event shows its thumbnail preview before you jump. Filter chips by camera and object type; an events list beside the player carries the AI verdict per clip ('Delivery driver left a parcel') with save-clip and share actions. A calendar picks the day; saved clips survive the rolling deletion window and say so. Privacy mode per camera is one tap and visibly blanks the tile — hidden means hidden, with who hid it and when.",
+ "prompt_zh": "家庭摄像头 App：核心是找时刻不是看直播，首页直播网格每格带名称时间戳与人/车/宠物/包裹文字标签、隐私徽标与 HD/SD 切换，正在检测的摄像头描边并用人话说清发生了什么，点开回放带事件时间线——活动区内事件实心带标签、区外事件淡点可一键隐藏、无录像的空缺如实变暗不假装连续，时间线可切小时/分钟/秒刻度拆开扎堆事件、悬停先看缩略图再跳，事件列表带 AI 一句话判读与保存分享，日历选天、已保存片段明示不受滚动删除影响，隐私模式一键黑屏并显示谁何时关的。",
+ "scenario": "回家想快速确认今天门口发生过什么、跳到那一段录像时",
+ "source": "同类收集，非原作摘录：Google Nest 摄像头时间线帮助页（事件点/条、活动区内外区分、无活动空缺变暗、HR/MIN/SEC 刻度、悬停预览跳事件、日历选天与保存片段）与 AmberSight（多摄像头同步时间线、按类型告警标记、事件筛选与 AI 判读、直播网格标签与数据省流）及 ha-camera（每摄像头隐私徽标、HD/SD、运动中描边，2026-12-15 搜索核对要点后原创改写）；https://support.google.com/googlehome/answer/9225631?hl=en-GB&ref_topic=9305896 ；https://github.com/HuskerMinion/AmberSight ；https://github.com/juju35/ha-camera — 与 smart-home-dashboard（全屋控制）/smart-home-energy-flow（能流）不同，本条为摄像头事件回放",
+ "styles": [
+  "摄像头",
+  "事件时间线",
+  "安防",
+  "回放"
+ ],
+ "title": "家庭摄像头：事件时间线+活动区内外分开",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ]
+}
+```
+
+### 潮汐钓鱼：潮位曲线+咬钩评级带理由 (`mobile-tide-fishing-planner`)
+
+```json
+{
+ "added_at": "2026-12-15T09:12:00+08:00",
+ "category": "移动端App",
+ "id": "mobile-tide-fishing-planner",
+ "prompt": "Design a tide and fishing planner app (390x844), deep-sea navy and sand, built to be read outdoors with wet hands. The home screen answers three things in order: tide now (height, rising or falling in words), next turn (high/low time with a live countdown), and the bite — a one-word rating (Prime / Fair / Slack) that always shows its reason underneath ('tide moving + solunar major at dawn, light wind'), labelled as an estimate, never a promise. The centrepiece is today's 24-hour tide curve as a filled shape with high/low markers labelled with time and height, a now-line, and press-and-hold scrubbing that reads the exact height at any moment; solunar major/minor feeding windows shade bands across the curve so overlaps with dawn and dusk are visible. Below: sunrise/sunset, moon phase with illumination, wind and gusts, water temperature and pressure with its 3-hour trend arrow. A week view ranks each day by tidal range and bite rating to pick the best day, minus tides flagged. Saved spots each show level, next turn and mini-curve; a catch log stamps tide, rating, pressure and wind automatically when you record a catch. Everything computes on-device and works with no signal at the coast; the next-turn countdown also lives on the lock screen. A quiet footer states tides are for planning, not navigation.",
+ "prompt_zh": "潮汐钓鱼 App：深海蓝+沙色、湿手户外可读，首页按序答三件事——当前潮位（高度+涨退用文字）、下个转折（高低潮时刻带实时倒计时）、咬钩评级一个词（Prime/Fair/Slack）且必带理由并标明是估计不是保证，核心是 24 小时潮位填色曲线标高低潮时刻高度、当前时刻线、按住拖动读任意时刻潮高，索卢纳大/小窗口在曲线上 shading 与黎明黄昏重叠一眼可见，下方日出日落月相风速水温气压三小时趋势，周视图按潮差与评级排名选最佳日子并标负潮，收藏钓点各带潮位与迷你曲线，渔获记录自动盖上当时潮汐评级气压风速，全离线本地计算、倒计时上锁屏，页脚声明仅供计划非导航。",
+ "scenario": "钓鱼或赶海前判断几点去、哪个钓点今天值得去时",
+ "source": "同类收集，非原作摘录：Slackwater 功能页（潮位曲线按住读高、本地计算无信号可用、索卢纳与最佳钓鱼日排名、潮位窗口倒计时上锁屏、渔获自动盖潮汐）与 Fishing Spots & Tide Times（一个词咬钩评级带理由且声明估计非保证、下个高低潮倒计时、16 小时曲线、气压三小时趋势）及 Tides 应用（24 小时曲线高低标记与当前时刻线、拖动读时高、周视图，2026-12-15 搜索核对要点后原创改写）；https://slackwatertides.com/features/ ；https://apps.apple.com/iq/app/fishing-spots-tide-times/id6814624225 ；https://play.google.com/store/apps/details?id=com.mattbettinger.tides&hl=en&gl=us — 与 mobile-weather-app（通用天气）/mobile-hiking-trail（徒步）不同，本条为潮汐与咬钩窗口",
+ "styles": [
+  "潮汐",
+  "钓鱼",
+  "户外",
+  "曲线"
+ ],
+ "title": "潮汐钓鱼：潮位曲线+咬钩评级带理由",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ]
+}
+```
+
+### 族谱/家谱：证据分层+虚线待证分支 (`saas-family-tree-genealogy`)
+
+```json
+{
+ "id": "saas-family-tree-genealogy",
+ "title": "族谱/家谱：证据分层+虚线待证分支",
+ "category": "SaaS后台",
+ "styles": [
+  "族谱",
+  "家谱",
+  "证据链",
+  "画布"
+ ],
+ "scenario": "整理家族史、把口述记忆与档案记录分开管理时",
+ "prompt": "Design a family tree / genealogy workspace with evidence layers, not just a pretty chart. Centre: a zoomable tree canvas (pinch/drag, generation rows labelled) where each person card shows portrait or initials, name, birth-death years and place; solid connector lines mean record-supported relationships, dashed lines mean unverified leads, and every dashed link carries a small label saying exactly what is missing. A view switcher offers Evidence (only family-confirmed people and supported claims), Research (adds dashed leads, missing people and the next records to find) and Story (adds historical context, clearly marked as context, never as data). Clicking a person opens a profile rail: facts each tagged Confirmed / Lead / Story, sources attached per claim, spouse and children links, and a privacy toggle that hides living relatives' details by default. Top bar: search by name or place, filter by generation or branch, import/export (GEDCOM, PDF poster), and an evidence ledger count (X confirmed, Y leads) so progress is honest. Warm parchment-and-ink look, serif display type, one muted accent; never present a guess as a fact.",
+ "prompt_zh": "族谱工作台：可缩放家谱画布按世代排布、实线为有据关系/虚线为待证线索且虚线必标注缺什么，Evidence/Research/Story 三视图切换（证据/待查/历史背景，背景永不当数据），人物侧栏每条事实打 Confirmed/Lead/Story 标签并挂来源、在世亲属隐私默认隐藏，顶栏搜索筛选与证据台账计数，羊皮纸墨色风、猜测永不冒充事实。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "source": "同类收集，非原作摘录：Abhijay Vuyyuru《I Used AI to Trace 300 Years of Family History》（Confirmed/Lead/Story 三标签、Evidence/Research/Story 三视图、虚线待证与隐私规则）与 Family Tapestry（拖拽画布、模板、导出 PDF）及 Lovable 家族树提示词（人物档案/关系映射/可缩放树+侧栏，2026-12-16 搜索核对要点后原创改写）；https://abhijayvuyyuru.substack.com/p/i-used-ai-to-trace-300-years-of-family ；https://play.google.com/store/apps/details?id=com.familytapestry.app&hl=en&gl=us",
+ "added_at": "2026-12-16T08:10:00+08:00"
+}
+```
+
+### 观星 App：今夜可见+暗夜红光模式 (`mobile-stargazing-tonight`)
+
+```json
+{
+ "id": "mobile-stargazing-tonight",
+ "title": "观星 App：今夜可见+暗夜红光模式",
+ "category": "移动端App",
+ "styles": [
+  "天文",
+  "观星",
+  "暗夜",
+  "星图"
+ ],
+ "scenario": "业余观星者出门前判断今夜能看什么、往哪看时",
+ "prompt": "Design a stargazing app that is dark-first so it never ruins night vision: near-black sky, pale starlight text, one violet accent. Home answers 'what is up tonight from here': location and time, sunset / end of twilight / full darkness times, Moon phase with illumination and rise-set, and a Tonight ribbon of the dark hours you can scrub — every row rewrites itself to what has risen, where to look (compass direction + altitude in words) and what has set. Main sky view: drag to look round the horizon with compass points, stars sized by brightness and coloured by temperature, settle on a constellation and its figure draws in line by line with its name; tap a star or planet for a sheet with magnitude, distance, rise/meridian/set times and 'where to look' guidance. Search across stars, planets and constellations answers with where the object is right now, in words. A night-vision red dial slides the whole screen from white light to deep red; a light-pollution slider sets the limiting magnitude honestly (city sky shows fewer stars). Alerts for meteor showers and bright passes are opt-in, with visibility stated per location, never promised.",
+ "prompt_zh": "观星 App：暗夜优先不毁夜视，首页答今夜可见（日落/暮光结束/全黑时刻、月相照亮比与升落、可拖动的黑夜时段带、每行写清已升起/往哪看/已落下），星图拖动环视地平线、星座停稳后逐线画出、点星出详情（星等/距离/升中落时刻），搜索直接答现在在哪，红光夜视旋钮整屏转红、光污染滑杆如实决定能见星数，流星雨提醒按地点说清可见性不打包票。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "source": "同类收集，非原作摘录：Nightjar 观星 UI kit（暗夜优先、星图拖动与星座逐线画出、Tonight 黑夜时段带、红光夜视旋钮、搜索答现在在哪）与 pulpStars 帮助页（Tonight 日落暮光月相行星、光污染滑杆定极限星等、夜视全红）及 Astronomy Stargazing Night Planner（事件/计划/观测日志，2026-12-16 搜索核对要点后原创改写）；https://motionmart.store/p/nightjar ；https://www.pulpsuite.com/en/help/pulpstars/",
+ "added_at": "2026-12-16T08:10:00+08:00"
+}
+```
+
+### 国际象棋训练：隐藏分难题+错题间隔重练 (`game-chess-puzzle-trainer`)
+
+```json
+{
+ "id": "game-chess-puzzle-trainer",
+ "title": "国际象棋训练：隐藏分难题+错题间隔重练",
+ "category": "游戏娱乐",
+ "styles": [
+  "国际象棋",
+  "战术题",
+  "评分",
+  "间隔重复"
+ ],
+ "scenario": "做棋类训练产品，想让用户每天练战术且进步可量化时",
+ "prompt": "Design a chess puzzle trainer built as a feedback loop, not a board with a feed. Home makes the next session obvious: one compact rating chip (current puzzle rating with a slim range bar, weekly personal record on tap), today's three small goals (puzzles, mistake puzzles, one bot game), streak, and a single Start button serving the next puzzle at roughly a 60-70% solve rate. Puzzle screen: board front and centre, whose move and goal in words ('White to move — mate in 2'), the puzzle's own rating hidden until after you solve it, Hint and Show solution in one row with Retry and Next. A wrong move does not flash red and move on: it holds the position, asks what you missed, then reveals the pattern (the loose piece, the undefended square) with arrows. Missed puzzles enter My Mistakes and return for spaced review after 1, 3, 7, 14 and 30 days. Progress view: rating history (7d/30d/all), accuracy, solve rate by tactical theme (fork, pin, skewer, discovered attack, mate nets) with weakest themes first and a week of puzzles aimed at them. Editorial look: warm cream on near-black, serif display, hairline separators instead of cards; board themes switchable, coordinates always legible.",
+ "prompt_zh": "国际象棋训练：首页只有一个评分 chip（当前战术分+区间条、周最佳）+今日三小目标+连胜+一个开始按钮，按约六七成解出率出题；做题屏棋盘居中、目标用人话说（白先行两步杀）、题目分先隐藏解出才揭晓，答错不红闪跳过而是停住问漏看了什么并用箭头揭示战术图案，错题进错题本按 1/3/7/14/30 天间隔重练，进度页看评分曲线与各战术主题解出率、弱项排前并配一周针对性题目，暖奶油配近黑的编辑风。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "source": "同类收集，非原作摘录：Open Chess（题库/主题/每日题/错题按 1/3/7/14/30 天重练/弱点档案/每日三目标）与 ChessKinetics 界面文（评分 chip、做题时隐藏题目分、答后分析）及 Chess Puzzles Trainer（主题筛选、评分历史、My Mistakes，2026-12-16 搜索核对要点后原创改写）；https://github.com/jupiutrera/open-chess ；https://chesskinetics.com/blog/the-user-interface/index.html",
+ "added_at": "2026-12-16T08:10:00+08:00"
+}
+```
+
+### 婚礼座位表：拖宾客上桌+分开坐规则检查 (`saas-wedding-seating-planner`)
+
+```json
+{
+ "id": "saas-wedding-seating-planner",
+ "title": "婚礼座位表：拖宾客上桌+分开坐规则检查",
+ "category": "SaaS后台",
+ "styles": [
+  "婚礼",
+  "座位表",
+  "拖拽",
+  "平面图"
+ ],
+ "scenario": "筹备婚礼排座位，宾客名单与桌次反复调整时",
+ "prompt": "Design a wedding seating chart planner as direct manipulation on a floor plan. Paste or import the guest list (groups, households, RSVPs, meals and dietary notes come along with the names); unseated guests sit in a sidebar grouped by invitation with group colours, and the unseated counter always shows how many remain. Centre canvas: the room to scale on dotted paper — round and rectangular tables, head/sweetheart table, dance floor, bar and stage — drag tables to arrange, rotate and resize with snapping alignment guides. Drag a guest onto a chair (halo on the landing chair, dotted trail from where they left); dropping on an occupied chair swaps two people; drag back to the sidebar to unseat. Rules panel: keep households together, keep-apart pairs (named, never the same table), capacity per table; a checks panel flags over-capacity, rule violations and split parties before they become dinner problems, and one Arrange button seats everyone respecting the rules. Output ends in stationery, not a screenshot: A2 seating poster, place/escort cards, caterer's per-table meal lists, and a private find-your-seat QR page (names and tables only) guests open on their phones. Ivory paper look, elegant serif, one gold accent.",
+ "prompt_zh": "婚礼座位表：粘贴/导入宾客名单（分组/家庭/RSVP/餐食忌口随名单进来），未排宾客在侧栏按请柬分组带色、未排计数常显；中央是按比例的场地平面图（圆桌/长桌/主桌/舞池/吧台/舞台可拖可转可缩放带对齐吸附），拖宾客到椅子（落点光晕+来源虚线轨迹）、拖到有人椅子即交换、拖回侧栏取消；规则面板管家庭同桌与点名分开坐，检查面板提前标超容/违规/拆散家庭，一键自动排座守规则；产出是 A2 海报/席位卡/餐饮按桌清单/宾客扫码找座页，象牙纸面+衬线+一抹金。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "source": "同类收集，非原作摘录：Wedding Charts（粘贴名单、拖宾客上椅、交换、keep-apart 规则、检查面板、A2 海报与找座 QR）与 Fizz Wedding（RSVP 名单拖拽、一键排座守规则、场地布局）及 Table-plan（拖拽交换、未排计数、分组色，2026-12-16 搜索核对要点后原创改写）；https://weddingcharts.com/ ；https://www.fizz.wedding/en-gb/wedding-seating-planner",
+ "added_at": "2026-12-16T08:10:00+08:00"
+}
+```

@@ -616,3 +616,21 @@ Design a hiking trail detail screen that answers 'is this the right trail today'
 ```
 
 **中文说明**：徒步路线详情页：大图+24px 粗体路线名、三数分栏（里程/爬升/用时 20px 半粗体各占一列）、海拔画成填色形状并标出峰顶高度、路况缩成一行 44px 警示条、48px 开始徒步主按钮，米白+森林绿户外配色，关键数字绝不做成最小字。
+
+## 植物养护 App：今日待浇+一键记浇水+紧急度配色 (`mobile-plant-care`)
+
+![生成验证效果图](../previews/mobile-plant-care.png)
+
+生成验证：✅ 2026-12-16 通过 — 问候 Good morning, Mia+龟背竹头像，主卡龟背竹大图+Water in 2 days 倒计时圆环+Water Now 按钮，Today's care 列表按紧急度配色（Overdue 红/Due today 黄/Upcoming 绿）带时间窗，Quick actions 五项（Water/Fertilize/Repot/Prune/Mist），养护小贴士卡与 Home/Plants/Reminders/Profile 底栏齐全。无明显瑕疵。
+
+- 风格：植物养护、提醒、生活方式、绿色
+- 场景：做植物养护/浇水提醒 App，家里植物总因浇水不规律养死时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a plant care app in a fresh green and cream palette: top greeting ('Good morning, Mia') with a small leaf avatar; a hero card with a monstera photo and a circular progress ring labelled 'Water in 2 days' plus a green 'Water Now' button; below, a 'Today's care' list of plant rows — each with a small round thumbnail, plant nickname, and the next action with its time window (e.g. 'Water today, Evening') — sorted by urgency with colour coding (red overdue, yellow due today, green upcoming); one tap on a plant logs the watering and moves its next date on, and a quick-action menu offers Water, Fertilize, Repot, Prune and Mist; a plant detail page shows its schedule, a care-history timeline and a strip of growth photos over time; a calendar tab shows the next fourteen days of care. A care-tip card reads 'Care tip: Rotate plants weekly for even growth'. Bottom tab bar: Home, Plants, Reminders, Profile. Clean spacing, rounded cards, real plant photos, legible short labels — and state plainly that schedules are user-supplied, not plant diagnoses.
+```
+
+**中文说明**：植物养护 App：问候+头像、主卡大图+浇水倒计时圆环+立即浇水按钮、今日养护列表按紧急度配色排序（逾期红/今日黄/将至绿）、一键记浇水自动顺延下次日期、详情页含养护时间线与生长照片、14 天养护日历，提醒是用户自定日程而非植物诊断。

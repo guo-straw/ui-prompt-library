@@ -399,3 +399,21 @@ Design a Gantt chart project timeline view: left task list grouped into phases (
 ```
 
 **中文说明**：甘特图时间线：左侧阶段分组任务表（负责人+进度条）、右侧周列时间网格（阶段配色条+今日线）、依赖箭头与阻塞标红、里程碑菱形、关键路径开关、顶部周/月缩放与团队筛选，日期一拖依赖自动顺延、风险项进侧栏提示缓冲期。
+
+## 帮助中心/知识库：搜索优先+六分类+文章页目录 (`saas-help-center-kb`)
+
+![生成验证效果图](../previews/saas-help-center-kb.png)
+
+生成验证：✅ 2026-12-16 通过 — 搜索优先首页（How can we help? 大搜索框+即时结果+热门词 chips）、六分类网格各带文章数、Popular articles 榜；右侧文章页吸顶目录（ON THIS PAGE）、编号分步正文、Was this helpful? 投票+感谢态、Related articles 与联系客服面板，暖白底+墨字+一抹蓝。瑕疵：产品内「?」侧栏与 AI 问答未同屏呈现。
+
+- 风格：帮助中心、知识库、搜索优先、自助服务
+- 场景：给 SaaS 产品做帮助中心，用户带着问题来、想 30 秒内找到答案时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a help center / knowledge base for a SaaS product, search-first: a home page with one large instant-search card at the top (focused within five seconds of arrival), a six-category grid below it with article counts per category, and a popular-articles strip; category pages list their articles with the search kept in context; article pages use a sticky table-of-contents rail, short skimmable sections with numbered steps in plain words, a 'Was this helpful?' vote with a thank-you state, related articles, and a contact-support panel that says honestly what happens next. Add an in-product '?' button in the app header that opens the same knowledge base as a slide-in sidebar (380-420px) with contextual article suggestions based on the page the user is on, plus AI-powered Q&A over the docs that cites its sources and falls back to ticket creation when uncertain. Calm utility look: warm white ground, ink text, one dependable blue accent, hairlines instead of heavy cards. Every article earns its place by being skimmable — a slightly annoyed customer mid-task should reach the step they need within thirty seconds, or a human in two clicks.
+```
+
+**中文说明**：帮助中心：搜索优先首页（大搜索框+六分类网格带文章数+热门文章）、分类页保留搜索上下文、文章页吸顶目录+可扫读分步正文+有用投票+相关文章+联系客服面板；产品内「?」按钮滑出同库侧栏并按当前页推荐文章，AI 问答引用来源、不确定时转工单，暖白底+墨字+一抹蓝的冷静工具风。

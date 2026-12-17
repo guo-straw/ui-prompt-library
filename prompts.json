@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "categories": [
   "AI产品",
   "SaaS后台",
@@ -4126,6 +4126,126 @@
     "method": "按提示词实际生成 UI 效果图并目检（无来源视频，旧法生成验证）；动效 GIF 按提示词程序逐帧渲染逐字打出/删除",
     "result": "pass",
     "note": "两行明体字（首行深色 Design that types itself.、次行较淡 One character at a time.）+行尾闪烁光标+0.14s/字注脚；GIF 按提示词程序逐帧渲染：逐字打出（约 0.14s/字）→停留光标闪烁→快速逐字删除→换下一句继续打，真实呈现打字机动效、非静态推近。瑕疵：效果图左上 logo 小字略有 AI 生成痕迹。"
+   }
+  },
+  {
+   "id": "ml-neon-glow-button",
+   "title": "Motion Library：霓虹呼吸按钮 Neon Glow Button",
+   "category": "细节优化",
+   "styles": [
+    "霓虹",
+    "呼吸",
+    "按钮",
+    "悬停"
+   ],
+   "scenario": "按钮想做霓虹呼吸光晕、hover 强发光时",
+   "prompt": "霓虹風格按鈕：外框細線與文字使用強調色，周圍有一圈柔和的外發光與內發光，光暈以約 2.4 秒的週期像呼吸般變亮又變暗；滑鼠滑過時整顆填滿、文字反白，並散發出多層大範圍的強烈光暈。（CSS：多層 box-shadow（含 inset）做發光，keyframes 改變光暈大小與透明度；hover 時停止呼吸動畫、改成更大的多層 box-shadow，transition 0.35 秒）",
+   "prompt_zh": "霓虹呼吸按钮：外框细线+内外发光、光晕约 2.4 秒周期呼吸明暗，hover 填满反白并散发多层强光晕。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-27T08:15:00+08:00",
+   "source": "Motion Library No.237 霓虹呼吸按鈕 Neon Glow Button（https://kittenjam-motion-library.vercel.app/fx/237/，2026-11-27 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-neon-glow-button.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-neon-glow-button.gif",
+   "verified": {
+    "date": "2026-12-17",
+    "method": "按提示词程序逐帧渲染效果图与动效 GIF 并目检+帧差核对（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "深底青色霓虹按钮：细线外框+内发光、光晕按约 2.4 秒周期呼吸明暗，hover 阶段整颗填满、文字反白、多层大范围强光晕；GIF 程序逐帧渲染呼吸→hover 填满→回落，帧差核对有真实变化、非静态推近。"
+   }
+  },
+  {
+   "id": "ml-jelly-button",
+   "title": "Motion Library：果冻弹跳按钮 Jelly Button",
+   "category": "细节优化",
+   "styles": [
+    "果冻",
+    "弹跳",
+    "按钮",
+    "点击反馈"
+   ],
+   "scenario": "按钮 hover/点击想做 Q 弹果冻挤压回弹时",
+   "prompt": "滑鼠滑過或點擊時，按鈕像果凍一樣先被橫向壓扁（寬 1.18、高 0.82），再縱向拉長（寬 0.85、高 1.15），之後幅度遞減地來回晃動幾次回到原狀，整段約 0.7 秒，Q 彈可愛。（CSS keyframes：依序 scale(1.18,.82) → (.85,1.15) → (1.08,.92) → (.97,1.03) → (1,1)；點擊觸發時先移除 class、強制 reflow 再加回，才能重播）",
+   "prompt_zh": "果冻弹跳按钮：hover/点击先横向压扁再纵向拉长、幅度递减晃动回原状，约 0.7 秒，Q 弹。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-27T08:15:00+08:00",
+   "source": "Motion Library No.232 果凍彈跳按鈕 Jelly Button（https://kittenjam-motion-library.vercel.app/fx/232/，2026-11-27 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-jelly-button.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-jelly-button.gif",
+   "verified": {
+    "date": "2026-12-17",
+    "method": "按提示词程序逐帧渲染效果图与动效 GIF 并目检+帧差核对（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "粉色果冻按钮按提示词 keyframes 依次 scale(1.18,.82) 横向压扁→(.85,1.15) 纵向拉长→(1.08,.92)→(.97,1.03)→(1,1)，整段约 0.7 秒后停留再重播；GIF 帧差核对有真实形变。瑕疵：按钮高光为一条横带、果冻质感偏扁平。"
+   }
+  },
+  {
+   "id": "ml-holographic-card",
+   "title": "Motion Library：全息闪卡 Holographic Card",
+   "category": "细节优化",
+   "styles": [
+    "全息",
+    "卡片",
+    "3D倾斜",
+    "悬停"
+   ],
+   "scenario": "收藏卡/作品卡想跟随鼠标 3D 倾斜、全息箔光流动时",
+   "prompt": "一張收藏卡（上方圖片、下方標題與編號），跟著游標在 3D 空間中傾斜（最大約 13 度）；卡片表面有一層炫彩的全息箔光，箔光的位置跟著游標移動，傾斜越多箔光越明顯，另外還有一團柔和反光跟著游標位置；游標離開時卡片回正、箔光淡化。（CSS + JS：mousemove 計算游標在卡片上的相對位置 0~1，設定 rotateX/rotateY 與 CSS 變數 --px、--py；箔光層是 repeating-linear-gradient 的炫彩條紋、mix-blend-mode:color-dodge，background-position 用 --px/--py；反光層是 radial-gradient 疊 overlay；父層 perspective）",
+   "prompt_zh": "全息闪卡：收藏卡跟随鼠标 3D 倾斜约 13 度，炫彩箔光与反光跟随角度流动，离开回正淡化。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-27T08:15:00+08:00",
+   "source": "Motion Library No.287 全息閃卡 Holographic Card（https://kittenjam-motion-library.vercel.app/fx/287/，2026-11-27 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-holographic-card.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-holographic-card.gif",
+   "verified": {
+    "date": "2026-12-17",
+    "method": "按提示词程序逐帧渲染效果图与动效 GIF 并目检+帧差核对（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "收藏卡（上方炫彩图、下方标题与编号 No. 287）随指针左右移动倾斜（标注 rotateY ±13°，渲染以横向挤压+剪切近似 3D 倾斜）、炫彩箔光条纹与柔和反光跟随指针位置流动、回正时箔光随之回位；GIF 帧差核对有真实变化。瑕疵：倾斜为 2D 近似、非真 perspective 3D，箔光为彩虹渐变+斜纹而非 repeating-linear-gradient 的 color-dodge 叠加。"
+   }
+  },
+  {
+   "id": "ml-hover-lift-card",
+   "title": "Motion Library：卡片浮起 Hover Lift Card",
+   "category": "细节优化",
+   "styles": [
+    "卡片",
+    "悬停",
+    "上浮",
+    "缩图放大"
+   ],
+   "scenario": "作品卡片列表 hover 想上浮加深阴影、缩图框内放大时",
+   "prompt": "一排作品卡片（上方縮圖、下方標題與一條文字列）。滑鼠移到某張卡片上時，卡片往上浮起一點並出現更深更大的陰影，縮圖在原本的框內慢慢放大約 1.15 倍（框不變、圖被裁切）；滑鼠離開時平滑回到原位。約 0.45–0.6 秒，緩出。（CSS：卡片 transition transform 與 box-shadow，:hover 時 translateY(-8px)；縮圖外框 overflow:hidden，內層圖 transform:scale(1.14)）",
+   "prompt_zh": "卡片浮起：hover 卡片上浮 translateY(-8px)、阴影加深，缩图框内放大 1.15 倍，0.45–0.6 秒缓出。（原文正文写 1.15 倍、CSS 写 scale(1.14)，照录未统一）",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-27T08:15:00+08:00",
+   "source": "Motion Library No.112 卡片浮起 Hover Lift Card（https://kittenjam-motion-library.vercel.app/fx/112/，2026-11-27 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-hover-lift-card.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-hover-lift-card.gif",
+   "verified": {
+    "date": "2026-12-17",
+    "method": "按提示词程序逐帧渲染效果图与动效 GIF 并目检+帧差核对（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "一排三张作品卡，中间卡 hover 时上浮（渲染放大为 24px 以便看清，提示词为 translateY(-8px)）、阴影加深加大、缩图在框内放大至 1.15 倍（框不变、图裁切），离开平滑回位，约 0.45–0.6 秒缓出；GIF 帧差核对有真实变化。"
    }
   }
  ]

@@ -664,110 +664,10 @@
 来源核对：Motion Library（https://kittenjam-motion-library.vercel.app/，2026-11-26 已批准为常驻收集来源）站上 8 个候选均已找到对应卡片并点「複製 AI 提示詞」取原文；提示词原文均为繁体中文，照录未改写。去重：按 id 与「场景+风格」与正式库 73 条 + 待验证区 93 条逐一比对——柔和上浮 Gentle Fade Up（No.125）与正式库 detail-staggered-entrance（错开入场：区块元素依次淡入上浮、间隔约 100ms、无弹跳）同场景同风格，仅参数级差异，按规则不重复收；其余 7 条无重复。7 条均为动效类、无来源视频，按旧法生成验证；本轮验证额度已用满（日历/结账/个人主页/404），7 条留待后续轮次验证。
 
 #
-#### Motion Library：霓虹呼吸按钮 Neon Glow Button (`ml-neon-glow-button`)
-
-```json
-{
-  "id": "ml-neon-glow-button",
-  "title": "Motion Library：霓虹呼吸按钮 Neon Glow Button",
-  "category": "细节优化",
-  "styles": [
-    "霓虹",
-    "呼吸",
-    "按钮",
-    "悬停"
-  ],
-  "scenario": "按钮想做霓虹呼吸光晕、hover 强发光时",
-  "prompt": "霓虹風格按鈕：外框細線與文字使用強調色，周圍有一圈柔和的外發光與內發光，光暈以約 2.4 秒的週期像呼吸般變亮又變暗；滑鼠滑過時整顆填滿、文字反白，並散發出多層大範圍的強烈光暈。（CSS：多層 box-shadow（含 inset）做發光，keyframes 改變光暈大小與透明度；hover 時停止呼吸動畫、改成更大的多層 box-shadow，transition 0.35 秒）",
-  "prompt_zh": "霓虹呼吸按钮：外框细线+内外发光、光晕约 2.4 秒周期呼吸明暗，hover 填满反白并散发多层强光晕。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-27T08:15:00+08:00",
-  "source": "Motion Library No.237 霓虹呼吸按鈕 Neon Glow Button（https://kittenjam-motion-library.vercel.app/fx/237/，2026-11-27 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
-
-#### Motion Library：果冻弹跳按钮 Jelly Button (`ml-jelly-button`)
-
-```json
-{
-  "id": "ml-jelly-button",
-  "title": "Motion Library：果冻弹跳按钮 Jelly Button",
-  "category": "细节优化",
-  "styles": [
-    "果冻",
-    "弹跳",
-    "按钮",
-    "点击反馈"
-  ],
-  "scenario": "按钮 hover/点击想做 Q 弹果冻挤压回弹时",
-  "prompt": "滑鼠滑過或點擊時，按鈕像果凍一樣先被橫向壓扁（寬 1.18、高 0.82），再縱向拉長（寬 0.85、高 1.15），之後幅度遞減地來回晃動幾次回到原狀，整段約 0.7 秒，Q 彈可愛。（CSS keyframes：依序 scale(1.18,.82) → (.85,1.15) → (1.08,.92) → (.97,1.03) → (1,1)；點擊觸發時先移除 class、強制 reflow 再加回，才能重播）",
-  "prompt_zh": "果冻弹跳按钮：hover/点击先横向压扁再纵向拉长、幅度递减晃动回原状，约 0.7 秒，Q 弹。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-27T08:15:00+08:00",
-  "source": "Motion Library No.232 果凍彈跳按鈕 Jelly Button（https://kittenjam-motion-library.vercel.app/fx/232/，2026-11-27 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
-
-#### Motion Library：全息闪卡 Holographic Card (`ml-holographic-card`)
-
-```json
-{
-  "id": "ml-holographic-card",
-  "title": "Motion Library：全息闪卡 Holographic Card",
-  "category": "细节优化",
-  "styles": [
-    "全息",
-    "卡片",
-    "3D倾斜",
-    "悬停"
-  ],
-  "scenario": "收藏卡/作品卡想跟随鼠标 3D 倾斜、全息箔光流动时",
-  "prompt": "一張收藏卡（上方圖片、下方標題與編號），跟著游標在 3D 空間中傾斜（最大約 13 度）；卡片表面有一層炫彩的全息箔光，箔光的位置跟著游標移動，傾斜越多箔光越明顯，另外還有一團柔和反光跟著游標位置；游標離開時卡片回正、箔光淡化。（CSS + JS：mousemove 計算游標在卡片上的相對位置 0~1，設定 rotateX/rotateY 與 CSS 變數 --px、--py；箔光層是 repeating-linear-gradient 的炫彩條紋、mix-blend-mode:color-dodge，background-position 用 --px/--py；反光層是 radial-gradient 疊 overlay；父層 perspective）",
-  "prompt_zh": "全息闪卡：收藏卡跟随鼠标 3D 倾斜约 13 度，炫彩箔光与反光跟随角度流动，离开回正淡化。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-27T08:15:00+08:00",
-  "source": "Motion Library No.287 全息閃卡 Holographic Card（https://kittenjam-motion-library.vercel.app/fx/287/，2026-11-27 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
-
-#### Motion Library：卡片浮起 Hover Lift Card (`ml-hover-lift-card`)
-
-```json
-{
-  "id": "ml-hover-lift-card",
-  "title": "Motion Library：卡片浮起 Hover Lift Card",
-  "category": "细节优化",
-  "styles": [
-    "卡片",
-    "悬停",
-    "上浮",
-    "缩图放大"
-  ],
-  "scenario": "作品卡片列表 hover 想上浮加深阴影、缩图框内放大时",
-  "prompt": "一排作品卡片（上方縮圖、下方標題與一條文字列）。滑鼠移到某張卡片上時，卡片往上浮起一點並出現更深更大的陰影，縮圖在原本的框內慢慢放大約 1.15 倍（框不變、圖被裁切）；滑鼠離開時平滑回到原位。約 0.45–0.6 秒，緩出。（CSS：卡片 transition transform 與 box-shadow，:hover 時 translateY(-8px)；縮圖外框 overflow:hidden，內層圖 transform:scale(1.14)）",
-  "prompt_zh": "卡片浮起：hover 卡片上浮 translateY(-8px)、阴影加深，缩图框内放大 1.15 倍，0.45–0.6 秒缓出。（原文正文写 1.15 倍、CSS 写 scale(1.14)，照录未统一）",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-27T08:15:00+08:00",
-  "source": "Motion Library No.112 卡片浮起 Hover Lift Card（https://kittenjam-motion-library.vercel.app/fx/112/，2026-11-27 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
-
+#
+#
+#
+#
 #### Motion Library：液态玻璃翻牌 Liquid Glass Flip Card (`ml-liquid-glass-flip-card`)
 
 ```json
@@ -5674,5 +5574,243 @@
  ],
  "source": "同类收集，非原作摘录：Wedding Charts（粘贴名单、拖宾客上椅、交换、keep-apart 规则、检查面板、A2 海报与找座 QR）与 Fizz Wedding（RSVP 名单拖拽、一键排座守规则、场地布局）及 Table-plan（拖拽交换、未排计数、分组色，2026-12-16 搜索核对要点后原创改写）；https://weddingcharts.com/ ；https://www.fizz.wedding/en-gb/wedding-seating-planner",
  "added_at": "2026-12-16T08:10:00+08:00"
+}
+```
+
+## 2026-12-16 · 空间收集轮次（公开渠道同类收集，待验证）
+
+### 观鸟识别：实时声谱+候选鸟种带依据 (`mobile-bird-id-sound`)
+
+```json
+{
+ "added_at": "2026-12-16T09:12:00+08:00",
+ "category": "移动端App",
+ "id": "mobile-bird-id-sound",
+ "prompt": "Design a bird identification app for use outdoors, one-handed in bright light: large touch targets, high-contrast text, works offline with a downloaded regional pack (pack name and size always visible). Home offers four clear entry points — Sound ID, Photo ID, Step-by-step, Explore likely birds here — with current location and date pinned at top because both change the answer. Sound ID screen: a live scrolling spectrogram (pitch up the screen, time across) with a plain-language hint to point the phone and stay quiet; as calls are recognised, candidate species cards appear below in real time with thumbnail, name, and how often it has been heard in this recording; tapping a candidate jumps the spectrogram to the moments it sang and offers reference recordings to compare by ear. Photo ID: crop frame around the bird, then a short candidate list, never a single verdict. Step-by-step asks only size (compared to a sparrow / robin / crow), main colours, and what the bird was doing. Every result is framed as candidates to confirm: 'This is my bird' saves to the life list, 'Not sure' keeps it as unconfirmed, and similar-species warnings name the confusion pair and the field mark or call difference that separates them. Explore lists birds likely at this place and date, most likely first, with prevalence over the year. Calm field-guide look: paper white, deep green ink, one amber accent.",
+ "prompt_zh": "观鸟识别 App：户外单手大按钮高对比、离线地区包常显，首页四入口（听声/拍照/三问/本地常见）且地点日期置顶；听声屏实时滚动声谱图、候选鸟种卡实时出现并标本段听到几次、点卡跳到它鸣叫的时刻并可听参考录音对照，拍照先裁框再给候选短名单，三问只问体型（麻雀/知更鸟/乌鸦比）/主色/行为；结果永远是待确认候选，确认才进人生名单、存疑留未确认，相似种警告点名易混对与区分特征，探索页按本地当季可能性排序，纸白深绿的野外图鉴风。",
+ "scenario": "在野外听到鸟叫或拍到模糊照片，想当场判断是哪种鸟时",
+ "source": "同类收集，非原作摘录：Merlin Bird ID 功能介绍（Sound ID 实时声谱与候选列表、Photo ID 裁框、Step-by-step 三问、Explore 按地点日期列常见鸟、离线鸟包、This is my bird 存人生名单、相似种靠叫声区分，2026-12-16 搜索核对要点后原创改写）；https://www.allaboutbirds.org/news/get-more-from-merlin-bird-id-with-these-powerful-features/ ；https://ebird.org/news/whats-that-bird-song-merlin-bird-id-can-tell-you",
+ "styles": [
+  "观鸟",
+  "声音识别",
+  "声谱图",
+  "户外"
+ ],
+ "title": "观鸟识别：实时声谱+候选鸟种带依据",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ]
+}
+```
+
+### 志愿者排班：自助报名+换班不找协调员 (`saas-volunteer-shift-roster`)
+
+```json
+{
+ "added_at": "2026-12-16T09:12:00+08:00",
+ "category": "SaaS后台",
+ "id": "saas-volunteer-shift-roster",
+ "prompt": "Design a volunteer shift roster that removes the coordinator from routine changes. Coordinator view opens on what needs attention: shifts short of people, swap requests, new joiners — each with its next action beside it, not a calendar wall. Building a roster: create a week of shifts by role (gate, parking, info desk, cleanup), each with start/end, place, briefing note, headcount needed and requirements (18+, first aid, food hygiene) that gate who may sign up; draft shifts stay invisible until published, recurring weeks repeat but a single day can be edited alone. Volunteer side is one shared link, no account or password: their next shifts on top, open shifts below showing place, briefing and who is already in; sign up in seconds, full shifts take a waitlist and the first in line is auto-promoted and notified when a spot opens. Someone who cannot make it offers the shift up instead of cancelling — an eligible teammate claims it, the roster updates for everyone, the coordinator only gets a heads-up. Reminders go out the evening before and two hours ahead with place and team, and swapping is possible right from the reminder; shifts sync to personal calendars. Fair-share strip shows hours per volunteer so the same people are not quietly overloaded. Warm civic look, plain language, WCAG AA, large touch targets.",
+ "prompt_zh": "志愿者排班：协调员首页只看待处理（缺人班次/换班请求/新成员，每项带下一步）而非日历墙；按角色建一周班次（起止/地点/简报/需几人/资格门槛如成年急救食品卫生），草稿发布前不可见、周重复可单日改；志愿者一条链接免账号，我的班次在上、空缺在下带地点简报与已报名者，秒报名、满员候补自动递补通知；来不了是挂出换班而非取消、合格队友接手全员同步、协调员只收知会；前一晚+提前两小时提醒且可从提醒直接换班、同步个人日历，公平条显示每人小时防悄悄过载，温暖市政风大按钮。",
+ "scenario": "活动/社区组织排志愿者班次，不想靠群聊和表格逐个确认时",
+ "source": "同类收集，非原作摘录：shiftfold（待处理首页、自助报名、提醒里换班、资格门槛、WCAG AA）与 RosterBee（草稿发布、候补自动递补、个人链接免账号、挂出班次）及 Volunteer Shift Manager（按角色班次、候补、双时点提醒，2026-12-16 搜索核对要点后原创改写）；https://shiftfold.com/en ；https://rosterbee.com.au/features",
+ "styles": [
+  "志愿者",
+  "排班",
+  "自助报名",
+  "换班"
+ ],
+ "title": "志愿者排班：自助报名+换班不找协调员",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ]
+}
+```
+
+### 鱼缸水质日志：目标带趋势+剂量算清 (`mobile-aquarium-water-log`)
+
+```json
+{
+ "added_at": "2026-12-16T09:12:00+08:00",
+ "category": "移动端App",
+ "id": "mobile-aquarium-water-log",
+ "prompt": "Design an aquarium water log built for wet hands beside the tank: one screen per test round, a number pad that never moves, Next walks down the parameter list. Each field shows the previous value, the target range, and turns green / amber / red against your own target as you type — never a universal 'good' judgement, because reef, planted and shrimp tanks differ; the test sheet is chosen by tank type (reef, freshwater community, planted, Neocaridina) and units follow the kit you own (dKH or ppm, SG or ppt). Charts plot every parameter against its shaded target band over 2 weeks / 3 months / a year, with water changes and doses marked on the timeline so cause and effect are visible; two parameters can share one chart (nitrate with phosphate), and a stability line warns about daily swing, since stable beats perfect. Dosing calculator starts from the latest test and your target, converts the gap into millilitres of the product you actually own, splits large corrections across days with a daily cap, and logs the dose onto the chart. Maintenance tasks (water change, filter clean, glass, test) repeat on fixed dates or counted from when you last did them, with overdue / due / upcoming grouped in a Today list, snooze and skip, and a nudge when a parameter has not been tested for a while. Calm deep-water look, tabular numerals everywhere.",
+ "prompt_zh": "鱼缸水质日志：缸边湿手操作，一轮测试一屏、数字键盘不挪位、Next 逐项下移，每项显示上次值与目标区间、输入即按自设目标变绿黄红（海水/草缸/虾缸标准不同不搞统一好坏），测试表按缸型选、单位随试剂盒；趋势图带目标带底纹、换水与加剂标在时间线上看因果、双参数同图、稳定性提示日波动（稳比完美重要）；剂量计算从最新测试与目标算出自有药剂毫升数、大修正分天加并设日上限、加剂回标图表；维护任务可固定日期或按上次完成起算，今日列表分逾期/到期/将至可延后跳过，久未测参数主动提醒，深水静谧风等宽数字。",
+ "scenario": "养海水/草缸要定期测水、换水加剂，怕参数慢慢漂移出事时",
+ "source": "同类收集，非原作摘录：Aquabook（单屏测试、输入即红黄绿、上次值与小趋势、目标带图表、双参数同图）与 Aquarium Tracker（按缸型测试表、稳定性波动警告、剂量分天、按上次完成起算的任务）及 Aqua Book（今日逾期/到期/将至分组，2026-12-16 搜索核对要点后原创改写）；https://apps.apple.com/ng/app/aquabook-aquarium-log/id6827912363 ；https://apps.apple.com/lr/app/aquarium-tracker-water-tests/id6824413172",
+ "styles": [
+  "水族",
+  "水质",
+  "趋势图",
+  "维护提醒"
+ ],
+ "title": "鱼缸水质日志：目标带趋势+剂量算清",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ]
+}
+```
+
+### 练耳训练：听辨反馈说清听到了什么 (`edu-ear-training-drills`)
+
+```json
+{
+ "added_at": "2026-12-16T09:12:00+08:00",
+ "category": "在线教育",
+ "id": "edu-ear-training-drills",
+ "prompt": "Design an ear-training app where feedback teaches, not just scores. A short diagnostic first places the learner separately per module (intervals, chords, scales, rhythm) so a strong rhythm ear is not held back by weak chords. Daily session is one obvious Start: short drills of up to ten questions, each plays a sound, the learner picks what they heard, taps Check. Answer feedback shows what was actually heard versus what was picked — both sounds replayable side by side, the interval drawn on a staff and lit on a piano keyboard (or guitar fretboard), with a one-line listening cue ('the minor 6th leans, the major 6th opens'). Practice adapts quietly: sounds you miss return sooner, sounds you know return less often, new sounds unlock only when the current set is answered reliably; a mastery gate (about 80%) guards the guided path while free mode lets learners build custom drills — chosen intervals, chords, keys, clefs, octaves, instrument and tempo — to match this week's lesson. Progress view names strongest and weakest sounds from real answers, accuracy per interval and chord type, streak and daily goal; no leaderboard pressure by default. Quiet studio look, staff notation on every screen, works offline, headphones reminder before the first sound.",
+ "prompt_zh": "练耳训练：先短诊断按模块分别定级（音程/和弦/音阶/节奏互不拖累），每日一个开始按钮、每组十题内听音选答；反馈不只判对错而是把实际听到的与选错的并排可重听、五线谱画出+钢琴键盘（或吉他指板）点亮、附一句听辨提示；练习自适应：错的更早回来、会的少出现、当前组答稳才解锁新音，引导路径约八成掌握才过关，自由模式可自选音程和弦调性谱号八度乐器速度对齐本周课程；进度页用真实作答指出最强最弱的音与各类型正确率、连胜与日目标，默认无排行榜压力，安静琴房风、每屏带谱面、离线可用、首音前提醒戴耳机。",
+ "scenario": "学乐器/声乐要系统练音程和弦听辨，又不知道自己弱在哪时",
+ "source": "同类收集，非原作摘录：Ear Gym（反馈展示实际听到的、五线谱常驻、自建练习、弱项统计）与 AI Ear Trainer（四模块分别诊断定级）及 Ear Training: Pitch & Chords（错音更早重现、答稳解锁新音、十题短组，2026-12-16 搜索核对要点后原创改写）；https://play.google.com/store/apps/details?id=com.franciscop.francisco.eargym ；https://apps.apple.com/us/app/ear-training-pitch-chords/id6777068556",
+ "styles": [
+  "练耳",
+  "音程和弦",
+  "自适应",
+  "音乐"
+ ],
+ "title": "练耳训练：听辨反馈说清听到了什么",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ]
+}
+```
+
+### 攀岩记录：难度金字塔+项目高点 (`mobile-climbing-grade-pyramid`)
+
+```json
+{
+ "added_at": "2026-12-16T09:12:00+08:00",
+ "category": "移动端App",
+ "id": "mobile-climbing-grade-pyramid",
+ "prompt": "Design a climbing log usable at the wall with chalky fingers: log a climb in seconds — grade, attempts, outcome (flash / send / project) and ascent style (onsight, flash, redpoint, repeat) as big tappable chips, plus wall angle (slab, vertical, overhang, roof) and style tags (crimps, slopers, pockets, dynos); indoor gym or outdoor crag, session length and a simple fatigue score. Grades are entered in the system you think in (V-scale or Font for boulders, YDS / French / UIAA for routes) with the other systems shown live underneath, conversions labelled approximate because grades are subjective. The progress centrepiece is a send pyramid per discipline: how many sends at each grade, a healthy wide base under a few at your limit, with a plain-language pyramid check naming where you stall ('plenty of V4, almost no V5 volume — build the base before projecting V6'), plus hardest send, flash rate, angle breakdown and weekly volume with rest days visible. Project board tracks one hard climb across sessions: every burn with its high point by move, where most burns end, beta notes (hands, feet, rest positions), skin and conditions; a tick list planned at home logs with one tap at the wall. Honest framing throughout: a logbook and training aid, not instruction or safety advice. Chalk-and-rock look: warm off-white, charcoal, one route-tape accent colour per grade band.",
+ "prompt_zh": "攀岩记录：岩壁边粉手也能秒记，难度/尝试次数/结果（flash/完攀/项目）/攀登方式（onsight/flash/redpoint/重复）全是大芯片，带墙面角度与风格标签（小点/包点/指洞/动态）、室内外场馆与疲劳分；难度按自己习惯的体系录入（抱石 V/Font、线路 YDS/法式/UIAA）其余体系实时对照且标注换算为近似；进度核心是分项目的完攀金字塔（每级完攀数、宽底座托极限）+人话金字塔检查点名卡点（如 V4 很多 V5 量太少先补底座），附最难完攀/flash 率/角度分布/周量含休息日；项目板跨次追踪一条难线：每次尝试高点到第几步、多数尝试死在哪、beta 手脚与休息点、皮肤与条件，在家排的 tick list 到墙边一键记；全程明示只是日志与训练辅助非教学与安全建议，粉笔岩石风、难度带用线路胶带色。",
+ "scenario": "抱石/攀岩训练想看清进步卡在哪一级、项目线推进到哪时",
+ "source": "同类收集，非原作摘录：Rock Climbing Log & Tracker（秒记芯片、五体系实时换算、金字塔检查、项目高点、tick list、非教学声明）与 Climbing Journal（换算标注近似、beta 序列、风格画像）及 BetaFlow（金字塔看底座弱点，2026-12-16 搜索核对要点后原创改写）；https://play.google.com/store/apps/details?id=com.coddykit.climbing ；https://www.coddykit.com/apps/rock-climbing-log-and-tracker",
+ "styles": [
+  "攀岩",
+  "抱石",
+  "难度金字塔",
+  "项目线"
+ ],
+ "title": "攀岩记录：难度金字塔+项目高点",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ]
+}
+```
+
+## 2026-12-17 · 公开渠道收集（SentryPro/TeslaCamViewer / Bootstrap.build/Hypermatic / Hydrion / Echo/AccentCoach）
+
+### 车机哨兵事件回放：多机位同步+事件时间线 (`car-sentry-event-viewer`)
+
+```json
+{
+ "id": "car-sentry-event-viewer",
+ "title": "车机哨兵事件回放：多机位同步+事件时间线",
+ "category": "车机出行",
+ "styles": [
+  "哨兵模式",
+  "行车记录",
+  "多机位",
+  "事件回放"
+ ],
+ "scenario": "停车被剐蹭或收到哨兵告警后，在车机大屏上快速定位是哪一刻、哪一侧出事时",
+ "prompt": "Design an in-car sentry / dashcam event viewer for a wide centre touchscreen, usable while parked with big touch targets and a dark cabin-friendly theme. Left rail: events grouped by day, each row showing time, place name, event type in words (Sentry alert / Saved clip / Recent) and a small badge for the camera that triggered it; filters for type and date, and a plain warning that recording pauses while the viewer is open. Main stage: synchronised multi-camera playback — front large, rear / left / right (and pillar cameras when present) as smaller tiles around it, all sharing one timeline with play/pause, scrub, 0.25x-2x speed and frame-step; tapping any tile makes it the large view without losing sync. The timeline marks the trigger moment with a labelled pin ('motion detected, left side') and jumps straight to a few seconds before it. Below: Save clip, Export with GPS/timestamp optionally stripped, blur licence plates before sharing, and Delete for this event only — never a single button that wipes everything without a typed confirmation. Show storage honestly: drive space left, how many days of recent footage remain before overwrite, and which clips are encrypted with a padlock state. Location appears as a small map with the event pin; if location was not recorded, say so instead of guessing.",
+ "prompt_zh": "车机哨兵回放：左栏按天列事件（时刻/地点/类型用人话/触发机位徽章）+类型日期筛选并明示看回放时录制暂停，主舞台多机位同步播放（前视大图+后/左/右小图、共用一条时间线、倍速与逐帧、点小图切大图不丢同步），时间线标触发时刻并直达其前几秒，下方保存/导出（可去 GPS 时间戳、分享前糊车牌）/只删本条，存储如实显示剩余空间与覆盖天数、加密片带锁标，没记到位置就明说不猜。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "source": "同类收集，非原作摘录：SentryPro《How to View Tesla Sentry Mode Clips》（车机/手机 App/U 盘三处看、按地点时刻列片、加密片解锁、看回放时录制暂停）与 TeslaCamViewer（多机位同步播放、倍速逐帧、事件筛选与地图、导出糊车牌/去 GPS、保险报告）及 Tesla 手册哨兵说明（待机/告警/报警三态，2026-12-17 搜索核对要点后原创改写）；https://sentrypro.app/blog/how-to-view-tesla-sentry-mode-clips/ ；https://github.com/NateMccomb/TeslaCamViewer — 与 car-ev-charging-kiosk（充电桩触屏）/正式库车机中控屏不同，本条为哨兵事件回放",
+ "added_at": "2026-12-17T08:10:00+08:00"
+}
+```
+
+### 周报摘要邮件：单栏可扫读+只说清 5 of 18 (`email-weekly-digest`)
+
+```json
+{
+ "id": "email-weekly-digest",
+ "title": "周报摘要邮件：单栏可扫读+只说清 5 of 18",
+ "category": "邮件模板",
+ "styles": [
+  "摘要邮件",
+  "单栏",
+  "可扫读",
+  "深色模式"
+ ],
+ "scenario": "产品/社区每周把动态压成一封邮件，让人 30 秒决定点开哪条时",
+ "prompt": "Design a weekly digest email template (600px single column, live text throughout — nothing important only inside images) that compresses a week of activity into one scannable message. Masthead in the top 100-150px: wordmark with alt text, issue line with date and issue number in live text, and a hidden preheader that says what is inside. One intro line, then 4-8 story blocks in a fixed order every week: each block is a kicker (section), a headline, a two-line summary that says why it matters, and one descriptive text link — never 'click here'. Exactly one primary button in the whole email; everything else is a text link. Group by topic or workspace with clear section bands, rank by a stated rule, and be honest about truncation: 'Showing 5 of 18 updates' with a View all link, and an empty-week variant that says nothing happened instead of padding. Permission-aware: items the recipient can no longer access are dropped before sending, never shown as locked teasers. Footer: why they received this, manage frequency (daily/weekly/off) and one-click unsubscribe, postal address. System font stack ending in Arial/Helvetica/Georgia, body at least 16px on mobile, 4.5:1 contrast, alt text on every image, and a dark-mode variant where the logo and section bands survive inversion. Long names and titles wrap without breaking the column.",
+ "prompt_zh": "周报摘要邮件：600px 单栏全活字（重要信息不只放图里），报头 100-150px 内含字标+期号日期+隐藏预头，一句引言后 4-8 个固定顺序的故事块（眉题/标题/两行说清为何重要/描述性链接、不用「点这里」），全邮件只有一个主按钮、按主题分组并明说排序与截断（Showing 5 of 18+查看全部）、空周就明说无事不凑数，无权限条目发送前剔除不做锁定预告，页脚含接收原因/频率管理/一键退订/地址，系统字体栈、移动端正文≥16px、对比度 4.5:1、深色模式下 logo 与色带不翻车。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "source": "同类收集，非原作摘录：Bootstrap.build《Email Newsletter Design》（摘要单栏 4-8 条、报头与预头、活字、深色模式与对比度）与 Email Mavlers 摘要模板指南（单栏可扫读、8-10 条上限、分区色带）及 Hypermatic 产品摘要工作流（排序规则、5 of 18 诚实截断、权限剔除、空状态，2026-12-17 搜索核对要点后原创改写）；https://bootstrap.build/articles/email-newsletter-design/ ；https://www.hypermatic.com/articles/emailify-digest-email-workflow-for-product-teams/ — 与 email-receipt-editorial（订单收据邮件）不同，本条为周报摘要",
+ "added_at": "2026-12-17T08:10:00+08:00"
+}
+```
+
+### 全屋漏水守护：流量异常先关阀再解释 (`smart-home-water-leak-guard`)
+
+```json
+{
+ "id": "smart-home-water-leak-guard",
+ "title": "全屋漏水守护：流量异常先关阀再解释",
+ "category": "智能家居",
+ "styles": [
+  "漏水监测",
+  "自动关阀",
+  "流量",
+  "告警"
+ ],
+ "scenario": "家里装了智能水阀，想在爆管/慢漏时先止损、再看懂发生了什么时",
+ "prompt": "Design a whole-home water leak guard app centred on one honest status: Protected, Shut off, or Needs attention — never a green tick while a sensor is offline. Home shows live flow rate, pressure and water temperature, today's usage, and the main valve state with a large Open/Close control that asks for confirmation and shows who closed it and when. When abnormal flow is detected, the alert screen leads with what already happened ('Valve closed at 02:14 — flow ran 38 minutes at 2.4 GPM while nobody was home'), then the evidence: a flow chart with the abnormal stretch shaded against the household's learned normal band, which rule fired (continuous flow / micro-leak test / point sensor wet, named by room), and multi-channel alert status (push / SMS / call, who acknowledged). Actions in order: Keep shut off, Open for 15 minutes to check, Mark as expected use (sprinklers, guests, filling a pool) which teaches the baseline — each labelled with its consequence. Point sensors list by room with battery and last-seen; a daily micro-leak test result and freeze-risk warning when pipe temperature drops. Away mode tightens thresholds and says so. History keeps every shutoff with its resolution, and the app states plainly what it cannot see (a leak before the valve, a sensor with a dead battery). Calm deep-water palette, tabular numerals, works with gloves-wet hands: big targets, no tiny toggles.",
+ "prompt_zh": "漏水守护 App：首页只有一个诚实状态（Protected/Shut off/Needs attention，传感器离线绝不显示绿勾）+实时流量/水压/水温/今日用量+主阀大开关（确认并记录谁何时关的）；异常时告警屏先说已发生什么（02:14 已关阀、无人时以 2.4 GPM 流了 38 分钟）再给证据（流量图异常段对照学习到的正常带 shading、触发规则与房间点名、push/短信/电话谁已确认），动作按序：保持关闭/开 15 分钟检查/标记为预期用水并学习基线，各标后果；点式传感器按房间列电量与最后在线、每日微漏测试、管温低时冻管预警，离家模式收紧阈值并明说，历史保留每次关阀与处置，并明说看不见什么（阀前漏水、传感器没电）。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "source": "同类收集，非原作摘录：Hydrion 全屋漏水守护（超声流量/温度/水压、学习家庭用水、秒关阀、多渠道告警、远程开关阀）与智能水表横评（Moen Flo 学习用水模式+每日 MicroLeak 测试、Frizzlife 0.01 GPM 微漏+自动关阀+短信电话、点式传感器，2026-12-17 搜索核对要点后原创改写）；https://gethydrion.com/products/smart-whole-house-water-leak-detector-with-auto-shut-off-valve?utm_content=Facebook_UA&utm_source=facebook&variant=52727398891786 ；https://cleanenergybusinesscouncil.com/buying-guides/best-smart-water-monitors/ — 与 smart-home-camera-timeline（摄像头时间线）/smart-home-energy-flow（能源流向）不同，本条为漏水关阀",
+ "added_at": "2026-12-17T08:10:00+08:00"
+}
+```
+
+### 口语跟读评分：错在哪个音、嘴该怎么动 (`edu-pronunciation-shadowing`)
+
+```json
+{
+ "id": "edu-pronunciation-shadowing",
+ "title": "口语跟读评分：错在哪个音、嘴该怎么动",
+ "category": "在线教育",
+ "styles": [
+  "发音",
+  "跟读",
+  "音素评分",
+  "语言学习"
+ ],
+ "scenario": "练外语口语想知道到底哪个音发错了、而不是只有一个总分时",
+ "prompt": "Design a pronunciation shadowing app where feedback names the exact sound that went wrong. Practice loop on one screen: listen to a native model sentence (American/British, normal and 0.8x), shadow it immediately or repeat after it, hands-free mode opens the mic by itself and stops when you go quiet. Scoring is per sound, not one fuzzy number: every phoneme gets 0-100, wrong letters turn red and nearly-right ones yellow on the word itself (th in think lights up when it came out as s), with overall accuracy, fluency, completeness and prosody beside it. Tapping a flagged sound shows what you said instead, a mouth-position tip for that exact sound, and back-to-back playback — your voice, then the model — before one-tap retry. Content paths: sound lessons built around real confusable pairs (/θ/ vs /s/, /iː/ vs /ɪ/, /l/ vs /r/), sentence sets by everyday topic with translation, and a custom lab where pasting your own script (presentation, interview answers) gets the same per-sound analysis. A weak-sounds profile built from real attempts puts your worst sounds first in the next session; streaks forgive a busy day with a freeze. State honestly when a take is too noisy to judge instead of inventing a score, and offer on-device scoring so recordings need not leave the phone. Calm studio look, IPA shown wherever a sound is discussed.",
+ "prompt_zh": "口语跟读评分：一屏闭环（听母语示范句美/英音+0.8 倍速→紧跟影子跟读或复述、免手模式自动开麦静默停），评分细到每个音素 0-100、错的字母在词上变红/接近变黄（think 的 th 发成 s 就亮 th），旁列准确/流利/完整/韵律，点错音看你实际发成了什么+该音的嘴型提示+你的声音与示范背靠背回放再一键重试；内容分易混音对课程（/θ/对/s/、/iː/对/ɪ/、/l/对/r/）、日常话题句带译文、自带稿件实验室（演讲/面试稿同等分析），弱音档案用真实作答把最弱的音排到下次最前、连胜可冻结一天，录音太吵就明说无法判断不编分、可选端侧评分录音不出手机，安静琴房风、谈到音必带 IPA。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "source": "同类收集，非原作摘录：Echo 发音 App（逐音评分、错字母红黄标在词上、嘴型提示、背靠背回放、免手跟读、连胜冻结）与 AccentCoach（逐词逐音素评分、0.8 倍速、44 音与易混对、自带稿件实验室）及 Lingovea（弱音档案、端侧评分录音不出手机，2026-12-17 搜索核对要点后原创改写）；https://eco.debugsy.com/ ；https://www.accentcoachapp.com/ ；https://lingovea.com/ — 与 edu-ear-training-drills（练耳听辨）不同，本条为开口跟读评分",
+ "added_at": "2026-12-17T08:10:00+08:00"
 }
 ```

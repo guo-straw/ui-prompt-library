@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "categories": [
   "AI产品",
   "SaaS后台",
@@ -4246,6 +4246,122 @@
     "method": "按提示词程序逐帧渲染效果图与动效 GIF 并目检+帧差核对（无来源视频，旧法生成验证）",
     "result": "pass",
     "note": "一排三张作品卡，中间卡 hover 时上浮（渲染放大为 24px 以便看清，提示词为 translateY(-8px)）、阴影加深加大、缩图在框内放大至 1.15 倍（框不变、图裁切），离开平滑回位，约 0.45–0.6 秒缓出；GIF 帧差核对有真实变化。"
+   }
+  },
+  {
+   "id": "ml-liquid-glass-flip-card",
+   "title": "Motion Library：液态玻璃翻牌 Liquid Glass Flip Card",
+   "category": "细节优化",
+   "styles": [
+    "液态玻璃",
+    "翻牌",
+    "3D",
+    "卡片"
+   ],
+   "scenario": "玻璃卡片想按鼠标进入方向 3D 翻面、带棱镜光与光带扫过时",
+   "prompt": "放在風景背景上的一張直式霧面玻璃卡片：透過卡片看到的背景被模糊、略微放大，像隔著一片厚玻璃；卡片邊緣有一圈細細的稜鏡彩光，表面有柔和高光並跟著游標位置移動。正面左上是小標籤、右上是翻面圖示、下方是標題；背面是說明文字與按鈕。游標從卡片哪一邊進入，卡片就往那個方向 3D 翻面（從左右進入沿垂直軸翻、從上下進入沿水平軸翻），翻轉時一條斜向光帶掃過、稜鏡光跟著旋轉、底下的影子在翻到側面時變窄；游標在卡片上移動時卡片微微傾斜，離開後以帶彈性的動作翻回正面。觸控裝置改成點一下翻面。沒有互動時每隔幾秒從隨機方向自動翻一次。（GSAP：rotateX／rotateY 用 elastic.out 補間，依進入點相對卡片中心的 dx、dy 決定方向；玻璃不用 backdrop-filter，而是在卡片內放一份對齊位置的背景副本加 blur、saturate、scale 當透鏡，避免 3D 中失效；稜鏡邊框用 conic-gradient 加 mask-composite 只留外框）",
+   "prompt_zh": "液态玻璃翻牌：雾面玻璃卡按鼠标进入方向 3D 翻面，光带扫过、棱镜光旋转、带弹性翻回；与正式库 detail-liquid-glass（材质五要素配方）场景不同，本条是翻面交互。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-27T08:15:00+08:00",
+   "source": "Motion Library No.332 液態玻璃翻牌 Liquid Glass Flip Card（https://kittenjam-motion-library.vercel.app/fx/332/，2026-11-27 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；参考来源 Framer Marketplace；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-liquid-glass-flip-card.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-liquid-glass-flip-card.gif",
+   "verified": {
+    "date": "2026-12-18",
+    "method": "按提示词程序逐帧渲染效果图与动效 GIF 并目检+帧差核对（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "风景背景上的直式雾面玻璃卡：左上 LIQUID GLASS 标签、右上翻面图标、下方 Flip Card 标题，棱镜彩光边框；GIF 中卡片沿垂直轴翻到背面（BACK SIDE 说明+Explore 按钮）再翻回，翻转时斜向光带扫过、底影随侧面变窄；帧差核对有真实变化。瑕疵：渲染只演示左右进入的垂直轴翻面，未演示上下进入的水平轴翻面与指针倾斜，玻璃为半透明叠加近似模糊放大透镜。"
+   }
+  },
+  {
+   "id": "ml-split-rise",
+   "title": "Motion Library：逐字升起 Split Rise",
+   "category": "细节优化",
+   "styles": [
+    "逐字",
+    "入场动画",
+    "文字动效",
+    "遮罩"
+   ],
+   "scenario": "标题文字想逐字从遮罩下方升起、停留再滑出时",
+   "prompt": "文字拆成單字，每個字放在裁切遮罩內，依序從遮罩下方滑上來（每字間隔約 0.06 秒、強烈減速），停留後再往上滑出。（GSAP：SplitText type chars + mask，from yPercent:110，ease power4.out，stagger）",
+   "prompt_zh": "逐字升起：文字拆成单字、每字在裁切遮罩内从下方滑上，间隔约 0.06 秒，停留后向上滑出。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-27T08:15:00+08:00",
+   "source": "Motion Library No.076 逐字升起 Split Rise（https://kittenjam-motion-library.vercel.app/fx/76/，2026-11-27 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-split-rise.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-split-rise.gif",
+   "verified": {
+    "date": "2026-12-18",
+    "method": "按提示词程序逐帧渲染效果图与动效 GIF 并目检+帧差核对（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "深底上 SPLIT RISE 逐字从遮罩下方升起（间隔约 0.06 秒、强减速）、停留后向上滑出，底部蓝线与说明；GIF 帧差核对有真实变化。"
+   }
+  },
+  {
+   "id": "content-streaming-browse",
+   "title": "流媒体视频浏览页：深色影院风横排片库",
+   "category": "内容社交",
+   "styles": [
+    "流媒体",
+    "深色",
+    "横排片库"
+   ],
+   "scenario": "做视频点播/课程片库类产品，需要 Netflix 风格的浏览首页时",
+   "prompt": "Design a streaming browse page in Netflix style: a near-black canvas (#0D0D0D) so poster art carries all the color; a top hero banner for one featured title with its name, short description, year and duration, and a large Play button; below it, horizontal scrollable rows grouped by category (Trending, Originals, Top Rated), each row with the category name above and title cards showing thumbnail, name and a Play icon on hover — rows bleed off the right edge so a partial card hints at more, and on mobile cards are 140px wide with snap scrolling. Add a 'Continue Watching' row with a progress bar on each card, a title detail view with the poster as a large hero background under a gradient overlay plus metadata and a Related row, and a full-screen search overlay filtering by title with an empty state when nothing matches. Keep the chrome minimal: a slim top nav with logo, search icon and avatar; Inter for headings and body; one accent color for the Play button and active states.",
+   "prompt_zh": "流媒体浏览页：近黑底色+海报即导航，顶部精选横幅配大播放键，下方按分类横排滚动片库（右侧溢出暗示更多），续看行带进度条、详情页渐变海报+相关推荐、全屏搜索带空态。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-27T09:12:00+08:00",
+   "source": "Greta《Build a Netflix Clone with AI in 30 Minutes》（浏览页/详情页/搜索提示词原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-27）",
+   "preview_img": "previews/content-streaming-browse.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-18",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "近黑底流媒体浏览页：顶部 STREAM 导航+搜索/头像，精选横幅 The Long Shore（2026·1h48m 简介+大 Play 键+More Info），下方 Trending Now / Continue Watching（红进度条）/ Top Rated 三行横排片卡、海报色块承载色彩。瑕疵：海报为色块占位非真实剧照，详情页与全屏搜索未同屏。"
+   }
+  },
+  {
+   "id": "landing-cyberpunk",
+   "title": "赛博朋克风落地页：霓虹终端 HUD",
+   "category": "落地页官网",
+   "styles": [
+    "赛博朋克",
+    "霓虹",
+    "深色"
+   ],
+   "scenario": "给极客/游戏/加密类产品做一张霓虹科幻风落地页时",
+   "prompt": "Design a cyberpunk landing page: a pure dark-first canvas (#0D0D0D) with neon accents covering only 10-15% of the surface — matrix green #00FF00, magenta #FF00FF and cyan #00FFFF, each color assigned a fixed meaning (one for CTAs, one for data, one for alerts) and never swapped. Monospace type throughout for the terminal feel (bold tight-tracked headings, 16px/1.6 body), with HUD overlays, stat readouts and coordinate displays treated as decoration that is also information; one controlled glitch effect per view at most (chromatic aberration or a 0.3s skew glitch), a subtle scanline overlay at 0.1 opacity, angular clipped shapes and zero or near-zero border radius. Page structure: navbar with logo, links and CTA; asymmetric hero with a huge headline, subtitle, two buttons and an abstract CSS visual; features as an asymmetric grid (never three equal columns); testimonials, three-tier pricing with the middle tier highlighted, a final CTA and a full footer. Dark mode only — no light variant; neon glow via text-shadow, no emojis, Lucide-style line icons only.",
+   "prompt_zh": "赛博朋克落地页：#0D0D0D 纯黑底、霓虹三色各有固定语义且只占 10-15% 面积、等宽终端字体+HUD 数据叠层、每屏至多一个克制故障特效、扫描线 0.1 透明度、非对称布局，专供极客/游戏/加密类产品。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-27T09:12:00+08:00",
+   "source": "designmd.app《Cyberpunk UI》DESIGN.md（配色/字体/动效/落地页结构原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-27）",
+   "preview_img": "previews/landing-cyberpunk.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-18",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "#0D0D0D 纯黑底、扫描线、等宽终端字体：霓虹绿 CTA/洋红告警/青数据三色分工，BUILD BEYOND THE GRID. 大标题带一处色差故障，右侧 HUD 数据面板（UPTIME/LATENCY/ALERTS/NODES），下方非对称三特性块与 PLANS 价格行、NO LIGHT MODE。瑕疵：三档定价只以一行呈现、中间档未做高亮卡，证言与页脚未同屏。"
    }
   }
  ]

@@ -670,55 +670,11 @@
 #
 #### Motion Library：液态玻璃翻牌 Liquid Glass Flip Card (`ml-liquid-glass-flip-card`)
 
-```json
-{
-  "id": "ml-liquid-glass-flip-card",
-  "title": "Motion Library：液态玻璃翻牌 Liquid Glass Flip Card",
-  "category": "细节优化",
-  "styles": [
-    "液态玻璃",
-    "翻牌",
-    "3D",
-    "卡片"
-  ],
-  "scenario": "玻璃卡片想按鼠标进入方向 3D 翻面、带棱镜光与光带扫过时",
-  "prompt": "放在風景背景上的一張直式霧面玻璃卡片：透過卡片看到的背景被模糊、略微放大，像隔著一片厚玻璃；卡片邊緣有一圈細細的稜鏡彩光，表面有柔和高光並跟著游標位置移動。正面左上是小標籤、右上是翻面圖示、下方是標題；背面是說明文字與按鈕。游標從卡片哪一邊進入，卡片就往那個方向 3D 翻面（從左右進入沿垂直軸翻、從上下進入沿水平軸翻），翻轉時一條斜向光帶掃過、稜鏡光跟著旋轉、底下的影子在翻到側面時變窄；游標在卡片上移動時卡片微微傾斜，離開後以帶彈性的動作翻回正面。觸控裝置改成點一下翻面。沒有互動時每隔幾秒從隨機方向自動翻一次。（GSAP：rotateX／rotateY 用 elastic.out 補間，依進入點相對卡片中心的 dx、dy 決定方向；玻璃不用 backdrop-filter，而是在卡片內放一份對齊位置的背景副本加 blur、saturate、scale 當透鏡，避免 3D 中失效；稜鏡邊框用 conic-gradient 加 mask-composite 只留外框）",
-  "prompt_zh": "液态玻璃翻牌：雾面玻璃卡按鼠标进入方向 3D 翻面，光带扫过、棱镜光旋转、带弹性翻回；与正式库 detail-liquid-glass（材质五要素配方）场景不同，本条是翻面交互。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-27T08:15:00+08:00",
-  "source": "Motion Library No.332 液態玻璃翻牌 Liquid Glass Flip Card（https://kittenjam-motion-library.vercel.app/fx/332/，2026-11-27 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；参考来源 Framer Marketplace；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
+
 
 #### Motion Library：逐字升起 Split Rise (`ml-split-rise`)
 
-```json
-{
-  "id": "ml-split-rise",
-  "title": "Motion Library：逐字升起 Split Rise",
-  "category": "细节优化",
-  "styles": [
-    "逐字",
-    "入场动画",
-    "文字动效",
-    "遮罩"
-  ],
-  "scenario": "标题文字想逐字从遮罩下方升起、停留再滑出时",
-  "prompt": "文字拆成單字，每個字放在裁切遮罩內，依序從遮罩下方滑上來（每字間隔約 0.06 秒、強烈減速），停留後再往上滑出。（GSAP：SplitText type chars + mask，from yPercent:110，ease power4.out，stagger）",
-  "prompt_zh": "逐字升起：文字拆成单字、每字在裁切遮罩内从下方滑上，间隔约 0.06 秒，停留后向上滑出。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-27T08:15:00+08:00",
-  "source": "Motion Library No.076 逐字升起 Split Rise（https://kittenjam-motion-library.vercel.app/fx/76/，2026-11-27 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
+
 
 ## 2026-11-27 · 公开渠道收集（空间轮次：流媒体浏览/赛博朋克落地页/按钮层级/航班值机/团课预约）
 
@@ -726,53 +682,11 @@
 
 #### 流媒体视频浏览页：深色影院风横排片库 (`content-streaming-browse`)
 
-```json
-{
-  "id": "content-streaming-browse",
-  "title": "流媒体视频浏览页：深色影院风横排片库",
-  "category": "内容社交",
-  "styles": [
-    "流媒体",
-    "深色",
-    "横排片库"
-  ],
-  "scenario": "做视频点播/课程片库类产品，需要 Netflix 风格的浏览首页时",
-  "prompt": "Design a streaming browse page in Netflix style: a near-black canvas (#0D0D0D) so poster art carries all the color; a top hero banner for one featured title with its name, short description, year and duration, and a large Play button; below it, horizontal scrollable rows grouped by category (Trending, Originals, Top Rated), each row with the category name above and title cards showing thumbnail, name and a Play icon on hover — rows bleed off the right edge so a partial card hints at more, and on mobile cards are 140px wide with snap scrolling. Add a 'Continue Watching' row with a progress bar on each card, a title detail view with the poster as a large hero background under a gradient overlay plus metadata and a Related row, and a full-screen search overlay filtering by title with an empty state when nothing matches. Keep the chrome minimal: a slim top nav with logo, search icon and avatar; Inter for headings and body; one accent color for the Play button and active states.",
-  "prompt_zh": "流媒体浏览页：近黑底色+海报即导航，顶部精选横幅配大播放键，下方按分类横排滚动片库（右侧溢出暗示更多），续看行带进度条、详情页渐变海报+相关推荐、全屏搜索带空态。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-27T09:12:00+08:00",
-  "source": "Greta《Build a Netflix Clone with AI in 30 Minutes》（浏览页/详情页/搜索提示词原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-27）"
-}
-```
+
 
 #### 赛博朋克风落地页：霓虹终端 HUD (`landing-cyberpunk`)
 
-```json
-{
-  "id": "landing-cyberpunk",
-  "title": "赛博朋克风落地页：霓虹终端 HUD",
-  "category": "落地页官网",
-  "styles": [
-    "赛博朋克",
-    "霓虹",
-    "深色"
-  ],
-  "scenario": "给极客/游戏/加密类产品做一张霓虹科幻风落地页时",
-  "prompt": "Design a cyberpunk landing page: a pure dark-first canvas (#0D0D0D) with neon accents covering only 10-15% of the surface — matrix green #00FF00, magenta #FF00FF and cyan #00FFFF, each color assigned a fixed meaning (one for CTAs, one for data, one for alerts) and never swapped. Monospace type throughout for the terminal feel (bold tight-tracked headings, 16px/1.6 body), with HUD overlays, stat readouts and coordinate displays treated as decoration that is also information; one controlled glitch effect per view at most (chromatic aberration or a 0.3s skew glitch), a subtle scanline overlay at 0.1 opacity, angular clipped shapes and zero or near-zero border radius. Page structure: navbar with logo, links and CTA; asymmetric hero with a huge headline, subtitle, two buttons and an abstract CSS visual; features as an asymmetric grid (never three equal columns); testimonials, three-tier pricing with the middle tier highlighted, a final CTA and a full footer. Dark mode only — no light variant; neon glow via text-shadow, no emojis, Lucide-style line icons only.",
-  "prompt_zh": "赛博朋克落地页：#0D0D0D 纯黑底、霓虹三色各有固定语义且只占 10-15% 面积、等宽终端字体+HUD 数据叠层、每屏至多一个克制故障特效、扫描线 0.1 透明度、非对称布局，专供极客/游戏/加密类产品。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-27T09:12:00+08:00",
-  "source": "designmd.app《Cyberpunk UI》DESIGN.md（配色/字体/动效/落地页结构原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-27）"
-}
-```
+
 
 #### 按钮层级五级制：每屏只一个主按钮 (`detail-button-hierarchy`)
 
@@ -5812,5 +5726,243 @@
  ],
  "source": "同类收集，非原作摘录：Echo 发音 App（逐音评分、错字母红黄标在词上、嘴型提示、背靠背回放、免手跟读、连胜冻结）与 AccentCoach（逐词逐音素评分、0.8 倍速、44 音与易混对、自带稿件实验室）及 Lingovea（弱音档案、端侧评分录音不出手机，2026-12-17 搜索核对要点后原创改写）；https://eco.debugsy.com/ ；https://www.accentcoachapp.com/ ；https://lingovea.com/ — 与 edu-ear-training-drills（练耳听辨）不同，本条为开口跟读评分",
  "added_at": "2026-12-17T08:10:00+08:00"
+}
+```
+
+## 2026-12-17 · 公开渠道收集第二轮（ScubaBook/Diver's Log / Hivecard/Lori's Bees / PrintLan/Watchtower / Roastweft / Hover/Skylog）
+
+### 潜水日志：深度曲线+耗气趋势+教练签名 (`mobile-scuba-dive-log`)
+
+```json
+{
+ "id": "mobile-scuba-dive-log",
+ "title": "潜水日志：深度曲线+耗气趋势+教练签名",
+ "category": "移动端App",
+ "styles": [
+  "潜水",
+  "日志",
+  "深度曲线",
+  "签名"
+ ],
+ "scenario": "潜水后想把潜水电脑数据、潜伴与教练签名一次存好，考进阶课程时能出示记录时",
+ "prompt": "Design a scuba dive logbook app that fills itself in from the dive computer and still reads like a paper log. Import over Bluetooth or from a file: date, site, max and average depth, bottom time, water temperature and the full depth profile land pre-filled, with anything the computer did not record left blank rather than guessed. Each dive page leads with the depth profile chart (safety stop marked, gas remaining overlaid, zoomable), then structured facts: surface interval since the previous dive, visibility, current, exposure suit and weights, cylinder size with start/end pressure and gas mix (air / nitrox percentage), buddy and operator. Calculated figures are labelled as calculated: SAC / surface air consumption with a trend across dives so improving buoyancy shows up, and repetitive-dive pressure group / NDL only with the model named. Signing is first-class: hand the phone to a buddy or instructor to sign on screen, or send a link they sign in the browser with no account; once signed the entry locks, and a photo of an old paper-log signature is labelled historical evidence, never digital verification. Home shows total dives, hours underwater, deepest/longest records and certifications with expiry reminders; marine-life sightings attach to the dive with first/last seen. Export a clean PDF with signatures for a course or dive centre, plus CSV/JSON of everything. State plainly it is a logbook, not a dive computer, and never replaces dive planning. Deep-water calm palette, tabular numerals, big wet-hand targets.",
+ "prompt_zh": "潜水日志：蓝牙/文件导入潜水电脑后日期、潜点、最大/平均深度、底部时间、水温与完整深度曲线自动填好，没记到的留空不猜；每潜先看深度曲线（标安全停留、叠剩余气量、可缩放）再看结构化事实（水面间隔、能见度、水流、湿衣配重、气瓶起止压与气体配比、潜伴与潜店），SAC 耗气率带跨潜趋势看浮力进步、重复潜压力组/免减压限注明所用模型才显示；签名是一等公民——递手机当面签或发链接免账号浏览器签、签完锁定，纸质旧签名照片标注为历史证据而非数字验证；首页总潜数/水下小时/最深最长纪录/证书到期提醒，海洋生物目击挂在该潜并记首末次，导出带签名的 PDF 给课程或潜店及 CSV/JSON 全量，明示只是日志不是潜水电脑、不替代潜水计划，深水静谧风等宽数字大按钮。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "source": "同类收集，非原作摘录：ScubaBook（教练链接签名签完锁定、耗气趋势、潜伴一键同记、数据 JSON 导出）与 Diver's Log（多级深度、气瓶起止压、压力组与重复潜残氮、历史签名标注、非潜水电脑声明）及 Submersion/SeaLog（深度温度曲线、SAC/RMV 趋势、证书到期、PDF 导出，2026-12-17 搜索核对要点后原创改写）；https://www.scubabook.app/en/ ；https://www.helmcoders.com/apps/divers-log/",
+ "added_at": "2026-12-17T09:12:00+08:00"
+}
+```
+
+### 蜂箱巡检：瓦螨阈值按季节判+戴手套能记 (`mobile-beehive-inspection`)
+
+```json
+{
+ "id": "mobile-beehive-inspection",
+ "title": "蜂箱巡检：瓦螨阈值按季节判+戴手套能记",
+ "category": "移动端App",
+ "styles": [
+  "养蜂",
+  "巡检",
+  "瓦螨",
+  "蜂王"
+ ],
+ "scenario": "开箱检查蜂群时戴着手套、信号不好，想一分钟记完并知道哪箱先处理时",
+ "prompt": "Design a beekeeping hive-inspection app built for dirty gloves and spotty signal at the hive, fully offline with sync later. The hive list is an attention queue, not an inventory: hives needing action first, each saying why in plain words — mite count at or above the seasonal action level, no queen or eggs seen last visit, low honey stores, treatment past its planned end, mite re-test due, inspection overdue — with a colour health band (strong / fair / weak / critical) that never shows green when data is stale. An inspection is a four-step wizard with 54px+ targets: queen seen / eggs only / neither (with the hint that fresh eggs mean a queen was here within about 3 days), brood pattern and frames of bees/brood/honey/pollen, temperament and stores, then what you did (supers on/off, feeding, split, requeening) plus a note-for-next-time that resurfaces at the next inspection; voice notes and frame photos attach per step, and a two-question quick check exists for between-inspection visits. Varroa gets its own screen, not a checkbox: record method (alcohol wash / sugar roll / sticky board), mites counted and bees sampled, and the app computes mites per 100 bees against the action level for that season and hemisphere, labelled as general guidance, not veterinary advice; treatments log start, planned end, pre-harvest interval countdown and a before/after recount reminder so effectiveness is visible. Queen registry per hive: marking colour auto-suggested by birth year, age, lineage and replacement history, plus a queen clock after a split or queen loss estimating when to look for eggs. Harvests by hive with yearly totals, season PDF/CSV export. Warm wax-and-timber look, high-contrast outdoor mode.",
+ "prompt_zh": "蜂箱巡检：为脏手套与弱信号而做、全离线后同步；蜂箱列表是待处理队列而非库存，需处理的排前并用人话说清原因（螨数达季节行动线/上次没见蜂王和卵/蜜储低/治疗超期/该复测螨/巡检逾期），健康色带数据过期绝不显绿；巡检四步向导大按钮：见王/只有卵/都没有（提示有新卵说明三天内有王）、子脾形态与蜂/子/蜜/粉框数、性情与储量、本次操作（加减继箱/饲喂/分蜂/换王）+下次提醒自动浮现，语音与巢框照片按步挂、另有两问快速检查；瓦螨单独一屏：记方法（酒精洗/糖粉滚/粘板）、螨数与采样蜂数，算每百蜂螨数并对照该季节与半球的行动线、标注为一般指导非兽医建议，治疗记起止/采蜜间隔倒计时/治后复测看疗效；蜂王档案按出生年自动建议标记色、年龄血统更换史，分蜂或失王后有蜂王时钟估何时查卵；按箱记采蜜与年总量、季节 PDF/CSV 导出，蜂蜡原木风+户外高对比模式。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "source": "同类收集，非原作摘录：Hivecard（待处理队列人话原因、季节行动线按半球、治疗后复测、年度 PDF）与 Lori's Bees（四步向导 54px 目标、见王/卵三态提示、瓦螨阈值与采蜜间隔倒计时、离线）及 HiveLog（螨率自动算、蜂王标记色按年、蜂王时钟、非兽医建议声明，2026-12-17 搜索核对要点后原创改写）；https://apps.apple.com/rs/app/hivecard-beekeeping-log/id6777542633 ；https://www.lorisbees.com/",
+ "added_at": "2026-12-17T09:12:00+08:00"
+}
+```
+
+### 3D打印农场：材料先行路由+料不够不开打 (`saas-print-farm-queue`)
+
+```json
+{
+ "id": "saas-print-farm-queue",
+ "title": "3D打印农场：材料先行路由+料不够不开打",
+ "category": "SaaS后台",
+ "styles": [
+  "3D打印",
+  "打印农场",
+  "队列",
+  "耗材"
+ ],
+ "scenario": "同时跑多台打印机接单生产，想让队列自己排、夜里不停机又不打废时",
+ "prompt": "Design a 3D print farm console for a wall of mixed printers (Bambu, Klipper/Moonraker, PrusaLink) that keeps printing overnight without babysitting. Fleet wall: one card per printer with live camera thumbnail, current job and layer, progress with time left, nozzle/bed/chamber temperatures, and per-slot filament swatches showing exactly which material and colour is loaded where; an offline machine says 'offline' plainly and never invents a status, and one slow poll never flips a printer red. One central queue: jobs arrive from the slicer, each with material, grams, colours, priority and due time; routing is material-first, colour second — a file sliced for PETG can only land on PETG slots, wrong-material slots are shown disabled with the reason, colour may be substituted freely but material never by accident. Pre-flight guards before any start: filament grams checked against what is actually loaded so a job that would run dry never starts, plate must be confirmed empty (camera check or human tap) after the previous part is collected, and a 'close enough' final check can be rehearsed with zero risk. Failure handling: AI spaghetti / first-layer / detachment detection draws confidence boxes on the live feed, auto-pause is an explicit opt-in (off by default), and the alert carries a camera snapshot to push/email/chat; a stall watchdog alarms when a printer stops making progress instead of silently burning the night. Spool inventory with QR labels and grams deducted per print, low-stock alerts, success rate and cost per printer/material, service logbook with due reminders. Dark control-room theme, tabular numerals, status colours reserved for state only.",
+ "prompt_zh": "3D 打印农场控制台：多品牌机群一面墙，每台卡片带实时摄像头缩略图、当前任务与层数、进度剩余时间、喷头/热床/腔体温度、每料位色块明示装的什么材料什么颜色，离线就明说离线不编状态、单次慢响应不误报红；中央队列从切片软件收任务（材料/克数/颜色/优先级/交期），路由材料先行颜色其次——PETG 文件只能落 PETG 料位、错材料料位禁用并写原因、颜色可换材料绝不误换；开打前守卫：克数对实际装料核对、会断料的任务不开打，上一件取走后须确认平台已空（摄像头或人工点），最终检查可零风险预演；AI 失败检测（炒面/首层/脱落）在直播画面画置信框、自动暂停须显式开启默认关、告警带摄像头截图推到手机/邮件/聊天，停滞看门狗在打印机无进展时报警而非静默烧一夜；料卷库存带二维码标签按打印扣克数、低库存提醒、按机器与材料的成功率与成本、保养日志到期提醒，深色控制室风等宽数字、状态色只表状态。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "source": "同类收集，非原作摘录：PrintLan（材料先行颜色其次、料不够不开打、平台占用等待、停滞看门狗、离线不编状态）与 Watchtower（机群直播墙、AI 失败置信框、自动暂停、告警带截图）及 AutoFarm3D/ODIN（中央队列自动路由、料卷二维码库存扣重、成功率成本统计，2026-12-17 搜索核对要点后原创改写）；https://www.printlan.com/ ；https://www.watchtower3d.com/features",
+ "added_at": "2026-12-17T09:12:00+08:00"
+}
+```
+
+### 咖啡烘焙日志：一爆发展比+失重定烘焙度 (`mobile-coffee-roast-log`)
+
+```json
+{
+ "id": "mobile-coffee-roast-log",
+ "title": "咖啡烘焙日志：一爆发展比+失重定烘焙度",
+ "category": "移动端App",
+ "styles": [
+  "咖啡",
+  "烘焙",
+  "烘焙曲线",
+  "发展比"
+ ],
+ "scenario": "在家/小批量烘豆，想复现上次好喝的那一锅、而不是靠记忆猜时",
+ "prompt": "Design a coffee roast log that sits beside the roaster and turns one roast into a repeatable profile. One big Charge button starts the clock; one-tap marks for turning point, dry end, first crack, second crack and drop, each with Undo for a mark tapped too early, because your ears and eyes are on the beans, not the screen. Every 30 seconds a gentle reminder prompts a bean-temperature reading (probe or typed), and each reading lands on the live profile curve with rate of rise drawn alongside so you can watch the climb ease off before crack; the development window from first crack to drop is shaded on the chart with its share of the roast printed right there. After drop, the five numbers that matter are computed and compared with your last roast of the same bean: charge weight, time to first crack, drop time, drop temperature, weight loss percentage — plus development time ratio (drop minus first crack, divided by drop) shown as a check, not a target, with the formula visible, and a rate-of-rise check after first crack flagging a crash or flick. Phase split (drying / Maillard / development) as proportions, green vs roasted weight, and a cupping note days later attached back to the batch so taste closes the loop; overlay two roast curves to see exactly where this batch diverged. Bean inventory deducts green weight per roast and warns when a favourite lot is nearly gone. Honest about method: paper-and-timer mode with no probe still logs marks and weights, and numbers are labelled measured vs typed. Warm roastery look, huge tabular timer readable across the room.",
+ "prompt_zh": "咖啡烘焙日志：放在烘豆机旁把一锅变成可复现曲线；一个大 Charge 按钮起表，转折点/干燥结束/一爆/二爆/下豆全是一键标记且可撤销误点（眼睛耳朵在豆子上不在屏幕）；每 30 秒轻提醒记一次豆温（探针或手输），读数实时落到曲线上、升温率 RoR 同图绘制看临爆前爬升放缓，一爆到下豆的发展窗在图上 shading 并直接标占比；下豆后算清五个关键数并与同款豆上一锅对照：入豆量、一爆时间、下豆时间、下豆温度、失重率，发展比 DTR（下豆减一爆除以下豆）作为检查而非目标且公式可见，一爆后 RoR 检查提示 crash/flick；干燥/梅拉德/发展三阶段占比、生豆熟豆重量，几天后的杯测笔记挂回该批次让味道闭环，两条曲线可叠加看这锅在哪偏离；生豆库存按烘焙扣重、爱豆快没了提醒；无探针的纸笔模式也能只记标记与重量，数字标注实测还是手输，温暖烘焙坊风、隔屋可读的巨大等宽计时器。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "source": "同类收集，非原作摘录：Roastweft（一键标记可撤销、30 秒提醒记豆温、发展窗 shading 标占比、RoR crash/flick 检查、离线）与 CoffeeTec 烘焙软件横评（豆温/环境温/RoR 曲线、DTR 公式与 20-25% 参考）及烘焙日志指南（五关键数、失重定烘焙度、无探针纸笔模式，2026-12-17 搜索核对要点后原创改写）；https://www.shadowfetch.com/apps/roastweft ；https://toolipedia.app/coffee-roast-log-development-time",
+ "added_at": "2026-12-17T09:12:00+08:00"
+}
+```
+
+### 无人机飞行日志：起飞前清单+电池循环退役线 (`mobile-drone-flight-log`)
+
+```json
+{
+ "id": "mobile-drone-flight-log",
+ "title": "无人机飞行日志：起飞前清单+电池循环退役线",
+ "category": "移动端App",
+ "styles": [
+  "无人机",
+  "飞行日志",
+  "空域",
+  "电池健康"
+ ],
+ "scenario": "经常飞无人机拍片/作业，想合规留档又怕老电池半空失效时",
+ "prompt": "Design a drone flight logbook for pilots who must prove what they flew, where, and whether it was legal. Readiness home as a traffic light: pilot certificate and registration expiry, insurance, each aircraft's service due, battery health and open incidents — anything expired or due is amber/red with the fix beside it, never a green tick over stale data. Planning a flight checks the boring things before you leave: airspace class at the pin, whether authorization (e.g. LAANC or EU subcategory limits) is needed and its approved window with buffer, temporary restrictions, weather and wind against your aircraft's limit, and a battery budget (mission time divided by usable fraction, plus contingency and one spare). Pre-flight checklist is guided and auditable: weather/airspace confirmed, launch site assessed, GPS lock, propellers inspected, battery percentage read from the app not the LEDs, return-to-home altitude set — critical items cannot be skipped silently, and the completed checklist is stored with the flight. Logging captures date, take-off time, duration, location, max height, aircraft with registration/serial/remote ID, batteries used, purpose and outcome, classified day/night/twilight from sun position; anomalies and incidents get their own appendix entry. Battery fleet view tracks charge cycles per pack with green/amber/red health and a retirement warning before the limit (e.g. warn from 80%), because a fatigued pack failing at altitude loses the aircraft. Export one paginated PDF audit packet (flight table, maintenance history, incident appendix, compliance summary) for an inspector, insurer or client, plus CSV. State plainly that checks are guidance, live airspace data may be absent, and the authorization, manual and national rules take precedence. Outdoor-readable, big targets, tabular numerals.",
+ "prompt_zh": "无人机飞行日志：给要证明飞了什么、在哪飞、是否合规的飞手；首页就绪状态红绿灯（证书与注册到期、保险、每台机保养到期、电池健康、未结事故，过期或到期显黄红并附解决办法，数据过期绝不显绿）；规划飞行先查无聊但要命的事：落点空域类别、是否需要授权（如 LAANC 或欧盟子类别限高）及批准时间窗留缓冲、临时限制、天气风速对机型上限、电池预算（任务时长除以可用比例加冗余与一块备用）；起飞前清单引导且可审计：天气空域确认、起飞点评估、GPS 锁定、桨叶检查、电量读 App 不看 LED、返航高度设定，关键项不能静默跳过、完成清单随该次飞行存档；日志记日期、起飞时刻、时长、地点、最大高度、飞行器注册号/序列号/远程 ID、用哪几块电池、用途与结果，按太阳位置自动分昼/夜/晨昏，异常与事故单独附录；电池舰队按块追循环数绿黄红健康、达上限前（如 80%）预警退役，因为老电池高空失效就是丢机；一键导出分页 PDF 审计包（飞行表/保养史/事故附录/合规摘要）给检查员、保险或客户，另有 CSV；明示检查只是指导、可能无实时空域数据、授权与手册与本国法规优先，户外可读大按钮等宽数字。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "source": "同类收集，非原作摘录：Hover（飞行全字段含空域类别与 LAANC、电池循环绿黄红退役预警、起飞前清单、飞行点危害档案）与 Skylog EU（就绪红绿灯、逐飞合规检查、电池 80% 预警、无实时空域数据声明）及 Drone Flight Logbook（可审计清单轨迹、昼夜晨昏分类、PDF 审计包，2026-12-17 搜索核对要点后原创改写）；https://apps.apple.com/ng/app/drone-flight-log-tracker-hover/id6770326588 ；https://slateazimuth.com/apps/drone-flight-logbook/",
+ "added_at": "2026-12-17T09:12:00+08:00"
+}
+```
+
+## 2026-12-18 · 公开渠道同类收集（订阅盒/法律案件/温室气候/报税清单）
+
+### 订阅盒自选：先选档位再装盒+跳过不藏 (`ecom-subscription-box-builder`)
+
+```json
+{
+ "id": "ecom-subscription-box-builder",
+ "title": "订阅盒自选：先选档位再装盒+跳过不藏",
+ "category": "电商零售",
+ "styles": [
+  "订阅盒",
+  "自选装盒",
+  "档位",
+  "跳过取消"
+ ],
+ "scenario": "做订阅盒生意，想让用户自己装盒、选频率，又怕取消藏太深招投诉时",
+ "prompt": "Design a subscription box builder that sells flexibility as loudly as the box itself. Step 1 pick a tier (e.g. 6 / 9 / 12 items) with per-item price falling as the box grows; step 2 build your box from a product grid where the same item can be added more than once with a quantity stepper, a sticky box tray fills slot by slot and the remaining count is always visible, and add-ons are labelled as one-time or every-box so nobody is surprised next cycle. Step 3 choose frequency (every month / 2 months / 3 months) and first ship date, with gift mode as a first-class toggle capturing recipient, message and number of deliveries. Price anchor on every step: per-box price, shipping, and 'skip, pause or cancel anytime' written beside the CTA, never buried in an FAQ — cancellation transparency is the churn lever. Account portal mirrors the builder: next box contents editable until the cut-off date with a countdown, skip one cycle in one tap, swap items, pause with a resume date, cancel in the same number of clicks as subscribing. Empty slots, sold-out swaps and a box below the minimum each get a plain-language state with the fix beside it. Warm retail look, real product photography carries the colour, tabular prices.",
+ "prompt_zh": "订阅盒自选：先选档位（6/9/12 件、件均价随盒变大下降），再从商品网格自己装盒（同款可多件带数量步进、粘性托盘逐格填满、剩余格数常显，加购标注一次性还是每盒都有免得下周期惊讶），然后选频率（每月/2月/3月）与首发日期、送礼模式是一等开关（收礼人/留言/送几次）；每一步价格锚常显（每盒价/运费），「随时跳过暂停取消」写在 CTA 旁绝不藏 FAQ——取消透明是降流失的杠杆；账户门户镜像装盒器：下盒内容截止日前可改带倒计时、一键跳过一周期、换品、暂停设恢复日、取消步数与订阅一样多；空格/售罄换品/低于起订量各有大白话状态附解决办法，温暖零售风、真实商品图承载色彩、价格等宽数字。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "source": "同类收集，非原作摘录：Subbly Prompt Library（自选装盒档位选择、同款多件数量步进、频率选项、送礼弹窗收收礼人信息）与 Mejba 订阅盒落地页提示词（价格锚、跳过随时、取消政策不许藏、计划对比高亮，2026-12-18 搜索核对要点后原创改写）；https://support.subbly.co/free-resources/builder-prompt-library ；https://www.mejba.me/prompts/subscription-box-landing-page-creator",
+ "added_at": "2026-12-18T08:10:00+08:00"
+}
+```
+
+### 法律案件看板：新动态浮顶+期限规则链 (`saas-legal-case-watchlist`)
+
+```json
+{
+ "id": "saas-legal-case-watchlist",
+ "title": "法律案件看板：新动态浮顶+期限规则链",
+ "category": "SaaS后台",
+ "styles": [
+  "法律",
+  "案件",
+  "期限",
+  "时间线"
+ ],
+ "scenario": "律所同时盯几十个案件，想一眼看出哪件有新文书、哪个期限在逼近时",
+ "prompt": "Design a litigation case watchlist workspace where a team tracks every case on one board instead of checking dockets one by one. Board view: one card per case with case name, court, docket number, date filed and the newest docket entries; anything that arrived since the current user last opened that case is flagged NEW (store a per-user last-opened timestamp per case and compare), cases with new activity float to the top of their group, groups by matter or client are collapsible, and every card shows a visible last-checked timestamp so stale data never looks fresh. Opening a case gives a chronological timeline of every filing, order and motion with attachments and a one-line plain-language summary each. Deadline rail: entered events (complaint filed, summons issued, service) are solid nodes, derived deadlines are dashed nodes each labelled with the typed rule that produced it (e.g. '+21 calendar days to respond'), changing the service date recomputes the whole chain, and a human confirms each computed date before it counts — rules are data, never model guesses, and the page states plainly these are examples not legal advice. Share any filing to a chat channel with a short summary. Respect source rate limits: render from stored data, fetch lazily on open, never fan out one request per case on load. Warm paper ground, serif for matter names, monospace tabular dates, urgency encoded by colour plus label, never colour alone.",
+ "prompt_zh": "法律案件看板：团队在一个看板盯所有案件不用逐个查卷宗；每案一卡（案名/法院/案号/立案日/最新文书），自当前用户上次打开后新到的标 NEW（按用户存每案 last-opened 时间戳比对）、有新动态的浮到组顶、按事项或客户分组可折叠、每卡明示 last-checked 时间戳免得旧数据装新鲜；打开案件是每份诉状/裁定/动议的时间线带附件与一行大白话摘要；期限轨：已录事件（起诉/传票/送达）实心节点、推导期限虚线节点且标注产生它的规则原文（如 +21 天答辩），改送达日整链重算、每个算出的日期须人工确认才生效——规则是数据不是模型猜的，页面明示示例非法律意见；任一文书可分享到聊天频道带摘要；守数据源限流：从存量数据渲染、打开才懒加载、绝不加载时每案一请求；暖纸底、事项名衬线、日期等宽数字、紧急度颜色加文字双编码不只靠颜色。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "source": "同类收集，非原作摘录：General Input 案件看板提示词（每案一卡、新动态按 last-opened 标记浮顶、分组折叠、last-checked 时间戳、懒加载守限流）与 shadcn Legal Case Timeline（实心事件节点+虚线期限节点标规则、改送达日整链重算、示例非法律意见声明，2026-12-18 搜索核对要点后原创改写）；https://www.generalinput.com/prompts/case-watchlist-board-for-tracking-court-dockets-in-one-place ；https://www.shadcn.io/blocks/ark/timeline-legal-case",
+ "added_at": "2026-12-18T08:10:00+08:00"
+}
+```
+
+### 温室气候分区：先看区再找设备+VPD/DLI (`saas-greenhouse-climate-zones`)
+
+```json
+{
+ "id": "saas-greenhouse-climate-zones",
+ "title": "温室气候分区：先看区再找设备+VPD/DLI",
+ "category": "SaaS后台",
+ "styles": [
+  "温室",
+  "气候",
+  "分区",
+  "传感器"
+ ],
+ "scenario": "管多棚温室，想气候水肥通风一屏看清、异常时先定位到区再找到设备时",
+ "prompt": "Design a smart greenhouse operations console that brings climate, fertigation and equipment into one view, zone-first. Overview separates each greenhouse, the central utility room and the outdoor weather station; select a zone first, then locate equipment by position or name, because growers find a point by where it stands, not by which subsystem owns it. Per-zone screen: air temperature, humidity, light (PAR), CO2 and leaf/soil conditions with current sensor and equipment status together, setpoints beside readings, and derived values growers actually steer by — vapour pressure deficit (VPD) and daily light integral (DLI) — computed and labelled as calculated, with sensor averaging over time where several probes cover one zone. Fertigation view: irrigation flow, nutrient solution EC/pH and temperature, valve groups, recipes and schedules per zone. Ventilation, shading, heating and screens show commanded state versus actual feedback side by side; a command is only 'done' when equipment confirms, and every reading carries its source and timestamp before it enters the management view. Alerts are per-sensor with a visual hierarchy: the interface stays quiet in normal operation and only demands attention on deviation, incident handling links equipment location, reading source, action confirmation and responsible person in one traceable chain. Background or header reflects day/night/rain so a glance says what the sky is doing. Calm agricultural palette, huge tabular numerals readable across the shed, phone view for walking the rows and desktop for the whole site.",
+ "prompt_zh": "温室气候分区控制台：气候/水肥/设备一屏、分区优先；总览分开每个棚、中央设备间与室外气象站，先选区再按位置或名称找设备（种植者按站位找点不按子系统）；每区屏：气温/湿度/光照 PAR/CO2/叶面土壤状况与传感器及设备状态同屏、设定值贴着读数，种植者真正用来调控的推导量 VPD（饱和水汽压差）与 DLI（日光积分）算好并标注为计算值、多探头覆盖一区时做时间平均；水肥视图：灌溉流量、营养液 EC/pH 与温度、阀组、每区配方与排程；通风/遮阳/加温/幕布把指令状态与实际反馈并排、设备确认了才算完成，每个读数带来源与时间戳才进管理视图；告警按传感器分级、正常时界面安静只在偏离时要注意力，事故处理把设备位置/读数来源/动作确认/责任人串成可追溯链；背景或页眉反映昼夜雨晴一眼知天，沉稳农业配色、隔棚可读的巨大等宽数字、手机巡行桌面看全场。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "source": "同类收集，非原作摘录：HAIOTS 智慧温室方案（双棚+设备间+气象站、先选区再找设备、读数带来源时间戳、事故责任链）与 Wadsworth Seed 气候控制（分区屏传感器与设备状态同屏、VPD/DLI 计算、多传感器平均、昼夜雨雪背景、逐传感器告警，2026-12-18 搜索核对要点后原创改写）；https://www.haiots.com/en/smart-greenhouse-integrated-solution-en.html ；https://wadsworthcontrols.com/controls/seed/",
+ "added_at": "2026-12-18T08:10:00+08:00"
+}
+```
+
+### 报税材料清单：按身份生成+缺件可先交 (`fin-tax-document-checklist`)
+
+```json
+{
+ "id": "fin-tax-document-checklist",
+ "title": "报税材料清单：按身份生成+缺件可先交",
+ "category": "金融",
+ "styles": [
+  "报税",
+  "材料清单",
+  "进度",
+  "表单"
+ ],
+ "scenario": "报税季收材料，想按申报身份生成清单、缺哪件一目了然又不堵死提交时",
+ "prompt": "Design a tax-return document checklist that adapts to how the person files. First step: filing situation as choice cards (employee / self-employed / retired, plus toggles for rental property, shares and crypto, employees, dependants) — each document in the catalogue lists which situations need it, so the checklist below is generated, not generic: pay summary for employees, client payment summaries and expense receipts for the self-employed, pension statement for the retired, and bank interest, last year's return and photo ID for everyone. Each row: checkbox, document name, a Needed/Optional tag, and one plain line on where to find it; a progress bar and count track only the needed documents (ticking an optional one is kept but does not move the bar). A switch 'the rest will follow by email' lets the form submit with documents missing instead of dead-ending the client; without it, submitting validates every field, each problem shows under its field, and focus moves to the first problem. Output three ways from the same list: a ready-to-send email, a printable checklist, and a CSV for practice software, with the firm's own extra items addable. Safety rules printed on the page: sample data only while testing, never paste tax file numbers or account numbers into the tool, and a plain note that the list is an organiser, not tax advice. One calm column, choice cards stack on phone, count and bar stay above the list.",
+ "prompt_zh": "报税材料清单：按申报方式自适应；第一步身份选择卡（雇员/自雇/退休，另加出租房/股票加密/雇人/抚养人开关），目录里每份材料标注哪些身份需要它，清单是生成出来的不是通用模板：雇员要工资汇总、自雇要客户付款汇总与费用收据、退休要养老金对账单，所有人都要银行利息/去年税表/带照片证件；每行复选框+材料名+必需/可选标签+一行大白话说明去哪找；进度条与计数只算必需件（勾了可选件保留但不推进度）；「其余随后邮件补」开关让缺件也能先交不堵死客户，没开时提交逐项校验、问题显示在字段下方、焦点跳到第一个问题；同一份清单三种输出：可直接发的邮件、可打印清单、给事务所软件的 CSV，事务所自有条目可加；安全规则印在页面上：测试只用示例数据、绝不粘贴税号或账号、明示清单只是整理工具非税务意见；一列沉稳布局、选择卡手机上堆叠、计数与进度条常在清单上方。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "source": "同类收集，非原作摘录：thefirm.media 客户材料清单生成器（按客户类型与适用项生成分组清单、邮件/打印/CSV 三输出、只用示例数据安全规则）与 shadcn Document Checklist（身份三选卡、材料按身份标注必需、进度只算必需件、缺件邮件补开关、逐字段校验焦点跳转，2026-12-18 搜索核对要点后原创改写）；https://www.thefirm.media/learn/build/document-request-list ；https://www.shadcn.io/blocks/vue/contact-tax",
+ "added_at": "2026-12-18T08:10:00+08:00"
 }
 ```

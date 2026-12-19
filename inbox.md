@@ -688,109 +688,13 @@
 
 
 
-#### 按钮层级五级制：每屏只一个主按钮 (`detail-button-hierarchy`)
 
-```json
-{
-  "id": "detail-button-hierarchy",
-  "title": "按钮层级五级制：每屏只一个主按钮",
-  "category": "细节优化",
-  "styles": [
-    "按钮",
-    "层级",
-    "组件规范"
-  ],
-  "scenario": "界面上按钮全是同款填充色、用户不知道先点哪个时",
-  "prompt": "Apply a five-level button hierarchy with exactly one primary action per view (One Primary Action): Primary — the single filled, full-saturation button carrying the action that moves the user's main job forward ('Create project', 'Save changes'), one per view, never two; Secondary — outlined or lightly tinted fill with colored text for supporting actions ('Cancel' next to 'Save'); Tertiary — no fill, no border, colored text only, for low-stakes actions ('Skip for now', 'Learn more'); Ghost — the quietest interactive element, transparent background with neutral text and a faint hover state, for toolbar icons, dismiss controls and table row actions; Destructive — orthogonal to the ladder, a meaning not a loudness: red signals consequence and can sit at any level (filled red in a confirm dialog, quiet red text in a list). Ship all six states for every level: default, hover (slightly darker/lighter), focus-visible (a visible 2px focus ring with 2px offset — never remove the outline without replacing it), active (a touch darker, translateY 1px), disabled (muted, no pointer, no hover) and loading (spinner plus aria-busy, locked against double-submit). Sizes on the 8pt grid — sm 6px 12px/13px, md 10px 16px/14px, lg 14px 24px/16px; every hit target at least 44x44px even if the visual is smaller; 16px gaps between buttons (8px when stacked). Label the outcome, not the mechanism: 'Send invite', not 'Submit'.",
-  "prompt_zh": "按钮五级制：每屏只一个填充主按钮（推进主任务的动作），其余降级为描边次要/纯文字三级/最安静幽灵按钮，危险色是语义而非音量；六态齐全（默认/悬停/可见焦点环/按下/禁用/加载防重复提交），三档尺寸走 8pt 网格、点击热区不小于 44px，文案写结果不写机制。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-27T09:12:00+08:00",
-  "source": "hesham.us《Buttons: The Atom of the Interface》（五级层级/每屏一主按钮/六态/尺寸与热区原文核对）+ PatternFly Button 设计指南（主/次/三级/链接按钮层级与间距原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-27）"
-}
-```
 
-#### 航班值机：选座+登机牌两屏 (`mobile-flight-checkin`)
-
-```json
-{
-  "id": "mobile-flight-checkin",
-  "title": "航班值机：选座+登机牌两屏",
-  "category": "移动端App",
-  "styles": [
-    "值机",
-    "登机牌",
-    "选座"
-  ],
-  "scenario": "做航司 App 的在线值机流程，需要从确认乘客到登机牌的完整两屏时",
-  "prompt": "Design a mobile airline check-in flow as two screens. Screen 1 — Check-in: a check-in status badge and a flight summary (route, date, flight number, departure/arrival local times on a 24-hour clock with terminals); passenger rows each showing name and a 'passport checked' line; a seat map grid for the cabin (3-3 on narrow-body) with five seat states — available, selected, reserved, extra legroom, exit-row disabled — plus a legend, per-passenger seat assignment, and a 120-second hold countdown once a seat is picked; optional extras (checked bags, priority boarding) as add-on rows with prices, then one primary 'Confirm check-in' button. Screen 2 — Boarding pass: a ticket-style card with the airline wordmark and booking reference (with copy button), big airport codes with local times and a dashed route line with a plane icon and flight duration, gate, date, seat and class, and a scannable code area at the bottom; wallet ('Add to Wallet') and share buttons below. Keep the pass legible offline at the gate: high contrast, no reliance on color alone to convey seat state, and all times shown in each airport's own local time.",
-  "prompt_zh": "航班值机两屏：值机屏（状态徽章+航程摘要+乘客护照已核行+五态座位图+120 秒锁座倒计时+行李附加项）→登机牌卡（航司+预订号可复制、大字机场代码与本地时间、登机口座位舱位、可扫码区、加钱包/分享），离线可读、不只靠颜色区分座位态。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-27T09:12:00+08:00",
-  "source": "ProFigma《Boarding Pass and Check-in Screens UI》（值机屏/登机牌两屏构成原文核对）+ UIReady《Design an Airline Seat-Selection UI》（座位五态/临时锁座/无障碍原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-27）"
-}
-```
-
-#### 健身团课预约：课表+名额+候补 (`mobile-fitness-class-booking`)
-
-```json
-{
-  "id": "mobile-fitness-class-booking",
-  "title": "健身团课预约：课表+名额+候补",
-  "category": "移动端App",
-  "styles": [
-    "团课预约",
-    "课表",
-    "健身"
-  ],
-  "scenario": "给健身房/瑜伽/普拉提工作室做团课预约 App，课有名额上限、要管候补和课包时",
-  "prompt": "Build a fitness class booking app around a weekly timetable with a live counter on every class: each class row shows class type, coach (with photo), time, duration, room, and spots left out of capacity — capacity set by what actually limits it (15 mats, 24 bikes in four rows, 10 reformers), and for spin/Pilates let members pick a specific bike or mat spot from a room map. Filters by class type, coach and time of day; a class detail page with places left, a Book button, and a waitlist when full — when someone cancels, the first person on the waitlist is promoted automatically with a push notification, up to a cutoff (e.g. 1 hour before class), after which the spot stays open for walk-ins. Payment by drop-in, class packs (e.g. 10-class pack, 3-month expiry) or unlimited monthly membership, with a visible credit balance that drops per booking; cancellation before the cutoff returns the credit, later cancels and no-shows lose it. A 'My bookings' screen lists upcoming and past bookings with cancel and add-to-calendar actions, and coaches get a per-class check-in list with client notes (e.g. injuries). Keep booking to a few taps and never let a full class accept a booking silently.",
-  "prompt_zh": "团课预约：周课表每节课带实时剩余名额（名额按垫子/单车/器械数定，动感单车可选具体车位），满员进候补（有人取消按序自动递补+推送，截止前 1 小时停止递补）、课包余额随订课扣减（截止前取消返还、逾期与爽约扣课时）、教练端点名表带学员备注。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-27T09:12:00+08:00",
-  "source": "Gappsy《Fitness Class Booking Prompts: 12 Studio Ideas》（课表名额/按器械定容量/候补递补/取消扣课时规则原文核对）+ GrowApps《How to make a gym class booking app with AI》（课表/课包余额/教练点名表原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-27）"
-}
-```
 
 ## 2026-11-28 · Motion Library 收集（5 候选，4 条进待验证区，1 条去重未收）
 
 来源核对：Motion Library（https://kittenjam-motion-library.vercel.app/，常驻收集来源）站上 5 个候选均已打开详情页点「複製 AI 提示詞」取原文；提示词原文均为繁体中文，照录未改写。去重：按 id 与「场景+风格」与正式库 77 条 + 待验证区 101 条逐一比对——骨架载入 Skeleton Shimmer（No.114）与待验证区 detail-skeleton-loading（骨架屏加载占位：与真实内容同尺寸同间距的灰块占位、1.4 秒柔和微光按列错峰扫过、数据一到逐块替换）同场景同风格，仅载体（整页 vs 单卡片）与入场细节级差异，按规则不重复收；其余 4 条无重复。4 条均为动效类、无来源视频，按旧法生成验证；本轮验证额度已用满（通知中心/搜索筛选/学习仪表盘/博客阅读），4 条留待后续轮次验证。通知堆叠与正式库 saas-notification-center（通知双面系统整页）场景不同：前者是 Toast 进退场动效，后者是通知系统页面，保留。
 
-#### Motion Library：选单滑块跟随 Sliding Nav Highlight (`ml-sliding-nav-highlight`)
-
-```json
-{
-  "id": "ml-sliding-nav-highlight",
-  "title": "Motion Library：选单滑块跟随 Sliding Nav Highlight",
-  "category": "细节优化",
-  "styles": [
-    "导航滑块",
-    "悬停跟随",
-    "胶囊导航"
-  ],
-  "scenario": "导航栏想让选中态滑块跟随鼠标平滑滑动时",
-  "prompt": "膠囊形導覽列，滑鼠移到某個項目時，一顆膠囊背景滑塊從原本位置平滑滑過去並改變寬度貼合該項目，文字同時切換成與滑塊反差的顏色；滑鼠離開整個選單時滑塊回到目前所在的頁面項目。約 0.4 秒，帶一點點過衝。（做法：pointerenter 時讀取項目的 offsetLeft 與 offsetWidth，設定滑塊的 translateX 與 width，transition cubic-bezier(.2,.9,.3,1.1)）",
-  "prompt_zh": "胶囊导航滑块跟随：鼠标移到某项，胶囊背景滑块平滑滑过去并贴合该项宽度、文字切换反差色，离开菜单滑回当前页项目，约 0.4 秒带一点过冲。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-28T08:05:00+08:00",
-  "source": "Motion Library No.167 選單滑塊跟隨 Sliding Nav Highlight（https://kittenjam-motion-library.vercel.app/fx/167/，2026-11-28 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
 
 #### Motion Library：步骤进度条 Step Progress (`ml-step-progress`)
 
@@ -5964,5 +5868,237 @@
  ],
  "source": "同类收集，非原作摘录：thefirm.media 客户材料清单生成器（按客户类型与适用项生成分组清单、邮件/打印/CSV 三输出、只用示例数据安全规则）与 shadcn Document Checklist（身份三选卡、材料按身份标注必需、进度只算必需件、缺件邮件补开关、逐字段校验焦点跳转，2026-12-18 搜索核对要点后原创改写）；https://www.thefirm.media/learn/build/document-request-list ；https://www.shadcn.io/blocks/vue/contact-tax",
  "added_at": "2026-12-18T08:10:00+08:00"
+}
+```
+
+## 2026-12-18 · 公开渠道同类收集第二轮（酸面团酵头/还债计划/定制蛋糕/RTL镜像/码头泊位）
+
+### 酸面团酵头：喂养比例算峰值+倒排烘焙 (`mobile-sourdough-starter-tracker`)
+
+```json
+{
+ "id": "mobile-sourdough-starter-tracker",
+ "title": "酸面团酵头：喂养比例算峰值+倒排烘焙",
+ "category": "移动端App",
+ "styles": [
+  "酸面团",
+  "发酵",
+  "喂养日志",
+  "倒排计划"
+ ],
+ "scenario": "养酸面团酵头，总猜不准它几点涨到峰值、几点该开始和面时",
+ "prompt": "Design a sourdough starter tracker for home bakers who keep missing the peak. Each named starter (people name them) has a state — active on the counter, fridge, or dormant — its flour blend (e.g. 80/20 bread flour and whole wheat) and its own feeding history. Logging a feed takes seconds: ratio presets 1:1:1 / 1:2:2 / 1:5:5 or custom, flour and water grams, kitchen temperature; as you set the amounts the sheet shows the ratio and the predicted peak time, because a 1:5:5 feed is not timed like a 1:1:1 and warmth speeds fermentation. A rise timer with a lock-screen live activity tracks the climb; one tap on 'it has peaked' saves the actual rise duration to that feeding, and every later prediction is tuned to this starter's own history, with the arithmetic shown, never a generic timetable. Photo-track the rise against a marked jar line and draw the climb as a clean curve with the peak marked. Bake planner works backwards: tell it when warm bread should be on the table and when you sleep or work, and it back-schedules feed, mix, bulk ferment, shaping, proof and bake, shifting the two levers that actually move a timetable — feed ratio and cold retard — until every hands-on step lands while you are awake; reminders say what to do, not just which step it is. Baker's math in percentages (hydration, levain, salt), desired dough temperature giving the water temperature before you mix, and an aliquot-jar bulk target that asks for less rise when the dough is warm, not more. Warm flour-and-crust palette, huge tabular timers readable with floury hands, works offline.",
+ "prompt_zh": "酸面团酵头追踪：每罐有名字的酵头有状态（台面活跃/冰箱/休眠）、面粉配比（如 80/20 高筋+全麦）与自己的喂养史；记一次喂养只要几秒：比例预设 1:1:1/1:2:2/1:5:5 或自定义、面粉与水克数、厨房温度，调量时即显示比例与预测峰值时刻（1:5:5 不能按 1:1:1 计时、温度高发酵快）；涨幅计时带锁屏实时活动，一键「已到峰值」把实际涨幅时长存进该次喂养、之后每次预测都按这罐酵头自己的历史校准并展示算法，绝不用通用时间表；照片对着罐身刻度线追涨、曲线标出峰值；烘焙计划倒排：告诉它几点要吃上热面包、你几点睡几点上班，它倒推喂养/和面/一发/整形/二发/烘烤，挪动真正能改时间表的两个杠杆（喂养比例与冷藏发酵）让每步动手环节都落在你醒着的时候，提醒写清要做什么不只是第几步；烘焙百分比（水合/酵头/盐）、目标面温反推水温、取样罐一发目标温度高时要求涨得更少不是更多；暖面粉焦皮配色、沾面粉的手也能读的巨大等宽计时、离线可用。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "source": "同类收集，非原作摘录：Autolyse（按喂养比例与厨房温度预测峰值、点「已峰值」后按自家酵头校准、面粉配比、多罐命名）与 Doughwell（倒排烘焙、温度感知、照片追涨标峰值、烘焙百分比与目标面温）及 Sourdough Companion（按睡眠/工作时间倒排、挪喂养比例与冷藏两杠杆、取样罐温度感知一发目标，2026-12-18 搜索核对要点后原创改写）；https://apps.apple.com/in/app/autolyse-sourdough-tracker/id6762701501 ；https://apps.apple.com/au/app/doughwell-sourdough-starter/id6779931291",
+ "added_at": "2026-12-18T09:12:00+08:00"
+}
+```
+
+### 还债计划：雪崩雪球同预算对比+额外还款杠杆 (`fin-debt-payoff-avalanche-snowball`)
+
+```json
+{
+ "id": "fin-debt-payoff-avalanche-snowball",
+ "title": "还债计划：雪崩雪球同预算对比+额外还款杠杆",
+ "category": "金融",
+ "styles": [
+  "还债",
+  "雪崩雪球",
+  "额外还款",
+  "时间线"
+ ],
+ "scenario": "同时背几笔卡债和贷款，想知道每月多还一点到底能提前多久、省多少利息时",
+ "prompt": "Design a debt payoff planner that answers one question: in which month are you debt-free, and what does getting there cost in interest. Enter each debt once — name, balance, APR, minimum payment and due day — then compare avalanche (highest APR first, least total interest), snowball (smallest balance first, first debt gone sooner) and a custom order side by side on the same monthly budget, same minimums, same extra payment, so only the order differs; each row shows debt-free date, total interest, when the first debt clears, and months and interest saved against paying minimums only. One extra-payment lever is the hero control: move it and the debt-free date, months saved and interest saved update live; a one-time payment (bonus, tax refund) applies in the month you choose, and a target-month mode reverses the question to show the extra monthly amount that date requires. Freed minimums from a cleared debt cascade into the next target automatically — show that cascade, it is the engine of both strategies. Month-by-month schedule with one column per debt from now to the last clearance, every payment split into interest charged that month (balance x APR/12, rounded to the cent like a statement) and principal, with the method written out on screen. Log real payments against the plan and let balances follow what actually happened, not the forecast; milestones date each debt cleared and the halfway point, and a one-page printable plan carries order, amounts and dates. State plainly it is a calculator and record book, not financial advice, and that data stays on the device. Calm, non-judgemental tone, tabular numerals everywhere, no red-shaming.",
+ "prompt_zh": "还债计划：只回答一个问题——哪个月无债、为此付多少利息；每笔债录一次（名称/余额/APR/最低还款/到期日），雪崩（先还最高 APR、总利息最少）、雪球（先还最小余额、第一笔清得早）与自定义顺序在同一月预算、同最低还款、同额外还款下并排对比，只差顺序，每行显示无债日期/总利息/第一笔清偿时点/相对只还最低省的月数与利息；额外还款杠杆是主控件，一动无债日期与省下月数利息实时更新，一次性还款（奖金退税）落进指定月份，目标月份模式反过来算那个日期需要每月多还多少；一笔清掉后释放的最低还款自动滚入下一目标并把这股滚动画出来（两种策略的引擎）；逐月表每笔债一列从现在到最后一笔清偿，每笔付款拆成当月利息（余额×APR/12、按账单四舍五入到分）与本金，算法写在页面上；真实还款记进计划、余额跟实际走不跟预测走，里程碑标注每笔清偿与过半时点，一页可打印计划带顺序金额日期；明示这是计算器与账本非财务建议、数据留本机，语气沉稳不评判、等宽数字、不红字羞辱。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "source": "同类收集，非原作摘录：Debtchip 还债计划（雪崩/雪球/自定义同预算三行对比、一次性还款落指定月、目标月反推每月多还、整数分舍入）与 ColadoSystems Debt Payoff Planner（额外还款杠杆、逐月表每债一列、付款拆利息本金、算法写在屏上、一页打印计划、非财务建议声明，2026-12-18 搜索核对要点后原创改写）；https://debtchip.com/total-debt-payoff-planner/ ；https://coladosystems.com/systems/debt-payoff-planner-pro",
+ "added_at": "2026-12-18T09:12:00+08:00"
+}
+```
+
+### 定制蛋糕：先问人数再定尺寸+边选边算价 (`ecom-custom-cake-builder`)
+
+```json
+{
+ "id": "ecom-custom-cake-builder",
+ "title": "定制蛋糕：先问人数再定尺寸+边选边算价",
+ "category": "电商零售",
+ "styles": [
+  "定制蛋糕",
+  "配置器",
+  "按份计价",
+  "过敏原"
+ ],
+ "scenario": "烘焙店接定制蛋糕，想让客户自己选完就出价、不用二十条消息来回问时",
+ "prompt": "Design a custom cake builder that turns twenty messages into one priced order. Ask servings first, not size — customers know how many people are coming, not what an 8-inch round feeds — and translate servings into size and tiers on the shop's side, stating whether portions are finger portions for parties or dessert portions for weddings. Steps: occasion, servings, cake type (round tiered / sheet / cupcakes) with tier count or sheet size shown only when relevant, sponge, filling and frosting as photo cards, finish and main colour, the exact inscription, design notes and an inspiration photo, dietary needs. Price updates on every click from one state object: servings x base price per serving, plus per-serving premiums (fondant, premium flavour) and flat design add-ons and delivery as separate lines, itemised in a sticky summary beside a live sketch of the cake whose tiers, filling bands, frosting colour and inscription redraw as options change — never a second, divergent price or preview state. Allergens from every chosen product and option are aggregated and shown before purchase, at checkout and on the order ticket; an allergy that conflicts with a chosen recipe is flagged at the step where it is chosen, not at the end. Pickup date enforces the shop's lead time and real capacity — only slots the workshop can actually make are selectable — then deposit, balance and the deadline for changes are stated before payment. If the shop cannot take payment online, the final action prepares a copyable order request instead of pretending to submit. Warm patisserie look, real cake photography carries the colour, tabular prices.",
+ "prompt_zh": "定制蛋糕配置器：把二十条消息变成一张带价订单；先问人数不问尺寸（客户知道来几个人、不知道 8 寸喂几人），人数在店家侧翻译成尺寸与层数，并注明是派对小份还是婚礼甜点份；步骤：场合/人数/蛋糕类型（圆层/方形/纸杯，层数或方尺寸只在相关时出现）/蛋糕胚/夹馅/抹面用照片卡选/表面与主色/准确题字/设计备注与参考图/饮食需求；价格每次点击由同一状态对象重算：人数×每份基础价，加每份溢价（翻糖/高级口味）与固定设计加项、配送分行列示，粘性摘要旁是实时蛋糕草图，层数/夹馅带/抹面色/题字随选项重绘，绝不维护第二份会分叉的价格或预览状态；所选每件商品与选项的过敏原汇总后在购买前、结账与订单票上都显示，与所选配方冲突的过敏在选的那一步就标出不等到最后；取货日期强制店家提前期与真实产能、只可选工坊真能做的时段，付款前明示定金/尾款/改单截止；不能在线收款时最后动作是生成可复制的订单请求而不是假装已提交；温暖法式甜点风、真实蛋糕图承载色彩、价格等宽数字。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "source": "同类收集，非原作摘录：SugarOrder（边选边算价、尺寸与表面决定价格、过敏原购买前/结账/订单票三处显示、只给真能做的时段、定金）与 Winkquote 蛋糕订单表（先问人数不问尺寸、每份计价公式、翻糖与高级口味每份溢价、设计与配送分行）及 Vibefather 定制蛋糕模板（单状态对象推导份数/SVG 草图/明细/总价、不能收款时生成可复制请求，2026-12-18 搜索核对要点后原创改写）；https://sugarorder.com/ ；https://winkquote.com/blog/cake-order-form",
+ "added_at": "2026-12-18T09:12:00+08:00"
+}
+```
+
+### RTL 镜像审查：镜像流向不镜像数字时钟媒体 (`detail-rtl-mirroring-audit`)
+
+```json
+{
+ "id": "detail-rtl-mirroring-audit",
+ "title": "RTL 镜像审查：镜像流向不镜像数字时钟媒体",
+ "category": "细节优化",
+ "styles": [
+  "RTL",
+  "国际化",
+  "镜像",
+  "图标方向"
+ ],
+ "scenario": "把界面做阿拉伯语/希伯来语版，想一次查清什么该翻什么绝不能翻时",
+ "prompt": "Audit and fix this interface for right-to-left languages (Arabic, Hebrew) using one rule: mirror the reading flow, not every element. Mirror what encodes reading order: page and column flow starts at the top right, navigation order reverses so the first item sits on the right, sidebar moves, form labels, placeholders and validation align to the right, leading and trailing icons inside text fields swap sides, badges move to the top left of their icon, table column order flips so the most important column stays first at the right edge, and sequences in illustrations (onboarding steps, before/after) reverse position. Mirror icons that mean forwards or backwards — back/next arrows, send, reply, undo, list indent, trend lines — using a mirrored copy of the same icon, never a new metaphor. Do not mirror what encodes physical reality or identity: digits inside a number, phone and card numbers, dates, prices and code stay left-to-right sequences even inside RTL text, with the sign in front; clocks and circular refresh or progress indicators still turn clockwise; media playback controls and their progress bar stay left-to-right because they describe the tape, not reading; logos, Latin brand names, photos and checkmarks, spinners, cameras and other non-directional icons stay as drawn; charts with a time axis keep time running left-to-right or the meaning inverts. Judge the in-between icons one by one instead of a global flip: speech-bubble tails, pencils, shopping carts and text-bearing icons carry direction, magnifiers and download arrows do not. Set the numbering system deliberately per market (Arabic-Indic digits in some markets, European digits in others) rather than accepting a default, use logical CSS properties (margin-inline-start, inset-inline-end) instead of left/right so one stylesheet serves both directions, and test with real Arabic strings at full length, not placeholder text, checking truncation, mixed-direction lines with embedded numbers, and that the primary action lands where the reading flow ends. Deliver a before/after pair of the same screen plus a short list of every element you flipped and every one you deliberately left.",
+ "prompt_zh": "RTL 镜像审查：一条规则——镜像阅读流向，不镜像每个元素；镜像编码阅读顺序的：页面与列从右上开始、导航反序使首项在右、侧边栏换边、表单标签/占位/校验右对齐、输入框内首尾图标换边、角标移到图标左上、表格列序翻转使最重要列仍在右缘第一、插图里的序列（引导步骤/前后对比）反位；表示前进后退的图标镜像（返回/下一步箭头、发送、回复、撤销、列表缩进、趋势线）且用同一图标的镜像版不换隐喻；不镜像编码物理现实或身份的：数字内部、电话卡号、日期价格代码在 RTL 文本里仍是左到右序列且符号在前，时钟与圆形刷新/进度仍顺时针，媒体播放控件与进度条保持左到右（它描述磁带不描述阅读），Logo/拉丁品牌名/照片/对勾/转圈/相机等无方向图标原样，时间轴图表时间仍左到右否则含义反转；中间地带图标逐个判断不全局翻：气泡尾巴/铅笔/购物车/带文字图标有方向，放大镜/下载箭头没有；数字系统按市场刻意选（有的市场用阿拉伯-印度数字、有的用欧洲数字）不吃默认值，用逻辑 CSS 属性（margin-inline-start/inset-inline-end）代替 left/right 使一份样式表服务双向，用足长真实阿拉伯语字符串测试截断、嵌数字的混合方向行、主操作落在阅读流终点；交付同屏前后对比加一份清单：翻了什么、刻意没翻什么。",
+ "tools": [
+  "Cursor",
+  "v0",
+  "Lovable"
+ ],
+ "source": "同类收集，非原作摘录：Material Design 双向性指南（镜像时导航反序/方向图标镜像/输入框图标换边，数字/时钟/图表/无方向图标不镜像、圆形时间不镜像、媒体进度不镜像）与 RTL 设计最佳实践综述（镜像流向不镜像每元素、数字系统按市场选、角标移左上、逻辑属性，2026-12-18 搜索核对要点后原创改写）；https://m2.material.io/design/usability/bidirectionality.html ；https://blog.thatinygiants.com/en/rtl-design-best-practices/",
+ "added_at": "2026-12-18T09:12:00+08:00"
+}
+```
+
+### 游艇码头泊位图：长宽吃水校验+候补匹配 (`saas-marina-berth-map`)
+
+```json
+{
+ "id": "saas-marina-berth-map",
+ "title": "游艇码头泊位图：长宽吃水校验+候补匹配",
+ "category": "SaaS后台",
+ "styles": [
+  "码头",
+  "泊位图",
+  "适配校验",
+  "候补名单"
+ ],
+ "scenario": "管游艇码头，想一眼看清哪个泊位空着、哪条船真停得进去、候补轮到谁时",
+ "prompt": "Design a marina berth management console built around a scale map, not a table. The map draws pontoons and berths on the real site plan; every berth tile is coloured by status (free / reserved / occupied / out of service) with occupancy, free berths, today's arrivals and departures and the waiting-list count above it, and each number opens its matching list. Every berth carries its limits — max length, beam and draft, shore-power amps, water — and every boat its length, beam, draft, registration and insurance expiry; assigning a boat runs a fit check with clearance built in and the spare room shown, the snuggest fit first, and a booking is refused, with the reason named, when the boat is too big for the berth or the berth is already taken for those dates, so double occupancy is impossible rather than warned about. Contracts are annual, seasonal, monthly or per-night for visitors, priced per metre of boat length with the tariff preview shown before confirming; a berth absence frees the slot for others. Waiting list is a queue by priority and date: when a berth frees, offer the smallest free berth that fits to the next boat that fits it, not simply the head of the queue, and accepting the offer creates a draft contract. Gantt-style occupancy planner for berths and boatyard, drag-and-drop boat swaps on the map with the fit re-checked on drop, tablet pontoon view for arrivals, departures and meter readings that works offline on the dock. State the honest limit on screen: fit checks use the measurements entered and a standard clearance — confirm water depth, fairway swing and harbour rules on the dock before promising a berth. Nautical chart palette, tabular dimensions, status always colour plus label.",
+ "prompt_zh": "游艇码头泊位控制台：以比例地图为核心不是表格；地图按真实平面图画浮桥与泊位，每格按状态着色（空闲/已预订/占用/停用），上方是占用率/空位/今日到离/候补人数且每个数字点开对应列表；每个泊位带上限（最大长/宽/吃水、岸电安培、水），每条船带长/宽/吃水/注册/保险到期，分配时跑适配校验（内置间隙、显示剩余空间、最紧凑适配排前），船太大或该日期泊位已被占时拒绝并说清原因——双重占用是不可能而不是警告；合同分年/季/月/访客按夜，按船长每米计价且确认前显示价目预览，泊位主人离港期间释放给他人；候补名单按优先级与日期排队，泊位空出时把能停下的最小空位 offer 给下一条停得下的船而不是简单队首，接受即生成合同草稿；甘特式占用计划覆盖泊位与船厂，地图上拖拽换船且落下时重查适配，平板浮桥视图处理到离与抄表且码头上离线可用；屏上明示诚实边界：适配校验用录入尺寸加标准间隙，承诺泊位前须在码头确认水深/航道回转/港规；海图配色、尺寸等宽数字、状态永远颜色加文字。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "source": "同类收集，非原作摘录：ProMarina（比例泊位图拖拽换船、长宽吃水校验、甘特占用计划、离港释放泊位、平板离线抄表）与 Odoo Marina Management（泊位图状态色与顶部计数、按米计价、太大或已被占则拒绝、候补 offer 最小适配空位）及 SlipLedger（内置间隙的适配校验显示剩余空间最紧凑排前、诚实边界声明，2026-12-18 搜索核对要点后原创改写）；https://promarina.eu/en/ ；https://apps.odoocdn.com/apps/modules/19.0/mdv_marina_management",
+ "added_at": "2026-12-18T09:12:00+08:00"
+}
+```
+
+#### 合唱团排练：按声部练唱+到场覆盖 (`saas-choir-rehearsal-parts`)
+
+```json
+{
+ "id": "saas-choir-rehearsal-parts",
+ "title": "合唱团排练：按声部练唱+到场覆盖",
+ "category": "SaaS后台",
+ "styles": [
+  "合唱",
+  "声部",
+  "排练管理"
+ ],
+ "scenario": "给合唱团做排练工具，团员在家练自己声部、指挥要看各声部到场情况时",
+ "prompt": "Design a choir rehearsal app built around voice parts, not generic events. Each singer sets their part once (soprano/alto/tenor/bass, and upper/lower line when a part splits) and every song opens on their line. Practice player per song: a mixer balancing My Part, Others, Backing and Click with presets (All Parts, Emphasised, Solo, Muted, No Voices), slow down to half speed or speed up without changing key, transpose within a few semitones, section markers you can tap to loop the bars that trip you up, synced lyrics and the score with personal annotations that stay yours and work offline. The conductor uploads a score or PDF plus one track per voice once, builds the setlist attached to each rehearsal date, and sees replies counted per voice part before the evening — not a headcount, because twelve sopranos and no basses is a different rehearsal. Attendance records itself from accept/decline replies (with an optional reason) and QR check-in at the door; announcements go to the whole choir or one section. Show each singer a modest weekly practice goal per piece and the choir's shared progress, never a public ranking of who practised least. Warm rehearsal-room palette, large play controls usable on a music stand.",
+ "prompt_zh": "合唱排练：团员定一次声部（含分部上下线）每首歌自动落到自己那行，练唱混音器（我的声部/其他/伴奏/节拍+预设）、变速不变调、段落循环、歌词乐谱同步离线；指挥上传一次乐谱与分声部音轨、曲目单挂到排练日期，到场按声部计数而非总人数，回复与扫码自动记考勤。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-19T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：cori 合唱应用（分声部练唱混音、按声部回复计数、乐谱标注、考勤）与 Chorustr 功能页（记住声部与分部、混音预设、变速变调、段落循环、扫码签到，2026-12-19 搜索核对要点后原创改写）；https://cori.music/en/choir-management-software ；https://www.chorustr.com/features"
+}
+```
+
+#### 农夫市集预订：按摊主下单+市集日自提 (`ecom-farmers-market-preorder`)
+
+```json
+{
+ "id": "ecom-farmers-market-preorder",
+ "title": "农夫市集预订：按摊主下单+市集日自提",
+ "category": "电商零售",
+ "styles": [
+  "农夫市集",
+  "预订",
+  "自提"
+ ],
+ "scenario": "给农夫市集做预订，顾客怕好东西卖光、摊主怕备多浪费时",
+ "prompt": "Design a farmers market pre-order app where the market day is the unit, not the product catalogue. Shoppers pick a market and date first, see which vendors are actually attending that week, and pre-order from several stalls into one basket that stays grouped by vendor — each group with its own pickup point (stall number), order cutoff and fulfilment state, because one stall packing late must not hold the whole basket hostage. Limited items show real remaining quantity and reserve on payment, never oversell; sold-out favourites offer a notify-me for next market day. Pickup choices are market stall, farm gate, or a food-hub handoff, each with its window; by-weight goods take a deposit at order and settle the exact weight at collection, with the estimate shown as a range. Vendor side: one dashboard per market day with a harvest/prep list totalled across orders, a pickup list by customer with packed/collected states, inventory quantities they can cut when the crop comes in short (affected orders flagged for a message, not silently shorted), and a revenue snapshot. Walk-up sales at the booth use a QR the customer pays on their own phone. Earthy market palette, big type readable in sunlight, works when the field signal does not.",
+ "prompt_zh": "农夫市集预订以市集日为单位：先选市集日期、只看本周出摊摊主，多摊一篮但按摊主分组（各自提点/截单/状态互不拖累），限量真实余量付款锁定、按斤卖先付定金自提称重结算；摊主端有备货汇总单、按顾客自提清单、库存下调时受影响订单标记待沟通，摊位散客扫码自付。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-19T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：Farmooly（市集自提预订、本周出摊摊主、摊位扫码付）与 Homegrown（按斤定金称重结算、备货汇总、食物枢纽交接）及 EarlyBird Order（预订防卖光、摊主自提清单，2026-12-19 搜索核对要点后原创改写）；https://farmooly.com/ ；https://homegrown.food/sell ；https://earlybirdorder.com/"
+}
+```
+
+#### 汽修检测报价：照片逐项批准+拒绝项跟进 (`saas-auto-repair-inspection-approval`)
+
+```json
+{
+ "id": "saas-auto-repair-inspection-approval",
+ "title": "汽修检测报价：照片逐项批准+拒绝项跟进",
+ "category": "SaaS后台",
+ "styles": [
+  "汽修",
+  "数字检测",
+  "报价批准"
+ ],
+ "scenario": "给独立汽修厂做工单，检测发现要变成客户逐项批准的报价时",
+ "prompt": "Design auto repair shop software around one flow: check in, inspect, approve, repair, pay. Check-in scans VIN or plate and loads the customer, vehicle and past visits. The technician inspects on a phone at the bay: each item rated green/yellow/red with a label as well as colour, measurements recorded on the item itself (tread depth, pad thickness, battery result — a tapped measurement can rate the item), photos or video attached to the finding. One tap turns a yellow/red finding into a priced job on the estimate; nothing is retyped. The customer gets one text link, no app or password: safety items first, each job with its photo, price and Approve / Not now, nothing pre-ticked, and the approve button shows the exact total including tax and fees for the lines they ticked. A sent estimate is frozen — changes make a new version, the old one kept; going over the approved amount needs a new yes. Approvals by link, counter signature or phone are all recorded with who, how and when. Declined lines land on a follow-up list with the price offered, ready to text before the next visit; the shop board lanes run Estimate, Approved, In Progress, Completed, Invoiced & Paid, and technicians see vehicle and jobs, never prices or customer details. Grease-proof big tap targets, tabular money.",
+ "prompt_zh": "汽修工单一条流：扫 VIN/车牌进厂，技师在工位手机检测（红黄绿带文字标签、胎纹/刹车片厚度记在项目上、照片挂发现项），一键变报价行不重录；客户一条短信链接逐项批准（安全项在前、不预勾、按钮显示含税确切总额），已发报价冻结改版留旧版、超批准额须重新确认，拒绝项进跟进清单，技师看不到价格与客户信息。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-19T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：Mech Correct（逐项短信批准、测量自评级、拒绝项跟进、工单看板）与 SecureBays（已发报价冻结版本、不预勾、含税总额、三种批准方式留痕，2026-12-19 搜索核对要点后原创改写）；https://www.mechcorrect.com/ ；https://www.securebays.com/features"
+}
+```
+
+#### 冲浪预报：涌浪分解+最佳时段+下水日志 (`mobile-surf-session-forecast`)
+
+```json
+{
+ "id": "mobile-surf-session-forecast",
+ "title": "冲浪预报：涌浪分解+最佳时段+下水日志",
+ "category": "移动端App",
+ "styles": [
+  "冲浪",
+  "预报",
+  "日志"
+ ],
+ "scenario": "给冲浪者做预报 App，要判断哪个浪点几点下水、并复盘每次下水时",
+ "prompt": "Design a surf forecast app that answers where and when, not just how big. Home ranks nearby spots for today, tomorrow and the day after, each with its best contiguous window (daylight, at least two hours) and the reason in one line. The day view is hourly bars from dawn to dusk coloured by how the swell reaches that beach, with the best hours boxed; wind shown as offshore/cross-shore/onshore with direction, because the same swell is clean or ruined by wind. Never show a single wave height alone: decompose primary, secondary and windsea swell with height, period and direction, and say plainly when messy windsea is hiding inside a good-looking number. Tide curve with high/low times and a now marker, water temperature and the wetsuit it implies, daylight and UV. After the session, logging takes a few taps — spot, in/out time, board, 1-5 rating, note — and the app freezes a snapshot of the conditions actually surfed (height, period, wind, tide, water temp averaged over the window) so the logbook can later show which size, period, wind and tide this surfer rates highest, by spot and by board. Forecast model and last-updated time always visible; stale data labelled stale, never dressed as live. Deep-sea palette, numbers huge enough to read with wet hands.",
+ "prompt_zh": "冲浪预报回答去哪几点下：附近浪点按今明后排名并给出最佳连续时段与理由，逐小时浪高条框出最佳时段、风分离岸/侧岸/向岸；不只给单一浪高，分解主涌/次涌/风浪的高度周期方向，潮汐曲线带现在标记与水温对应防寒衣；下水日志几下记完并冻结当时海况快照，复盘自己在什么浪高周期风潮下评分最高，预报来源与更新时间常显、过期如实标注。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-19T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：Surf Dawn（最佳浪点时段、逐小时浪条、风色标、潮汐曲线）与 Surflogbook（涌浪分解、最佳连续时段、海况快照冻结、按浪板统计，2026-12-19 搜索核对要点后原创改写）；https://apps.apple.com/us/app/surf-dawn-forecast-sessions/id6829862130 ；https://www.surflogbook.com/en/faq"
 }
 ```

@@ -4363,6 +4363,119 @@
     "result": "pass",
     "note": "#0D0D0D 纯黑底、扫描线、等宽终端字体：霓虹绿 CTA/洋红告警/青数据三色分工，BUILD BEYOND THE GRID. 大标题带一处色差故障，右侧 HUD 数据面板（UPTIME/LATENCY/ALERTS/NODES），下方非对称三特性块与 PLANS 价格行、NO LIGHT MODE。瑕疵：三档定价只以一行呈现、中间档未做高亮卡，证言与页脚未同屏。"
    }
+  },
+  {
+   "id": "detail-button-hierarchy",
+   "title": "按钮层级五级制：每屏只一个主按钮",
+   "category": "细节优化",
+   "styles": [
+    "按钮",
+    "层级",
+    "组件规范"
+   ],
+   "scenario": "界面上按钮全是同款填充色、用户不知道先点哪个时",
+   "prompt": "Apply a five-level button hierarchy with exactly one primary action per view (One Primary Action): Primary — the single filled, full-saturation button carrying the action that moves the user's main job forward ('Create project', 'Save changes'), one per view, never two; Secondary — outlined or lightly tinted fill with colored text for supporting actions ('Cancel' next to 'Save'); Tertiary — no fill, no border, colored text only, for low-stakes actions ('Skip for now', 'Learn more'); Ghost — the quietest interactive element, transparent background with neutral text and a faint hover state, for toolbar icons, dismiss controls and table row actions; Destructive — orthogonal to the ladder, a meaning not a loudness: red signals consequence and can sit at any level (filled red in a confirm dialog, quiet red text in a list). Ship all six states for every level: default, hover (slightly darker/lighter), focus-visible (a visible 2px focus ring with 2px offset — never remove the outline without replacing it), active (a touch darker, translateY 1px), disabled (muted, no pointer, no hover) and loading (spinner plus aria-busy, locked against double-submit). Sizes on the 8pt grid — sm 6px 12px/13px, md 10px 16px/14px, lg 14px 24px/16px; every hit target at least 44x44px even if the visual is smaller; 16px gaps between buttons (8px when stacked). Label the outcome, not the mechanism: 'Send invite', not 'Submit'.",
+   "prompt_zh": "按钮五级制：每屏只一个填充主按钮（推进主任务的动作），其余降级为描边次要/纯文字三级/最安静幽灵按钮，危险色是语义而非音量；六态齐全（默认/悬停/可见焦点环/按下/禁用/加载防重复提交），三档尺寸走 8pt 网格、点击热区不小于 44px，文案写结果不写机制。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-27T09:12:00+08:00",
+   "source": "hesham.us《Buttons: The Atom of the Interface》（五级层级/每屏一主按钮/六态/尺寸与热区原文核对）+ PatternFly Button 设计指南（主/次/三级/链接按钮层级与间距原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-27）",
+   "preview_img": "previews/detail-button-hierarchy.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-19",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "五级按钮同屏对照：填充主按钮 Create project、描边 Cancel、纯文字 Skip for now、最安静 Ghost 行操作、红色 Delete project；底部六态齐全（默认/悬停/焦点环/按下/禁用/加载 Saving）。瑕疵：三档尺寸与 44px 热区未在同一屏标注。"
+   }
+  },
+  {
+   "id": "mobile-flight-checkin",
+   "title": "航班值机：选座+登机牌两屏",
+   "category": "移动端App",
+   "styles": [
+    "值机",
+    "登机牌",
+    "选座"
+   ],
+   "scenario": "做航司 App 的在线值机流程，需要从确认乘客到登机牌的完整两屏时",
+   "prompt": "Design a mobile airline check-in flow as two screens. Screen 1 — Check-in: a check-in status badge and a flight summary (route, date, flight number, departure/arrival local times on a 24-hour clock with terminals); passenger rows each showing name and a 'passport checked' line; a seat map grid for the cabin (3-3 on narrow-body) with five seat states — available, selected, reserved, extra legroom, exit-row disabled — plus a legend, per-passenger seat assignment, and a 120-second hold countdown once a seat is picked; optional extras (checked bags, priority boarding) as add-on rows with prices, then one primary 'Confirm check-in' button. Screen 2 — Boarding pass: a ticket-style card with the airline wordmark and booking reference (with copy button), big airport codes with local times and a dashed route line with a plane icon and flight duration, gate, date, seat and class, and a scannable code area at the bottom; wallet ('Add to Wallet') and share buttons below. Keep the pass legible offline at the gate: high contrast, no reliance on color alone to convey seat state, and all times shown in each airport's own local time.",
+   "prompt_zh": "航班值机两屏：值机屏（状态徽章+航程摘要+乘客护照已核行+五态座位图+120 秒锁座倒计时+行李附加项）→登机牌卡（航司+预订号可复制、大字机场代码与本地时间、登机口座位舱位、可扫码区、加钱包/分享），离线可读、不只靠颜色区分座位态。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-27T09:12:00+08:00",
+   "source": "ProFigma《Boarding Pass and Check-in Screens UI》（值机屏/登机牌两屏构成原文核对）+ UIReady《Design an Airline Seat-Selection UI》（座位五态/临时锁座/无障碍原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-27）",
+   "preview_img": "previews/mobile-flight-checkin.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-19",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "两屏对照：值机屏含 OPEN 徽章、CKG-PVG 航程与本地时间、乘客护照已核行、3-3 五态座位图（12A 已选）与图例、行李附加项、01:47 锁座倒计时；登机牌含航司与预订号、大字机场代码、登机口/座位/舱位/日期、可扫码区与加钱包/分享。瑕疵：码区为示意图案。"
+   }
+  },
+  {
+   "id": "mobile-fitness-class-booking",
+   "title": "健身团课预约：课表+名额+候补",
+   "category": "移动端App",
+   "styles": [
+    "团课预约",
+    "课表",
+    "健身"
+   ],
+   "scenario": "给健身房/瑜伽/普拉提工作室做团课预约 App，课有名额上限、要管候补和课包时",
+   "prompt": "Build a fitness class booking app around a weekly timetable with a live counter on every class: each class row shows class type, coach (with photo), time, duration, room, and spots left out of capacity — capacity set by what actually limits it (15 mats, 24 bikes in four rows, 10 reformers), and for spin/Pilates let members pick a specific bike or mat spot from a room map. Filters by class type, coach and time of day; a class detail page with places left, a Book button, and a waitlist when full — when someone cancels, the first person on the waitlist is promoted automatically with a push notification, up to a cutoff (e.g. 1 hour before class), after which the spot stays open for walk-ins. Payment by drop-in, class packs (e.g. 10-class pack, 3-month expiry) or unlimited monthly membership, with a visible credit balance that drops per booking; cancellation before the cutoff returns the credit, later cancels and no-shows lose it. A 'My bookings' screen lists upcoming and past bookings with cancel and add-to-calendar actions, and coaches get a per-class check-in list with client notes (e.g. injuries). Keep booking to a few taps and never let a full class accept a booking silently.",
+   "prompt_zh": "团课预约：周课表每节课带实时剩余名额（名额按垫子/单车/器械数定，动感单车可选具体车位），满员进候补（有人取消按序自动递补+推送，截止前 1 小时停止递补）、课包余额随订课扣减（截止前取消返还、逾期与爽约扣课时）、教练端点名表带学员备注。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-27T09:12:00+08:00",
+   "source": "Gappsy《Fitness Class Booking Prompts: 12 Studio Ideas》（课表名额/按器械定容量/候补递补/取消扣课时规则原文核对）+ GrowApps《How to make a gym class booking app with AI》（课表/课包余额/教练点名表原文核对；提示词按要点原创改写，同类收集，非原作摘录，2026-11-27）",
+   "preview_img": "previews/mobile-fitness-class-booking.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-19",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "周课表当日屏：课包余额 6 credits、分类筛选、四节课各带教练/教室/按器械定的剩余名额（15 垫/单车满员候补 2 人/10 台核心床剩 1），满员课为 Waitlist 而非 Book，底部注明提前 1 小时取消返还课时与教练点名入口。瑕疵：选具体车位与我的预约列表未同屏。"
+   }
+  },
+  {
+   "id": "ml-sliding-nav-highlight",
+   "title": "Motion Library：选单滑块跟随 Sliding Nav Highlight",
+   "category": "细节优化",
+   "styles": [
+    "导航滑块",
+    "悬停跟随",
+    "胶囊导航"
+   ],
+   "scenario": "导航栏想让选中态滑块跟随鼠标平滑滑动时",
+   "prompt": "膠囊形導覽列，滑鼠移到某個項目時，一顆膠囊背景滑塊從原本位置平滑滑過去並改變寬度貼合該項目，文字同時切換成與滑塊反差的顏色；滑鼠離開整個選單時滑塊回到目前所在的頁面項目。約 0.4 秒，帶一點點過衝。（做法：pointerenter 時讀取項目的 offsetLeft 與 offsetWidth，設定滑塊的 translateX 與 width，transition cubic-bezier(.2,.9,.3,1.1)）",
+   "prompt_zh": "胶囊导航滑块跟随：鼠标移到某项，胶囊背景滑块平滑滑过去并贴合该项宽度、文字切换反差色，离开菜单滑回当前页项目，约 0.4 秒带一点过冲。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-28T08:05:00+08:00",
+   "source": "Motion Library No.167 選單滑塊跟隨 Sliding Nav Highlight（https://kittenjam-motion-library.vercel.app/fx/167/，2026-11-28 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-sliding-nav-highlight.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-sliding-nav-highlight.gif",
+   "verified": {
+    "date": "2026-12-19",
+    "method": "按提示词程序逐帧渲染效果图与动效 GIF 并目检+帧差核对（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "深色胶囊导航：天蓝滑块依次滑过 Home/Products/Pricing/About 并贴合各项目宽度、文字切换为深色反差，末段滑回当前页 Home，带轻微过冲；帧差核对有真实变化。"
+   }
   }
  ]
 }

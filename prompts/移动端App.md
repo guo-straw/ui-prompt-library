@@ -634,3 +634,39 @@ Design a plant care app in a fresh green and cream palette: top greeting ('Good 
 ```
 
 **中文说明**：植物养护 App：问候+头像、主卡大图+浇水倒计时圆环+立即浇水按钮、今日养护列表按紧急度配色排序（逾期红/今日黄/将至绿）、一键记浇水自动顺延下次日期、详情页含养护时间线与生长照片、14 天养护日历，提醒是用户自定日程而非植物诊断。
+
+## 航班值机：选座+登机牌两屏 (`mobile-flight-checkin`)
+
+![生成验证效果图](../previews/mobile-flight-checkin.png)
+
+生成验证：✅ 2026-12-19 通过 — 两屏对照：值机屏含 OPEN 徽章、CKG-PVG 航程与本地时间、乘客护照已核行、3-3 五态座位图（12A 已选）与图例、行李附加项、01:47 锁座倒计时；登机牌含航司与预订号、大字机场代码、登机口/座位/舱位/日期、可扫码区与加钱包/分享。瑕疵：码区为示意图案。
+
+- 风格：值机、登机牌、选座
+- 场景：做航司 App 的在线值机流程，需要从确认乘客到登机牌的完整两屏时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a mobile airline check-in flow as two screens. Screen 1 — Check-in: a check-in status badge and a flight summary (route, date, flight number, departure/arrival local times on a 24-hour clock with terminals); passenger rows each showing name and a 'passport checked' line; a seat map grid for the cabin (3-3 on narrow-body) with five seat states — available, selected, reserved, extra legroom, exit-row disabled — plus a legend, per-passenger seat assignment, and a 120-second hold countdown once a seat is picked; optional extras (checked bags, priority boarding) as add-on rows with prices, then one primary 'Confirm check-in' button. Screen 2 — Boarding pass: a ticket-style card with the airline wordmark and booking reference (with copy button), big airport codes with local times and a dashed route line with a plane icon and flight duration, gate, date, seat and class, and a scannable code area at the bottom; wallet ('Add to Wallet') and share buttons below. Keep the pass legible offline at the gate: high contrast, no reliance on color alone to convey seat state, and all times shown in each airport's own local time.
+```
+
+**中文说明**：航班值机两屏：值机屏（状态徽章+航程摘要+乘客护照已核行+五态座位图+120 秒锁座倒计时+行李附加项）→登机牌卡（航司+预订号可复制、大字机场代码与本地时间、登机口座位舱位、可扫码区、加钱包/分享），离线可读、不只靠颜色区分座位态。
+
+## 健身团课预约：课表+名额+候补 (`mobile-fitness-class-booking`)
+
+![生成验证效果图](../previews/mobile-fitness-class-booking.png)
+
+生成验证：✅ 2026-12-19 通过 — 周课表当日屏：课包余额 6 credits、分类筛选、四节课各带教练/教室/按器械定的剩余名额（15 垫/单车满员候补 2 人/10 台核心床剩 1），满员课为 Waitlist 而非 Book，底部注明提前 1 小时取消返还课时与教练点名入口。瑕疵：选具体车位与我的预约列表未同屏。
+
+- 风格：团课预约、课表、健身
+- 场景：给健身房/瑜伽/普拉提工作室做团课预约 App，课有名额上限、要管候补和课包时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Build a fitness class booking app around a weekly timetable with a live counter on every class: each class row shows class type, coach (with photo), time, duration, room, and spots left out of capacity — capacity set by what actually limits it (15 mats, 24 bikes in four rows, 10 reformers), and for spin/Pilates let members pick a specific bike or mat spot from a room map. Filters by class type, coach and time of day; a class detail page with places left, a Book button, and a waitlist when full — when someone cancels, the first person on the waitlist is promoted automatically with a push notification, up to a cutoff (e.g. 1 hour before class), after which the spot stays open for walk-ins. Payment by drop-in, class packs (e.g. 10-class pack, 3-month expiry) or unlimited monthly membership, with a visible credit balance that drops per booking; cancellation before the cutoff returns the credit, later cancels and no-shows lose it. A 'My bookings' screen lists upcoming and past bookings with cancel and add-to-calendar actions, and coaches get a per-class check-in list with client notes (e.g. injuries). Keep booking to a few taps and never let a full class accept a booking silently.
+```
+
+**中文说明**：团课预约：周课表每节课带实时剩余名额（名额按垫子/单车/器械数定，动感单车可选具体车位），满员进候补（有人取消按序自动递补+推送，截止前 1 小时停止递补）、课包余额随订课扣减（截止前取消返还、逾期与爽约扣课时）、教练端点名表带学员备注。

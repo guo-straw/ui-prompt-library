@@ -417,3 +417,21 @@ Design a help center / knowledge base for a SaaS product, search-first: a home p
 ```
 
 **中文说明**：帮助中心：搜索优先首页（大搜索框+六分类网格带文章数+热门文章）、分类页保留搜索上下文、文章页吸顶目录+可扫读分步正文+有用投票+相关文章+联系客服面板；产品内「?」按钮滑出同库侧栏并按当前页推荐文章，AI 问答引用来源、不确定时转工单，暖白底+墨字+一抹蓝的冷静工具风。
+
+## SaaS 账单与订阅管理页 (`saas-billing-subscription`)
+
+![生成验证效果图](../previews/saas-billing-subscription.png)
+
+生成验证：✅ 2026-12-20 通过 — 账单页：当前套餐卡（续费日/8 of 10 席位/升级与降级取消路径）、用量 84% 橙色近限告警、发票表 Paid/Failed 徽章+下载、VAT ID 与默认卡过期信息同屏；瑕疵四档套餐对比表与加载/空态未同屏。
+
+- 风格：企业级、表格密集、浅色
+- 场景：B2B SaaS 产品内「设置 → 账单/订阅」页：看当前套餐、用量、付款方式与发票记录
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a billing and subscription settings page for a B2B SaaS product (React + shadcn/ui, Stripe as payment provider): a current-plan card showing plan name, renewal date, seat count (e.g. using 8 of 10 seats) and a clear cancel/downgrade path; a usage meter showing consumption vs plan limit with an at-risk warning state when usage passes 80%; a plan comparison table for Starter / Pro / Business / Enterprise with upgrade CTAs and a proration note; a payment-methods section to add, set default and remove cards, with a card-expiry warning; a billing-history table with status badges (paid / pending / failed) and downloadable invoices, plus a tax ID field for EU VAT reverse charge. Include loading, empty and failed-payment states; mobile-responsive and keyboard accessible. Calm enterprise look: light neutral canvas, one indigo accent, hairline separators, tabular numerals for all amounts, 8px spacing grid.
+```
+
+**中文说明**：SaaS 账单订阅页：当前套餐卡片（续费日/席位数/降级路径）+ 用量表（超 80% 告警）+ 四档套餐对比表 + 付款方式管理（过期提醒）+ 发票记录表（状态徽章/可下载），含加载、空态与支付失败态。

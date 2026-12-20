@@ -696,109 +696,13 @@
 来源核对：Motion Library（https://kittenjam-motion-library.vercel.app/，常驻收集来源）站上 5 个候选均已打开详情页点「複製 AI 提示詞」取原文；提示词原文均为繁体中文，照录未改写。去重：按 id 与「场景+风格」与正式库 77 条 + 待验证区 101 条逐一比对——骨架载入 Skeleton Shimmer（No.114）与待验证区 detail-skeleton-loading（骨架屏加载占位：与真实内容同尺寸同间距的灰块占位、1.4 秒柔和微光按列错峰扫过、数据一到逐块替换）同场景同风格，仅载体（整页 vs 单卡片）与入场细节级差异，按规则不重复收；其余 4 条无重复。4 条均为动效类、无来源视频，按旧法生成验证；本轮验证额度已用满（通知中心/搜索筛选/学习仪表盘/博客阅读），4 条留待后续轮次验证。通知堆叠与正式库 saas-notification-center（通知双面系统整页）场景不同：前者是 Toast 进退场动效，后者是通知系统页面，保留。
 
 
-#### Motion Library：步骤进度条 Step Progress (`ml-step-progress`)
 
-```json
-{
-  "id": "ml-step-progress",
-  "title": "Motion Library：步骤进度条 Step Progress",
-  "category": "细节优化",
-  "styles": [
-    "步骤指示",
-    "多步骤表单",
-    "进度线"
-  ],
-  "scenario": "多步骤表单（注册/结账）上方需要步骤指示时",
-  "prompt": "多步驟表單（例如註冊或結帳）上方的步驟指示：一排圓形步驟編號以一條線連接，已完成的步驟圓點填滿並以回彈出現勾勾，目前這一步外圈亮起並略為放大，未到的步驟維持淡色；連接線的填滿長度跟著步驟平滑延伸；下方有「上一步／下一步」按鈕。（CSS：連接線內層 transform:scaleX(目前索引 / (總數 − 1))，transition 0.5 秒；步驟以 .done / .on class 切換樣式，勾勾用 scale 0 → 1 的 keyframes）",
-  "prompt_zh": "步骤进度条：圆形步骤编号以连线连接，已完成填满并回弹出现勾勾、当前步外圈亮起略放大、未到步骤淡色，连接线填满长度随步骤平滑延伸，配上一步/下一步按钮。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-28T08:05:00+08:00",
-  "source": "Motion Library No.309 步驟進度條 Step Progress（https://kittenjam-motion-library.vercel.app/fx/309/，2026-11-28 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
 
-#### Motion Library：通知堆叠 Toast Stack (`ml-toast-stack`)
-
-```json
-{
-  "id": "ml-toast-stack",
-  "title": "Motion Library：通知堆叠 Toast Stack",
-  "category": "细节优化",
-  "styles": [
-    "通知堆叠",
-    "Toast",
-    "进退场"
-  ],
-  "scenario": "操作完成需要右下角弹出可堆叠的通知时",
-  "prompt": "操作完成時，畫面右下角彈出一則通知（左邊打勾圓形圖示、中間訊息、右邊「剛剛」時間），從下方帶一點縮放彈性地進場；新通知會疊在下面，舊的往上推；最多同時顯示 3 則，每則約 3.4 秒後往右滑出淡掉，其餘通知平滑補位。（CSS + JS：通知外層用 display:grid + grid-template-rows 1fr→0fr 做高度收合，讓補位平滑；進場用 keyframes translateY + scale；離場加 .out class 後再移除元素）",
-  "prompt_zh": "通知堆叠：右下角弹出通知（勾选图标+讯息+时间），带缩放弹性进场、新通知叠在下面旧的往上推，最多 3 则、约 3.4 秒后右滑淡出、其余平滑补位。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-28T08:05:00+08:00",
-  "source": "Motion Library No.118 通知堆疊 Toast Stack（https://kittenjam-motion-library.vercel.app/fx/118/，2026-11-28 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
-
-#### Motion Library：滑动确认 Slide to Confirm (`ml-slide-to-confirm`)
-
-```json
-{
-  "id": "ml-slide-to-confirm",
-  "title": "Motion Library：滑动确认 Slide to Confirm",
-  "category": "细节优化",
-  "styles": [
-    "滑动确认",
-    "拖曳手势",
-    "确认操作"
-  ],
-  "scenario": "支付/删除等高风险操作需要滑动确认防误触时",
-  "prompt": "膠囊形滑軌，左側是一顆圓形把手（內有向右箭頭），中間的提示文字有一道光從左往右掃過；使用者拖曳把手時，把手經過的軌道被填滿、提示文字逐漸淡出；拖到接近最右側放開才算確認，軌道整個填滿、文字變成「完成 ✓」；未拖到底放開時把手帶彈性彈回起點。（GSAP Draggable type:\"x\"、bounds 限制在軌道內，onDrag 更新填滿寬度，onRelease 判斷是否超過 85%；流光用 background-clip:text 加移動的漸層）",
-  "prompt_zh": "滑动确认：胶囊滑轨+圆形把手，拖曳时轨道填满、提示文字淡出，拖到 85% 以上放开才确认、文字变“完成 ✓”，未拖到底弹性弹回起点。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-28T08:05:00+08:00",
-  "source": "Motion Library No.234 滑動確認 Slide to Confirm（https://kittenjam-motion-library.vercel.app/fx/234/，2026-11-28 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
 
 ## 2026-11-28 · 公开渠道收集（空间自动收集轮次）
 
 来源：web 搜索公开渠道的 UI 提示词/组件说明页，均只看到搜索结果页正文片段，未逐字抄录原文；以下 5 条按主题原创改写成统一格式，标注「同类收集，非原作摘录」。与正式库及待验证区去重：计费页区别于已有 saas-settings-master-detail（设置主从布局）与 landing-pricing-saas（对外定价页）；命令面板、动态时间线、客服聊天窗、心愿单网格均无同场景同风格条目。
 
-#### SaaS 账单与订阅管理页 (`saas-billing-subscription`)
-
-```json
-{
-  "id": "saas-billing-subscription",
-  "title": "SaaS 账单与订阅管理页",
-  "category": "SaaS后台",
-  "styles": [
-    "企业级",
-    "表格密集",
-    "浅色"
-  ],
-  "scenario": "B2B SaaS 产品内「设置 → 账单/订阅」页：看当前套餐、用量、付款方式与发票记录",
-  "prompt": "Design a billing and subscription settings page for a B2B SaaS product (React + shadcn/ui, Stripe as payment provider): a current-plan card showing plan name, renewal date, seat count (e.g. using 8 of 10 seats) and a clear cancel/downgrade path; a usage meter showing consumption vs plan limit with an at-risk warning state when usage passes 80%; a plan comparison table for Starter / Pro / Business / Enterprise with upgrade CTAs and a proration note; a payment-methods section to add, set default and remove cards, with a card-expiry warning; a billing-history table with status badges (paid / pending / failed) and downloadable invoices, plus a tax ID field for EU VAT reverse charge. Include loading, empty and failed-payment states; mobile-responsive and keyboard accessible. Calm enterprise look: light neutral canvas, one indigo accent, hairline separators, tabular numerals for all amounts, 8px spacing grid.",
-  "prompt_zh": "SaaS 账单订阅页：当前套餐卡片（续费日/席位数/降级路径）+ 用量表（超 80% 告警）+ 四档套餐对比表 + 付款方式管理（过期提醒）+ 发票记录表（状态徽章/可下载），含加载、空态与支付失败态。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-28T09:15:00+08:00",
-  "source": "同类收集，非原作摘录。参考：mejba.me《Claude/ChatGPT Prompt to Build a SaaS Billing & Subscription Settings Screen》（https://www.mejba.me/prompts/saas-ui-billing-subscription-settings，2026-11-28 搜索结果页见其提示词要点）与 open-design.ai 订阅计费提示词页；按统一格式改写，未逐字摘录。"
-}
-```
 
 #### Cmd+K 命令面板（含 AI 问答）(`saas-command-palette`)
 
@@ -6100,5 +6004,239 @@
  ],
  "added_at": "2026-12-19T08:10:00+08:00",
  "source": "同类收集，非原作摘录：Surf Dawn（最佳浪点时段、逐小时浪条、风色标、潮汐曲线）与 Surflogbook（涌浪分解、最佳连续时段、海况快照冻结、按浪板统计，2026-12-19 搜索核对要点后原创改写）；https://apps.apple.com/us/app/surf-dawn-forecast-sessions/id6829862130 ；https://www.surflogbook.com/en/faq"
+}
+```
+
+## 2026-12-19 第二轮 · 公开渠道同类收集（纹身工作室/滑雪租赁/餐车/撤销代替确认/偏头痛日记）
+
+来源见各条 source 字段（2026-12-19 搜索核对要点后原创改写，同类收集，非原作摘录）。以下 5 条进待验证区，未验证、不进正式库。
+
+#### 纹身工作室：Flash 认领+定金+同意书 (`saas-tattoo-studio-flash-booking`)
+
+```json
+{
+ "added_at": "2026-12-19T09:12:00+08:00",
+ "category": "SaaS后台",
+ "id": "saas-tattoo-studio-flash-booking",
+ "prompt": "Design tattoo studio software around the chair, not a generic calendar. The flash board is first-class: each design has artist, size range and price, one-of-one pieces are claimed the moment a deposit lands and instantly show as claimed everywhere, repeatable flash shows how many times it has been done. A booking request captures idea, placement, approximate size, style, reference photos and budget, and the quote is built from size + placement + artist rate before a time is offered. Deposit is collected at booking, credited to the final invoice, with the forfeit rule for no-show or late cancellation stated in plain words before payment; if the deposit is taken at the counter, the payment link switches itself off so nobody pays twice. Consent and health questionnaire are signed on the client's phone before arrival, timestamped and stored against the booking, with a calendar label showing which appointments still need a form; health answers are visible only to the artist doing the piece and front desk, never in the shared day view. Each session logs inks and needle configurations used, allergies and healing photos, so a touch-up months later opens with the full history. Aftercare queue runs itself: 24-hour check-in, 7-day healing photo, touch-up window, each with a reminder to the artist. Guest artists get temporary calendars with their own deposit and split rules that expire when the guest spot ends. Dark studio palette, big chair-side tap targets, money tabular.",
+ "prompt_zh": "纹身工作室以椅子为核心：Flash 板上独一无二的图在定金到账瞬间被认领并全站显示已认领，预约请求先收想法/部位/尺寸/风格/参考图/预算再按尺寸+部位+纹身师费率报价；定金预约时收、抵尾款、爽约没收规则付款前明说，柜台收了定金支付链接自动失效防重复付；同意书与健康问卷到店前手机签好带时间戳存档，日历标注谁还缺表，健康信息只对当事纹身师与前台可见；每场记录墨水与针型、过敏、愈合照片，护理队列自动排 24 小时回访/7 天愈合照/补色窗口，客座纹身师有到期自失效的临时日历与分成规则。",
+ "scenario": "给纹身工作室做预约系统，Flash 图不能被两个人同时认领、定金与同意书要在到店前办完时",
+ "source": "同类收集，非原作摘录：Tattoo Studio Pro（Flash 按尺寸价格上架、定金支付链接柜台收款后自动失效、同意书与墨水针型记录、按纹身师着色的日历标注缺表）与 Tattoo Booking（Flash 认领防双订、定金抵尾款爽约没收、客户墨水史与愈合照、护理跟进队列，2026-12-19 搜索核对要点后原创改写）；https://apps.apple.com/in/app/tattoo-studio-pro/id1490817384 ；https://tattoobooking.co/",
+ "styles": [
+  "纹身",
+  "Flash图",
+  "定金",
+  "同意书"
+ ],
+ "title": "纹身工作室：Flash 认领+定金+同意书",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ]
+}
+```
+
+#### 滑雪租赁：到店前填尺寸+套装锁件 (`ecom-ski-rental-fit-profile`)
+
+```json
+{
+ "added_at": "2026-12-19T09:12:00+08:00",
+ "category": "电商零售",
+ "id": "ecom-ski-rental-fit-profile",
+ "prompt": "Design ski and snowboard rental booking that gets a family fitted and out the door on a peak Saturday, not just reserved. Booking collects a fit profile per person before arrival — height, weight, age, ability level and boot size (stance for snowboarders) — and a returning skier's profile and last boot size carry over so they only confirm. A package is sold as one listing but reserves a unit of every component (skis, boots, poles, helmet), so availability stays true per size: the storefront only offers boot and ski sizes actually on the wall, and a component can never be double-booked separately. Multi-day pricing discounts longer trips and a holiday-week surcharge is shown in the price breakdown before payment, never added at the counter. Each skier signs their own waiver on their phone from the confirmation link, minors routed to a guardian to co-sign; the pickup screen shows who is still unsigned. At the bench, staff work a pickup checklist, scan the specific skis and boots handed over so the package becomes real gear with fleet numbers, and can swap an assigned unit if the fit is wrong; binding settings are set and checked by the technician from their own chart and recorded on the rental, the software never presents a calculated setting as verified. Returns scan back in, late fees pre-fill, edge or base damage opens a tune work order and that gear stays off the calendar until serviced; tune due counts by rentals or days and warns before the gear goes out again. Pre-booked guests get a fast lane separate from walk-ups. Snow-bright palette, sizes and fleet numbers huge and tabular.",
+ "prompt_zh": "滑雪租赁预订以高峰周六快速出门为目标：每人到店前填尺寸档案（身高/体重/年龄/水平/雪鞋码，单板加站姿），回头客档案与上次鞋码自动带出只需确认；套装按一件卖但逐件锁库存（板/鞋/杖/头盔），店面只展示墙上真有的尺码、部件不能被单独重复订；多日折扣与假期加价付款前在价格明细里明示；每人手机签免责、未成年走监护人共签，取件屏显示谁还没签；试穿台按清单扫码绑定具体雪具编号、合身不对可换件，固定器由技师按图表设定检查并记录、软件不把计算值冒充已核验；归还扫码、逾期费预填、刃/板底损伤开保养工单且该装备下架到保养完，保养按出租次数或天数到期提前警告，预订客与散客分道。",
+ "scenario": "给雪具租赁店做线上预订，高峰周六早上要让一家人快速试好出门时",
+ "source": "同类收集，非原作摘录：Ribbe 滑雪租赁指南（到店前尺寸、尺寸档案与上次鞋码、套装扫码绑定具体雪具、免责监护人共签、预订快车道）与 Renta（套装逐件锁库存、尺码按变体计数、假期加价与多日折扣、损伤开工单下架、明确不计算 DIN 由技师按图表设定，2026-12-19 搜索核对要点后原创改写）；https://www.ribbe.co/blog/best-ski-rental-software ；https://beta.getrenta.io/ski-rental-software",
+ "styles": [
+  "滑雪租赁",
+  "尺寸档案",
+  "套装库存"
+ ],
+ "title": "滑雪租赁：到店前填尺寸+套装锁件",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ]
+}
+```
+
+#### 餐车点单：站点日程+86 售罄板 (`ecom-food-truck-stop-schedule`)
+
+```json
+{
+ "added_at": "2026-12-19T09:12:00+08:00",
+ "category": "电商零售",
+ "id": "ecom-food-truck-stop-schedule",
+ "prompt": "Design a food truck ordering app where the address is a schedule, not a profile field. The unit is a stop: place, date, start and end. The crew checks in at the stop and the live pin and Open status appear; the end time turns them off by itself, so yesterday's pin can never be shown — no location is ever displayed without an end time, and it is derived from schedule plus check-in, never typed into a text box. This week's stops are listed for regulars with add-to-calendar, and each stop carries its own menu (the festival gets six items, the lunch lot the full board) and its own prices when a venue takes a cut. Preorders open a set number of minutes before the stop, are capped by what the small kitchen can plate per 15-minute pickup slot — full slots grey out so the kitchen never gets buried — and close when the stop closes or the food runs out. In the truck, one tablet runs the live queue (Now cooking / Ready for pickup / Later today) and the 86 board: one tap marks an ingredient out and every dish using it updates at once, dishes that cannot be made without it sell out, dishes that can are served without it and the menu says so before anyone pays; paid add-ons switch off on their own when their ingredient runs out, bottled drinks count down and warn when low. Wait times are honest, worked out from average prep time and orders ahead or set by hand in a rush, and a ready order texts the customer to the window. Big type readable in sunlight and queue noise, works from a QR code with no app download.",
+ "prompt_zh": "餐车点单把地址做成日程而非资料字段：单位是站点（地点/日期/起止），车组到站签到才出现实时定位与营业状态、结束时间自动下线，绝不显示昨天的定位、定位永不手填；本周站点列表可加日历，每站有自己的菜单（音乐节六样、午餐点全菜单）与场地抽成价；预订在开站前若干分钟开放、按小厨房每 15 分钟出餐量限额满额变灰、关站或卖完即关闭；车内一台平板跑实时队列（制作中/待取/今日稍后）与 86 售罄板：一键标某食材售罄、所有用到它的菜同步更新，做不了的售罄、能做的注明缺该料再卖，付费加料随食材自动下架，瓶装饮料倒数低量警告；等待时间按平均出餐与前方订单诚实估算或忙时手设，做好短信叫号，扫码免下载、大字阳光下可读。",
+ "scenario": "给餐车做点单页，地址每天变、卖完的东西要立刻从菜单消失时",
+ "source": "同类收集，非原作摘录：Newly 餐车应用解析（站点为单位、签到开定位结束自动关、每站菜单与价格、预订按出餐量限额）与 Curbjoy（86 售罄板一键同步菜单、缺料可做则注明、15 分钟自提时段满额变灰、诚实等待时间，2026-12-19 搜索核对要点后原创改写）；https://newly.app/build/food-truck-app ；https://www.hexand.co/work/curbjoy",
+ "styles": [
+  "餐车",
+  "站点日程",
+  "售罄同步"
+ ],
+ "title": "餐车点单：站点日程+86 售罄板",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ]
+}
+```
+
+#### 撤销代替确认：延迟提交+精确还原 (`detail-undo-over-confirm`)
+
+```json
+{
+ "added_at": "2026-12-19T09:12:00+08:00",
+ "category": "细节优化",
+ "id": "detail-undo-over-confirm",
+ "prompt": "Replace confirmation dialogs with undo for frequent, reversible actions, and keep confirmation only where it earns its interruption. Decide per action with two questions — can it be cleanly reversed, and does it happen often: common and reversible (delete a comment, archive a task, remove a file to trash) applies immediately with no dialog; rare and irreversible (delete a workspace, transfer money) confirms, naming the exact thing and its consequence in the title and a verb-first button like 'Delete 3 invoices', never 'Are you sure?' with OK/Cancel; rare, severe but recoverable for a while does both. Build undo as deferred commit, not rollback: the item leaves the list at once, a toast names what happened ('Invoice archived') with an Undo button for at least five seconds (longer for bulk), and the irreversible write plus side effects — emails, webhooks, payment captures — wait on the server with an expiry until the window closes, so Undo cancels rather than unpicks, and closing the tab cannot strand a half-done action. Undo restores the exact prior state: same position in the list, same selection, same scroll — re-adding the row at the bottom breaks the promise. Keep one undo window at a time: a second action commits the first instead of stacking ambiguous pending undos. Back the toast with a persistent path — trash or history where items can be restored for days — and never hide Undo in an overflow menu; where no recovery exists, say 'This cannot be undone' plainly. The reason to show in the design notes: a confirm dialog on a frequent action trains people to dismiss dialogs unread, which disarms the guard on the actions that genuinely needed one.",
+ "prompt_zh": "用撤销代替确认处理高频可逆操作，确认框只留给值得打断的：按「能否干净还原×是否高频」决策——常见可逆（删评论/归档任务/移入回收站）立即生效不弹窗，罕见不可逆（删工作区/转账）才确认且标题点名对象与后果、按钮用动词短语如「删除 3 张发票」不用「确定吗+确定/取消」，罕见严重但可恢复的两者都做；撤销用延迟提交而非回滚：条目立刻消失、toast 点名发生了什么并带至少 5 秒撤销（批量更长），不可逆写入与副作用（邮件/webhook/扣款）在服务端带过期时间等窗口结束，撤销是取消而非拆解，关标签页也不会留半成品；撤销精确还原原位置/选中/滚动，同一时间只开一个撤销窗口、第二个动作提交第一个，toast 之外还有回收站/历史的持久恢复路径、撤销不藏进溢出菜单，无恢复时明说「此操作无法撤销」。",
+ "scenario": "列表里频繁删除/归档，每次弹确认框用户都闭眼点掉时",
+ "source": "同类收集，非原作摘录：Undo Instead of 'Are You Sure?'（服务端延迟提交、副作用等窗口关闭、持久恢复路径）与 Undo over confirm（立即生效/延迟提交/精确还原/单窗口四件套）及 Wayflyer 设计标准（至少 5 秒、标题点名范围、动词按钮，2026-12-19 搜索核对要点后原创改写）；https://www.lochana.co/blog/undo-reversible-actions ；https://www.product.inc/aiux/undo-over-confirm ；https://design.wayflyer.com/latest/design-guides/reversibility-7dUsBU7U",
+ "styles": [
+  "撤销",
+  "延迟提交",
+  "破坏性操作"
+ ],
+ "title": "撤销代替确认：延迟提交+精确还原",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ]
+}
+```
+
+#### 偏头痛日记：一键计时+无痛日对照 (`mobile-migraine-diary-clear-days`)
+
+```json
+{
+ "added_at": "2026-12-19T09:12:00+08:00",
+ "category": "移动端App",
+ "id": "mobile-migraine-diary-clear-days",
+ "prompt": "Design a migraine diary built for the moment pain begins, not for a form. One huge button starts an attack with the exact time and asks nothing; one tap ends it, with 'started earlier' shortcuts (15 minutes to 2 hours ago) and a live elapsed timer on the lock screen so an attack is never left running by mistake. Everything else is optional, addable any time in any order, during or after: severity on a simple scale (log it several times during one attack to make a pain timeline), where it hurts, aura and symptoms, suspected triggers, medication with dose and time plus a later 'did it help?' check-in, non-drug relief tried (dark room, cold pack) with its own timer kept separate from medication totals. Equally first-class is the clear day: one tap on 'No migraine today', optionally with sleep, stress and foods, because analytics can only compare migraine days against ordinary ones if ordinary days are recorded; a gentle daily reminder can be answered from the notification itself. The month calendar colours each day by worst severity, multi-day attacks show on every day they cover, clear days carry a tick, and tapping an empty past day offers mark-clear or log-attack. Insights stay descriptive, never diagnostic: headache days per month, longest pain-free stretch, which triggers co-occur most, whether medication taken early tends to help more, acute-medication days per month with a calm flag to discuss at the next appointment when use climbs. A date-range PDF report for the doctor holds the summary and every entry. True-black low-light mode for light sensitivity, huge targets usable with eyes half closed, no account, data on device with export. State plainly in the app: a diary, not a medical device; it does not diagnose or treat.",
+ "prompt_zh": "偏头痛日记为发作当下设计：一颗大按钮一键开始计时什么都不问、一键结束，带「其实更早开始」快捷与锁屏计时防忘关；其余全可选、发作中或事后任意顺序补（疼痛程度可多次记成时间线、部位、先兆症状、疑似诱因、用药剂量时间与事后「有效吗」回访、非药物缓解单独计时不混入用药统计）；「今天无偏头痛」同样一等公民一键记录（可选睡眠/压力/饮食），因为只有记了普通日子才能对照诱因，每日提醒可直接在通知上回答；月历按当日最重程度着色、跨天发作每天都显示、无痛日打勾，点空白过去日可补记；洞察只做描述不做诊断（每月头痛天数、最长无痛间隔、常共现诱因、早用药是否更有效、每月急性用药天数偏高时平静提示下次就诊时谈），可导出日期范围 PDF 给医生；真黑低光模式护畏光、大目标半闭眼可用、无账号数据在本地可导出，屏上明示这是日记不是医疗器械、不诊断不治疗。",
+ "scenario": "给偏头痛患者做记录 App，发作当下没力气填表、事后又想看清诱因时",
+ "source": "同类收集，非原作摘录：Megrim 开源偏头痛日记（无痛日对照分析、本地存储导出、发作计时与误触丢弃）与 Migraine Diary 功能页（一键开始不提问、更早开始快捷、通知上回答无痛日、医生 PDF 报告）及 Migraine Pal（真黑低光模式、疼痛时间线、非药物缓解与用药统计隔离，2026-12-19 搜索核对要点后原创改写）；https://github.com/smaegley/megrim ；https://migrainediaryapp.com/features/",
+ "styles": [
+  "偏头痛",
+  "发作日记",
+  "诱因对照"
+ ],
+ "title": "偏头痛日记：一键计时+无痛日对照",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ]
+}
+```
+
+## 2026-12-20 · 公开渠道收集（同类收集）
+
+来源：公开渠道页面搜索核对要点后原创改写，标注同类收集非原作摘录；已与正式库及待验证区去重。
+
+#### 公共图书馆：跨馆预约+取书窗口 (`mobile-library-hold-pickup`)
+
+```json
+{
+ "id": "mobile-library-hold-pickup",
+ "title": "公共图书馆：跨馆预约+取书窗口",
+ "category": "移动端App",
+ "styles": [
+  "图书馆",
+  "预约取书",
+  "借阅"
+ ],
+ "scenario": "做城市公共图书馆 App，读者想跨馆找书、预约到常去分馆取时",
+ "prompt": "Design a city public library app built around holds, not browsing. Search the catalogue across all branches and show live availability in plain words per copy: 'on shelf at Central', '2 holds ahead of you at Northgate', 'due back 3 Jan'. Placing a hold asks one thing — which branch to pick up at — then shows your place in line and an honest estimate that updates as copies move; when the book arrives, a notification starts a clear 7-day pickup window with the shelf location and a countdown, and one tap extends it once or releases it for the next reader. The home screen leads with what needs action: ready-to-pick-up holds, loans due in 3 days and 1 day with one-tap renewal (and a plain reason when renewal is blocked by a hold queue), then the digital library card with barcode for the self-service shelf. Accessibility is a feature, not a setting: large text, screen-reader labels on every status, statuses never by colour alone. Calm civic look: warm paper ground, ink text, one deep green accent, tabular numerals for dates and queue positions.",
+ "prompt_zh": "公共图书馆 App 以预约为核心：跨馆搜索逐本显示大白话状态（在架/前面几人排队/预计归还日），预约只问取书分馆、显示排队位置与会更新的预计时间，到馆通知开启 7 天取书窗口带架位与倒计时、可延一次或释放给下一位；首页先放待取与临期借阅（一键续借、被预约挡住时明说原因），再放带条码的电子借书证，大字与读屏标签齐全、状态不只靠颜色。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-20T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：Crux 城市公共图书馆 App 案例（跨馆预约到选定分馆、7 天取书窗口、到期前 3 天/1 天提醒一键续借、电子借书证条码）与 Figr 图书馆预约取书队列模板（预约通知/取书窗口/过期预约，2026-12-20 搜索核对要点后原创改写）；https://crux-kappa-three.vercel.app/problems/case/pm/city-library-app/ ；https://figr.design/templates/library-hold-pickup-queue"
+}
+```
+
+#### 种子台账：发芽率+存放衰减 (`saas-seed-germination-ledger`)
+
+```json
+{
+ "id": "saas-seed-germination-ledger",
+ "title": "种子台账：发芽率+存放衰减",
+ "category": "SaaS后台",
+ "styles": [
+  "种子库存",
+  "发芽测试",
+  "台账"
+ ],
+ "scenario": "给留种园丁/社区种子库做库存，关心老种子还剩多少发芽率时",
+ "prompt": "Design a seed ledger for people who save their own seed, organised around two questions: how old is it, and does it still sprout? Each seed lot is one row: crop, variety, harvest/packed year, source, storage place (jar, tin, fridge, freezer), unit in the owner's own word (packets, grams, ounces) and on-hand amount that updates itself — Added raises it, Sown lowers it, Counted resets it to what was actually found, with the full log kept in order. Germination tests are first-class: log seeds placed vs sprouted, show the rate and test date on the lot, chart each lot's tests over years, and flag packets two or more seasons old as 'time for a germination test' and lots expiring this season as 'sow first'. A dashboard strip shows low/out stock feeding a shopping list grouped by source, what was sown in the last 60 days, and which storage method loses germination slowest by crop, ranked from the owner's own retests. Blank germination is fine and never an error. Earthy ledger look: cream ground, ink-green text, hairline rules, tabular numerals, status as a word beside its dot.",
+ "prompt_zh": "种子台账围绕两个问题：多老了、还发芽吗。每批种子一行（作物/品种/年份/来源/存放处/自有单位/在手量，Added 增、Sown 减、Counted 按实盘重置且全程留日志）；发芽测试一等公民（放几粒出几粒、发芽率与日期上行、逐年曲线），两季以上标「该测发芽了」、本季到期标「先播」；看板有低库存购物清单（按来源分组）、近 60 天播种、按自有复测排的存放方式衰减排名，发芽率留空不报错。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-20T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：garden.gg 库存（发芽测试记录、播种自动扣减、临期与待测提醒）与 Seed Ledger（Added/Sown/Counted 台账、种子年份+发芽率并列、按来源购物清单，2026-12-20 搜索核对要点后原创改写）；https://garden.gg/features/inventory/ ；https://ledgerlightco.com/a-seed-box-you-can-trust-how-the-seed-ledger-works/"
+}
+```
+
+#### 社区冰箱：临期先行+认领状态机 (`mobile-community-fridge-expiry`)
+
+```json
+{
+ "id": "mobile-community-fridge-expiry",
+ "title": "社区冰箱：临期先行+认领状态机",
+ "category": "移动端App",
+ "styles": [
+  "社区冰箱",
+  "临期",
+  "食物分享"
+ ],
+ "scenario": "做社区冰箱/食物分享 App，志愿者在户外强光下快速认领临期食物时",
+ "prompt": "Design a community fridge app for perishable inventory that decays by the hour. Every listing card leads with three urgent facts as icon-plus-text badges, never colour alone: remaining quantity, shelf life left ('eat within 6 hours', not a raw date), and storage temperature (refrigerated / frozen / shelf). Cards move through four states — Available, Claimed, In transit, Completed — and inside the final 60 minutes the border switches to a high-contrast warm warning and the copy changes from quantity to a pickup-deadline countdown. Expiring-soon items lead the home screen, larger than the rest; a most-wasted watchlist shows what got thrown out most last month so donors stop over-supplying it. Claiming is one thumb: 56px full-width buttons in a bottom bar, bottom sheets over top navigation, sunlight-readable contrast above 14:1, and photo verification at drop-off (one reference photo of box placement, QR or single-tap sign-off on receipt). Volunteers get collection checkpoints with the donor photo pinned to the header. Civic utility look: white and slate surfaces, near-black text, one warm action colour, no pastel decoration.",
+ "prompt_zh": "社区冰箱 App 处理按小时衰减的库存：每张卡先给三件急事（剩余量/「6 小时内吃掉」式剩余保质期/冷藏冷冻常温，图标+文字徽章不只靠颜色），状态机 Available→Claimed→In transit→Completed，最后 60 分钟边框转高对比暖色警告、文案变取货倒计时；临期食物在首页置顶放大，另有上月最浪费榜单劝捐赠者别过量；认领单手完成（56px 全宽底栏按钮、底部抽屉、强光下 14:1 对比），投放拍照核验、收货 QR/一键签收。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-20T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：Foosh 食物分享 UI 架构（四态状态机、最后 60 分钟警告、图标+文字徽章、56px 按钮与强光对比）与 FridgePrint 原型（临期红区、最浪费榜单、「expires in X days」表述，2026-12-20 搜索核对要点后原创改写）；https://dpopstudio.co/blog/foosh-food-sharing-mobile-app-ui-architecture ；https://github-wiki-see.page/m/anisa9/foodwaste-project/wiki/High-Fidelity-Prototype"
+}
+```
+
+#### 维修咖啡馆：接单队列+配件预留 (`saas-repair-cafe-intake`)
+
+```json
+{
+ "id": "saas-repair-cafe-intake",
+ "title": "维修咖啡馆：接单队列+配件预留",
+ "category": "SaaS后台",
+ "styles": [
+  "维修接单",
+  "队列",
+  "配件"
+ ],
+ "scenario": "给社区维修咖啡馆/修理铺做接单台，物品从进门到取走不能丢单时",
+ "prompt": "Design an intake board for a community repair cafe where every item follows one visible path: Intake → Diagnose → Approve → Parts → Repair → Pickup, with invalid jumps rejected and a plain reason shown. Intake captures owner, item, fault description, condition photos, what came with it (cable, case, charger) and a signed drop-off slip with a ticket number like RC-2026-0142 that is printed as a QR label for the item; scanning the label anywhere jumps straight to the ticket. Diagnosis adds technician notes and a quote built from parts plus labour lines, never a guessed total; when the owner approves, linked parts are reserved from shelf stock or marked short/on-order with an expected date, and the ticket waits in a visible 'waiting parts' column instead of disappearing. Role views keep it calm: front desk sees intake and pickups, fixers see only their bench queue, the organiser sees overdue and uncollected items. Owner updates go out at diagnosis, approval and ready-for-pickup. Warm workshop look: off-white surfaces, deep navy structure, one electric accent, monospace tabular ticket numbers.",
+ "prompt_zh": "维修咖啡馆接单板：每件物品走一条可见路径 Intake→Diagnose→Approve→Parts→Repair→Pickup，非法跳转拒绝并明说原因；接单记主人/物品/故障/现状照片/附带物，签收单带 RC-2026-0142 式单号并打印 QR 标签贴物品、扫码直达工单；诊断报价由配件+人工逐行构成不猜总价，批准后配件从货架预留或标缺货/在途带预计日期、工单进可见的「等配件」列；前台/维修者/组织者各看自己的队列，诊断、批准、待取三节点通知主人。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-20T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：MendBee 维修中心（Intake→Diagnose→Parts→Repair→Pickup 五段路径、工单全上下文）与 Worksuite Service & Repair 文档（接单签收、批准后配件预留/缺货、等配件状态，2026-12-20 搜索核对要点后原创改写）；https://www.mendbee.com/ ；https://worksuite.lk/docs/user/service-and-repair/"
 }
 ```

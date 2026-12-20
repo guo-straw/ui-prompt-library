@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-20",
  "categories": [
   "AI产品",
   "SaaS后台",
@@ -4475,6 +4475,121 @@
     "method": "按提示词程序逐帧渲染效果图与动效 GIF 并目检+帧差核对（无来源视频，旧法生成验证）",
     "result": "pass",
     "note": "深色胶囊导航：天蓝滑块依次滑过 Home/Products/Pricing/About 并贴合各项目宽度、文字切换为深色反差，末段滑回当前页 Home，带轻微过冲；帧差核对有真实变化。"
+   }
+  },
+  {
+   "id": "ml-step-progress",
+   "title": "Motion Library：步骤进度条 Step Progress",
+   "category": "细节优化",
+   "styles": [
+    "步骤指示",
+    "多步骤表单",
+    "进度线"
+   ],
+   "scenario": "多步骤表单（注册/结账）上方需要步骤指示时",
+   "prompt": "多步驟表單（例如註冊或結帳）上方的步驟指示：一排圓形步驟編號以一條線連接，已完成的步驟圓點填滿並以回彈出現勾勾，目前這一步外圈亮起並略為放大，未到的步驟維持淡色；連接線的填滿長度跟著步驟平滑延伸；下方有「上一步／下一步」按鈕。（CSS：連接線內層 transform:scaleX(目前索引 / (總數 − 1))，transition 0.5 秒；步驟以 .done / .on class 切換樣式，勾勾用 scale 0 → 1 的 keyframes）",
+   "prompt_zh": "步骤进度条：圆形步骤编号以连线连接，已完成填满并回弹出现勾勾、当前步外圈亮起略放大、未到步骤淡色，连接线填满长度随步骤平滑延伸，配上一步/下一步按钮。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-28T08:05:00+08:00",
+   "source": "Motion Library No.309 步驟進度條 Step Progress（https://kittenjam-motion-library.vercel.app/fx/309/，2026-11-28 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-step-progress.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-step-progress.gif",
+   "verified": {
+    "date": "2026-12-20",
+    "method": "按提示词程序逐帧渲染效果图与动效 GIF 并目检+帧差核对（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "四步结账：已完成圆点填满并回弹勾勾、当前步外圈亮起放大、未到步淡色，连接线填满随步骤平滑延伸，配 Back/Next；GIF 帧差核对有真实变化。"
+   }
+  },
+  {
+   "id": "ml-toast-stack",
+   "title": "Motion Library：通知堆叠 Toast Stack",
+   "category": "细节优化",
+   "styles": [
+    "通知堆叠",
+    "Toast",
+    "进退场"
+   ],
+   "scenario": "操作完成需要右下角弹出可堆叠的通知时",
+   "prompt": "操作完成時，畫面右下角彈出一則通知（左邊打勾圓形圖示、中間訊息、右邊「剛剛」時間），從下方帶一點縮放彈性地進場；新通知會疊在下面，舊的往上推；最多同時顯示 3 則，每則約 3.4 秒後往右滑出淡掉，其餘通知平滑補位。（CSS + JS：通知外層用 display:grid + grid-template-rows 1fr→0fr 做高度收合，讓補位平滑；進場用 keyframes translateY + scale；離場加 .out class 後再移除元素）",
+   "prompt_zh": "通知堆叠：右下角弹出通知（勾选图标+讯息+时间），带缩放弹性进场、新通知叠在下面旧的往上推，最多 3 则、约 3.4 秒后右滑淡出、其余平滑补位。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-28T08:05:00+08:00",
+   "source": "Motion Library No.118 通知堆疊 Toast Stack（https://kittenjam-motion-library.vercel.app/fx/118/，2026-11-28 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-toast-stack.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-toast-stack.gif",
+   "verified": {
+    "date": "2026-12-20",
+    "method": "按提示词程序逐帧渲染效果图与动效 GIF 并目检+帧差核对（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "右下角三则通知依次带弹性进场堆叠（新通知在下、旧的被推上），勾选图标+讯息+just now，首则末段右滑淡出；GIF 帧差核对有真实变化。"
+   }
+  },
+  {
+   "id": "ml-slide-to-confirm",
+   "title": "Motion Library：滑动确认 Slide to Confirm",
+   "category": "细节优化",
+   "styles": [
+    "滑动确认",
+    "拖曳手势",
+    "确认操作"
+   ],
+   "scenario": "支付/删除等高风险操作需要滑动确认防误触时",
+   "prompt": "膠囊形滑軌，左側是一顆圓形把手（內有向右箭頭），中間的提示文字有一道光從左往右掃過；使用者拖曳把手時，把手經過的軌道被填滿、提示文字逐漸淡出；拖到接近最右側放開才算確認，軌道整個填滿、文字變成「完成 ✓」；未拖到底放開時把手帶彈性彈回起點。（GSAP Draggable type:\"x\"、bounds 限制在軌道內，onDrag 更新填滿寬度，onRelease 判斷是否超過 85%；流光用 background-clip:text 加移動的漸層）",
+   "prompt_zh": "滑动确认：胶囊滑轨+圆形把手，拖曳时轨道填满、提示文字淡出，拖到 85% 以上放开才确认、文字变“完成 ✓”，未拖到底弹性弹回起点。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-28T08:05:00+08:00",
+   "source": "Motion Library No.234 滑動確認 Slide to Confirm（https://kittenjam-motion-library.vercel.app/fx/234/，2026-11-28 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-slide-to-confirm.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-slide-to-confirm.gif",
+   "verified": {
+    "date": "2026-12-20",
+    "method": "按提示词程序逐帧渲染效果图与动效 GIF 并目检+帧差核对（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "胶囊滑轨圆形把手：先拖到约 55% 松手弹性弹回，再拖满轨道填满、流光扫过提示文字、末态变 Done ✓；GIF 帧差核对有真实变化。"
+   }
+  },
+  {
+   "id": "saas-billing-subscription",
+   "title": "SaaS 账单与订阅管理页",
+   "category": "SaaS后台",
+   "styles": [
+    "企业级",
+    "表格密集",
+    "浅色"
+   ],
+   "scenario": "B2B SaaS 产品内「设置 → 账单/订阅」页：看当前套餐、用量、付款方式与发票记录",
+   "prompt": "Design a billing and subscription settings page for a B2B SaaS product (React + shadcn/ui, Stripe as payment provider): a current-plan card showing plan name, renewal date, seat count (e.g. using 8 of 10 seats) and a clear cancel/downgrade path; a usage meter showing consumption vs plan limit with an at-risk warning state when usage passes 80%; a plan comparison table for Starter / Pro / Business / Enterprise with upgrade CTAs and a proration note; a payment-methods section to add, set default and remove cards, with a card-expiry warning; a billing-history table with status badges (paid / pending / failed) and downloadable invoices, plus a tax ID field for EU VAT reverse charge. Include loading, empty and failed-payment states; mobile-responsive and keyboard accessible. Calm enterprise look: light neutral canvas, one indigo accent, hairline separators, tabular numerals for all amounts, 8px spacing grid.",
+   "prompt_zh": "SaaS 账单订阅页：当前套餐卡片（续费日/席位数/降级路径）+ 用量表（超 80% 告警）+ 四档套餐对比表 + 付款方式管理（过期提醒）+ 发票记录表（状态徽章/可下载），含加载、空态与支付失败态。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-28T09:15:00+08:00",
+   "source": "同类收集，非原作摘录。参考：mejba.me《Claude/ChatGPT Prompt to Build a SaaS Billing & Subscription Settings Screen》（https://www.mejba.me/prompts/saas-ui-billing-subscription-settings，2026-11-28 搜索结果页见其提示词要点）与 open-design.ai 订阅计费提示词页；按统一格式改写，未逐字摘录。",
+   "preview_img": "previews/saas-billing-subscription.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-20",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "账单页：当前套餐卡（续费日/8 of 10 席位/升级与降级取消路径）、用量 84% 橙色近限告警、发票表 Paid/Failed 徽章+下载、VAT ID 与默认卡过期信息同屏；瑕疵四档套餐对比表与加载/空态未同屏。"
    }
   }
  ]

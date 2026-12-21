@@ -808,105 +808,9 @@
 
 来源：Motion Library 详情页点「複製 AI 提示詞」取原文（原文繁体中文照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）。与正式库 81 条 + 待验证区 106 条逐一去重：弹出视窗与待验证区 saas-modal-dialog-system（弹窗系统：三种尺寸底座+确认框+焦点/关闭/未保存规则）角度不同（前者是单弹窗开合动效，后者是全应用弹窗系统规范）保留；其余 4 条无同场景同风格条目。5 条均为动效类、无来源视频，按旧法生成验证；本轮验证额度已用满，5 条留待后续轮次。added_at 统一记本轮时间 2026-11-29T08:05:00+08:00。
 
-#### Motion Library：开关切换 Toggle Switch (`ml-toggle-switch`)
 
-```json
-{
-  "id": "ml-toggle-switch",
-  "title": "Motion Library：开关切换 Toggle Switch",
-  "category": "细节优化",
-  "styles": [
-    "开关",
-    "微交互",
-    "动效"
-  ],
-  "scenario": "App 设置页/表单里的开关控件，需要带弹性的开合动效时",
-  "prompt": "App 設定頁的開關：點擊時圓鈕從一側滑到另一側，滑動過程中圓鈕會先橫向拉長再縮回（像有彈性的果凍），抵達時略微過衝後定位；軌道同時切換成開啟狀態的強調色，關閉時回到低對比的狀態。約 0.35 秒。（CSS：button role=\"switch\"，圓鈕用 left 的 transition 搭配 cubic-bezier(.5,1.4,.5,1) 做過衝，另用 keyframes 在 50% 時加寬；記得更新 aria-checked）",
-  "prompt_zh": "开关切换：果冻弹性圆钮滑过轨道、过冲定位，轨道同步切强调色，约 0.35 秒。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-29T08:05:00+08:00",
-  "source": "Motion Library No.141 開關切換 Toggle Switch（https://kittenjam-motion-library.vercel.app/fx/141/，2026-11-29 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
 
-#### Motion Library：弹出视窗 Modal Dialog (`ml-modal-dialog`)
 
-```json
-{
-  "id": "ml-modal-dialog",
-  "title": "Motion Library：弹出视窗 Modal Dialog",
-  "category": "细节优化",
-  "styles": [
-    "弹窗",
-    "动效",
-    "弹性"
-  ],
-  "scenario": "需要带弹性开合动效的确认/编辑弹窗时",
-  "prompt": "點擊按鈕後，背景加上一層半透明遮罩並輕微模糊（約 0.35 秒淡入），對話框從 90% 大小、略低於中心的位置以帶一點過衝的彈性浮到正中央，內容包含標題、說明與取消／確定兩顆按鈕；點擊遮罩或任一按鈕時，對話框淡出縮回、遮罩淡出。（CSS：開關一個 open class；遮罩 opacity + backdrop-filter:blur；對話框 transform:translate(-50%,-40%) scale(.9) → translate(-50%,-50%) scale(1)，transition cubic-bezier(.3,1.4,.5,1)；記得處理焦點與 Esc 鍵關閉）",
-  "prompt_zh": "弹出视窗：遮罩淡入+轻微模糊，对话框从 90% 带过冲弹性浮到正中，点遮罩或按钮淡出缩回。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-29T08:05:00+08:00",
-  "source": "Motion Library No.205 彈出視窗 Modal Dialog（https://kittenjam-motion-library.vercel.app/fx/205/，2026-11-29 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
-
-#### Motion Library：分页标签切换 Directional Tabs (`ml-directional-tabs`)
-
-```json
-{
-  "id": "ml-directional-tabs",
-  "title": "Motion Library：分页标签切换 Directional Tabs",
-  "category": "细节优化",
-  "styles": [
-    "分页标签",
-    "方向感",
-    "动效"
-  ],
-  "scenario": "多页签内容区切换，需要用滑动方向表达前后顺序时",
-  "prompt": "一組分頁標籤，點選其他分頁時，標籤下方的底線指示器平滑滑到新標籤並調整成它的寬度；內容區依切換方向滑動——往右邊的分頁切時，舊內容往左滑出淡出、新內容從右側滑入淡入，往左切則相反，讓使用者感受到分頁的前後順序。約 0.45 秒。（GSAP：比較新舊索引決定方向 d，舊內容 xPercent → -30×d 並淡出後移除，新內容從 xPercent 30×d 進來；指示器用 offsetLeft / offsetWidth 設定 transform 與 width）",
-  "prompt_zh": "分页标签切换：底线指示器平滑滑到新标签并适配宽度，内容按切换方向滑入滑出，约 0.45 秒。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-29T08:05:00+08:00",
-  "source": "Motion Library No.207 分頁標籤切換 Directional Tabs（https://kittenjam-motion-library.vercel.app/fx/207/，2026-11-29 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
-
-#### Motion Library：手风琴问答 Accordion FAQ (`ml-accordion-faq`)
-
-```json
-{
-  "id": "ml-accordion-faq",
-  "title": "Motion Library：手风琴问答 Accordion FAQ",
-  "category": "细节优化",
-  "styles": [
-    "手风琴",
-    "问答",
-    "展开收起"
-  ],
-  "scenario": "常见问题列表，一次只展开一题时",
-  "prompt": "常見問題列表，每題右側有一個加號；點開某一題時，答案區的高度從 0 平滑展開到內容高度（不是瞬間跳出），加號同時旋轉 135 度變成叉叉，其他已展開的題目同步收起，一次只開一題。約 0.45 秒、緩入緩出。（CSS：答案外層 display:grid + grid-template-rows:0fr → 1fr 的 transition，內層 overflow:hidden；加號用兩條線組成並 rotate；也可用 details/summary 搭配 JS）",
-  "prompt_zh": "手风琴问答：答案区高度从 0 平滑展开，加号旋 135° 变叉叉，一次只开一题，约 0.45 秒缓入缓出。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-29T08:05:00+08:00",
-  "source": "Motion Library No.206 手風琴問答 Accordion FAQ（https://kittenjam-motion-library.vercel.app/fx/206/，2026-11-29 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
 
 #### Motion Library：几何载入动画 Geometric Loader (`ml-geometric-loader`)
 
@@ -6238,5 +6142,238 @@
  ],
  "added_at": "2026-12-20T08:10:00+08:00",
  "source": "同类收集，非原作摘录：MendBee 维修中心（Intake→Diagnose→Parts→Repair→Pickup 五段路径、工单全上下文）与 Worksuite Service & Repair 文档（接单签收、批准后配件预留/缺货、等配件状态，2026-12-20 搜索核对要点后原创改写）；https://www.mendbee.com/ ；https://worksuite.lk/docs/user/service-and-repair/"
+}
+```
+
+## 2026-12-20 · 公开渠道收集（同类收集，第二轮）
+
+来源：公开渠道页面搜索核对要点后原创改写，标注同类收集非原作摘录；已与正式库及待验证区去重。
+
+#### 离线同步：本地已存≠已同步+冲突对照 (`detail-offline-sync-conflict`)
+
+```json
+{
+ "id": "detail-offline-sync-conflict",
+ "title": "离线同步：本地已存≠已同步+冲突对照",
+ "category": "细节优化",
+ "styles": [
+  "离线优先",
+  "同步状态",
+  "冲突解决"
+ ],
+ "scenario": "给离线优先 App/后台做同步状态界面，用户断网编辑、重连后与服务器版本冲突时",
+ "prompt": "Design the sync-status layer for an offline-first app where 'saved on this device' and 'synced to the server' are never the same word. A persistent status pill cycles through five labelled states with icon plus text, never colour alone: Synced (with last-synced time), Offline — 3 changes saved on this device, Syncing 2 of 5, Waiting to retry (with next retry time and a Retry now button), and Conflict needs review. Tapping the pill opens a queue sheet listing every pending change in order — what changed, when, on which record — each with its own state, so a single failed item never blocks or hides the rest. When the same record was edited offline and on the server, show a conflict review screen: field-by-field rows with 'Your offline version (Tue 14:02, this phone)' and 'Server version (Tue 15:40, web)' side by side, differing fields highlighted, identical fields collapsed; let the user pick per field or take one whole side, preview the merged result before confirming, and keep the losing version in history with an Undo. Never show a success check until the queue is actually empty, never auto-resolve high-stakes fields (amounts, statuses) by last-write-wins, and say plainly when a change was rejected by the server and why, with the local copy preserved. Calm utility look: light neutral canvas, graphite text, one cobalt accent, hairline separators, tabular numerals for counts and times.",
+ "prompt_zh": "离线同步状态层：状态药丸五态带图标+文字（已同步含时间/离线已存本机几条/同步中几分之几/等待重试含下次时间/冲突待处理），点开是逐条待同步队列；冲突时逐字段左右对照本机版与服务器版（标时间与设备）、可逐字段选或整侧取、合并前预览、落选版进历史可撤销；队列没空绝不打成功勾，高风险字段不许时间戳自动覆盖，被服务器拒绝要明说原因且保留本地副本。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-20T09:20:00+08:00",
+ "source": "同类收集，非原作摘录：OpenDesign 离线与同步状态提示词（区分本地已存与已同步、冲突双版本对照、队列未清不报成功）与 mejba.me 离线同步冲突解决提示词（逐条 sync_status、手动并排合并、重试退避，2026-12-20 搜索核对要点后原创改写）；https://open-design.ai/prompts/offline-sync-status/ ；https://www.mejba.me/prompts/mobile-offline-sync-conflict-resolution"
+}
+```
+
+#### 文本截断：省略号位置+全文可达 (`detail-text-truncation-overflow`)
+
+```json
+{
+ "id": "detail-text-truncation-overflow",
+ "title": "文本截断：省略号位置+全文可达",
+ "category": "细节优化",
+ "styles": [
+  "文本溢出",
+  "省略号",
+  "无障碍"
+ ],
+ "scenario": "做数据表格/卡片列表/导航，长名称、文件路径、ID 与多语言文案经常撑爆容器时",
+ "prompt": "Design a text-overflow system for a data-dense product and show it working on a table, a card list and a sidebar at once. Pick the strategy by content type, not by habit: body prose always wraps; short single-line values (names, labels, table cells) truncate with a single ellipsis character; long prose collapses to three lines with a Show more / Show less toggle that expands in place; code, hashes and wide tables scroll inside their own bounded region so the page body never scrolls sideways. Truncate at the end by default, but truncate in the middle when the tail is the identifying part — file paths and IDs keep at least the last segment visible, e.g. '…/reports/2026-Q1.pdf', and account numbers keep 4-6 characters at both ends. Every truncated value must be recoverable without a mouse: tooltip on hover AND keyboard focus, full text still in the accessible name for screen readers, double-click selects the whole string for copying, and the tooltip appears only when the text is actually clipped, showing the value itself with no extra explanation. Front-load the distinguishing words so the visible part still identifies the row, reserve fixed width for status/count/date columns so they never truncate, and prove it with stress content: a 60-character German compound label, an unbroken URL, and a translated UI 40% longer than English. Clean system look: white surfaces, ink text, one indigo accent, hairline row separators, 8px spacing grid.",
+ "prompt_zh": "文本溢出系统按内容类型选策略：正文永远换行、短标签尾部省略号、长文三行折叠展开、代码/宽表在自身区域内横滚；路径与 ID 用中间截断保留尾部识别段、账号两端各留 4-6 字符；被截断的值必须键盘可达（hover+focus 出 tooltip、读屏读全文、双击复制整串），tooltip 只在真被裁剪时出现且只显示值本身；用 60 字德语长词、无断点 URL、长 40% 的译文做压力测试同屏展示。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-20T09:20:00+08:00",
+ "source": "同类收集，非原作摘录：Clumio 设计系统 Overflow（前/中/尾三种截断、账号中间截断两端留 4-6 字符、双击复制整串）与 KDS 内容溢出模式（按内容类型选策略、全文键盘可达、译文长 30% 容忍，2026-12-20 搜索核对要点后原创改写）；https://design.clumio.com/84879e905/p/50073c-overflow/b/059ebb ；https://kds.stg.koder.dev/en-US/patterns/patterns-content-overflow.html"
+}
+```
+
+#### 业余电台日志：单条录入+通联前查重 (`mobile-ham-radio-logbook`)
+
+```json
+{
+ "id": "mobile-ham-radio-logbook",
+ "title": "业余电台日志：单条录入+通联前查重",
+ "category": "移动端App",
+ "styles": [
+  "业余电台",
+  "通联日志",
+  "户外操作"
+ ],
+ "scenario": "给业余无线电爱好者做手机日志 App，在野外/比赛现场要秒记一次通联（QSO）时",
+ "prompt": "Design a ham radio logbook app built for logging a contact in under five seconds, outdoors, possibly with gloves. The home screen is one single-strip entry form: callsign first and largest, then RST sent/received with sensible defaults per mode, band and mode as chunky segmented chips that follow the radio if connected, UTC time auto-filled and always shown next to local time so nobody logs the wrong day. As the callsign is typed, a worked-before panel answers instantly: entity and flag, name/QTH/grid if known, and a band-by-mode matrix showing worked vs confirmed, with a clear 'dupe on 20m SSB today' warning in contests instead of silently accepting it. One big Log button, then the form clears except band/mode and focus returns to callsign. Below, recent QSOs as a dense mono list; each contact shows per-service sync state in words (sent to LoTW / confirmed on QRZ / not sent yet) because a confirmation only counts from the service that gave it. Profiles for POTA/SOTA/contest bring their extra fields (park reference, exchange) to the top and count progress toward a valid activation. Dark, night-friendly theme with a true-black option, huge touch targets, tabular mono numerals, one amber accent; everything works offline and exports ADIF.",
+ "prompt_zh": "业余电台日志 App 为野外五秒记一次通联而设计：首页一条录入带（呼号最大、RST 按模式给默认值、波段/模式大分段块、UTC 与本地时间并排防记错日），输入呼号即出通联前查重面板（实体国旗、姓名/QTH/网格、波段×模式已通/已确认矩阵，比赛重复通联明警告）；大 Log 按钮后只清呼号保留波段模式；近期通联等宽密排、每个同步服务单独标状态（确认只认给确认的那个服务），POTA/SOTA/比赛档案把专属字段顶上来并计激活进度，真黑夜间主题、离线可用、导出 ADIF。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-20T09:20:00+08:00",
+ "source": "同类收集，非原作摘录：OpsLog（单条录入带、worked-before 波段/模式矩阵、呼号查询自动填 QTH/网格）与 Ham Logging App（各服务单独确认状态、POTA/SOTA/比赛档案字段置顶、ADIF 导入导出，2026-12-20 搜索核对要点后原创改写）；https://github.com/GregTroar/OpsLog ；https://apps.apple.com/st/app/ham-logging/id6772468054"
+}
+```
+
+#### 天文台夜班排期：暗夜窗口+目标可见性 (`saas-observatory-night-scheduler`)
+
+```json
+{
+ "id": "saas-observatory-night-scheduler",
+ "title": "天文台夜班排期：暗夜窗口+目标可见性",
+ "category": "SaaS后台",
+ "styles": [
+  "天文台",
+  "排期",
+  "暗夜窗口"
+ ],
+ "scenario": "给天文俱乐部/共享望远镜做预约排期，成员抢的是整夜暗空而不是钟点时段时",
+ "prompt": "Design a shared-telescope scheduling console for an astronomy club where members book nights, not clock slots. The calendar's unit is the observing night, labelled by its starting date even when it runs past midnight, and each night cell shows its real astronomical-dark window (dusk to dawn computed for the site), moon phase and illumination, and a cloud outlook — a night with a full moon and two hours of darkness must look different from a long dark one before anyone clicks. Booking enforces club rules automatically and says so in plain words: per-member quota, minimum notice, booking horizon, optional approval queue showing each member's usage at a glance. Inside a night, a target planner plots altitude curves over the dark window for the member's target list, shading where each target is actually observable after airmass, moon-distance and telescope altitude/hour-angle limits, and warns when a target never clears the limits that night instead of letting it fail at 2 a.m. Connection details (VPN, app password, bridge URL) stay hidden until 15 minutes before the slot starts, then reveal only to the booked member; clouded-out nights release automatically with the quota refunded. Next morning, captured frames land in the member's own library with a night report. Deep-night look: near-black indigo ground, star-white text, one warm amber accent for the booked night, mono tabular times always paired UTC and local.",
+ "prompt_zh": "共享望远镜排期台以「夜」为单位（按起始日期标、跨午夜不拆），每格显示真实天文暗夜窗口、月相照度与云量展望，满月短夜和长暗夜一眼可分；预订自动执行俱乐部规则并大白话说明（配额/最少提前/可订范围/审批队列含成员用量）；夜内目标规划把高度曲线画在暗夜窗口上、按气团/月距/望远镜高度角限位阴影标出真能观测的时段，整夜够不着的目标提前警告；连接信息开场前 15 分钟才对预订者揭示，阴天夜自动释放并退配额，次晨成片进成员自己的库带夜报。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-20T09:20:00+08:00",
+ "source": "同类收集，非原作摘录：Astryx Scope Time（按天文暗夜窗口订整夜、月相云量日历、配额审批、开场前 15 分钟揭示连接信息、阴天自动释放）与 Visplot（目标高度曲线对气团/月距/望远镜限位求可观测窗口，2026-12-20 搜索核对要点后原创改写）；https://www.astryx.space/clubs/ ；https://arxiv.org/pdf/2604.14151"
+}
+```
+
+#### Solarpunk 落地页：叶绿日光金+有机曲线 (`landing-solarpunk`)
+
+```json
+{
+ "id": "landing-solarpunk",
+ "title": "Solarpunk 落地页：叶绿日光金+有机曲线",
+ "category": "落地页官网",
+ "styles": [
+  "Solarpunk",
+  "生态未来",
+  "有机曲线"
+ ],
+ "scenario": "给气候/新能源/社区花园类产品做落地页，要乐观的绿色未来感而不是末日警告时",
+ "prompt": "Design a landing page for a community solar-and-garden platform in a solarpunk style: an optimistic green future where technology and plants grow together, the deliberate opposite of cyberpunk. Warm cream ground (#FFF9ED) with a soft cream-to-pale-green gradient and a radial sunlight glow from the top corner; deep canopy green (#1E5631) for headings and body-size links, leaf green (#4C9A2A) reserved for large fills and display type, sun gold (#F4C430) for badges and the primary CTA always carrying dark green text, never white. Typography: Fraunces soft serif for headlines, Nunito rounded sans for body at 1.7 line-height. Shapes are organic, not rectangular: cards and image masks use asymmetric leaf radii (border-radius: 70% 30% 60% 40% / 40% 60% 30% 70%) in moderation, section dividers are flowing art-nouveau vine lines, and botanical illustration grows through the layout — leaves on card corners, stems as timeline rails — never pasted on as clip art. Shadows are tinted green, never grey. Hero: headline, one gold CTA, and a greenhouse-glass illustration panel with solar panels among tomato vines; below, three benefit cards, a live 'this week in the garden' strip with kWh generated and kilograms harvested in tabular numerals, member stories, and a join section. Refuse black grounds, sharp corners, neon and dystopia; keep body text contrast at least 4.5:1 despite the sunny palette.",
+ "prompt_zh": "Solarpunk 落地页：暖奶油底+奶油到浅绿渐变+角落日光晕，深冠层绿管标题与正文链接、叶绿只用于大面积填充与展示字、日光金做徽章与主 CTA 且必配深绿字；Fraunces 柔衬线标题+Nunito 圆体正文，卡片用不对称叶形圆角、分隔线是新艺术藤蔓线、植物插画长进布局（卡角叶、时间轴茎）而非贴纸，阴影带绿调；英雄区温室玻璃插画（番茄藤间的太阳能板）+ 本周发电量/收获量等宽数字条，拒绝黑底尖角霓虹，正文对比度仍守 4.5:1。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-20T09:20:00+08:00",
+ "source": "同类收集，非原作摘录：Agence Wagner Solarpunk 设计美学（日光金/叶绿/暖奶油色板、Fraunces+Nunito、新艺术曲线）与 Claude Design Skills Solarpunk token（叶绿仅大字填充、日光金配深色字、植物长进布局、对比度提醒，2026-12-20 搜索核对要点后原创改写）；https://www.agencewagner.com/webdesigns/examples/Solarpunk.html ；https://claude-design-skills.convoke.software/styles/solarpunk"
+}
+```
+
+## 2026-12-21 · 公开渠道同类收集（4 条进待验证区）
+
+来源见各条 source（2026-12-21 搜索核对要点后原创改写，同类收集非原作摘录）；已与正式库及待验证区按 id 与场景+风格去重（牙科诊椅排班与医生预约、攀岩金字塔与健身记录、婚纱双约束预约与婚礼 RSVP、钓鱼咬口评分与天气 App 场景均不同）。本轮验证额度已用满，4 条留待后续轮次。added_at 统一记 2026-12-21T08:10:00+08:00。
+
+#### 牙科诊所排班：按诊椅列+今日看板四列 (`saas-dental-chair-schedule`)
+
+```json
+{
+ "id": "saas-dental-chair-schedule",
+ "title": "牙科诊所排班：按诊椅列+今日看板四列",
+ "category": "SaaS后台",
+ "styles": [
+  "诊椅排班",
+  "今日看板",
+  "空档填补"
+ ],
+ "scenario": "小型牙科诊所前台排一天的诊椅与医生，取消空档要立刻从复诊名单补上时",
+ "prompt": "Design a dental clinic day-schedule console organized by operatory chair, not by clock alone. One column per chair with the provider's colour on every appointment block, a live 'now' line across the day, and hygiene / restorative / emergency blocks visually distinct so a hygienist's column never looks bookable for a crown prep. Beside the grid, a Today board in four columns — Expected, Waiting room, In the chair, Done — where reception marks arrival, seated and no-show with one tap, and website booking requests land at the top awaiting one-tap confirmation. When a cancellation opens a gap, the gap itself becomes an action: it lists overdue recall patients who fit that exact length, each with months overdue and a one-tap 'send booking link'; sending flips the row to 'link sent' instead of opening a phone list. Dragging an appointment to another chair or time shows an undo 'Back to 10:30, Chair 2' toast, and patient names never leak into exported calendar titles — outside the console an appointment is just 'Appointment'. Clean clinical look: white ground, one teal accent, provider colours muted, tabular times.",
+ "prompt_zh": "牙科排班台以诊椅为列、医生颜色标在每个预约块上，一条实时 now 线横贯全天，洁牙/修复/急诊块一眼可分；旁置今日看板四列（待到/候诊/已上椅/完成）一键打状态，网站预约请求置顶一键确认；取消出的空档本身变成动作——列出正好塞得下的逾期复诊患者（逾期月数+一键发预约链接，发完行内变「已发送」）；拖动改椅改时给可撤销 toast，导出日历里绝不出现患者姓名。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-21T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：Smile（按诊椅列排班、洁牙/修复/急诊块、复诊提醒带预约链接）、dentamie（按医生/诊椅排、Today 看板四列、拖动改期可撤销、日历不露患者名）与 BooDoo Chairside（诊椅时间线+now 线、空档从复诊名单填、逾期条），2026-12-21 搜索核对要点后原创改写；https://cms.castopia.ai/smile/features ；https://dentamie.com/en/funkcije/raspored ；https://boodoo.ai/apps/for-business/dental-practice-management-software"
+}
+```
+
+#### 攀岩记录：难度金字塔+项目高点 (`mobile-climbing-route-log`)
+
+```json
+{
+ "id": "mobile-climbing-route-log",
+ "title": "攀岩记录：难度金字塔+项目高点",
+ "category": "移动端App",
+ "styles": [
+  "攀岩日志",
+  "难度金字塔",
+  "项目追踪"
+ ],
+ "scenario": "抱石/运动攀玩家记录每次完攀与磕线进度，想看难度分布而不是流水账时",
+ "prompt": "Design a rock-climbing logbook app whose home screen is a send pyramid, not a feed: horizontal bars per grade (V-scale for boulders, YDS for routes) showing sends stacked by style — flash, redpoint, repeat in three shades — so the climber sees at a glance where the pyramid is wide, where it narrows, and the grade where they stall. Logging a climb takes seconds: name, grade in whichever system they think in (V/Font/YDS/French converted live underneath), outcome (flash / send / project attempt), wall angle and hold-style tags (crimps, slopers, dynos, heel hooks). A project is a first-class object across sessions: every attempt logs its high point by move or clip with beta notes, and the attempt history draws one rising line from first touch to the send, at which point the project converts itself into a send and joins the pyramid. Session header shows gym or crag, duration and a self-rated fatigue score; grade goals count only actual sends, never projects. Chalk-white ground, one burnt-orange accent, big tabular grade numerals.",
+ "prompt_zh": "攀岩日志首页是完攀金字塔而非信息流：按难度（抱石 V 级/线路 YDS）横条堆叠、flash/红点/重复三色分开，一眼看出哪级宽、哪级卡住；记录只要几秒（线路名、任一难度体系输入其余实时换算、结果、墙面角度与岩点风格标签）；磕线项目跨次存在，每次尝试记高点（第几步/第几把快挂）与 beta，尝试史画成一条从初触到完攀的上升线，完攀后项目自动转成完攀进金字塔；难度目标只数真完攀、不数项目。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-21T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：SendLog（线路日志字段、项目尝试与高点、完攀自动转换、难度分布统计）与 Rock Climbing Log & Tracker（完攀金字塔、难度体系实时换算、墙角/风格标签、目标只数完攀），2026-12-21 搜索核对要点后原创改写；https://www.sendlog.at/ ；https://apps.apple.com/in/app/rock-climbing-log-tracker/id6791779540"
+}
+```
+
+#### 婚纱店试纱：试衣间与造型师双约束预约 (`saas-bridal-fitting-rooms`)
+
+```json
+{
+ "id": "saas-bridal-fitting-rooms",
+ "title": "婚纱店试纱：试衣间与造型师双约束预约",
+ "category": "SaaS后台",
+ "styles": [
+  "试纱预约",
+  "试衣间管理",
+  "候补名单"
+ ],
+ "scenario": "婚纱精品店接试纱预约，一个时段要同时有空试衣间和空造型师才算能订时",
+ "prompt": "Design a bridal boutique appointment console where a bookable slot must satisfy two resources at once: a free fitting room AND a stylist on shift who is not with another bride — the calendar shows both constraints, so a Saturday with a free room but no stylist reads 'waitlist only', never as open. Appointment types carry their own duration, deposit rule and visibility (bridal consult 90 min public, alterations fitting staff-only, pickup hidden from the public page). Each booking arrives with the intake that lets the stylist prepare: wedding date, budget, size, party size and the bride's saved favourite gowns, and the day view pins each bride's Top 3 shortlist — only from gowns actually in stock in her size or larger — to her room card. A full day still takes names: the waitlist offers a freed slot to up to ten brides at once and the first to confirm takes it, with the offer state visible instead of a phone tree. No-show protection is per type: card held or fee taken, charged only by staff action, never automatically. Ivory ground, serif display type, one muted gold accent; capacity counts people working, not rooms.",
+ "prompt_zh": "婚纱预约台一个时段要双约束同时满足才可订：有空试衣间且有当班空闲造型师，有房没人时显示「仅候补」不装有空；预约类型各带时长/订金规则/可见性（新娘咨询公开、改衣试穿仅内部、取纱不对公众显示）；每条预约带齐造型师备纱所需信息（婚期/预算/尺码/同行人数/收藏婚纱），日视图把每位新娘的 Top 3（只从真有库存且尺码不小于她的纱里选）钉在试衣间卡上；满员日仍收候补，空出的时段同时offer给最多十人、先确认先得且状态可见；防爽约按类型持卡或收费、只能员工手动扣。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-21T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：CloudBridal（试衣间+造型师双约束才放时段、满员候补同时offer多人、防爽约持卡、预约问题）与 BridalOp（试衣间管理、类型时长/订金、容量按在岗人数）及 DressedOS（Top 3 只从有库存尺码合适里选），2026-12-21 搜索核对要点后原创改写；https://cloudbridal.com/features/appointment-scheduling ；https://bridalop.com/features/ ；https://www.dressedos.com/"
+}
+```
+
+#### 钓鱼潮汐：咬口评分带理由+钓点对比 (`mobile-fishing-tide-bite`)
+
+```json
+{
+ "id": "mobile-fishing-tide-bite",
+ "title": "钓鱼潮汐：咬口评分带理由+钓点对比",
+ "category": "移动端App",
+ "styles": [
+  "潮汐",
+  "咬口评分",
+  "钓点"
+ ],
+ "scenario": "海钓/矶钓出发前判断哪个钓点、哪个时段值得去，而不是只看一张潮汐表时",
+ "prompt": "Design a fishing forecast app that answers 'where and when', not just 'what time is high tide'. Each saved spot gets an hourly bite score (0–100) fusing tide movement, solunar major/minor periods, dawn and dusk, pressure trend, wind and waves — and every score shows its reasons in plain words ('falling tide + dusk + pressure dropping'), labelled as an estimate, never a promise. The spot screen leads with the next tide countdown and a 16-hour tide curve with the prime two-to-three-hour window shaded, sunrise/sunset and moon phase on the same axis. A weekend planner ranks all saved spots for Saturday and Sunday side by side so two spots can be compared before driving, and freshwater spots quietly drop tides and score on time of day, moon and weather instead of showing empty tide widgets. Logging a catch takes ten seconds — species, photo, size — and the app stamps it automatically with tide phase, bite score, pressure and wind at that moment, so the log later explains itself. Deep-sea navy ground, one signal-yellow accent for the prime window, big tabular numerals for heights and countdowns; safety warnings outrank scores.",
+ "prompt_zh": "钓鱼预报回答「去哪、何时」而不只是涨潮时刻：每个收藏钓点有逐小时咬口评分（潮汐动向+月相大/小潮期+晨昏+气压趋势+风浪融合），每个分数都大白话给理由并标注是估算不是保证；钓点页以「距下个潮汐倒计时+16 小时潮汐曲线」领衔、黄金两三小时窗口阴影标出，日出日落月相同轴；周末规划把所有钓点按周六周日并排排名、出门前先对比，淡水钓点自动去掉潮汐改按时段/月相/天气评分不留空组件；记渔获十秒完成（鱼种/照片/尺寸），当时潮相/评分/气压/风自动盖章，日后日志能自解释；安全警告优先级高于评分。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-21T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：Fishing Forecast & Tide Chart（逐小时咬口评分带理由、周末钓点排名、淡水跳过潮汐、渔获自动存潮汐天气）与 Fishing Spots & Tide Times（评分给理由、16 小时潮汐曲线、双钓点对比、估算非承诺），2026-12-21 搜索核对要点后原创改写；https://apps.apple.com/cd/app/fishing-forecast-tide-chart/id6840255456 ；https://apps.apple.com/iq/app/fishing-spots-tide-times/id6814624225"
 }
 ```

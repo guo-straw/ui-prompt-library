@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "categories": [
   "AI产品",
   "SaaS后台",
@@ -4590,6 +4590,122 @@
     "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
     "result": "pass",
     "note": "账单页：当前套餐卡（续费日/8 of 10 席位/升级与降级取消路径）、用量 84% 橙色近限告警、发票表 Paid/Failed 徽章+下载、VAT ID 与默认卡过期信息同屏；瑕疵四档套餐对比表与加载/空态未同屏。"
+   }
+  },
+  {
+   "id": "ml-toggle-switch",
+   "title": "Motion Library：开关切换 Toggle Switch",
+   "category": "细节优化",
+   "styles": [
+    "开关",
+    "微交互",
+    "动效"
+   ],
+   "scenario": "App 设置页/表单里的开关控件，需要带弹性的开合动效时",
+   "prompt": "App 設定頁的開關：點擊時圓鈕從一側滑到另一側，滑動過程中圓鈕會先橫向拉長再縮回（像有彈性的果凍），抵達時略微過衝後定位；軌道同時切換成開啟狀態的強調色，關閉時回到低對比的狀態。約 0.35 秒。（CSS：button role=\"switch\"，圓鈕用 left 的 transition 搭配 cubic-bezier(.5,1.4,.5,1) 做過衝，另用 keyframes 在 50% 時加寬；記得更新 aria-checked）",
+   "prompt_zh": "开关切换：果冻弹性圆钮滑过轨道、过冲定位，轨道同步切强调色，约 0.35 秒。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-29T08:05:00+08:00",
+   "source": "Motion Library No.141 開關切換 Toggle Switch（https://kittenjam-motion-library.vercel.app/fx/141/，2026-11-29 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-toggle-switch.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-toggle-switch.gif",
+   "verified": {
+    "date": "2026-12-21",
+    "method": "按提示词程序逐帧渲染效果图与动效 GIF 并目检+帧差核对（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "设置页四行开关：Notifications 开关圆钮横向拉长如果冻、过冲定位、轨道同步切强调色，aria-checked 随状态更新；GIF 帧差核对有真实变化。"
+   }
+  },
+  {
+   "id": "ml-modal-dialog",
+   "title": "Motion Library：弹出视窗 Modal Dialog",
+   "category": "细节优化",
+   "styles": [
+    "弹窗",
+    "动效",
+    "弹性"
+   ],
+   "scenario": "需要带弹性开合动效的确认/编辑弹窗时",
+   "prompt": "點擊按鈕後，背景加上一層半透明遮罩並輕微模糊（約 0.35 秒淡入），對話框從 90% 大小、略低於中心的位置以帶一點過衝的彈性浮到正中央，內容包含標題、說明與取消／確定兩顆按鈕；點擊遮罩或任一按鈕時，對話框淡出縮回、遮罩淡出。（CSS：開關一個 open class；遮罩 opacity + backdrop-filter:blur；對話框 transform:translate(-50%,-40%) scale(.9) → translate(-50%,-50%) scale(1)，transition cubic-bezier(.3,1.4,.5,1)；記得處理焦點與 Esc 鍵關閉）",
+   "prompt_zh": "弹出视窗：遮罩淡入+轻微模糊，对话框从 90% 带过冲弹性浮到正中，点遮罩或按钮淡出缩回。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-29T08:05:00+08:00",
+   "source": "Motion Library No.205 彈出視窗 Modal Dialog（https://kittenjam-motion-library.vercel.app/fx/205/，2026-11-29 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-modal-dialog.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-modal-dialog.gif",
+   "verified": {
+    "date": "2026-12-21",
+    "method": "按提示词程序逐帧渲染效果图与动效 GIF 并目检+帧差核对（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "文件列表上遮罩淡入压暗背景，对话框从 90% 略低处带过冲弹性浮到正中，标题/说明/取消/确定齐全，末段淡出缩回；瑕疵遮罩模糊以压暗代替。GIF 帧差核对有真实变化。"
+   }
+  },
+  {
+   "id": "ml-directional-tabs",
+   "title": "Motion Library：分页标签切换 Directional Tabs",
+   "category": "细节优化",
+   "styles": [
+    "分页标签",
+    "方向感",
+    "动效"
+   ],
+   "scenario": "多页签内容区切换，需要用滑动方向表达前后顺序时",
+   "prompt": "一組分頁標籤，點選其他分頁時，標籤下方的底線指示器平滑滑到新標籤並調整成它的寬度；內容區依切換方向滑動——往右邊的分頁切時，舊內容往左滑出淡出、新內容從右側滑入淡入，往左切則相反，讓使用者感受到分頁的前後順序。約 0.45 秒。（GSAP：比較新舊索引決定方向 d，舊內容 xPercent → -30×d 並淡出後移除，新內容從 xPercent 30×d 進來；指示器用 offsetLeft / offsetWidth 設定 transform 與 width）",
+   "prompt_zh": "分页标签切换：底线指示器平滑滑到新标签并适配宽度，内容按切换方向滑入滑出，约 0.45 秒。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-29T08:05:00+08:00",
+   "source": "Motion Library No.207 分頁標籤切換 Directional Tabs（https://kittenjam-motion-library.vercel.app/fx/207/，2026-11-29 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-directional-tabs.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-directional-tabs.gif",
+   "verified": {
+    "date": "2026-12-21",
+    "method": "按提示词程序逐帧渲染效果图与动效 GIF 并目检+帧差核对（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "四页签底线指示器平滑滑到 Reviews 并适配宽度、内容自右滑入，再切回 Details 时指示器与内容反向滑动，方向感明确；GIF 帧差核对有真实变化。"
+   }
+  },
+  {
+   "id": "ml-accordion-faq",
+   "title": "Motion Library：手风琴问答 Accordion FAQ",
+   "category": "细节优化",
+   "styles": [
+    "手风琴",
+    "问答",
+    "展开收起"
+   ],
+   "scenario": "常见问题列表，一次只展开一题时",
+   "prompt": "常見問題列表，每題右側有一個加號；點開某一題時，答案區的高度從 0 平滑展開到內容高度（不是瞬間跳出），加號同時旋轉 135 度變成叉叉，其他已展開的題目同步收起，一次只開一題。約 0.45 秒、緩入緩出。（CSS：答案外層 display:grid + grid-template-rows:0fr → 1fr 的 transition，內層 overflow:hidden；加號用兩條線組成並 rotate；也可用 details/summary 搭配 JS）",
+   "prompt_zh": "手风琴问答：答案区高度从 0 平滑展开，加号旋 135° 变叉叉，一次只开一题，约 0.45 秒缓入缓出。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-29T08:05:00+08:00",
+   "source": "Motion Library No.206 手風琴問答 Accordion FAQ（https://kittenjam-motion-library.vercel.app/fx/206/，2026-11-29 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-accordion-faq.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-accordion-faq.gif",
+   "verified": {
+    "date": "2026-12-21",
+    "method": "按提示词程序逐帧渲染效果图与动效 GIF 并目检+帧差核对（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "FAQ 一次只开一题：答案区高度平滑展开、加号旋 135° 变叉叉，切到下一题时上一题同步收起；GIF 帧差核对有真实变化。"
    }
   }
  ]

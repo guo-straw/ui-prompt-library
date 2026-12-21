@@ -6276,7 +6276,7 @@
 
 ## 2026-12-21 · 公开渠道同类收集（4 条进待验证区）
 
-来源见各条 source（2026-12-21 搜索核对要点后原创改写，同类收集非原作摘录）；已与正式库及待验证区按 id 与场景+风格去重（牙科诊椅排班与医生预约、攀岩金字塔与健身记录、婚纱双约束预约与婚礼 RSVP、钓鱼咬口评分与天气 App 场景均不同）。本轮验证额度已用满，4 条留待后续轮次。added_at 统一记 2026-12-21T08:10:00+08:00。
+来源见各条 source（2026-12-21 搜索核对要点后原创改写，同类收集非原作摘录）；已与正式库及待验证区按 id 与场景+风格去重（牙科诊椅排班与医生预约、婚纱双约束预约与婚礼 RSVP、滑冰场次与健身团课、宠物寄养网格与宠物医院预约场景均不同）。本轮验证额度已用满，4 条留待后续轮次。added_at 统一记 2026-12-21T08:10:00+08:00。
 
 #### 牙科诊所排班：按诊椅列+今日看板四列 (`saas-dental-chair-schedule`)
 
@@ -6303,30 +6303,6 @@
 }
 ```
 
-#### 攀岩记录：难度金字塔+项目高点 (`mobile-climbing-route-log`)
-
-```json
-{
- "id": "mobile-climbing-route-log",
- "title": "攀岩记录：难度金字塔+项目高点",
- "category": "移动端App",
- "styles": [
-  "攀岩日志",
-  "难度金字塔",
-  "项目追踪"
- ],
- "scenario": "抱石/运动攀玩家记录每次完攀与磕线进度，想看难度分布而不是流水账时",
- "prompt": "Design a rock-climbing logbook app whose home screen is a send pyramid, not a feed: horizontal bars per grade (V-scale for boulders, YDS for routes) showing sends stacked by style — flash, redpoint, repeat in three shades — so the climber sees at a glance where the pyramid is wide, where it narrows, and the grade where they stall. Logging a climb takes seconds: name, grade in whichever system they think in (V/Font/YDS/French converted live underneath), outcome (flash / send / project attempt), wall angle and hold-style tags (crimps, slopers, dynos, heel hooks). A project is a first-class object across sessions: every attempt logs its high point by move or clip with beta notes, and the attempt history draws one rising line from first touch to the send, at which point the project converts itself into a send and joins the pyramid. Session header shows gym or crag, duration and a self-rated fatigue score; grade goals count only actual sends, never projects. Chalk-white ground, one burnt-orange accent, big tabular grade numerals.",
- "prompt_zh": "攀岩日志首页是完攀金字塔而非信息流：按难度（抱石 V 级/线路 YDS）横条堆叠、flash/红点/重复三色分开，一眼看出哪级宽、哪级卡住；记录只要几秒（线路名、任一难度体系输入其余实时换算、结果、墙面角度与岩点风格标签）；磕线项目跨次存在，每次尝试记高点（第几步/第几把快挂）与 beta，尝试史画成一条从初触到完攀的上升线，完攀后项目自动转成完攀进金字塔；难度目标只数真完攀、不数项目。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-12-21T08:10:00+08:00",
- "source": "同类收集，非原作摘录：SendLog（线路日志字段、项目尝试与高点、完攀自动转换、难度分布统计）与 Rock Climbing Log & Tracker（完攀金字塔、难度体系实时换算、墙角/风格标签、目标只数完攀），2026-12-21 搜索核对要点后原创改写；https://www.sendlog.at/ ；https://apps.apple.com/in/app/rock-climbing-log-tracker/id6791779540"
-}
-```
 
 #### 婚纱店试纱：试衣间与造型师双约束预约 (`saas-bridal-fitting-rooms`)
 
@@ -6353,27 +6329,52 @@
 }
 ```
 
-#### 钓鱼潮汐：咬口评分带理由+钓点对比 (`mobile-fishing-tide-bite`)
+#### 滑冰场次预约：浇冰缓冲+鞋码预选 (`mobile-ice-rink-session`)
 
 ```json
 {
- "id": "mobile-fishing-tide-bite",
- "title": "钓鱼潮汐：咬口评分带理由+钓点对比",
+ "id": "mobile-ice-rink-session",
+ "title": "滑冰场次预约：浇冰缓冲+鞋码预选",
  "category": "移动端App",
  "styles": [
-  "潮汐",
-  "咬口评分",
-  "钓点"
+  "场次预约",
+  "容量",
+  "租鞋"
  ],
- "scenario": "海钓/矶钓出发前判断哪个钓点、哪个时段值得去，而不是只看一张潮汐表时",
- "prompt": "Design a fishing forecast app that answers 'where and when', not just 'what time is high tide'. Each saved spot gets an hourly bite score (0–100) fusing tide movement, solunar major/minor periods, dawn and dusk, pressure trend, wind and waves — and every score shows its reasons in plain words ('falling tide + dusk + pressure dropping'), labelled as an estimate, never a promise. The spot screen leads with the next tide countdown and a 16-hour tide curve with the prime two-to-three-hour window shaded, sunrise/sunset and moon phase on the same axis. A weekend planner ranks all saved spots for Saturday and Sunday side by side so two spots can be compared before driving, and freshwater spots quietly drop tides and score on time of day, moon and weather instead of showing empty tide widgets. Logging a catch takes ten seconds — species, photo, size — and the app stamps it automatically with tide phase, bite score, pressure and wind at that moment, so the log later explains itself. Deep-sea navy ground, one signal-yellow accent for the prime window, big tabular numerals for heights and countdowns; safety warnings outrank scores.",
- "prompt_zh": "钓鱼预报回答「去哪、何时」而不只是涨潮时刻：每个收藏钓点有逐小时咬口评分（潮汐动向+月相大/小潮期+晨昏+气压趋势+风浪融合），每个分数都大白话给理由并标注是估算不是保证；钓点页以「距下个潮汐倒计时+16 小时潮汐曲线」领衔、黄金两三小时窗口阴影标出，日出日落月相同轴；周末规划把所有钓点按周六周日并排排名、出门前先对比，淡水钓点自动去掉潮汐改按时段/月相/天气评分不留空组件；记渔获十秒完成（鱼种/照片/尺寸），当时潮相/评分/气压/风自动盖章，日后日志能自解释；安全警告优先级高于评分。",
+ "scenario": "家庭订公共滑冰场次，场次之间要留浇冰时间、到场不想排队租鞋签免责时",
+ "prompt": "Design a public ice-skating session booking app where the unit is the session, not the hour: each session card shows start–end, live remaining spots ('12 spots left in the 4pm session') and the resurfacing buffer after it drawn as a hatched 'ice resurfacing' gap, so families see why the next session starts when it does and never book into Zamboni time. Booking captures each skater's shoe size for rental and signs the waiver at home — guardians sign for minors with an age check — so arrival is scan-in and lace up, with the manifest showing green 'waiver done, ready to skate' per skater. A birthday-party booking generates a guest invite link; each parent claims their kids' tickets, picks skate sizes and signs from home, while the host sees '12 of 15 confirmed, 3 waivers pending'. Walk-ins share the same live capacity count and are blocked when the session is full, and an exclusive whole-sheet hire closes that session to the public automatically. Ice-blue ground, white cards, one deep navy accent; capacity numbers tabular and honest.",
+ "prompt_zh": "滑冰预约以场次为单位：每张场次卡显示起止、实时剩余名额，场次后的浇冰缓冲画成斜纹「浇冰中」间隔，家长一眼懂下一场为什么那个点开始、不会订进浇冰时间；预订时逐人填租鞋鞋码、在家签免责（未成年由监护人签带年龄校验），到场扫码即上冰，名单逐人绿标「免责已签，可上冰」；生日派对生成嘉宾邀请链接，各家家长自行认领票/选鞋码/签字，主办方看「15 人已确认 12、3 份免责待签」；现场散客共用同一实时容量、满员自动拦截，整场包场自动关闭该场次公众售票。",
  "tools": [
   "v0",
   "Lovable",
   "Cursor"
  ],
  "added_at": "2026-12-21T08:10:00+08:00",
- "source": "同类收集，非原作摘录：Fishing Forecast & Tide Chart（逐小时咬口评分带理由、周末钓点排名、淡水跳过潮汐、渔获自动存潮汐天气）与 Fishing Spots & Tide Times（评分给理由、16 小时潮汐曲线、双钓点对比、估算非承诺），2026-12-21 搜索核对要点后原创改写；https://apps.apple.com/cd/app/fishing-forecast-tide-chart/id6840255456 ；https://apps.apple.com/iq/app/fishing-spots-tide-times/id6814624225"
+ "source": "同类收集，非原作摘录：wakesys 冰场（场次容量+浇冰缓冲、到场前签免责含监护人、鞋码预选、派对邀请链接与确认进度、包场自动关公众售票）与 VenueOra（场次缓冲、租具同单、扫码入场），2026-12-21 搜索核对要点后原创改写；https://www.wakesys.com/ice-rinks ；https://venueora.io/timed-entry-ticketing"
+}
+```
+
+#### 宠物寄养：犬舍网格按最忙夜算容量 (`saas-pet-boarding-kennel`)
+
+```json
+{
+ "id": "saas-pet-boarding-kennel",
+ "title": "宠物寄养：犬舍网格按最忙夜算容量",
+ "category": "SaaS后台",
+ "styles": [
+  "寄养网格",
+  "喂药排班",
+  "疫苗门禁"
+ ],
+ "scenario": "宠物寄养店排多晚住宿，容量要按住宿期间最忙的一晚算、喂食喂药不能漏时",
+ "prompt": "Design a pet-boarding kennel console built on one grid: runs down the side, days across the top, each stay a bar in its run, colour-coded full / checking in today / open. Availability is counted against the busiest night of the whole stay, so a booking that fits tonight but overflows Saturday is refused at booking time with the full night named — the kennel cannot be oversold. A run can hold sibling dogs up to its capacity and counts as vacant until that capacity is reached; a family books as one reservation with a row per dog. From the same screen staff print run cards for the doors (feeding, medications, vet, emergency contact, allergy and behaviour flags, belongings) that match the screen exactly, and work a care board listing everything still due across the building — each feeding and dose marked done, skipped or missed with who and when, and an alert if anything is unmarked past its cutoff. Vaccine gates check required vaccines at booking and again at check-in against the checkout date, warn or block, with any override reason logged. Warm neutral ground, one forest-green accent; today's header counts in-house, check-ins, check-outs and open runs.",
+ "prompt_zh": "宠物寄养台一张网格管全场：犬舍为行、日期为列、每段住宿是舍内一条色块（满/今日入住/空闲色标）；容量按整段住宿最忙的一晚算，今晚有位但周六溢出的预订在下单时就被拒并点名满的那晚，绝不超卖；一间舍可住同窝多只到容量上限、未满仍算有位，一家人一单、每只狗一行；同屏批量打印门卡（喂食/用药/兽医/紧急联系人/过敏行为标记/随身物品）与屏幕完全一致，护理看板列全楼未完成事项，每次喂食喂药记完成/跳过/漏掉及经手人时间、过截止未标记就报警；疫苗在预订与入住时各查一次、按离店日判有效期，可警告或拦截、放行必须留理由。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-21T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：Animal Friends OS（犬舍网格、按最忙夜算容量防超卖、门卡、护理看板超时报警、疫苗门禁）与 Alaga Kennel Board（房态色标、喂食喂药排班），2026-12-21 搜索核对要点后原创改写；https://animalfriendsos.com/os/kennel-software ；https://alaga.io/kennel-board"
 }
 ```

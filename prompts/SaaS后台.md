@@ -435,3 +435,57 @@ Design a billing and subscription settings page for a B2B SaaS product (React + 
 ```
 
 **中文说明**：SaaS 账单订阅页：当前套餐卡片（续费日/席位数/降级路径）+ 用量表（超 80% 告警）+ 四档套餐对比表 + 付款方式管理（过期提醒）+ 发票记录表（状态徽章/可下载），含加载、空态与支付失败态。
+
+## Cmd+K 命令面板（含 AI 问答） (`saas-command-palette`)
+
+![生成验证效果图](../previews/saas-command-palette.png)
+
+生成验证：✅ 2026-12-22 通过 — 暗色居中浮层：大搜索框、Pages/Actions 分组、Dashboard 高亮、每行快捷键 chips，底部 Tab Ask AI 条注明带引用回答；瑕疵 Recent 分组与 AI 流式答案未同屏。
+
+- 风格：极简、深色、效率工具
+- 场景：SaaS/效率工具内的全局快捷操作入口：按 Cmd+K 呼出，搜页面、跑操作或直接问 AI
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a global command palette for a SaaS app, opened anywhere with Cmd+K / Ctrl+K: a centered floating panel (max-width 640px) with a large search input at the top, grouped results below (Pages, Actions, Recent) with one icon, label and keyboard shortcut per row; arrow keys move the highlight, Enter runs the highlighted command, Esc closes, and focus is trapped inside while open. Add an Ask AI mode: pressing Tab switches to AI mode, where the answer streams in place with numbered source citations and runnable next-step actions (e.g. file a Linear issue, post to Slack); when no local result matches, fall back to an AI answer instead of an empty state. Dark floating surface with backdrop blur, 12px radius, subtle shadow, kbd-style shortcut chips, 150ms scale-and-fade open animation, full keyboard and screen-reader support (aria-activedescendant, roles).
+```
+
+**中文说明**：Cmd+K 全局命令面板：分组搜索结果+快捷键提示+上下键导航，Tab 切 AI 问答模式，答案流式呈现并带编号引用与可执行下一步，暗色浮层+模糊背景。
+
+## 动态时间线 / 审计日志 (`saas-activity-feed`)
+
+![生成验证效果图](../previews/saas-activity-feed.png)
+
+生成验证：✅ 2026-12-22 通过 — 按天时间线：筛选行（日期/人/动作/来源/导出）、动词短句+对象+相对时间、状态图标配文字标签、AI 智能体轮次单独成条；瑕疵详情抽屉与空态未同屏、各条精确时刻为同一占位。
+
+- 风格：极简、表格密集、专业
+- 场景：协作类 SaaS 里「谁在什么时候做了什么」的动态流：团队动态、审计历史或 AI 智能体操作记录
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design an activity feed / audit log page for a SaaS product: a chronological timeline grouped by day, each entry written as one plain-language sentence — actor, action verb, object with a link to it, and relative time with the exact timestamp on hover (e.g. 'Ava Patel sent Invoice INV-00789 · 2h ago'). Entries carry compact status icons and labels (created / updated / deleted / failed / reverted), never color alone; group AI-agent runs into collapsible run cards showing the original request, who started it and the overall result, with nested tool calls one level deeper. Filters for date range, actor, action type and source (UI / API / system), plus full-text search and CSV/JSON export. A detail drawer for any event shows before/after diffs side by side. Include loading, empty and partial-data states. Clean professional look: light neutral canvas, hairline timeline spine, one accent color, tabular numerals for times and counts.
+```
+
+**中文说明**：动态时间线/审计日志：按天分组的“谁做了什么”时间线，动词短句+对象链接+相对时间，状态图标配文字，AI 智能体操作按轮次折叠分组，支持按人/动作/来源筛选与导出。
+
+## 客服聊天悬浮窗 (`saas-support-chat-widget`)
+
+![生成验证效果图](../previews/saas-support-chat-widget.png)
+
+生成验证：✅ 2026-12-22 通过 — 右下客服面板：头像/在线状态/预计回复、来往气泡分明+已读标记、AI 引用账户席位数据答清账单差额、快捷回复 chips 与输入框；瑕疵圆形入口、输入中指示与转人工未同屏，左侧卡片文字底部略裁。
+
+- 风格：圆润、浅色、对话式
+- 场景：网站/产品右下角的客服聊天入口：先由 AI 客服回答，答不上来转人工，附带转人工与工单
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a floating customer-support chat widget for a website: a round launcher button docked 24px from the bottom-right corner (16px on mobile) with an unread badge; tapping it opens a 380px-wide chat panel with a header (agent avatar, name, 'typically replies in ~20 min', online status dot), a message thread with clearly distinct incoming/outgoing bubbles, timestamps and read ticks, a three-dot typing indicator while the agent or AI replies, quick-reply chips for the three most-asked questions (billing, seats, exports), and a composer with attach-file and send buttons. The AI assistant answers first from the account context (real numbers for billing holds and seat counts, never a link to a help article) and, when it cannot answer, hands the thread to a human agent with the full transcript attached and says honestly when the human will reply. On mobile the panel becomes a full-height drawer. Calm trustworthy look: white panels, one blue accent, 16-22px radii, soft shadows, visible focus states, respects prefers-reduced-motion. Note: differs from saas-support-ticketing (工单列表管理) — this is the visitor-facing live chat widget.
+```
+
+**中文说明**：客服聊天悬浮窗：右下角圆形入口+380px 对话面板，AI 先答（引用账户真实数据）、答不上来带完整记录转人工，快捷回复 chips、输入中指示器与已读标记，移动端变全高抽屉。

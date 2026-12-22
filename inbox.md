@@ -704,105 +704,9 @@
 来源：web 搜索公开渠道的 UI 提示词/组件说明页，均只看到搜索结果页正文片段，未逐字抄录原文；以下 5 条按主题原创改写成统一格式，标注「同类收集，非原作摘录」。与正式库及待验证区去重：计费页区别于已有 saas-settings-master-detail（设置主从布局）与 landing-pricing-saas（对外定价页）；命令面板、动态时间线、客服聊天窗、心愿单网格均无同场景同风格条目。
 
 
-#### Cmd+K 命令面板（含 AI 问答）(`saas-command-palette`)
 
-```json
-{
-  "id": "saas-command-palette",
-  "title": "Cmd+K 命令面板（含 AI 问答）",
-  "category": "SaaS后台",
-  "styles": [
-    "极简",
-    "深色",
-    "效率工具"
-  ],
-  "scenario": "SaaS/效率工具内的全局快捷操作入口：按 Cmd+K 呼出，搜页面、跑操作或直接问 AI",
-  "prompt": "Design a global command palette for a SaaS app, opened anywhere with Cmd+K / Ctrl+K: a centered floating panel (max-width 640px) with a large search input at the top, grouped results below (Pages, Actions, Recent) with one icon, label and keyboard shortcut per row; arrow keys move the highlight, Enter runs the highlighted command, Esc closes, and focus is trapped inside while open. Add an Ask AI mode: pressing Tab switches to AI mode, where the answer streams in place with numbered source citations and runnable next-step actions (e.g. file a Linear issue, post to Slack); when no local result matches, fall back to an AI answer instead of an empty state. Dark floating surface with backdrop blur, 12px radius, subtle shadow, kbd-style shortcut chips, 150ms scale-and-fade open animation, full keyboard and screen-reader support (aria-activedescendant, roles).",
-  "prompt_zh": "Cmd+K 全局命令面板：分组搜索结果+快捷键提示+上下键导航，Tab 切 AI 问答模式，答案流式呈现并带编号引用与可执行下一步，暗色浮层+模糊背景。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-28T09:15:00+08:00",
-  "source": "同类收集，非原作摘录。参考：Arc UI《AI Command Palette: Cmd+K Search with Ask AI》（https://uiarc.dev/components/ai-command）与 Hyzer Labs《Command palette》模式页（https://design.hyzer.sh/docs/patterns/command-palette），2026-11-28 搜索结果页见其形态要点；按统一格式改写，未逐字摘录。"
-}
-```
 
-#### 动态时间线 / 审计日志 (`saas-activity-feed`)
 
-```json
-{
-  "id": "saas-activity-feed",
-  "title": "动态时间线 / 审计日志",
-  "category": "SaaS后台",
-  "styles": [
-    "极简",
-    "表格密集",
-    "专业"
-  ],
-  "scenario": "协作类 SaaS 里「谁在什么时候做了什么」的动态流：团队动态、审计历史或 AI 智能体操作记录",
-  "prompt": "Design an activity feed / audit log page for a SaaS product: a chronological timeline grouped by day, each entry written as one plain-language sentence — actor, action verb, object with a link to it, and relative time with the exact timestamp on hover (e.g. 'Ava Patel sent Invoice INV-00789 · 2h ago'). Entries carry compact status icons and labels (created / updated / deleted / failed / reverted), never color alone; group AI-agent runs into collapsible run cards showing the original request, who started it and the overall result, with nested tool calls one level deeper. Filters for date range, actor, action type and source (UI / API / system), plus full-text search and CSV/JSON export. A detail drawer for any event shows before/after diffs side by side. Include loading, empty and partial-data states. Clean professional look: light neutral canvas, hairline timeline spine, one accent color, tabular numerals for times and counts.",
-  "prompt_zh": "动态时间线/审计日志：按天分组的“谁做了什么”时间线，动词短句+对象链接+相对时间，状态图标配文字，AI 智能体操作按轮次折叠分组，支持按人/动作/来源筛选与导出。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-28T09:15:00+08:00",
-  "source": "同类收集，非原作摘录。参考：Morten A. Giraffe《Activity feed UI Prompt》（https://www.mortenagiraffe.com/journal/ui-prompt-library-for-vibe-coders/08-06-activity-feed）与 Designify Associates《Agent Activity Logs: Designing a Timeline Users Can Audit》（https://www.designifyassociates.com/blog/agent-activity-log-ui），2026-11-28 搜索结果页见其要点；按统一格式改写，未逐字摘录。"
-}
-```
-
-#### 客服聊天悬浮窗 (`saas-support-chat-widget`)
-
-```json
-{
-  "id": "saas-support-chat-widget",
-  "title": "客服聊天悬浮窗",
-  "category": "SaaS后台",
-  "styles": [
-    "圆润",
-    "浅色",
-    "对话式"
-  ],
-  "scenario": "网站/产品右下角的客服聊天入口：先由 AI 客服回答，答不上来转人工，附带转人工与工单",
-  "prompt": "Design a floating customer-support chat widget for a website: a round launcher button docked 24px from the bottom-right corner (16px on mobile) with an unread badge; tapping it opens a 380px-wide chat panel with a header (agent avatar, name, 'typically replies in ~20 min', online status dot), a message thread with clearly distinct incoming/outgoing bubbles, timestamps and read ticks, a three-dot typing indicator while the agent or AI replies, quick-reply chips for the three most-asked questions (billing, seats, exports), and a composer with attach-file and send buttons. The AI assistant answers first from the account context (real numbers for billing holds and seat counts, never a link to a help article) and, when it cannot answer, hands the thread to a human agent with the full transcript attached and says honestly when the human will reply. On mobile the panel becomes a full-height drawer. Calm trustworthy look: white panels, one blue accent, 16-22px radii, soft shadows, visible focus states, respects prefers-reduced-motion. Note: differs from saas-support-ticketing (工单列表管理) — this is the visitor-facing live chat widget.",
-  "prompt_zh": "客服聊天悬浮窗：右下角圆形入口+380px 对话面板，AI 先答（引用账户真实数据）、答不上来带完整记录转人工，快捷回复 chips、输入中指示器与已读标记，移动端变全高抽屉。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-28T09:15:00+08:00",
-  "source": "同类收集，非原作摘录。参考：Web Innoventix《Chat Support Widget》（https://webinnoventix.com/freecode/chat/chat-support-widget，附可复制提示词）与 OwnlyPlans《Customer support inbox》（https://ownlyplans.com/bhaskar/customer-support-inbox/），2026-11-28 搜索结果页见其要点；按统一格式改写，未逐字摘录。"
-}
-```
-
-#### 心愿单收藏网格页 (`ecom-wishlist-grid`)
-
-```json
-{
-  "id": "ecom-wishlist-grid",
-  "title": "心愿单收藏网格页",
-  "category": "电商零售",
-  "styles": [
-    "浅色",
-    "卡片",
-    "清新"
-  ],
-  "scenario": "电商 App/网站的「我的心愿单」页：用户点爱心收藏的商品集合，可批量加购、分组与分享",
-  "prompt": "Design a wishlist / saved-items page for an online store: a header with the page title, saved-item count and a prominent 'Add all to cart' button; a responsive product grid (4 columns on desktop, 3 on tablet, 2 then 1 on mobile) where each card shows a 4:5 product photo, name linked to the product page, price in tabular numerals, a small price-drop badge when the price has fallen since saving, an Add to cart button and a Remove link. Support drag-and-drop reordering of cards with a subtle scale-and-shadow lift while dragging, and let shoppers organize items into named lists (e.g. 'Gift ideas', 'Home') with a list switcher at the top. A heart button on product pages toggles items into the same list (aria-pressed) and the header shows a live saved-count badge. Include a warm empty state: a heart outline icon, one short line ('Nothing saved yet'), and a button back to the shop. Light airy look: white cards, one warm accent, 12-16px radii, soft shadows, 8px spacing grid.",
-  "prompt_zh": "心愿单收藏页：商品卡片网格（4:5 图+价格+加购/移除），支持拖拽排序与命名分组、降价徽章、“全部加购”按钮，空态带爱心图标与回商城入口。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-28T09:15:00+08:00",
-  "source": "同类收集，非原作摘录。参考：WebDevPuneet《Wishlist Page Template》（https://webdevpuneet.com/website-section-templates/wishlist-page/，附可复制提示词）与 VibeCodePack《E-Commerce & Sales UI Pack》第 12 条心愿单网格（https://www.vibecodepack.com/packs/ecommerce-sales-ui/），2026-11-28 搜索结果页见其要点；按统一格式改写，未逐字摘录。"
-}
-```
 
 ## 2026-11-29 · Motion Library 收集（5 条进待验证区）
 
@@ -6376,5 +6280,213 @@
  ],
  "added_at": "2026-12-21T08:10:00+08:00",
  "source": "同类收集，非原作摘录：Animal Friends OS（犬舍网格、按最忙夜算容量防超卖、门卡、护理看板超时报警、疫苗门禁）与 Alaga Kennel Board（房态色标、喂食喂药排班），2026-12-21 搜索核对要点后原创改写；https://animalfriendsos.com/os/kennel-software ；https://alaga.io/kennel-board"
+}
+```
+
+## 2026-12-21 · 公开渠道同类收集第二轮（4 条进待验证区）
+
+来源见各条 source（2026-12-21 搜索核对要点后原创改写，同类收集非原作摘录）；已与正式库及待验证区按 id 与场景+风格去重（陶艺窑炉与既有手作/追踪类、Risograph 与既有印刷/拼贴风落地页、眼镜加工与牙科排班/医生预约、日期范围选择器与既有选择控件均不同）。4 条留待后续轮次验证。added_at 统一记 2026-12-21T09:12:00+08:00。
+
+#### 陶艺窑炉：烧制曲线+试片锥+开窑缺陷记录 (`mobile-pottery-kiln-firing-log`)
+
+```json
+{
+ "id": "mobile-pottery-kiln-firing-log",
+ "title": "陶艺窑炉：烧制曲线+试片锥+开窑缺陷记录",
+ "category": "移动端App",
+ "styles": [
+  "窑炉日志",
+  "烧制曲线",
+  "作品阶段"
+ ],
+ "scenario": "社区陶艺工作室成员跟自己的作品从拉坯到开窑，要看懂一窑烧到哪、烧得对不对时",
+ "prompt": "Design a mobile pottery kiln log where the piece, not the booking, is the core object. Each piece card carries form, clay body, wet and fired dimensions and a stage pipeline — greenware, bisque, glazed, finished — filterable by stage. A firing screen shows the schedule as editable ramp / hold / cool segments with the drawn temperature curve, target cone, peak temperature, total hours and estimated power cost from the kiln's rating; highlight the 520-620C quartz-inversion zone on the curve so a fast ramp through it reads as a risk, not a detail. The load plan is shelf by shelf, so a tall vase visibly cannot sit under a low shelf. During the firing, one tap timestamps a controller reading against the planned curve; after unloading, record witness-cone packs (how each of the three cones bent) and log defects per piece — crawled, pinholed, crazed — next to what came out right, so the next firing starts from evidence. Track element wear as firings and hours since the elements were changed, and flag when the same schedule starts running longer. Warm clay ground, one kiln-orange accent, tabular temperatures; state plainly that the app logs and plans, it does not control the kiln.",
+ "prompt_zh": "陶艺窑炉日志以作品为核心：每件作品带器型/泥料/湿坯与烧成尺寸和阶段管线（生坯→素烧→上釉→成品）；烧制页把升温/保温/降温段画成温度曲线，标目标锥号、峰值温度、总时长与按功率估的电费，520–620°C 石英相变区在曲线上高亮、升太快一眼是风险；装窑按层规划、高瓶塞不进低层看得见；烧制中一键打点记录控制器读数对照计划曲线，开窑后记三支试片锥弯倒程度并逐件记缺陷（缩釉/针孔/开片）与烧对的部分；电热丝按更换后窑次与小时计磨损、同曲线越烧越久就提醒，并明说只记录不控窑。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-21T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：Kiln Log（作品阶段、ramp/hold/cool 段与曲线、试片锥、开窑缺陷、电热丝磨损与电费、只记录不控窑）、GlazeCone（石英相变区、收缩尺寸、缺陷教练）与 fired up!（按层装窑、维护提醒），2026-12-21 搜索核对要点后原创改写；https://play.google.com/store/apps/details?id=com.coddykit.pottery ；https://appyonder.com/ios/app/glazecone-kiln-and-clay-log/id6840921195?country=mg ；https://yourfiredup.com/studios/wheel-and-classes"
+}
+```
+
+#### Risograph 孔版印刷风：双色油墨套印错位落地页 (`landing-risograph-zine`)
+
+```json
+{
+ "id": "landing-risograph-zine",
+ "title": "Risograph 孔版印刷风：双色油墨套印错位落地页",
+ "category": "落地页官网",
+ "styles": [
+  "Risograph",
+  "套印错位",
+  "半调网点"
+ ],
+ "scenario": "独立出版/市集/小厂牌做活动页，要像自印小报一样有手工印刷感而不是数字滤镜时",
+ "prompt": "Design a landing page for an indie zine fair in a true risograph print style, not a filter over a normal site. Limit the whole page to two spot inks — fluorescent pink (#FF48B0) and federal blue (#3255A4) — on warm newsprint (#F4F0E6), never pure white and never a third hue or a smooth gradient. Every ink layer uses mix-blend-mode: multiply so overlaps overprint into a real third colour (pink over blue turns violet); never fake overlaps with opacity or hand-painted colours. Misregistration is deliberate and consistent: the second plate sits 2-3px off in one direction on display type and solid shapes, enough to read as print drift, never so much that type turns to mush. Photographs become halftone dot screens or duotones, flat areas carry a fine grain at 4-10% opacity, and tone comes from dot density, not gradients. Type: an ultra-heavy poster display face for headlines, a slab with typewriter flavour for listings; blue carries all body text (pink on paper fails contrast and is for plates, fringes and shapes only). Layout is hand-assembled — poster frames, bands rotated a few degrees, collaged images, centred and flush-left mixed on purpose — but the underlying grid stays deliberate, and forms and buttons stay simple and legible: texture lives in the decoration, never on top of text.",
+ "prompt_zh": "Risograph 落地页是真印刷逻辑而非滤镜：全页只用荧光粉+联邦蓝两色专色油墨、暖新闻纸底不用纯白、不用第三色不用平滑渐变；所有墨层 mix-blend-mode: multiply 套印出真实第三色（粉压蓝变紫），不许用透明度或手涂假套印；错版故意且方向一致（展示字与色块偏 2–3px，像印刷漂移又不糊字）；照片转半调网点/双色调，平色带 4–10% 细颗粒，层次靠网点密度；超粗海报展示字+打字机味衬线正文，蓝字管全部正文、粉只做色版与装饰（粉字压纸对比度不够）；版面手工拼贴（海报框、斜几度的色带、居中与左对齐故意混排）但网格要讲究，表单按钮保持简单可读、纹理只在装饰不在文字上。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-21T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：Laarpi Riso Zine（真实孔版色、半调、错版、海报版式）、freedesignmd Risograph 美学（2–3 专色、multiply 套印、2px 错位、4–10% 颗粒、表单保持可读）与 skilld risograph-zine 规则（粉不载字对比度、纸色非白），2026-12-21 搜索核对要点后原创改写；https://www.laarpi.com/styles/riso-zine ；https://freedesignmd.com/lexicon/risograph ；https://skilld.dev/gh/parthjadhav/app-store-screenshots/app-store-screenshots/-/style-prompts/14-risograph-zine.md"
+}
+```
+
+#### 眼镜店加工台：处方不重抄+镜片质检+重做留痕 (`saas-optical-lab-job-board`)
+
+```json
+{
+ "id": "saas-optical-lab-job-board",
+ "title": "眼镜店加工台：处方不重抄+镜片质检+重做留痕",
+ "category": "SaaS后台",
+ "styles": [
+  "加工工单",
+  "处方质检",
+  "重做追踪"
+ ],
+ "scenario": "眼镜店把一副眼镜从验光处方送外加工厂再到取镜，怕抄错轴位、怕逾期没人催时",
+ "prompt": "Design an optical shop job console where every pair of glasses starts from the signed prescription record, so sphere / cylinder / axis / addition / prism per eye flow to the lab ticket unchanged — nobody retypes figures from a test card, and a swapped eye or wrong axis has nowhere to enter. The dispenser adds frame (model, colour, size), lens type, index, coatings and the counter measurements (PD, fitting height), takes the deposit, and sends the job to a named lab with its job reference. One status board carries every job by stage — Ordered, At Lab, Ready, Patient Notified, Picked Up — each card showing the promised date and time in stage; a card past its promised date turns red and counts as overdue, and chasing the lab is logged on the card (delay reason, what the lab said, new ETA, next follow-up date) instead of living in someone's memory. When the pair returns, QC checks the finished lenses on the lensmeter against the prescription and either passes it or opens a remake linked to the original job with reason and who pays — lab error, non-adapt, warranty — so the lab credit is claimable and the same lens is never ordered twice blind. Moving a job to Ready offers to message the patient; dispensing records fit adjustment and the balance paid. Clean clinical white, one deep-teal accent, prescription figures in tabular numerals with OD/OS never abbreviated away.",
+ "prompt_zh": "眼镜加工台每副眼镜都从已签处方记录开单：双眼球镜/柱镜/轴位/下加光/棱镜原样流到加工单、没人从验光卡重抄，抄错轴位左右眼互换无处发生；配镜师加镜框（型号/颜色/尺寸）、镜片类型折射率镀膜与柜台测量（瞳距、瞳高），收订金后发给指定加工厂并记工单号；一张状态看板按阶段管全部工单（已下单/加工中/已到店/已通知/已取镜），每卡显示承诺日期与停留时长、逾期变红计数，催厂记录写在卡上（延误原因/厂家说法/新 ETA/下次跟进日）不靠记性；回店先上焦度计按处方质检，通过才通知取镜，不通过开与原单关联的重做单并记原因与谁付费（厂家错/不适应/保修），厂家抵扣可索赔、同镜片不会盲目重订；到店可一键通知顾客，取镜记调校与尾款。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-21T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：Got2（处方拉入、状态看板五阶段、逾期变红、催厂日志、保修重做关联原单）、GullySystem（处方不重抄、焦度计质检、重做留痕索赔）与 DeciCore Lenswold（PD/瞳高、QC、重做谁付费），2026-12-21 搜索核对要点后原创改写；https://got2.cloud/sales ；https://www.gullysystem.com/product/optical-store-management-software ；https://www.decicore.dev/industries/optical-shop/"
+}
+```
+
+#### 日期范围选择器：预设栏+悬停预览+时区明示 (`detail-date-range-picker`)
+
+```json
+{
+ "id": "detail-date-range-picker",
+ "title": "日期范围选择器：预设栏+悬停预览+时区明示",
+ "category": "细节优化",
+ "styles": [
+  "日期范围",
+  "预设",
+  "键盘可达"
+ ],
+ "scenario": "后台报表/预订流里选日期区间，用户多半点预设、偶尔自选且怕时区算错一天时",
+ "prompt": "Design a date-range picker for an analytics dashboard that treats presets as the primary path, not an afterthought: a left rail of relative presets (Today, Yesterday, Last 7 days, Last 30 days, Month to date, Last month, Custom) where one click applies and closes, and each preset's meaning is explicit — 'Last 7 days' includes today, counted in the organisation timezone, which is named in a small timezone pill under the calendar instead of silently assumed. Custom selection shows two synchronised months side by side, each a fixed 6-row grid so the popover height never jumps between months; first click sets the start and clears the end, hovering previews the span in a lighter fill that must not look confirmed, and a second click before the start swaps the pair rather than erroring. Two text inputs above the grid stay in sync both ways — clicking updates the fields, typing a valid date moves the highlight — and the trigger summarises the active range in natural language ('Last 30 days: Sep 7 - Oct 6') instead of raw ambiguous dates. Disabled dates (future, blackout, outside the window) are visibly distinct from out-of-month days, keep aria-disabled with a reason, and a range may not silently cross a blackout. Keyboard is complete: roving tabindex, arrows by day and week, PageUp/PageDown by month, Enter to select, and an aria-live region narrates each step. On mobile the popover becomes a full-height bottom sheet: preset pills scroll horizontally on top, one vertically scrolling month grid below, 44px touch targets, no hover preview pretence.",
+ "prompt_zh": "日期范围选择器把预设当主路径：左侧预设栏（今天/昨天/近 7 天/近 30 天/本月至今/上月/自定义）一键应用即关闭，且每个预设口径明示——「近 7 天」含今天、按组织时区算，时区写在日历下方小标签里不默默假设；自选时双月并排同步、每格固定 6 行使弹层高度不跳，首击定开始并清结束、悬停用浅色预览区间且不能像已确认、第二击点在开始之前自动交换不报错；上方两个文本框双向同步（点选更新输入、输入合法日期高亮跟着走），触发器用自然语言汇总（「近 30 天：9月7日–10月6日」）不用含糊裸日期；禁用日（未来/黑名单/超窗）与非本月日长得不一样、带 aria-disabled 与原因，区间不能悄悄跨过黑名单日；键盘完整（roving tabindex、方向键按日/周、PageUp/Down 按月、Enter 选定、aria-live 播报每步）；移动端变全高底部抽屉：顶部预设横滑、单月纵向滚动、44px 触控目标、不假装有悬停预览。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-21T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：builtux 日期范围 UX（预设栏一键、双月悬停填充、时区标签、自然语言触发器、移动端抽屉）、techinterview（悬停预览状态机、反选交换、预设含今天口径、禁用日）与 JSBits（固定 6×7 网格、键盘映射、aria-live），2026-12-21 搜索核对要点后原创改写；https://builtux.com/date-range-picker-ux-b2b-saas-calendar-guide-2026/ ；https://www.techinterview.org/post/3233475319/build-date-range-picker-with-presets/ ；https://www.jsbits.com/frontend-design/design-a-date-range-picker"
+}
+```
+
+## 2026-12-22 · 公开渠道收集（每日轮次）
+
+来源：web 搜索公开渠道产品/流程说明页，提示词按要点原创改写，标注「同类收集，非原作摘录」。去重：养蜂蜂箱巡检、鱼缸水质日志与待验证存量同场景已弃选；以下 4 条与正式库及待验证区无同场景同风格重复。
+
+#### 帆船赛裁判台：起航信号序列+OCS+修正时间 (`mobile-sailing-regatta-committee`)
+
+```json
+{
+ "id": "mobile-sailing-regatta-committee",
+ "title": "帆船赛裁判台：起航信号序列+OCS+修正时间",
+ "category": "移动端App",
+ "styles": [
+  "帆船赛",
+  "裁判",
+  "倒计时"
+ ],
+ "scenario": "俱乐部帆船赛裁判船上跑起航、记冲线并当场出修正成绩时",
+ "prompt": "Design a sailing regatta race-committee app for a phone on the committee boat, readable in glare with wet hands. The start screen runs the RRS Rule 26 sequence as one huge countdown (5-4-1-0, or 3-2-1-0 for club racing) with the class flag and preparatory flag (P / I / Z / U / Black) shown as the actual flag to raise or lower at each signal, sound cues, and one-tap postpone and recall; a multi-class grid shows each fleet LIVE / NEXT / DONE so two starts never collide. Before the gun, tap boats that are OCS; an X-flag individual recall auto-scores them, a general recall resets the sequence and logs the cause boats. Finishing is one tap per boat as it crosses, with undo for a mistaken tap and editable finish times afterwards; elapsed time converts instantly to corrected time under the series handicap (PHRF time-on-time or time-on-distance, IRC/ORC factor, Portsmouth Yardstick, or scratch), and scoring penalties (OCS, DNF, DSQ, RAF, redress) apply from a picker while keeping the finish position for the record. Series view: low-point standings with configurable discards and RRS tie-breaks, sign-on list so DNC/DNS score correctly, protest deadline computed from the last finish, and a timestamped committee log exportable as PDF for the protest room. State plainly that phone GPS flags possible early starts for the race officer to confirm — the flags on the committee boat govern, the app does not decide.",
+ "prompt_zh": "帆船赛裁判台为裁判船上强光湿手而做：起航屏是巨大的 RRS 26 倒计时（5-4-1-0 或俱乐部 3-2-1-0），每声信号显示该升/降的级别旗与预备旗（P/I/Z/U/黑旗）实物图样+声响，一键延期与召回，多级别网格标 LIVE/NEXT/DONE 防两场起航撞车；鸣枪前点选抢航（OCS）船，X 旗个别召回自动计分、全面召回重置序列并记肇事船；冲线一船一拍、误拍可撤销、赛后可改冲线时间，实际用时即时按系列让分制换算修正时间（PHRF 时对时/时对距、IRC/ORC 系数、朴茨茅斯让分或无让分），判罚（OCS/DNF/DSQ/RAF/救济）从选择器套用且保留冲线名次备查；系列视图：低分制总分+可配弃赛+RRS 平分裁决、签到名单使 DNC/DNS 计分正确、抗议截止按最后一船冲线推算、带时间戳的裁判日志可导出 PDF 交抗议室，并明说手机 GPS 只提示疑似抢航供裁判确认、裁判船旗号为准、App 不做裁决。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-22T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：Sail Command（Rule 26 序列与预备旗、个别/全面召回、判罚集、裁判日志 PDF、修正时间即时算）、Regatta Score（OCS 点选、冲线点记、多种让分修正）与 VesselSOS Racing（GPS 只标记不裁决、抗议截止、签到计人），2026-12-22 搜索核对要点后原创改写；https://www.sailcommand.com/features ；https://apps.apple.com/iq/app/regatta-score/id979994804 ；https://racing.vesselsos.com/sailing-race-tracking-app/"
+}
+```
+
+#### 黑胶压片厂：母盘→电镀→试压签核→量产 (`saas-vinyl-pressing-plant`)
+
+```json
+{
+ "id": "saas-vinyl-pressing-plant",
+ "title": "黑胶压片厂：母盘→电镀→试压签核→量产",
+ "category": "SaaS后台",
+ "styles": [
+  "黑胶",
+  "制造",
+  "签核门"
+ ],
+ "scenario": "独立厂牌盯一张唱片从母带到出货、怕试压没签核就量产时",
+ "prompt": "Design a vinyl pressing plant order console where a release moves through gated stages and cannot skip the gate that protects it: Master received (side breaks, running order, label copy checked against the audio), Cutting (lacquer or DMM, matrix numbers for each side recorded as they will appear in the dead wax), Galvanics (father → mother → stamper per side, each stamper inspected, trimmed, centre-punched and given a press-count life of roughly 1,000-1,500 records with a warning as it approaches the limit), Test pressing, Printing, Pressing, QC, Packing. The test-pressing stage is a hard gate: a small run from the production stampers ships to the artist, who signs off in the console on sound, track order and surface noise — full pressing stays locked until that written approval lands, and a rejection loops back to cutting or galvanics with the reason attached, never just a status change. Pressing shows copies pressed vs ordered, colour recipe and puck weight, in-line QC sampling with defect types (non-fill, stitching, off-centre label, warped) counted per batch, and reject rate against the plant threshold. Stamper archive: every stamper stored by catalogue number so a repress can skip cutting and galvanics if the metal is still sound, with its remaining life stated before anyone promises a repress date. Artist view is the same timeline read-only with honest stage ETAs; plant view adds machine schedule and which job is blocking which press. Warm black-and-label-cream look, catalogue and matrix numbers in tabular mono.",
+ "prompt_zh": "黑胶压片厂订单台让一张唱片走带门禁的阶段、跳不过保护它的那道门：母带接收（分面/曲序/标贴文案与音频核对）、刻纹（漆盘或 DMM、每面矩阵号按将出现在死蜡区的样子记录）、电镀（每面 father→mother→stamper，压模逐个检验/修边/冲中孔并记约 1000–1500 张的寿命、接近上限预警）、试压、印刷、压制、质检、包装；试压是硬门禁：用生产压模小批量压出寄艺人，艺人在台内签核音质/曲序/底噪——书面批准落地前量产保持锁定，驳回带原因退回刻纹或电镀、不是只改个状态；压制页显示已压/订购数、颜色配方与料饼克重、在线抽检缺陷分类计数（填充不良/针脚纹/标贴偏心/翘曲）与批次不良率对阈值；压模档案按目录号存放，金属仍完好时再版可跳过刻纹电镀、且先报剩余寿命再许诺再版日期；艺人视图是同一时间线只读版+诚实阶段 ETA，厂方视图加机器排程与哪单堵着哪台压机，暖黑+标贴奶油色、目录号矩阵号等宽字体。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-22T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：DiscSnap（刻纹/电镀 father-mother-stamper/压模寿命约 1000–1500/料饼）、AFG Record Manufacturing（九步流程、试压书面批准后才量产、压模按目录号归档再版）与 HOT WAX（5 张试压签核、在线质检），2026-12-22 搜索核对要点后原创改写；https://discsnap.com/blog/how-vinyl-record-pressing-plants-work/ ；https://afgmediacompany.com/process/ ；https://www.hotwaxmusic.com/pages/faq"
+}
+```
+
+#### 桌游咖啡馆：桌位与游戏副本一起订 (`saas-board-game-cafe`)
+
+```json
+{
+ "id": "saas-board-game-cafe",
+ "title": "桌游咖啡馆：桌位与游戏副本一起订",
+ "category": "SaaS后台",
+ "styles": [
+  "桌游",
+  "预订",
+  "副本库存"
+ ],
+ "scenario": "桌游馆周五晚桌位、游戏副本、计时收费与会员时长一起管时",
+ "prompt": "Design a board game cafe console where a booking reserves two scarce things at once: a table that fits the party and the actual physical copies of the games they came for. The floor plan is live — tables with min/max covers, walk-in tables held back, a few clear-down minutes between visits, and an event occupying its tables — and the booking flow assigns the best-fit table (a pair never lands on the eight-player wargames table) while holding each chosen game against copy-level inventory, so the box is on the table when they sit down and nobody else can book that copy. The library imports from BoardGameGeek or a spreadsheet and tracks every copy: condition, missing pieces flagged, ready-for-tonight state; a finder recommends by party size, play time, complexity and mood from copies actually free. Lending runs two ways: QR label on each box for an unattended shelf (scan to borrow, scan to return) or a five-minute code on the visitor phone that staff scan at a manned desk, with loan length fitted to the game's own playing time so a filler returns long before a four-hour epic. Table time is the bill: per-person hourly or fixed-length pricing shown before paying, drinks added to the tab from the table, split bills, memberships with included hours and low-balance warnings, deposits or a saved card only from the group size where no-shows start to hurt — and billing keeps working offline. Tonight view: arrivals, waitlist, games due back, tables overstaying.",
+ "prompt_zh": "桌游咖啡馆台一次预订锁两样稀缺资源：装得下这伙人的桌位，和他们专程来玩的游戏实物副本；平面图实时（每桌最少/最多人数、留给散客的桌、两场之间留收桌分钟、活动占用其桌位），预订自动配最合适的桌（两人不会坐上八人战棋桌）并按副本级库存留游戏、盒子到店就在桌上且别人订不到那一盒；游戏库从 BoardGameGeek 或表格导入、逐副本跟踪（品相、缺件标记、今晚可用态），推荐器按人数/时长/复杂度/心情从真正空闲的副本里挑；借阅两种模式：无人货架每盒 QR 标签扫借扫还，或有人柜台用访客手机上五分钟有效的码由店员扫码交接，借期按游戏本身时长定、毛线游戏远早于四小时大作归还；桌时即账单：按人小时或固定时长价下单前明示、桌边点单入账、可拆账、会员含时长与低余额提醒、押金或预授权只从爽约开始疼的人数起收，且断网计费照常；今晚视图：到店名单、候补、待归还游戏、超时桌位。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-22T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：BookingNinja/BoardSheep（桌位+游戏副本一起订、最适桌分配、桌边点单）、Ludoya（平面图订桌、QR 标签/柜台码两种借阅、借期按游戏时长）与 CafeTimer/SWAA（桌时计费离线、会员时长），2026-12-22 搜索核对要点后原创改写；https://bookingninja.io/industry/board-game-cafes ；https://www.ludoya.com/for/venues ；https://boardgamecafe.swaa.life/"
+}
+```
+
+#### 腕表维修台：机芯档案+校表仪读数+零件等待 (`saas-watch-repair-bench`)
+
+```json
+{
+ "id": "saas-watch-repair-bench",
+ "title": "腕表维修台：机芯档案+校表仪读数+零件等待",
+ "category": "SaaS后台",
+ "styles": [
+  "腕表维修",
+  "工单",
+  "读数"
+ ],
+ "scenario": "独立制表师管数周的保养单、怕零件等待期客户没消息时",
+ "prompt": "Design a watch repair bench console built around the timepiece, not the ticket: every watch is a permanent record keyed by brand, reference, calibre and serial number, so a returning piece shows its full service history across visits — movement services, gaskets, crowns, crystals, timing readings — before anyone quotes. Intake captures condition photos (dial, case-back, movement, bracelet), box and papers, accessories handed over and the customer's sign-off, and prints a ticket and tag for the bag. The job board moves through Received, Diagnosing, Awaiting Estimate Approval, In Progress, Waiting Parts, Testing, Ready, Collected, with the estimate approved from the customer's phone and bench phases (disassembly, cleaning, reassembly, regulation, water test) logged as dated checklist notes under the job, so a multi-week overhaul never goes quiet — status texts go out at each stage change with a tracking link. Timing-machine readings are first-class fields, not notes: rate, amplitude, beat error and pressure-test result recorded before and after service, compared visit over visit, and printed on the pickup certificate; a watch cannot move to Ready until final QC readings are entered. Parts are tied to the job and cross-referenced by calibre (mainspring, gasket set, crown), with supplier lead times, overdue parts flagged, and the customer notified the moment a part arrives. Each watchmaker has a bench queue balancing quick battery jobs against complex overhauls; warranty end date per service, and a warranty return opens linked to the original job. Quiet bench look: warm off-white, one deep green accent, serials and readings in tabular mono.",
+ "prompt_zh": "腕表维修台以表为核心而非工单：每只表是按品牌/型号/机芯/序列号建的永久档案，回头表报价前先看到跨次完整保养史（机芯保养、防水圈、表冠、表镜、校表读数）；收表拍品相照（表盘/底盖/机芯/表带）、记盒证与随附配件、客户签收，打印工单与袋签；工单看板走已接收→诊断中→待估价确认→维修中→等零件→测试中→可取→已取，估价由客户手机确认，台面工序（拆解/清洗/组装/调校/防水测试）作为带日期的清单笔记记在单下、数周大保养不冷场，每次状态变化发短信+查询链接；校表仪读数是一等字段不是备注：日差、摆幅、偏振、压力测试结果保养前后各记一次、跨次对比、打印在取表证书上，未录最终质检读数不能进可取；零件绑工单并按机芯交叉索引（发条、防水圈套装、表冠），记供应商交期、逾期零件标红、零件一到立刻通知客户；每位制表师有自己的台面队列平衡换电池快单与复杂大保养，每次保养记保修截止、保修返修开单关联原单；安静工作台风：暖米白+一抹深绿、序列号与读数等宽字体。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-22T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：RepairTree（固定状态流、台面工序日志、校表/防水读数上证书、零件到货通知）、Horvanta（序列号/校表质检读数/盒证、估价手机确认）与 Wollopit（按序列号保养史、等零件阶段、保修关联），2026-12-22 搜索核对要点后原创改写；https://repairtree.app/watch-repair ；https://horvanta.com/ ；https://wollopit.com.au/for/watchmakers/"
 }
 ```

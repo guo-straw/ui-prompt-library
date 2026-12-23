@@ -489,3 +489,21 @@ Design a floating customer-support chat widget for a website: a round launcher b
 ```
 
 **中文说明**：客服聊天悬浮窗：右下角圆形入口+380px 对话面板，AI 先答（引用账户真实数据）、答不上来带完整记录转人工，快捷回复 chips、输入中指示器与已读标记，移动端变全高抽屉。
+
+## SaaS 新手引导清单：常驻任务清单推向首次价值 (`saas-onboarding-checklist`)
+
+![生成验证效果图](../previews/saas-onboarding-checklist.png)
+
+生成验证：✅ 2026-12-23 通过 — 新手引导清单常驻侧栏：进度 2/5、已完成打勾、未完成深链任务与“跳过不锁”提示，主区首个仪表盘已可用、邀人放在首见价值之后；瑕疵全做完庆祝与收起态未同屏。
+
+- 风格：新手引导、任务清单、激活
+- 场景：B2B SaaS 新用户首次进入产品、需要几步配置才能用到核心价值时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a first-run onboarding checklist for a B2B SaaS product that lives as a persistent widget near the primary navigation (not a blocking modal): 4-7 tasks, each deep-linking to where it gets done, with a progress bar that counts only real value steps — never filler like 'add a profile photo'. Tasks: connect a data source (offer CSV upload, API/OAuth connection, manual entry, plus sample datasets so value shows before work); create the first project/dashboard with live data (the activation metric); invite teammates only after the first success (bulk email invite, shareable link, role per invitee). Each completed task gets a check and a short confirmation; finishing all shows a small celebration and next-step suggestions, then the checklist collapses away. Rules: never gate product access behind completed onboarding, every wizard step skippable, no mandatory video tutorials, contextual help as tooltips not modals, checklist content adapts by role.
+```
+
+**中文说明**：SaaS 新手引导清单：导航旁常驻 4–7 项任务+进度条（只计真实价值步骤），接数据源/建首个项目/首见价值后再邀人，全做完小庆祝后收起；绝不拿引导挡住产品入口、每步都可跳过。

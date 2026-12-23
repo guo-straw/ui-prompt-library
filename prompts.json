@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "categories": [
   "AI产品",
   "SaaS后台",
@@ -4818,6 +4818,119 @@
     "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
     "result": "pass",
     "note": "心愿单网格：标题+收藏数+全部加购、商品卡价格/降价徽章/加购/移除/爱心，底部注明拖拽排序与命名分组；瑕疵商品图为色块占位、拖拽态与空态未同屏。"
+   }
+  },
+  {
+   "id": "ml-geometric-loader",
+   "title": "Motion Library：几何载入动画 Geometric Loader",
+   "category": "细节优化",
+   "styles": [
+    "载入动画",
+    "几何",
+    "循环"
+   ],
+   "scenario": "需要比转圈更有性格的加载提示时",
+   "prompt": "載入中提示：三個描邊的幾何圖形（圓形、方形、三角形）排成一列，依序像波浪一樣先壓扁蓄力、跳起並翻轉 360 度、落地時再壓扁回彈，循環播放，比一般轉圈圖示更有個性。（CSS：同一組 keyframes 包含 scale 壓扁、translateY 跳起、rotate 翻轉，三個圖形用 animation-delay 錯開 0.18 秒）",
+   "prompt_zh": "几何载入动画：圆/方/三角三描边图形排成一列，依序压扁蓄力、跳起翻转 360°、落地回弹，循环播放。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-29T08:05:00+08:00",
+   "source": "Motion Library No.200 幾何載入動畫 Geometric Loader（https://kittenjam-motion-library.vercel.app/fx/200/，2026-11-29 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-geometric-loader.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-geometric-loader.gif",
+   "verified": {
+    "date": "2026-12-23",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证），动效 GIF 帧差核对",
+    "result": "pass",
+    "note": "几何载入动画：圆/方/三角三描边图形依序压扁蓄力、跳起翻转、落地回弹，GIF 28 帧循环帧差核对为真实动效；瑕疵静态帧圆圈跳至标题下方、压扁幅度以关键帧呈现。"
+   }
+  },
+  {
+   "id": "detail-persistent-design-instructions",
+   "title": "持久设计指令：写进项目指令、每轮都生效",
+   "category": "细节优化",
+   "styles": [
+    "设计指令",
+    "去AI味",
+    "持久规则"
+   ],
+   "scenario": "每次改动后风格总跑偏、想让同一套设计规则对项目里每一次生成都生效时",
+   "prompt": "Write the design down once, in the place your builder reads on every prompt — Lovable Project Settings → Instructions, Bolt Project Knowledge, or v0 Instructions (up to 10,000 characters) — so every later change inherits it instead of drifting back to defaults. Keep it short: colours by role with hex values (background, surface one step off background, text near-black, muted text, one border value everywhere, one brand accent for primary actions, links and selected states only); type (one family, sizes 13/15/18/24/36/56, headings weight 600 with tighter tracking as they grow, body 16px+ at line-height 1.5); shape and space (radius 12px cards and 999px buttons, spacing on a 4px grid, sections 96px apart, hairline borders instead of shadows, max content width 1200px, reading text 680px); and a Never list (no gradients, no coloured shadows, no second accent colour, don't put every block in an identical card). End with: 'Follow these rules on every screen and every change.'",
+   "prompt_zh": "持久设计指令：把按角色分的颜色、字阶、圆角间距、Never 清单写进 Lovable Instructions / Bolt Knowledge / v0 Instructions，让项目里每一次生成都沿用同一套规则、不再漂回默认脸。",
+   "tools": [
+    "Lovable",
+    "Bolt",
+    "v0"
+   ],
+   "added_at": "2026-11-29T09:25:00+08:00",
+   "source": "Livery《How to Make Lovable, Bolt and v0 Apps Look Custom》（2026-11-26 更新）与 Sam Vllaco《Lovable App Looks Generic? 7 Fixes to Paste In》，搜索结果原文核对，2026-11-29；按要点原创改写，同类收集，非原作摘录",
+   "preview_img": "previews/detail-persistent-design-instructions.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-23",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "持久设计指令面板：按角色分的颜色+hex、字阶 56/36/24/18/15/13、圆角间距 chips、Never 清单与收尾句齐全；瑕疵未同屏展示 Lovable/Bolt/v0 三处入口位置。"
+   }
+  },
+  {
+   "id": "saas-onboarding-checklist",
+   "title": "SaaS 新手引导清单：常驻任务清单推向首次价值",
+   "category": "SaaS后台",
+   "styles": [
+    "新手引导",
+    "任务清单",
+    "激活"
+   ],
+   "scenario": "B2B SaaS 新用户首次进入产品、需要几步配置才能用到核心价值时",
+   "prompt": "Design a first-run onboarding checklist for a B2B SaaS product that lives as a persistent widget near the primary navigation (not a blocking modal): 4-7 tasks, each deep-linking to where it gets done, with a progress bar that counts only real value steps — never filler like 'add a profile photo'. Tasks: connect a data source (offer CSV upload, API/OAuth connection, manual entry, plus sample datasets so value shows before work); create the first project/dashboard with live data (the activation metric); invite teammates only after the first success (bulk email invite, shareable link, role per invitee). Each completed task gets a check and a short confirmation; finishing all shows a small celebration and next-step suggestions, then the checklist collapses away. Rules: never gate product access behind completed onboarding, every wizard step skippable, no mandatory video tutorials, contextual help as tooltips not modals, checklist content adapts by role.",
+   "prompt_zh": "SaaS 新手引导清单：导航旁常驻 4–7 项任务+进度条（只计真实价值步骤），接数据源/建首个项目/首见价值后再邀人，全做完小庆祝后收起；绝不拿引导挡住产品入口、每步都可跳过。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-29T09:25:00+08:00",
+   "source": "mejba.me《B2B Onboarding Flow Designer》模板要点与 yeshbe《In-Product Tours and Onboarding Checklists Guide》首跑清单模式，搜索结果原文核对，2026-11-29；按要点原创改写，同类收集，非原作摘录",
+   "preview_img": "previews/saas-onboarding-checklist.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-23",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "新手引导清单常驻侧栏：进度 2/5、已完成打勾、未完成深链任务与“跳过不锁”提示，主区首个仪表盘已可用、邀人放在首见价值之后；瑕疵全做完庆祝与收起态未同屏。"
+   }
+  },
+  {
+   "id": "detail-form-validation-inline",
+   "title": "表单行内校验：失焦才报错、改对立刻消",
+   "category": "细节优化",
+   "styles": [
+    "表单校验",
+    "行内反馈",
+    "无障碍"
+   ],
+   "scenario": "长表单填到提交才爆一堆错、用户反复返工时",
+   "prompt": "Design inline form validation that feels like guidance, not punishment: stay silent while the user is typing a field for the first time; validate on blur for most fields (email, name, phone, ZIP, date, required fields); once an error is shown, re-check live while the user fixes it so the message clears the moment the input becomes valid; use live feedback only where it helps — password strength meter, character counts, username availability. Error messages sit directly below the field and say what went wrong and how to fix it, with an example when needed ('Enter a 10-digit U.S. phone number, like 555-123-4567'), never just 'Invalid input'; don't clear the user's wrong input, and don't flag untouched required fields until submit, when everything is re-validated as a safety net. Show state with colour + icon + text together (red + exclamation for error, green check for success, amber triangle for warning), never colour alone; show success checks only for fields with complex rules, not obvious ones. Accessibility: aria-invalid on error fields, aria-describedby linking input to its message, aria-live='polite' announcements, and keep layout stable so fields don't jump when messages appear.",
+   "prompt_zh": "表单行内校验：首次输入保持安静、失焦才报错，改错时实时复核、改对立刻消；错误贴在字段下方、说清错在哪与怎么改（带例子），颜色+图标+文字三重提示，aria 播报，布局不跳动。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-29T09:25:00+08:00",
+   "source": "reform.app《How Inline Validation Improves Form UX》与 fatcow《How to Design Inline Form Validation That Helps Users Instead of Frustrating Them》，搜索结果原文核对，2026-11-29；按要点原创改写，同类收集，非原作摘录",
+   "preview_img": "previews/detail-form-validation-inline.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-23",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "表单行内校验：邮箱/电话失焦报错贴字段下方且带例子、用户名可用绿勾、密码强度条+文字提示，颜色+图标+文字三重提示；瑕疵 aria 播报与未触碰字段提交兜底未同屏。"
    }
   }
  ]

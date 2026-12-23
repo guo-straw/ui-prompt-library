@@ -716,30 +716,6 @@
 
 
 
-#### Motion Library：几何载入动画 Geometric Loader (`ml-geometric-loader`)
-
-```json
-{
-  "id": "ml-geometric-loader",
-  "title": "Motion Library：几何载入动画 Geometric Loader",
-  "category": "细节优化",
-  "styles": [
-    "载入动画",
-    "几何",
-    "循环"
-  ],
-  "scenario": "需要比转圈更有性格的加载提示时",
-  "prompt": "載入中提示：三個描邊的幾何圖形（圓形、方形、三角形）排成一列，依序像波浪一樣先壓扁蓄力、跳起並翻轉 360 度、落地時再壓扁回彈，循環播放，比一般轉圈圖示更有個性。（CSS：同一組 keyframes 包含 scale 壓扁、translateY 跳起、rotate 翻轉，三個圖形用 animation-delay 錯開 0.18 秒）",
-  "prompt_zh": "几何载入动画：圆/方/三角三描边图形排成一列，依序压扁蓄力、跳起翻转 360°、落地回弹，循环播放。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-29T08:05:00+08:00",
-  "source": "Motion Library No.200 幾何載入動畫 Geometric Loader（https://kittenjam-motion-library.vercel.app/fx/200/，2026-11-29 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明，该附加句未在页面显示；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
 
 ## 2026-11-29 · 公开渠道收集（空间自动收集轮次，第二轮）
 
@@ -749,80 +725,8 @@
 
 ### 本批新增待验证条目（5 条）
 
-#### 持久设计指令：写进项目指令、每轮都生效 (`detail-persistent-design-instructions`)
 
-```json
-{
-  "id": "detail-persistent-design-instructions",
-  "title": "持久设计指令：写进项目指令、每轮都生效",
-  "category": "细节优化",
-  "styles": [
-    "设计指令",
-    "去AI味",
-    "持久规则"
-  ],
-  "scenario": "每次改动后风格总跑偏、想让同一套设计规则对项目里每一次生成都生效时",
-  "prompt": "Write the design down once, in the place your builder reads on every prompt — Lovable Project Settings → Instructions, Bolt Project Knowledge, or v0 Instructions (up to 10,000 characters) — so every later change inherits it instead of drifting back to defaults. Keep it short: colours by role with hex values (background, surface one step off background, text near-black, muted text, one border value everywhere, one brand accent for primary actions, links and selected states only); type (one family, sizes 13/15/18/24/36/56, headings weight 600 with tighter tracking as they grow, body 16px+ at line-height 1.5); shape and space (radius 12px cards and 999px buttons, spacing on a 4px grid, sections 96px apart, hairline borders instead of shadows, max content width 1200px, reading text 680px); and a Never list (no gradients, no coloured shadows, no second accent colour, don't put every block in an identical card). End with: 'Follow these rules on every screen and every change.'",
-  "prompt_zh": "持久设计指令：把按角色分的颜色、字阶、圆角间距、Never 清单写进 Lovable Instructions / Bolt Knowledge / v0 Instructions，让项目里每一次生成都沿用同一套规则、不再漂回默认脸。",
-  "tools": [
-    "Lovable",
-    "Bolt",
-    "v0"
-  ],
-  "added_at": "2026-11-29T09:25:00+08:00",
-  "source": "Livery《How to Make Lovable, Bolt and v0 Apps Look Custom》（2026-11-26 更新）与 Sam Vllaco《Lovable App Looks Generic? 7 Fixes to Paste In》，搜索结果原文核对，2026-11-29；按要点原创改写，同类收集，非原作摘录"
-}
-```
 
-#### SaaS 新手引导清单：常驻任务清单推向首次价值 (`saas-onboarding-checklist`)
-
-```json
-{
-  "id": "saas-onboarding-checklist",
-  "title": "SaaS 新手引导清单：常驻任务清单推向首次价值",
-  "category": "SaaS后台",
-  "styles": [
-    "新手引导",
-    "任务清单",
-    "激活"
-  ],
-  "scenario": "B2B SaaS 新用户首次进入产品、需要几步配置才能用到核心价值时",
-  "prompt": "Design a first-run onboarding checklist for a B2B SaaS product that lives as a persistent widget near the primary navigation (not a blocking modal): 4-7 tasks, each deep-linking to where it gets done, with a progress bar that counts only real value steps — never filler like 'add a profile photo'. Tasks: connect a data source (offer CSV upload, API/OAuth connection, manual entry, plus sample datasets so value shows before work); create the first project/dashboard with live data (the activation metric); invite teammates only after the first success (bulk email invite, shareable link, role per invitee). Each completed task gets a check and a short confirmation; finishing all shows a small celebration and next-step suggestions, then the checklist collapses away. Rules: never gate product access behind completed onboarding, every wizard step skippable, no mandatory video tutorials, contextual help as tooltips not modals, checklist content adapts by role.",
-  "prompt_zh": "SaaS 新手引导清单：导航旁常驻 4–7 项任务+进度条（只计真实价值步骤），接数据源/建首个项目/首见价值后再邀人，全做完小庆祝后收起；绝不拿引导挡住产品入口、每步都可跳过。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-29T09:25:00+08:00",
-  "source": "mejba.me《B2B Onboarding Flow Designer》模板要点与 yeshbe《In-Product Tours and Onboarding Checklists Guide》首跑清单模式，搜索结果原文核对，2026-11-29；按要点原创改写，同类收集，非原作摘录"
-}
-```
-
-#### 表单行内校验：失焦才报错、改对立刻消 (`detail-form-validation-inline`)
-
-```json
-{
-  "id": "detail-form-validation-inline",
-  "title": "表单行内校验：失焦才报错、改对立刻消",
-  "category": "细节优化",
-  "styles": [
-    "表单校验",
-    "行内反馈",
-    "无障碍"
-  ],
-  "scenario": "长表单填到提交才爆一堆错、用户反复返工时",
-  "prompt": "Design inline form validation that feels like guidance, not punishment: stay silent while the user is typing a field for the first time; validate on blur for most fields (email, name, phone, ZIP, date, required fields); once an error is shown, re-check live while the user fixes it so the message clears the moment the input becomes valid; use live feedback only where it helps — password strength meter, character counts, username availability. Error messages sit directly below the field and say what went wrong and how to fix it, with an example when needed ('Enter a 10-digit U.S. phone number, like 555-123-4567'), never just 'Invalid input'; don't clear the user's wrong input, and don't flag untouched required fields until submit, when everything is re-validated as a safety net. Show state with colour + icon + text together (red + exclamation for error, green check for success, amber triangle for warning), never colour alone; show success checks only for fields with complex rules, not obvious ones. Accessibility: aria-invalid on error fields, aria-describedby linking input to its message, aria-live='polite' announcements, and keep layout stable so fields don't jump when messages appear.",
-  "prompt_zh": "表单行内校验：首次输入保持安静、失焦才报错，改错时实时复核、改对立刻消；错误贴在字段下方、说清错在哪与怎么改（带例子），颜色+图标+文字三重提示，aria 播报，布局不跳动。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-29T09:25:00+08:00",
-  "source": "reform.app《How Inline Validation Improves Form UX》与 fatcow《How to Design Inline Form Validation That Helps Users Instead of Frustrating Them》，搜索结果原文核对，2026-11-29；按要点原创改写，同类收集，非原作摘录"
-}
-```
 
 #### 落地页证言区：引言卡+评分+客户墙 (`landing-testimonial-proof`)
 
@@ -6488,5 +6392,237 @@
  ],
  "added_at": "2026-12-22T08:10:00+08:00",
  "source": "同类收集，非原作摘录：RepairTree（固定状态流、台面工序日志、校表/防水读数上证书、零件到货通知）、Horvanta（序列号/校表质检读数/盒证、估价手机确认）与 Wollopit（按序列号保养史、等零件阶段、保修关联），2026-12-22 搜索核对要点后原创改写；https://repairtree.app/watch-repair ；https://horvanta.com/ ；https://wollopit.com.au/for/watchmakers/"
+}
+```
+
+## 2026-12-22 · 公开渠道收集（每日轮次·第二轮）
+
+来源：web 搜索公开渠道设计指南/产品说明页，提示词按要点原创改写，标注「同类收集，非原作摘录」。去重：与正式库及待验证区无同场景同风格重复（拖拽键盘替代与 spt-drag-6 拖拽类型集角度不同，已在条目内注明）。
+
+#### 禁用按钮要说明原因：隐藏/禁用/可点报错三选一 (`detail-disabled-reason`)
+
+```json
+{
+ "added_at": "2026-12-22T09:12:00+08:00",
+ "category": "细节优化",
+ "id": "detail-disabled-reason",
+ "prompt": "Design the unavailable-action pattern for a SaaS console so a greyed-out button is never a dead end. Decide per action, in this order: if this role can never do it here, hide it entirely (a viewer never sees Delete); if it is blocked only by something unfilled, keep Save / Submit / Next enabled and explain on click — highlight the missing fields, move focus to the first one, never disable a submit until the form is valid; if it is blocked by record status, selection or plan, show it visibly disabled in a muted version of its own colour (not faint grey that fails contrast) with the reason in visible text next to it, not only in a tooltip — a disabled button cannot take keyboard focus and touch users cannot hover, so tooltip-only reasons are unreachable. The reason says what unlocks it and offers the path: 'Requires the Billing admin role — Request access', 'Select at least one row to export', 'Available on the Team plan — Compare plans'. While an action is running, disable it to prevent double submission and label the progress. For a whole screen outside the user's reach, show a permission empty state naming the required permission (generic 'Access denied' only when naming it would leak something sensitive) with a way back. Read-only values that can never change render as plain text, not as disabled inputs pretending they might unlock.",
+ "prompt_zh": "不可用操作三选一不留死胡同：此角色永远做不了的直接隐藏（只读用户不见删除）；只差没填完的保持保存/提交可点、点击时高亮缺项并把焦点移到第一个，绝不禁用到表单合法为止；被记录状态/未选中/套餐挡住的才显示禁用，用自身颜色的降饱和版而非看不清的浅灰，原因写成按钮旁的可见文字而非只藏 tooltip（禁用按钮拿不到键盘焦点、触屏不能悬停，tooltip 等于没写），且写清什么能解锁并给出路径（需账单管理员—申请权限/至少选一行才能导出/团队版可用—对比套餐）；执行中禁用防重复提交并标进度；整屏无权限给权限空状态写明所需权限（会泄密才用泛化的无权访问）并留返回路；永远改不了的值渲染成纯文本、不装成可能解锁的禁用输入框。",
+ "scenario": "后台里按钮因权限、套餐、状态或未填完而不可用，用户对着灰按钮猜原因时",
+ "source": "同类收集，非原作摘录：Fernando Ruiz 角色/权限 UI（隐藏 vs 禁用、解释原因、敏感时泛化）、IFS Helix 禁用动作指南（提交保持可点、原因写在旁、tooltip 不可达）与 Certara 设计系统 inactive states（保持可点优先、只读文本 vs 隐藏），2026-12-22 搜索核对要点后原创改写；https://www.fernandoux.com/en/wiki/techniques/identity-roles-states/ ；https://ifs-helix.supernova-docs.io/latest/guidelines/disabling-actions-GUkHEiIH ；https://certara-ds.web.app/guidelines/state-management/",
+ "styles": [
+  "禁用态",
+  "权限",
+  "可达性"
+ ],
+ "title": "禁用按钮要说明原因：隐藏/禁用/可点报错三选一",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ]
+}
+```
+
+#### 拖拽必须有键盘替代：抓取-移动-放下+播报 (`detail-drag-keyboard-alt`)
+
+```json
+{
+ "added_at": "2026-12-22T09:12:00+08:00",
+ "category": "细节优化",
+ "id": "detail-drag-keyboard-alt",
+ "prompt": "Design drag-and-drop reordering for a kanban board and a sortable list where dragging is an enhancement, never the only way. Pointer users drag with a clear drop indicator and the other items shifting to preview the landing slot. Keyboard users get a grab-and-move model on the same reorder function: each item is focusable, Space or Enter grabs it (visually lifted, with a short hint 'Arrow keys to move, Space to drop, Escape to cancel'), arrows move it one position or one column at a time, Space drops, Escape restores the original index exactly. A polite aria-live region announces the whole cycle in short phrases — 'Grabbed Deploy to staging', 'Position 3 of 7', 'Dropped at position 3', 'Move cancelled, back to position 5' — because without announcements a keyboard move is blind; do not rely on the deprecated aria-grabbed / aria-dropeffect. For long lists and cross-container moves also offer a 'Move to…' menu (top, bottom, specific column) so nobody needs nine arrow presses, and a single-pointer click-to-pick-up, click-to-place alternative for users who cannot sustain a drag (WCAG 2.5.7). Drag handles are at least 24px, focus stays on the moved item after drop, and the new order saves once on drop, not on every arrow press. Note: differs from spt-drag-6 (the six drag pattern types) — this is the accessible alternative every drag needs.",
+ "prompt_zh": "拖拽只是增强、不能是唯一路径：指针拖有落点指示线、其他项让位预览落点；键盘走同一排序函数的抓取-移动模型——每项可聚焦，空格/回车抓起（视觉抬起+短提示「方向键移动、空格放下、Esc 取消」），方向键逐位/逐列移动，空格放下，Esc 精确还原原位；aria-live 礼貌播报全程短句（已抓取/第 3 位共 7 位/已放下/已取消回第 5 位），不用已废弃的 aria-grabbed/aria-dropeffect；长列表与跨容器另给「移动到…」菜单（置顶/置底/指定列）免得连按九次方向键，并给点选-点放的单指针替代照顾拖不住的用户（WCAG 2.5.7）；拖拽手柄至少 24px，放下后焦点留在被移动项上，顺序只在放下时保存一次而非每按一次方向键存一次。与 spt-drag-6（拖拽六种类型）不同，这是每个拖拽都该配的无障碍替代。",
+ "scenario": "看板/列表靠拖拽排序或跨列移动，键盘与读屏用户被挡在门外时",
+ "source": "同类收集，非原作摘录：Modern Framework Accessibility 键盘拖拽替代（抓取-移动状态机、播报短句、Move to 菜单、WCAG 2.5.7）与 Accessible Drag and Drop States（aria-grabbed/dropeffect 已废弃、双模式排序），2026-12-22 搜索核对要点后原创改写；https://www.modern-framework-accessibility.com/core-accessibility-principles-for-modern-frameworks/keyboard-navigation-patterns-for-modals/keyboard-accessible-drag-and-drop-alternatives/ ；https://html.xicae.org/accessible-trees-role-tree/accessible-drag-and-drop-states-aria-dropeffect/",
+ "styles": [
+  "拖拽",
+  "键盘",
+  "无障碍"
+ ],
+ "title": "拖拽必须有键盘替代：抓取-移动-放下+播报",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ]
+}
+```
+
+#### 返回列表回到原地：条目锚点而非像素偏移 (`detail-scroll-restoration-anchor`)
+
+```json
+{
+ "added_at": "2026-12-22T09:12:00+08:00",
+ "category": "细节优化",
+ "id": "detail-scroll-restoration-anchor",
+ "prompt": "Design list-to-detail navigation that returns the user to exactly where they left, in a long or infinitely scrolling list. Do not store a pixel offset: in an infinite list the document height on return is never what it was, so an 18,400px offset restores nothing. Instead capture an item anchor when leaving — the stable id of the first partly visible item plus its offset from the viewport top — and store it on the history entry being left, not in a global. On Back, restore the already-loaded pages (or fetch a window around the anchor), render, then position the anchored item at its old offset in one jump with no visible scroll animation and no flash of the top of the list; briefly highlight the item the user came back from so the eye re-lands. Forward navigation to a fresh page still starts at the top, and a breadcrumb or tab tap is a new navigation, not a restoration. If the anchored item was deleted or filtered out meanwhile, land on its nearest surviving neighbour and say so in a small notice rather than silently dumping the user at the top. Filters, sort order, loaded page count and the list's own scroll container state all come back with the position; images reserve their aspect-ratio space so late loading does not shove the restored position away. On iOS Safari, pick one mechanism — let bfcache restore, or manual restoration from history state — never both fighting, and save on pagehide, not beforeunload.",
+ "prompt_zh": "列表进详情再返回要回到原地：不存像素偏移（无限列表返回时文档高度早变了，18400px 偏移什么也恢复不了），离开时存条目锚点——视口顶部第一个半露条目的稳定 id+它距视口顶的偏移，存在正离开的那个历史条目上而非全局变量；返回时先恢复已加载页（或按锚点取一窗数据）、渲染完再一次性把锚点条目放回原偏移，无可见滚动动画、不闪列表顶部，并短暂高亮刚回来的那条让眼睛落点；前进到新页仍从顶部开始，面包屑/标签点击算新导航不恢复；锚点条目已被删或被筛选掉时落到最近的存活邻居并小字说明，不默默把人扔回顶部；筛选、排序、已加载页数与列表自身滚动容器状态随位置一起回来，图片预留宽高比空间防迟到加载把恢复位置顶走；iOS Safari 只选一种机制（bfcache 恢复或手动按 history state 恢复）不许两边打架，保存时机用 pagehide 不用 beforeunload。",
+ "scenario": "长列表/无限滚动点进详情再返回，用户被扔回顶部要重新找时",
+ "source": "同类收集，非原作摘录：Frontend Routing 无限列表滚动恢复（条目锚点 id+偏移、存历史条目、删了优雅降级）与 iOS Safari 返回滚动恢复（bfcache 与手动恢复二选一、pagehide 保存、虚拟列表存首个可见项 key），2026-12-22 搜索核对要点后原创改写；https://www.frontend-routing.com/history-api-state-management/scroll-restoration-strategies/scroll-restoration-in-infinite-scroll-lists/ ；https://dev.to/driftstack/ios-safari-back-button-scroll-restoration-why-it-lands-in-the-wrong-place-and-how-to-test-it-26ee",
+ "styles": [
+  "滚动恢复",
+  "列表详情",
+  "导航"
+ ],
+ "title": "返回列表回到原地：条目锚点而非像素偏移",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ]
+}
+```
+
+#### 密室逃脱中控：多房同盯+分级提示+复位清单 (`saas-escape-room-gamemaster`)
+
+```json
+{
+ "added_at": "2026-12-22T09:12:00+08:00",
+ "category": "SaaS后台",
+ "id": "saas-escape-room-gamemaster",
+ "prompt": "Design an escape room gamemaster console where one operator runs several rooms from a single screen. The wall view shows every live room as a tile: countdown, current objective in the room's puzzle sequence, hints used, camera thumbnail, and a pace indicator against the room's typical solve curve so a team that is stuck glows before they ask. Opening a room gives the control surface: pause / add time, send a hint from the scripted three levels per puzzle (nudge, direction, near-answer — the level chosen is logged, and hints arrive on the in-room screen in-world, not as a voice from the ceiling), free-text hint, trigger props and doors, switch scenes, lighting and audio, and a one-tap recover that returns the room to a known-good state when a prop misfires. Auto-hint rules can fire after a configurable stuck timeout, but the GM sees and can veto the countdown to it. Before the game the console shows who is coming — first-timers, birthday, regulars, waiver and payment status, sensory warnings from the booking — and after it, the reset checklist with photo references per prop, ticked step by step, with reset errors logged; the next booking cannot check in until reset is signed off. Results feed the leaderboard (official time, hints, escape rate per room) and the team's completion message. Dark control-room look, timers in tabular mono, alarm states impossible to miss but never flashing at players.",
+ "prompt_zh": "密室中控让一个 GM 一屏盯多间房：墙面视图每间房一张瓦片（倒计时、当前谜题进度、已用提示、监控缩略图、与该房典型解题曲线的节奏对比，卡住的队伍在开口求助前先亮起来）；点开一间房是控制面：暂停/加时、按每道谜题预设三级发提示（轻推/指方向/近答案，选哪级留痕，提示以世界观内的方式出现在房内屏幕而非天花板广播）、自由文本提示、触发机关与门、切场景灯光音效，机关抽风时一键恢复到已知良好状态；自动提示可在卡住超时后触发但 GM 看得见倒计时且能否决；开场前显示来客画像（首刷/生日/老玩家、免责与付款状态、预订时的感官警告），结束后是带实物照片参照的复位清单逐步勾选、复位错误留痕，复位未签核下一场不能签到；成绩进排行榜（官方用时/提示数/各房逃脱率）并生成队伍完成消息；深色中控风、计时等宽字体、告警状态绝不漏看但绝不闪给玩家看。",
+ "scenario": "密室店一个 GM 同时盯几间房、发提示、控机关并在场次间复位时",
+ "source": "同类收集，非原作摘录：Drawbridge（GM 一屏多房、目标与提示、自动提示超时、复位清单带照片、逃脱率）、EscapeMVP（GM Console 来客画像、房内屏计时/提示/场景）与 DeciCore LockStep（每谜题三级预设提示、复位清单、排行榜官方用时），2026-12-22 搜索核对要点后原创改写；https://www.drawbridgesolutions.com/features ；https://www.escapemvp.com/ ；https://www.decicore.dev/industries/escape-room/",
+ "styles": [
+  "密室",
+  "中控",
+  "倒计时"
+ ],
+ "title": "密室逃脱中控：多房同盯+分级提示+复位清单",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ]
+}
+```
+
+#### 速通分段计时器：PB 差值+金段+最佳总和 (`game-speedrun-split-timer`)
+
+```json
+{
+ "added_at": "2026-12-22T09:12:00+08:00",
+ "category": "游戏娱乐",
+ "id": "game-speedrun-split-timer",
+ "prompt": "Design a speedrun split timer overlay, narrow enough to sit beside the game on stream. The header names the game and category; below, the split list shows each named segment with its cumulative split time and a delta against the personal best at the same point — negative and green when ahead, positive and red when behind, brighter when time was gained or lost on that segment, paler when still ahead but bleeding — with the sign always printed so colour is never the only cue. A segment faster than the best ever is a gold split, starred and labelled, and golds are kept even if the run is reset. The footer carries the numbers runners actually decide on: Sum of Best (every best segment added up, the run already proven piece by piece), Best Possible Time updating live (current time plus best segments for everything left, so mid-run you know if PB is still on), possible time save (PB minus Sum of Best), attempt count, and previous-segment delta. Controls are hotkeys first — Space start/split, Backspace undo, S skip a missed split, P pause, R reset — ignored while typing in a field, with undo and skip never corrupting the comparison. Splits import and export as LiveSplit .lss (names, PB splits, best segments, attempts) and a finished run beating PB becomes the new PB only after confirmation. The running clock is huge tabular mono; while a segment runs past its comparison the delta appears live so the loss is visible before the split. State plainly it is a browser timer, not frame-timed verification for submissions.",
+ "prompt_zh": "速通分段计时叠加层窄到能贴在直播画面旁：顶部游戏名+类别，下方分段列表每段显示累计时间与同点对 PB 的差值——领先负数绿、落后正数红，本段赚了/亏了颜色更亮、还领先但在亏则更淡，且符号永远印出来不只靠颜色；比历史最佳还快的段是金段、打星标注，重置这把也保留金段；底部是玩家真正拿来做决定的数：最佳总和（每段最佳相加、已逐段证明能跑出的成绩）、实时更新的最佳可能成绩（当前用时+剩余各段最佳，中途就知道 PB 还有没有戏）、可省时间（PB 减最佳总和）、尝试次数、上段差值；操作以快捷键为先（空格开始/分段、退格撤销、S 跳过漏按段、P 暂停、R 重置），在输入框打字时不触发，撤销与跳过不弄坏对比基准；分段可导入导出 LiveSplit .lss（段名/PB 分段/最佳段/尝试数），跑完破 PB 须确认后才成为新 PB；运行中时钟是巨大的等宽数字，本段超时对比基准时差值实时出现、不用等分段才看见亏损；并明说这是浏览器计时、不是提交成绩用的逐帧验证。",
+ "scenario": "速通玩家直播刷 PB，要一眼看清领先落后与这把还有没有戏时",
+ "source": "同类收集，非原作摘录：top10k 速通计时（差值四色含义、金段、最佳总和/最佳可能成绩、.lss 导入导出、非逐帧验证声明）、Galaxy of Tools（快捷键、上一段差值）与 Splitmark（符号不只靠颜色、撤销/跳过键位、金段重置保留），2026-12-22 搜索核对要点后原创改写；https://top10k.com/tool/speedrun-timer ；https://galaxyoftools.com/speedrun-timer/ ；https://videogamesrecordse.com/timer/",
+ "styles": [
+  "速通",
+  "计时器",
+  "直播叠加"
+ ],
+ "title": "速通分段计时器：PB 差值+金段+最佳总和",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ]
+}
+```
+
+
+## 2026-12-23 · 公开渠道同类收集（本轮 4 条）
+
+#### 高尔夫开球表：一个表接住所有预订渠道 (`saas-golf-tee-sheet`)
+
+```json
+{
+ "id": "saas-golf-tee-sheet",
+ "title": "高尔夫开球表：一个表接住所有预订渠道",
+ "category": "SaaS后台",
+ "styles": [
+  "高尔夫",
+  "预订",
+  "开球表"
+ ],
+ "scenario": "高尔夫球场前台同时接会员 App、访客网页、散客、抽签与团体包场预订、不能超卖时",
+ "prompt": "Design a golf tee sheet that is one sheet for every way a tee time gets booked: member app, public booking page, walk-up at the counter, phone, lottery draw and society block all create the same booking row, hold capacity in the same transaction and post to the same ledger, so the sheet cannot oversell and green fees need no re-keying. The operational view is built for a busy counter: time rows at the course interval (e.g. every 8 minutes) with up to four player slots each, drag a group to move or swap it with every staff screen updating live, and slot identity includes course, date, time and starting hole so shotgun, crossover and two-tee starts are real patterns, not workarounds. Each player shows member/guest/walk-up type with colour codes, paid / checked-in / no-show status, walking-or-riding toggle with cart fees calculated automatically, and booking rules keyed to membership category (who may book, how far ahead, how many guests, at what price). A cancelled slot is offered to the waitlist automatically with SMS/email alerts; frost delays and maintenance windows publish the new start time to staff and members together and count confirmed bookings before it. Starter view adds pace-of-play tracking and a printable sheet; rain checks, deposits and no-show charges follow the stated cancellation policy. Show occupancy and revenue per tee time without leaving the sheet.",
+ "prompt_zh": "高尔夫开球表：会员 App/访客页/散客/电话/抽签/团体包场全进同一张表、同一事务占位不超卖；前台可拖拽移组实时同步，槽位含起始洞支持散弹/双发球台开球，会员类别决定预订窗口与价格，取消自动递补候补，霜冻延迟同步通知并统计受影响预订。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-23T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：Links Meridian 高尔夫开球表（一个表接住所有渠道、槽位含起始洞、霜冻延迟、候补递补）、Lightspeed Golf（会员类别规则、On Deck 候补、节奏跟踪）与 TeeOps（付费/签到/爽约状态、拖拽移组带付款、出发员打印表），2026-12-23 搜索核对要点后原创改写；https://linksmeridian.com/golf-tee-sheet-software ；https://www.lightspeedhq.com/golf/tee-sheet/ ；https://www.teeopsgolf.com/platform/"
+}
+```
+
+#### 露营地营位地图：真实布局选位+防重复预订 (`saas-campground-site-map`)
+
+```json
+{
+ "id": "saas-campground-site-map",
+ "title": "露营地营位地图：真实布局选位+防重复预订",
+ "category": "SaaS后台",
+ "styles": [
+  "露营",
+  "地图选位",
+  "预订"
+ ],
+ "scenario": "露营地/RV 公园让客人按真实园区布局选营位、前台与线上共用一套库存时",
+ "prompt": "Design a campground reservation system where guests pick their exact pitch on a map of the real park layout — zones, facilities and the water drawn in, every pitch with clear boundaries, colour-coded by type (tent, caravan, motorhome, glamping) and by availability for the chosen dates (green available, yellow limited, red full) — never a dropdown list of site numbers. Each site knows its max rig length, hookups (30/50A, water, sewer), pull-through or back-in, pad surface, shade, waterfront, pet and accessibility rules; hard rules filter (a 40-footer is never offered a 32-foot pad, greyed out with the reason), preferences rank, and when a guest books a site type the auto-assigner picks the best fit and says why. Front desk, phone and online bookings share one engine: every night of a stay is claimed in a single all-or-nothing transaction so double-booking is impossible, holds claim real inventory and release themselves on expiry, and a multi-pitch group booking succeeds whole or not at all. Staff get three live views of the same data — tape-chart grid (sites as rows, dates as columns, stays as draggable bars), month calendar with occupancy and arrivals, and the site map with status pins — plus deposits by season, group blocks with a release cutoff, and an arrival checklist (balance, gate code, plates). Map and list views are equals, keyboard accessible and phone-first.",
+ "prompt_zh": "露营地营位地图：按真实园区布局选位、营位按类型与所选日期可用性着色；每位知车长/水电排污/穿行或倒车/宠物无障碍，硬规则过滤并说明灰掉原因、自动分配讲清理由；前台电话线上共用一引擎、整段住宿原子占位防重复预订、保留超时自动释放、团体多位全成或全不成；员工侧磁带图/月历/地图三视图同数据。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-23T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：BasecampHQ 露营预订（磁带图/日历/地图三视图、原子占位、车辆匹配硬规则）、Camp2Find（互动地图选位、类型与可用性着色）与 Calendarista Campground（真实布局绘位、15 分钟保留、多位全成或全不成、地图列表等权），2026-12-23 搜索核对要点后原创改写；https://www.trybasecamphq.com/features/reservations ；https://camp2find.eu/en/features ；https://www.calendarista.com/calendarista-campground/"
+}
+```
+
+#### 动物园饲养巡检：围栏边记完一圈 (`mobile-zoo-keeper-rounds`)
+
+```json
+{
+ "id": "mobile-zoo-keeper-rounds",
+ "title": "动物园饲养巡检：围栏边记完一圈",
+ "category": "移动端App",
+ "styles": [
+  "动物园",
+  "巡检",
+  "离线记录"
+ ],
+ "scenario": "饲养员在围栏边逐只记录喂食、用药与观察、信号差也不能等回办公室补录时",
+ "prompt": "Design a zoo keeper rounds app used on a phone at the enclosure, wet hands and no signal included. The day opens on My Day: your shift, your sections, tasks due and a missed-observations count (how many animals still lack today's feeding, enrichment or training check). Logging a whole round is one sitting, not twelve forms: pick the animal or the group (a flock, school or colony is a subject like any single animal), the form keeps date and choices for the next entry and counts as you go; each feeding records what was offered, what was consumed and which feed it was (AM, mid-day, PM). The medication round already knows what is due — one round covers every dose, each logged Taken, Partially taken or Refused with notes — and pinned care plans sit at the top of each animal ('scatter bamboo in high forks before 08:30', stressor and handling notes) so they are seen before the gate opens. Urgent welfare flags jump to the top of the daily log; entries can be made by tap, hold-to-talk voice note, photo or NFC/QR tag on the enclosure, work fully offline, and sync in the order they happened with device and server times both kept. The shift ends with a keeper report naming area and shift, a mention per animal that lands on its own record, and a handover note the next shift acknowledges; curators read the same records from the office, with weights, body condition and the vet trail on one animal history.",
+ "prompt_zh": "动物园饲养巡检：手机在围栏边用、湿手无信号也能记；开屏是我的班次+待办+漏记计数，一圈喂食一次记完不填十二张表（群体也算一个对象、记投喂量/吃掉量/哪一餐），用药轮次预知到期剂量并记服下/部分/拒绝，护理计划钉在每只动物顶部；紧急福利标记置顶，可点按/语音/拍照/NFC 记录、离线后按发生顺序同步；班末交接报告逐只落回动物档案、下一班确认。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-23T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：AnimalLytics 动物园管理（我的班次、漏记计数、一圈一次记完、用药三态、交接报告）、ZooLog+（离线围栏边记录、语音/NFC、钉住护理计划、紧急福利标记）与 Echidna（饲养与兽医共用一份动物档案），2026-12-23 搜索核对要点后原创改写；https://www.animallytics.com/ ；https://zoologplus.com/ ；https://echidnacare.com/for/zoos"
+}
+```
+
+#### 精酿酒吧吧台 POS：酒头/酒桶/账单一体 (`saas-brewery-taproom-pos`)
+
+```json
+{
+ "id": "saas-brewery-taproom-pos",
+ "title": "精酿酒吧吧台 POS：酒头/酒桶/账单一体",
+ "category": "SaaS后台",
+ "styles": [
+  "精酿",
+  "POS",
+  "酒吧"
+ ],
+ "scenario": "精酿酒厂自营吧台卖现打、品鉴套装与外带、要盯每桶还剩多少时",
+ "prompt": "Design a brewery taproom POS built for beer, not retail. Every tap has its own pour sizes at their own prices — flight pour, pint, growler, crowler — and a flight is built by tapping a few taps in sequence; rotating a tap (new beer, new sizes, new prices) takes seconds and the tap list guests see updates with it. Keg levels are tracked by keg and by pour: stock deducts with every pour, a keg near empty warns before the Friday rush, and the moment a keg kicks the beer stops selling everywhere — bar register, handheld and table QR menu alike — instead of disappointing the next guest. Tabs open with a card on file or a table QR code; guests can order and pay from their table, see the tab so far, add a tip after close, and split checks by item, amount or guest count, with happy-hour and kick-the-keg pricing applied automatically and voids/refunds behind a manager password. A floor map shows every table and bar seat at a glance (open, seated, waiting on a tab); crowler and package labels print from the register; case breaking sells singles while inventory stays in cases. The whole thing keeps pouring when the internet drops — tabs, orders, receipts and the cash drawer run locally and reconcile when connection returns — and end-of-day reports break down sales, tips and each tax owed by tender.",
+ "prompt_zh": "精酿吧台 POS：每个酒头有自己的杯型与价格（品鉴/品脱/大瓶/罐装外带）、品鉴套装点选几个酒头拼成、换酒几秒完成；酒桶按桶与按杯扣库存、快空提前预警、桶一空全渠道自动停售；账单可押卡或扫桌码开、客人桌边点单付款看账、结账后加小费、按品项/金额/人数拆账，欢乐时光与清桶价自动生效，作废退款要经理密码；平面图看全场桌位状态，断网照常营业、恢复后对账。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-23T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：freebeer 酒吧 POS（每酒头杯型定价、酒桶余量、桌码点单、断网本地运行）、IcosaPOS 酒厂 POS（押卡账单、按桶按杯库存、拆箱卖单瓶、外带标签）与 PosBytz 酒厂 POS（桶空自动停售、平面图、拆账），2026-12-23 搜索核对要点后原创改写；https://www.parkfour.com/apps/freebeer/index.html ；https://www.icosapos.com/breweries ；https://posbytz.com/en/restaurant/brewery-pos-system/"
 }
 ```

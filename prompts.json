@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "categories": [
   "AI产品",
   "SaaS后台",
@@ -5044,6 +5044,121 @@
     "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证），动效 GIF 帧差核对",
     "result": "pass",
     "note": "荧光笔：黄色荧光带由左往右从重点词下半部后方划过（约 1 秒）、停留后淡出，GIF 19 帧帧差核对为真实动效；瑕疵荧光带为规则圆角矩形、无手绘笔触边缘。"
+   }
+  },
+  {
+   "id": "ml-text-stamp",
+   "title": "Motion Library：印章 Text Stamp",
+   "category": "细节优化",
+   "styles": [
+    "印章",
+    "强调",
+    "动效"
+   ],
+   "scenario": "想给标题或标签盖上印章感、带斑驳质感的强调字样时",
+   "prompt": "兩個帶粗框的印章字樣，從 2.4 倍大斜斜地「啪」一聲蓋上去，略微回縮後停住，印面帶一點斑駁質感，兩枚依序蓋下。約 2.8 秒一輪。",
+   "prompt_zh": "印章：两枚粗框印章字样从 2.4 倍大斜斜盖下、略微回缩停住，印面带斑驳质感，依序盖下，约 2.8 秒一轮。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-30T08:05:00+08:00",
+   "source": "Motion Library No.043 印章 Text Stamp（https://kittenjam-motion-library.vercel.app/fx/43/，2026-11-30 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-text-stamp.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-text-stamp.gif",
+   "verified": {
+    "date": "2026-12-25",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证），动效 GIF 帧差核对",
+    "result": "pass",
+    "note": "印章：两枚粗框红印（已核准/今日特惠）斜着从 2.4 倍大依次盖下、略回缩停住，印面斑驳做旧，GIF 13 帧帧差核对为真实动效。"
+   }
+  },
+  {
+   "id": "ml-lightning-strike",
+   "title": "Motion Library：閃電砸落 Lightning Strike",
+   "category": "细节优化",
+   "styles": [
+    "闪电",
+    "砸落",
+    "动效"
+   ],
+   "scenario": "Hero 大标题想要带闪电闪光、重重砸下的爆发式入场时",
+   "prompt": "畫面先閃兩下強光並出現一道閃電線，文字從 2 倍大瞬間砸下縮回原尺寸，落地時輕微震動，之後保持柔和的外發光。整段約 2.4 秒，節奏急促有爆發力。",
+   "prompt_zh": "闪电砸落：画面先闪两下强光并出现闪电线，文字从 2 倍大瞬间砸下缩回原尺寸、落地轻微震动，之后保持柔和外发光，约 2.4 秒。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-30T08:05:00+08:00",
+   "source": "Motion Library No.001 閃電砸落 Lightning Strike（https://kittenjam-motion-library.vercel.app/fx/1/，2026-11-30 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-lightning-strike.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-lightning-strike.gif",
+   "verified": {
+    "date": "2026-12-25",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证），动效 GIF 帧差核对",
+    "result": "pass",
+    "note": "闪电砸落：画面闪两下强光、黄色闪电线出现，LAUNCH 从 2 倍大砸下缩回、落地轻震后保持柔和外发光，GIF 25 帧帧差核对为真实动效。"
+   }
+  },
+  {
+   "id": "ml-number-slam",
+   "title": "Motion Library：倒數砸落 Number Slam",
+   "category": "细节优化",
+   "styles": [
+    "倒数",
+    "砸落",
+    "动效"
+   ],
+   "scenario": "开场倒数（发布/直播/活动开场）想让数字逐个砸下时",
+   "prompt": "倒數「3、2、1、GO!」依序出現，每個數字從 3 倍大猛力砸下、回彈到原尺寸，每個數字約 0.75 秒，GO! 用強調色凸顯。粗黑體，開場感強烈。",
+   "prompt_zh": "倒数砸落：倒数 3、2、1、GO! 依序出现，每个数字从 3 倍大猛力砸下回弹到原尺寸、各约 0.75 秒，GO! 用强调色凸显，粗黑体；演示内容固定为 3、2、1、GO!，不套用自定义文字。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-30T08:05:00+08:00",
+   "source": "Motion Library No.008 倒數砸落 Number Slam（https://kittenjam-motion-library.vercel.app/fx/8/，2026-11-30 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该页注明演示内容固定为 3、2、1、GO!，不套用自定义文字；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-number-slam.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-number-slam.gif",
+   "verified": {
+    "date": "2026-12-25",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证），动效 GIF 帧差核对",
+    "result": "pass",
+    "note": "倒数砸落：3、2、1、GO! 依序从大倍数猛砸下回弹到原尺寸，GO! 用天蓝强调色、粗黑体，GIF 28 帧帧差核对为真实动效。"
+   }
+  },
+  {
+   "id": "fin-crypto-wallet-dashboard",
+   "title": "加密钱包资产仪表盘",
+   "category": "金融",
+   "styles": [
+    "加密钱包",
+    "Web3",
+    "深色"
+   ],
+   "scenario": "做加密钱包/代币资产仪表盘，需要钱包连接、持仓、交易记录完整状态时",
+   "prompt": "Design a crypto wallet dashboard with full Web3 states: a wallet connection component offering MetaMask, WalletConnect and Coinbase Wallet; once connected show the truncated address (0x1234...5678) with a copy button, the ETH balance beside it, and a disconnect dropdown. Make it chain-aware: the connect button shows the current network icon (ETH, Polygon, Arbitrum, Base), a network selector on click, a visual indicator for supported vs unsupported chains, an auto-prompt to add a missing network, and the gas estimate in the native token, with a different accent colour per chain. Below, a portfolio overview card with total value in USD (large, bold), 24h change in green/red, a 7-day sparkline and the top 3 holdings as token icons with labels. Add a token balance list — each row shows icon, name, symbol, balance and USD value, sortable by balance or value, with a search/filter input on top — and a transaction history feed with status per transaction. Dark theme, subtle gradient border, skeleton loading while data fetches, responsive so cards stack on mobile. State the user state (disconnected / connected / wrong network / pending transaction), not just the visuals, when asking an AI to build it.",
+   "prompt_zh": "加密钱包仪表盘：钱包连接三态（未连接/已连接截断地址+复制/错链提示）+按链换强调色与 Gas 估算，总资产大字+24h 涨跌+7 日迷你趋势线，代币列表可排序可搜索，交易记录带状态，深色+骨架屏加载。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-30T09:20:00+08:00",
+   "source": "同类收集，非原作摘录（要点据 0xminds《Build Web3 dApp UI with AI: Prompts That Work》钱包连接/代币仪表盘/交易记录三节与 God of Prompt 加密钱包 App 模板搜索结果核对，提示词原创，2026-11-30；https://0xminds.com/blog/guides/build-web3-dapp-ui-ai-prompts-guide，https://godofprompt.ai/prompt-library/design-crypto-wallet-app-mockups）",
+   "preview_img": "previews/fin-crypto-wallet-dashboard.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-25",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "加密钱包仪表盘：顶栏 Ethereum 网络+截断地址 0x1234…5678+Copy，总资产 $48,291.64+24h +4.8%+7 日趋势线+前三持仓占比，代币列表可搜索（图标/名称/余额/USD 值），交易记录带 Confirmed/Pending 状态，另有错链提示条；瑕疵代币图标为首字母占位、断开连接下拉未同屏。"
    }
   }
  ]

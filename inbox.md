@@ -744,80 +744,8 @@
 #### Motion Library：螢光筆 Highlight Text (`ml-highlight-text`)
 
 
-#### Motion Library：印章 Text Stamp (`ml-text-stamp`)
 
-```json
-{
-  "id": "ml-text-stamp",
-  "title": "Motion Library：印章 Text Stamp",
-  "category": "细节优化",
-  "styles": [
-    "印章",
-    "强调",
-    "动效"
-  ],
-  "scenario": "想给标题或标签盖上印章感、带斑驳质感的强调字样时",
-  "prompt": "兩個帶粗框的印章字樣，從 2.4 倍大斜斜地「啪」一聲蓋上去，略微回縮後停住，印面帶一點斑駁質感，兩枚依序蓋下。約 2.8 秒一輪。",
-  "prompt_zh": "印章：两枚粗框印章字样从 2.4 倍大斜斜盖下、略微回缩停住，印面带斑驳质感，依序盖下，约 2.8 秒一轮。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-30T08:05:00+08:00",
-  "source": "Motion Library No.043 印章 Text Stamp（https://kittenjam-motion-library.vercel.app/fx/43/，2026-11-30 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
 
-#### Motion Library：閃電砸落 Lightning Strike (`ml-lightning-strike`)
-
-```json
-{
-  "id": "ml-lightning-strike",
-  "title": "Motion Library：閃電砸落 Lightning Strike",
-  "category": "细节优化",
-  "styles": [
-    "闪电",
-    "砸落",
-    "动效"
-  ],
-  "scenario": "Hero 大标题想要带闪电闪光、重重砸下的爆发式入场时",
-  "prompt": "畫面先閃兩下強光並出現一道閃電線，文字從 2 倍大瞬間砸下縮回原尺寸，落地時輕微震動，之後保持柔和的外發光。整段約 2.4 秒，節奏急促有爆發力。",
-  "prompt_zh": "闪电砸落：画面先闪两下强光并出现闪电线，文字从 2 倍大瞬间砸下缩回原尺寸、落地轻微震动，之后保持柔和外发光，约 2.4 秒。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-30T08:05:00+08:00",
-  "source": "Motion Library No.001 閃電砸落 Lightning Strike（https://kittenjam-motion-library.vercel.app/fx/1/，2026-11-30 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
-
-#### Motion Library：倒數砸落 Number Slam (`ml-number-slam`)
-
-```json
-{
-  "id": "ml-number-slam",
-  "title": "Motion Library：倒數砸落 Number Slam",
-  "category": "细节优化",
-  "styles": [
-    "倒数",
-    "砸落",
-    "动效"
-  ],
-  "scenario": "开场倒数（发布/直播/活动开场）想让数字逐个砸下时",
-  "prompt": "倒數「3、2、1、GO!」依序出現，每個數字從 3 倍大猛力砸下、回彈到原尺寸，每個數字約 0.75 秒，GO! 用強調色凸顯。粗黑體，開場感強烈。",
-  "prompt_zh": "倒数砸落：倒数 3、2、1、GO! 依序出现，每个数字从 3 倍大猛力砸下回弹到原尺寸、各约 0.75 秒，GO! 用强调色凸显，粗黑体；演示内容固定为 3、2、1、GO!，不套用自定义文字。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-30T08:05:00+08:00",
-  "source": "Motion Library No.008 倒數砸落 Number Slam（https://kittenjam-motion-library.vercel.app/fx/8/，2026-11-30 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该页注明演示内容固定为 3、2、1、GO!，不套用自定义文字；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
 
 ## 2026-11-30 · 公开渠道收集（加密钱包/排行榜/限时闪购/AI 创意工作室/短视频信息流）
 
@@ -825,30 +753,6 @@
 
 ### 本批新增待验证条目（5 条）
 
-#### 加密钱包资产仪表盘 (`fin-crypto-wallet-dashboard`)
-
-```json
-{
-  "id": "fin-crypto-wallet-dashboard",
-  "title": "加密钱包资产仪表盘",
-  "category": "金融",
-  "styles": [
-    "加密钱包",
-    "Web3",
-    "深色"
-  ],
-  "scenario": "做加密钱包/代币资产仪表盘，需要钱包连接、持仓、交易记录完整状态时",
-  "prompt": "Design a crypto wallet dashboard with full Web3 states: a wallet connection component offering MetaMask, WalletConnect and Coinbase Wallet; once connected show the truncated address (0x1234...5678) with a copy button, the ETH balance beside it, and a disconnect dropdown. Make it chain-aware: the connect button shows the current network icon (ETH, Polygon, Arbitrum, Base), a network selector on click, a visual indicator for supported vs unsupported chains, an auto-prompt to add a missing network, and the gas estimate in the native token, with a different accent colour per chain. Below, a portfolio overview card with total value in USD (large, bold), 24h change in green/red, a 7-day sparkline and the top 3 holdings as token icons with labels. Add a token balance list — each row shows icon, name, symbol, balance and USD value, sortable by balance or value, with a search/filter input on top — and a transaction history feed with status per transaction. Dark theme, subtle gradient border, skeleton loading while data fetches, responsive so cards stack on mobile. State the user state (disconnected / connected / wrong network / pending transaction), not just the visuals, when asking an AI to build it.",
-  "prompt_zh": "加密钱包仪表盘：钱包连接三态（未连接/已连接截断地址+复制/错链提示）+按链换强调色与 Gas 估算，总资产大字+24h 涨跌+7 日迷你趋势线，代币列表可排序可搜索，交易记录带状态，深色+骨架屏加载。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-30T09:20:00+08:00",
-  "source": "同类收集，非原作摘录（要点据 0xminds《Build Web3 dApp UI with AI: Prompts That Work》钱包连接/代币仪表盘/交易记录三节与 God of Prompt 加密钱包 App 模板搜索结果核对，提示词原创，2026-11-30；https://0xminds.com/blog/guides/build-web3-dapp-ui-ai-prompts-guide，https://godofprompt.ai/prompt-library/design-crypto-wallet-app-mockups）"
-}
-```
 
 #### 游戏化排行榜 (`game-leaderboard`)
 
@@ -6732,5 +6636,189 @@
  ],
  "added_at": "2026-12-24T08:10:00+08:00",
  "source": "同类收集，非原作摘录：Costume Ledger（拍照建档、按尺寸找衣、扫码出入库、剧目借衣单、外借）、DeciCore Wardrobe（整套件数点出点回、押金迟还费、清洗周转）与 CueCall（服装表、试装照双挂、所有权状态），2026-12-24 搜索核对要点后原创改写；https://costumeledger.com/ ；https://www.decicore.dev/industries/costume-rental/ ；https://www.cuecall.app/features/inventory"
+}
+```
+
+```json
+{
+ "id": "detail-colorblind-charts",
+ "title": "色盲安全图表：颜色之外再加一层编码",
+ "category": "细节优化",
+ "styles": [
+  "无障碍",
+  "数据图表",
+  "冗余编码"
+ ],
+ "scenario": "做仪表盘/报表图表，怕红绿区分、状态点、图例颜色让色觉障碍用户读不懂时",
+ "prompt": "Make every chart in this dashboard readable without color vision. Never encode data by hue alone: pair color with a second channel — line charts vary solid/dashed/dotted strokes and label each line directly at its end instead of relying on a legend; bars add pattern fills (stripes, dots, crosshatch) and value labels on the bars; scatter plots vary marker shape (circle, square, triangle) as well as color. Use a colorblind-safe categorical palette (Okabe-Ito) capped at six categories, grouping minor ones into 'Other'; sequential data uses a single-hue lightness ramp (Viridis/Cividis), diverging data blue through neutral gray to orange, never red-to-green. Status is never a bare colored dot: pair it with an icon and a word (✓ OK, ! Warning, ✕ Error), and form errors get an icon plus message text, not just a red border. Two-series comparisons default to blue vs orange. Check the whole screen in grayscale: if two series collapse into the same gray, add lightness separation, pattern or direct labels until the message survives. Keep text at 4.5:1 contrast and chart marks at 3:1 against their background, axis labels at least 12px, and offer a data-table view of every chart for screen readers.",
+ "prompt_zh": "图表不靠颜色单独传信息：折线用实线/虚线/点线+线尾直标，柱子加纹理填充+数值标签，散点换标记形状；分类色用 Okabe-Ito 且不超过六类，顺序数据用单色明度渐变、正负用蓝-灰-橙不用红绿；状态点必配图标和文字，整屏转灰度仍能读懂，并给每张图配数据表视图。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-24T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：Colorblind.io 色盲友好数据可视化指南（多通道编码、Okabe-Ito/Wong 调色板、顺序/分类/发散配色）与 OCXLY 色盲友好设计（蓝橙优于红绿、状态配图标文字、灰度自检），2026-12-24 搜索核对要点后原创改写；https://colorblind.io/guides/data-visualization ；https://ocxly.com/color-blind-friendly-design.md"
+}
+```
+
+```json
+{
+ "id": "landing-frutiger-aero",
+ "title": "Frutiger Aero 落地页：蓝天草地+水润凝胶按钮",
+ "category": "落地页官网",
+ "styles": [
+  "Frutiger Aero",
+  "千禧乐观",
+  "自然科技"
+ ],
+ "scenario": "想做 2004–2013 年那种蓝天草地、气泡水滴、玻璃拟态前身的乐观科技感落地页时",
+ "prompt": "Design a landing page in Frutiger Aero style, the glossy nature-tech optimism of roughly 2004–2013. The backdrop is a composed scene, not a flat color: bright blue sky gradient with soft clouds and lens flare up top, a rolling green grass band along the bottom, translucent bubbles and water droplets drifting in the mid-ground, maybe one tropical fish. Panels are translucent white glass with real backdrop blur over the scene, a bright sheen line along the top edge, 12px radius and soft blue-tinted shadows, so text sits on light glass with dark ink at 4.5:1 contrast or better. Buttons are aqua gel: vertical white-to-sky-blue gradient, a specular highlight cap on top, 1px bright rim, and a visible press-down state — pressable, wet-looking, never flat fills. Palette is sky blue, aqua and leaf green with white light and a touch of sunshine yellow; no neon, no dark mode, no chrome. Type is a friendly humanist sans in the Frutiger/Segoe family, light body weight with semibold headings, generous spacing and few elements per screen. Hero pairs the headline with a glossy product render floating among bubbles; feature cards each carry a small nature-plus-tech motif (leaf with droplet, fish, sun rays). Motion is buoyant and smooth — bubbles rise slowly, sheen sweeps on hover — and respects prefers-reduced-motion. It should feel like technology that still believed in nature: clean, eco-optimist, plastic-smooth.",
+ "prompt_zh": "Frutiger Aero 落地页：蓝天白云+绿色草坡+气泡水滴的完整场景作背景，半透明白玻璃面板带真实模糊与顶部高光，按钮是水润的 aqua 凝胶（上白下蓝渐变+高光帽+按压感），天蓝/水绿/叶绿配色，人文无衬线字体，整体是 2004–2013 年科技与自然和解的乐观感。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-24T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：Icons8《What Is Frutiger Aero?》（玻璃水润、气泡、蓝天草地、镜头光晕、aqua 按钮清单）与 NameThatUI Frutiger Aero 风格简报（自然融合科技、凝胶高光、人文无衬线、对比度与减动效要求），2026-12-24 搜索核对要点后原创改写；https://icons8.com/blog/articles/what-is-frutiger-aero/ ；https://namethatui.com/styles/frutiger-aero"
+}
+```
+
+```json
+{
+ "id": "ai-agent-human-handoff",
+ "title": "AI 转人工审批队列：决策卡六要素+置信分流",
+ "category": "AI产品",
+ "styles": [
+  "人机协同",
+  "审批队列",
+  "置信度"
+ ],
+ "scenario": "AI Agent 自动干活、但低置信或高风险动作要停下来等人拍板时",
+ "prompt": "Design a human-in-the-loop review console for an AI agent that works autonomously and only stops for decisions it should not make alone. Routing is by confidence and stakes: high-confidence routine actions execute automatically and land in an audit log; low-confidence or irreversible ones enter a review queue ordered by urgency, age and risk, not plain FIFO. Each queue card is a decision card with six fields in scan order: the exact Decision needed, the Consequence of each option (side effects, what is irreversible), the Reason the agent stopped (low confidence, policy boundary, missing facts) with a visual confidence indicator that says what action follows from the level, the Evidence (source document, diff, logs, citations) shown side-by-side with the proposal so clicking a field highlights where it came from, the Expiry after which the answer goes stale, and the Recovery path if the human declines or delays. Three interaction types look different: clarifying questions are compact and reversible, approvals show scope, requester identity and explicit Approve / Edit / Reject / Escalate actions, confirmations for irreversible loss add deliberate friction and a safer alternative. Reviewers clear the queue by keyboard (J/K to move, Enter to approve), routine validated fields are greyed out so anomalies stand out, and every correction is captured as a diff against the agent's original proposal for later evaluation. An SLA countdown on each card escalates automatically to a supervisor instead of expiring silently, ownership shows who decided what, and a top bar always offers pause-agent and adjust-boundaries in one click, never buried in settings.",
+ "prompt_zh": "AI 转人工审批台：按置信度与风险分流，高置信自动执行进审计日志，低置信/不可逆进按紧急度排序的队列；每张决策卡六要素（要定的事/各选项后果/停下原因+置信指示/证据与提案并排对照/过期时间/拒绝或拖延的退路），澄清、审批、不可逆确认三种交互长相不同，支持 J/K/Enter 键盘清队、修正留 diff、SLA 超时自动升级，暂停 Agent 永远一键可达。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-24T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：ReasonCore《Designing AI-to-Human Handoffs》（中断六要素、三类交互、检查点恢复）与 Eveonix 人机协同模式（置信分流、分级升级、SLA 超时、队列排序与动作集）、Balensa HITL 审批 UI（并排对照、键盘清队、异常高亮、修正 diff），2026-12-24 搜索核对要点后原创改写；https://reasoncore.dev/post/designing-ai-to-human-handoffs-a-rubric-and-ui-guidelines ；https://eveonix.com/resources/human-in-the-loop-workflow-design-patterns ；https://www.balensa.studio/insights/how-to-design-human-in-the-loop-ai-workflows"
+}
+```
+
+```json
+{
+ "id": "detail-table-column-pinning",
+ "title": "宽表格冻结列：标识列钉左+操作列钉右+密度三档",
+ "category": "细节优化",
+ "styles": [
+  "数据表格",
+  "冻结列",
+  "高密度"
+ ],
+ "scenario": "后台表格十几列横向滚来滚去、滚到右边忘了这行是谁、还要批量勾选时",
+ "prompt": "Fix this wide admin table so horizontal scrolling never loses context. Pin at most two columns: the row identifier (checkbox plus primary name or ID) frozen to the left and the action column frozen to the right, each with an opaque background that follows row hover/selected states and a subtle shadow on the scrolling edge so cells passing underneath read as depth, not collision; pinning more than two columns leaves no viewport for data. The header row stays sticky on vertical scroll, and sort headers show three unambiguous states — unsorted indicator on hover only, ascending, descending. Numbers, money and percentages are right-aligned in tabular figures so decimal points stack; text stays left-aligned and headers match their column's alignment. Offer a density toggle — compact 36px rows for ledgers, standard, relaxed 52px for two-line cells — persisted per user, not reset every session. Bulk selection states its scope in words: the header checkbox selects only the visible page by default, then an inline banner offers 'select all 2,400 matching' explicitly, so nobody bulk-deletes a database thinking they ticked 25 rows. Row actions appear on keyboard focus-visible exactly as on hover, long text truncates with ellipsis and reveals in full on focus or in a preview panel, and column order, pinning, visibility, sort and filters serialize into the URL so a view can be shared. Below tablet width each row collapses to a summary card with at most four fields: identifier, status badge, key metric or time, and one tap target into detail.",
+ "prompt_zh": "宽表格只冻结两列：左侧标识列（勾选+名称/ID）、右侧操作列，带不透明底色与滚动边缘阴影；表头纵向粘住，排序三态明确，数字右对齐等宽、表头对齐跟列走；密度三档（36px 紧凑/标准/52px 宽松）按用户持久化；全选默认只选本页并用横幅明示可选全部匹配项，行操作键盘聚焦同样可见，视图状态进 URL，窄屏行折叠成四字段摘要卡。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-24T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：BuiltUX 企业数据表格 UX（双向冻结列、密度控制、等宽数字对齐）与 Akash Baghel 高密度 B2B 表格（最多钉两列、全选范围明示、键盘聚焦显操作、移动端摘要卡）、VyomCode B2B 表格（粘性列不透明底色、Carbon 密度档位），2026-12-24 搜索核对要点后原创改写；https://builtux.com/enterprise-data-table-ux-virtualization-filters/ ；https://akashui.framer.ai/blog/designing-high-density-b2b-data-tables ；https://vyomcodesolutions.in/blog/b2b-data-table-ux-dense-patterns"
+}
+```
+
+```json
+{
+ "id": "car-ev-route-planner",
+ "title": "车机电量路线规划：到达电量+充电站链",
+ "category": "车机出行",
+ "styles": [
+  "电动车导航",
+  "到达电量",
+  "充电规划"
+ ],
+ "scenario": "长途自驾规划路线，要提前知道到站/到目的地还剩多少电、停哪充多久时",
+ "prompt": "Design an in-car EV route planner where arrival charge is the headline number, not remaining range. The route summary leads with 'Arrive with 18%' for the destination and for each planned charging stop, plus total distance, driving time and charging time as separate figures so the cost of charging is never hidden inside the ETA. When predicted arrival charge falls below the driver's reserve (default 20% en route, 30% at destination, both adjustable), the planner automatically builds a charging chain from rapid stations along the route, optimized for total trip time: each stop card shows connector type and count, charging power, live occupancy, predicted arrival SoC, suggested charge target and estimated stop duration. Show uncertainty honestly — a low-margin warning appears before the route becomes critical, and when weather, speed or traffic changes the forecast, a one-line explanation says what changed and offers an action (add a stop, charge longer, slow down) instead of just dropping the number. Draw the drivable-range boundary on the route itself, mark battery preconditioning status before a DC stop, and let the driver swap or remove any stop with the whole chain recalculating instantly. Large touch targets, glanceable at arm's length, dark cockpit theme with one electric accent.",
+ "prompt_zh": "车机电量路线规划：到达电量（Arrive with 18%）当头条数字，驾驶/充电时间分开算；低于预留电量自动生成沿途快充站链（每站到站电量/建议充到/停留时长/空闲枪数），预报变化给原因和补救动作，续航边界画在路线上、预热状态可见，换站删站整链即时重算。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-25T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：EVKX《EV Information Design》（到达电量为头条、预留电量、不确定性说明与补救动作）与 NNG EV Navigation（沿路线搜桩、每站到站电量/建议充电量/时长、默认预留 20%/30%、预热），2026-12-25 搜索核对要点后原创改写；https://EVKX.net/technology/userinterface/informationdesign/ ；https://nng.com/products/ev-navigation"
+}
+```
+
+```json
+{
+ "id": "email-password-reset",
+ "title": "密码重置邮件：单按钮+过期明示+非本人安抚",
+ "category": "邮件模板",
+ "styles": [
+  "事务邮件",
+  "账号安全",
+  "极简"
+ ],
+ "scenario": "做账号密码重置/安全提醒邮件，要防钓鱼感又让用户一眼敢点时",
+ "prompt": "Design a password reset email that contains almost nothing, on purpose. Recognizable sender name (the brand, never a bare no-reply), a plain subject that says exactly what it is ('Reset your Acme password', no urgency, no cleverness), and a preheader stating the expiry. Body is four beats: one sentence naming the product and the account email so users with several accounts know which one, one large thumb-sized button labelled by its action ('Reset password', never 'Continue'), the full reset URL repeated as plain text underneath for clients that strip buttons and users who want to inspect the link, and the expiry plus single-use rule in words ('This link expires in 30 minutes and can only be used once'). Close with the reassurance line for people who did not ask: ignore this email and your password will not change — plus one support link and a note that the brand never asks for passwords by email. No navigation bar, no product recommendations, no social icons, no tracking-wrapped links: the button points straight at your own HTTPS domain. 16px+ dark text on light ground, works with images blocked, and ships with a plain-text part carrying the same four beats.",
+ "prompt_zh": "密码重置邮件：可识别发件人+直白主题，正文只有四拍——点名产品与账号邮箱、一个大按钮（Reset password）、按钮下重复完整链接、明示 30 分钟过期且只能用一次；末尾安抚非本人可忽略、无导航无推荐无追踪链接，附纯文本版。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-25T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：SendLayer 密码重置邮件最佳实践（六要素、单 CTA、过期明示、纯文本版）与 Reloop 密码重置邮件指南（点名账号、非本人安抚、无追踪链接），2026-12-25 搜索核对要点后原创改写；https://sendlayer.com/blog/password-reset-emails-best-practices-examples/?utm_source=rss&utm_medium=rss&utm_campaign=password-reset-emails-best-practices-examples ；https://reloop.sh/blog/password-reset-email-best-practices"
+}
+```
+
+```json
+{
+ "id": "game-quest-log",
+ "title": "游戏任务日志：进行中/已完成+目标进度+奖励",
+ "category": "游戏娱乐",
+ "styles": [
+  "任务系统",
+  "RPG",
+  "日志"
+ ],
+ "scenario": "做 RPG/休闲游戏的任务日志界面，玩家要查目标进度、奖励并追踪任务时",
+ "prompt": "Design a game quest log as a journal, not a settings page. Left column: Active and Completed tabs with counts, quests grouped by category (main, side, daily) with a search box; each row shows title, a one-line objective summary with live progress (6/10) and a marker for tracked quests. Right column is the detail pane for the selected quest: who gave it, the briefing in two or three lines, every objective as a checklist with current/target counts and progress bars (optional and hidden objectives visually distinct, completed ones ticked and dimmed), rewards as icon chips with amounts (currency and items), and time left as a live countdown when the quest expires. Actions sit at the bottom of the detail pane and look different by state: Track/Untrack pins the quest to the HUD tracker, Claim appears only when objectives are done, Abandon is quiet and asks for confirmation. A compact HUD tracker companion lists only tracked quests and their current objectives in the screen corner and renders nothing when nothing is tracked. Locked quests stay visible and say what is standing in the way. On narrow screens the detail replaces the list with a back button. Clear verbs everywhere — collect, defeat, deliver — and status colour always paired with an icon or word.",
+ "prompt_zh": "游戏任务日志：左列进行中/已完成双 tab 带计数、按主线/支线/日常分组可搜索，右列详情（发布者、简报、目标清单带进度条、可选/隐藏目标区分、奖励图标筹码、剩余时间倒计时）；追踪上 HUD、完成才出现领取、放弃要确认，锁定任务写明卡在哪。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-25T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：Goozz UI Quest Log 组件（双 tab 计数、目标进度、奖励、追踪/领取/放弃、HUD tracker、窄屏堆叠）与 Unity Asset Store Quick Quest Log（分类 tab、详情面板、锁定原因、HUD 追踪），2026-12-25 搜索核对要点后原创改写；https://www.goozz.io/docs/components/quest-log/ ；https://assetstore.unity.com/packages/tools/game-toolkits/quick-quest-log-quest-system-396496"
+}
+```
+
+```json
+{
+ "id": "doc-quote-estimate",
+ "title": "报价单文档：范围+明细表+有效期+接受线",
+ "category": "简历文档",
+ "styles": [
+  "报价单",
+  "商务文档",
+  "A4"
+ ],
+ "scenario": "给客户发服务报价单/估价单，要总价、覆盖范围、有效期一眼可扫时",
+ "prompt": "Design a one-page A4 quotation document built for scanning: clients look for three things — the total, what the total covers, and how long the price holds — so make those impossible to miss. Header band with company name and logo, the word QUOTATION, quote number, issue date and valid-until date in long form; below it a prepared-for block (client name, company, billing address) that can be copied straight into the invoice later. A short scope summary in three to five bullets states what is included, how many revision rounds, and one explicit exclusions line for what is not included. The itemized table has four columns only — description, quantity, rate, amount — with 3 to 8 rows naming work the client recognizes, numbers right-aligned in tabular figures. Totals block shows subtotal, tax with its rate labelled, and a bold grand total, plus deposit due on acceptance and balance due. Terms in plain lines: deposit timing, final payment timing, accepted methods, and 'changes to scope are quoted separately before work proceeds'. End with an acceptance line (name, signature, date) kept together with the terms so a page break never splits them. One accent colour, generous margins, print-clean PDF output.",
+ "prompt_zh": "报价单文档：A4 一页为扫读而建——总价、覆盖范围、有效期三件事一眼可见；页眉报价号+签发/有效日期，范围摘要带明确不包含项，明细表只四列（描述/数量/单价/金额）等宽数字右对齐，小计+税率+加粗总价+定金/尾款，条款写明范围变更另行报价，末尾接受签字线与条款不拆页。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-25T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：Waco3 报价单模板指南（六区块、扫读三件事、明细表与条款）与 RustedF HTML/PDF 报价模板（范围清单、投资明细表、有效期、双签字线不拆页），2026-12-25 搜索核对要点后原创改写；https://waco3.io/blog/business-quotation-template/ ；https://rustedf.com/blog/free-quote-template/"
 }
 ```

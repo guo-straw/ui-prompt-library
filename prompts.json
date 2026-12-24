@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "categories": [
   "AI产品",
   "SaaS后台",
@@ -4931,6 +4931,119 @@
     "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
     "result": "pass",
     "note": "表单行内校验：邮箱/电话失焦报错贴字段下方且带例子、用户名可用绿勾、密码强度条+文字提示，颜色+图标+文字三重提示；瑕疵 aria 播报与未触碰字段提交兜底未同屏。"
+   }
+  },
+  {
+   "id": "landing-testimonial-proof",
+   "title": "落地页证言区：引言卡+评分+客户墙",
+   "category": "落地页官网",
+   "styles": [
+    "客户证言",
+    "社会证明",
+    "落地页"
+   ],
+   "scenario": "落地页需要用真实客户背书建立信任、而不是自夸式功能罗列时",
+   "prompt": "Design a social-proof section for a landing page, placed after the hero and features: a slim metric strip first (overall rating like 4.9/5, number of teams, one outcome stat — never invent metrics unless labelled demo), then three testimonial cards in one row, each with a quote of 25 words or fewer in the customer's own words about one concrete outcome, a 5-star row, and an attribution line with avatar, name, role and company. Add one featured longer quote above or beside the row for the strongest story. Below the cards, a customer logo wall in a single muted colour, logos evenly spaced and clearly smaller than the quotes so proof, not branding, leads. Cards share the page's radius, spacing and type scale; keep one primary CTA at the end of the section.",
+   "prompt_zh": "落地页证言区：先放评分+团队数+成果数据条，再三张引言卡（≤25 词引言+五星+头像姓名职位公司），配一条重点长引言与单色客户 logo 墙，用客户原话讲具体成果。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Framer"
+   ],
+   "added_at": "2026-11-29T09:25:00+08:00",
+   "source": "VibeCodingEngineer《AI Prompts for Cleaner UI Generation》Hero + proof + CTA 配方，搜索结果原文核对，2026-11-29；按要点原创改写，同类收集，非原作摘录",
+   "preview_img": "previews/landing-testimonial-proof.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-24",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "落地页证言区：指标条（4.9/5、12,000+ 团队、-32% 标注 demo）+ 重点长引言 + 三张引言卡（五星、≤25 词引言、头像姓名职位公司）+ 单色客户 logo 墙 + 单一 CTA；瑕疵头像为姓名缩写占位、logo 为文字字标。"
+   }
+  },
+  {
+   "id": "detail-empty-state-illustration",
+   "title": "空状态插画三件套：收件箱/无结果/已完成",
+   "category": "细节优化",
+   "styles": [
+    "空状态插画",
+    "插画生成",
+    "扁平"
+   ],
+   "scenario": "需要给空收件箱、无搜索结果、清单完成三种空状态配一套风格统一的小插画时",
+   "prompt": "A set of three friendly spot illustrations for empty states in an app: an empty inbox, no search results, and a finished checklist. Flat vector style, soft pastel colours, rounded shapes, white background, no text. Keep one consistent character and prop language across all three so they read as a set, with generous negative space so each still works small inside the app. Each illustration should communicate its state at a glance without words — an open empty box, a magnifier over nothing, a checklist with every box ticked.",
+   "prompt_zh": "空状态插画三件套：空收件箱、无搜索结果、清单已完成，扁平矢量+柔和粉彩+圆润造型、白底无字，同一套角色与道具语言，留白充足、放小也看得清。",
+   "tools": [
+    "Midjourney",
+    "即梦"
+   ],
+   "added_at": "2026-11-29T09:25:00+08:00",
+   "source": "GenPrompto《12 Midjourney Prompts for UI Design Concepts》第 10 条空状态插画，搜索结果原文核对，2026-11-29；按要点原创改写，同类收集，非原作摘录；本条是插画资产生成提示词，与正式库 detail-states-complete 的空状态整屏布局不同",
+   "preview_img": "previews/detail-empty-state-illustration.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-24",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "空状态插画三件套：空收件箱（打开的空盒）、无搜索结果（放大镜照空处）、清单已完成（三项全勾），扁平粉彩、同一圆脸角色语言、插画内无字；瑕疵面板下方有英文状态标签作 UI 上下文，角色在三幅中配色随主题变。"
+   }
+  },
+  {
+   "id": "ml-number-counter",
+   "title": "Motion Library：數字累加 Number Counter",
+   "category": "细节优化",
+   "styles": [
+    "数字累加",
+    "动效",
+    "数据"
+   ],
+   "scenario": "数据仪表盘/统计卡片里的关键数字，希望从 0 滚动累加到目标值并同步进度条时",
+   "prompt": "標籤下方的大數字從 0 快速累加到 128,450，越接近終點越慢，下方進度條同步填滿，停留後淡出重來，數字用等寬數字。（GSAP：tween 一個物件數值 + onUpdate 寫入 toLocaleString，ease power3.out）",
+   "prompt_zh": "数字累加：标签下大数字从 0 快速累加到目标值、越接近越慢，下方进度条同步填满，停留后淡出重来，等宽数字。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-30T08:05:00+08:00",
+   "source": "Motion Library No.084 數字累加 Number Counter（https://kittenjam-motion-library.vercel.app/fx/84/，2026-11-30 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-number-counter.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-number-counter.gif",
+   "verified": {
+    "date": "2026-12-24",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证），动效 GIF 帧差核对",
+    "result": "pass",
+    "note": "数字累加：标签下大数字 0→128,450 缓出累加、进度条同步填满至 100%、停留后淡出，GIF 30 帧帧差核对为真实动效；瑕疵静态帧只呈现终点值，累加过程在 GIF 中。"
+   }
+  },
+  {
+   "id": "ml-highlight-text",
+   "title": "Motion Library：螢光筆 Highlight Text",
+   "category": "细节优化",
+   "styles": [
+    "荧光笔",
+    "强调",
+    "动效"
+   ],
+   "scenario": "卡片/段落里想强调一句重点文字，用荧光笔划过时",
+   "prompt": "卡片上的文字，一條螢光筆線由左往右從字的下半部後方劃過，停留後淡出。劃過約 1 秒，整輪約 3 秒，強調解說感。",
+   "prompt_zh": "荧光笔：卡片文字下半部后方一条荧光笔线由左往右划过约 1 秒、停留后淡出，整轮约 3 秒，强调解说感。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-30T08:05:00+08:00",
+   "source": "Motion Library No.074 螢光筆 Highlight Text（https://kittenjam-motion-library.vercel.app/fx/74/，2026-11-30 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-highlight-text.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-highlight-text.gif",
+   "verified": {
+    "date": "2026-12-24",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证），动效 GIF 帧差核对",
+    "result": "pass",
+    "note": "荧光笔：黄色荧光带由左往右从重点词下半部后方划过（约 1 秒）、停留后淡出，GIF 19 帧帧差核对为真实动效；瑕疵荧光带为规则圆角矩形、无手绘笔触边缘。"
    }
   }
  ]

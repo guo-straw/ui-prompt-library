@@ -730,52 +730,9 @@
 
 #### 落地页证言区：引言卡+评分+客户墙 (`landing-testimonial-proof`)
 
-```json
-{
-  "id": "landing-testimonial-proof",
-  "title": "落地页证言区：引言卡+评分+客户墙",
-  "category": "落地页官网",
-  "styles": [
-    "客户证言",
-    "社会证明",
-    "落地页"
-  ],
-  "scenario": "落地页需要用真实客户背书建立信任、而不是自夸式功能罗列时",
-  "prompt": "Design a social-proof section for a landing page, placed after the hero and features: a slim metric strip first (overall rating like 4.9/5, number of teams, one outcome stat — never invent metrics unless labelled demo), then three testimonial cards in one row, each with a quote of 25 words or fewer in the customer's own words about one concrete outcome, a 5-star row, and an attribution line with avatar, name, role and company. Add one featured longer quote above or beside the row for the strongest story. Below the cards, a customer logo wall in a single muted colour, logos evenly spaced and clearly smaller than the quotes so proof, not branding, leads. Cards share the page's radius, spacing and type scale; keep one primary CTA at the end of the section.",
-  "prompt_zh": "落地页证言区：先放评分+团队数+成果数据条，再三张引言卡（≤25 词引言+五星+头像姓名职位公司），配一条重点长引言与单色客户 logo 墙，用客户原话讲具体成果。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Framer"
-  ],
-  "added_at": "2026-11-29T09:25:00+08:00",
-  "source": "VibeCodingEngineer《AI Prompts for Cleaner UI Generation》Hero + proof + CTA 配方，搜索结果原文核对，2026-11-29；按要点原创改写，同类收集，非原作摘录"
-}
-```
 
 #### 空状态插画三件套：收件箱/无结果/已完成 (`detail-empty-state-illustration`)
 
-```json
-{
-  "id": "detail-empty-state-illustration",
-  "title": "空状态插画三件套：收件箱/无结果/已完成",
-  "category": "细节优化",
-  "styles": [
-    "空状态插画",
-    "插画生成",
-    "扁平"
-  ],
-  "scenario": "需要给空收件箱、无搜索结果、清单完成三种空状态配一套风格统一的小插画时",
-  "prompt": "A set of three friendly spot illustrations for empty states in an app: an empty inbox, no search results, and a finished checklist. Flat vector style, soft pastel colours, rounded shapes, white background, no text. Keep one consistent character and prop language across all three so they read as a set, with generous negative space so each still works small inside the app. Each illustration should communicate its state at a glance without words — an open empty box, a magnifier over nothing, a checklist with every box ticked.",
-  "prompt_zh": "空状态插画三件套：空收件箱、无搜索结果、清单已完成，扁平矢量+柔和粉彩+圆润造型、白底无字，同一套角色与道具语言，留白充足、放小也看得清。",
-  "tools": [
-    "Midjourney",
-    "即梦"
-  ],
-  "added_at": "2026-11-29T09:25:00+08:00",
-  "source": "GenPrompto《12 Midjourney Prompts for UI Design Concepts》第 10 条空状态插画，搜索结果原文核对，2026-11-29；按要点原创改写，同类收集，非原作摘录；本条是插画资产生成提示词，与正式库 detail-states-complete 的空状态整屏布局不同"
-}
-```
 
 ## 2026-11-30 · Motion Library 收集（5 条进待验证区）
 
@@ -783,53 +740,9 @@
 
 #### Motion Library：數字累加 Number Counter (`ml-number-counter`)
 
-```json
-{
-  "id": "ml-number-counter",
-  "title": "Motion Library：數字累加 Number Counter",
-  "category": "细节优化",
-  "styles": [
-    "数字累加",
-    "动效",
-    "数据"
-  ],
-  "scenario": "数据仪表盘/统计卡片里的关键数字，希望从 0 滚动累加到目标值并同步进度条时",
-  "prompt": "標籤下方的大數字從 0 快速累加到 128,450，越接近終點越慢，下方進度條同步填滿，停留後淡出重來，數字用等寬數字。（GSAP：tween 一個物件數值 + onUpdate 寫入 toLocaleString，ease power3.out）",
-  "prompt_zh": "数字累加：标签下大数字从 0 快速累加到目标值、越接近越慢，下方进度条同步填满，停留后淡出重来，等宽数字。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-30T08:05:00+08:00",
-  "source": "Motion Library No.084 數字累加 Number Counter（https://kittenjam-motion-library.vercel.app/fx/84/，2026-11-30 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
 
 #### Motion Library：螢光筆 Highlight Text (`ml-highlight-text`)
 
-```json
-{
-  "id": "ml-highlight-text",
-  "title": "Motion Library：螢光筆 Highlight Text",
-  "category": "细节优化",
-  "styles": [
-    "荧光笔",
-    "强调",
-    "动效"
-  ],
-  "scenario": "卡片/段落里想强调一句重点文字，用荧光笔划过时",
-  "prompt": "卡片上的文字，一條螢光筆線由左往右從字的下半部後方劃過，停留後淡出。劃過約 1 秒，整輪約 3 秒，強調解說感。",
-  "prompt_zh": "荧光笔：卡片文字下半部后方一条荧光笔线由左往右划过约 1 秒、停留后淡出，整轮约 3 秒，强调解说感。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-30T08:05:00+08:00",
-  "source": "Motion Library No.074 螢光筆 Highlight Text（https://kittenjam-motion-library.vercel.app/fx/74/，2026-11-30 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
 
 #### Motion Library：印章 Text Stamp (`ml-text-stamp`)
 
@@ -6624,5 +6537,200 @@
  ],
  "added_at": "2026-12-23T08:10:00+08:00",
  "source": "同类收集，非原作摘录：freebeer 酒吧 POS（每酒头杯型定价、酒桶余量、桌码点单、断网本地运行）、IcosaPOS 酒厂 POS（押卡账单、按桶按杯库存、拆箱卖单瓶、外带标签）与 PosBytz 酒厂 POS（桶空自动停售、平面图、拆账），2026-12-23 搜索核对要点后原创改写；https://www.parkfour.com/apps/freebeer/index.html ；https://www.icosapos.com/breweries ；https://posbytz.com/en/restaurant/brewery-pos-system/"
+}
+```
+
+
+## 2026-12-23 · 公开渠道同类收集（第二轮，本轮 4 条）
+
+#### 复制按钮反馈：复制了什么、成没成、失败怎么办 (`detail-copy-clipboard-feedback`)
+
+```json
+{
+ "id": "detail-copy-clipboard-feedback",
+ "title": "复制按钮反馈：复制了什么、成没成、失败怎么办",
+ "category": "细节优化",
+ "styles": [
+  "复制反馈",
+  "剪贴板",
+  "无障碍"
+ ],
+ "scenario": "页面上有邀请链接、优惠码、API 密钥、订单号等要粘到别处的值时",
+ "prompt": "Design copy-to-clipboard controls for values people paste elsewhere — invite links, coupon codes, API keys, order numbers, branch names. The button sits inline directly beside the value it copies, always visible (never hover-only, so keyboard and touch users can reach it), one click, no confirmation dialog. Its accessible label names the payload ('Copy coupon code', not 'Copy'), and the copied payload is defined separately from the display format: a grouped card number may display with spaces but copy digits only, a truncated link copies in full, and labels or tracking parameters never sneak in. Feedback has four honest states — idle, copying (only when the value must be fetched first), copied, failed — and success is shown only after the clipboard write actually resolves: swap the icon to a check in a success colour and the tooltip to 'Copied!' for about two seconds, announce it through a polite live region, and keep focus on the button. On failure say what to do next ('Couldn't copy — select the code below') and keep the full value visible as selectable text or a read-only field that auto-selects on focus, so manual copy always works. Empty values say 'Nothing to copy' instead of silently writing a blank. On platforms that already show a system copy confirmation, don't stack a second toast. For secrets, warn that anything copied can be read by other apps and offer reveal/hide separately from copy.",
+ "prompt_zh": "复制按钮紧贴要复制的值、常显不靠悬停、一次点击无确认框；无障碍标签说清复制什么，复制内容与显示格式分开定义（分组号码复制纯数字、截断链接复制全文、不带标签和追踪参数）；反馈分空闲/复制中/已复制/失败四态，写入真正成功后才变对勾+「已复制」约两秒并用 live region 播报、焦点不丢；失败时给出下一步且全文保持可选中手动复制，空值明说无可复制，系统已有复制提示时不叠第二条 toast，密钥另提示剪贴板可被其他应用读取。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-23T09:15:00+08:00",
+ "source": "同类收集，非原作摘录：GitHub Primer Copy 模式（常显、标签命名、成功后图标互换约两秒、live region）、CampusDown 复制 UX（显示与复制格式、敏感值、系统提示去重）与 Ataraxy（写入 resolve 后才报成功、手动兜底），2026-12-23 搜索核对要点后原创改写；https://primer.style/product/scenario-patterns/copy/ ；https://wiki.campusdown.com/en/w/copy-to-clipboard-ux ；https://ataraxydevelopers.com/website-copy-buttons-clipboard-feedback-fallback/"
+}
+```
+
+#### 自助仓储仓位图：状态一眼清+欠费阶梯+门禁联动 (`saas-self-storage-unit-map`)
+
+```json
+{
+ "id": "saas-self-storage-unit-map",
+ "title": "自助仓储仓位图：状态一眼清+欠费阶梯+门禁联动",
+ "category": "SaaS后台",
+ "styles": [
+  "仓储",
+  "仓位图",
+  "欠费管理"
+ ],
+ "scenario": "自助仓储运营方管多个场地的仓位出租、按月收租与欠费处置时",
+ "prompt": "Design a self-storage management console centred on a visual unit map: upload the facility blueprint or use grid mode, every unit drawn in place and colour-coded live by status — vacant, reserved, occupied, overdue/overlocked, turnover-cleaning, out of service — so staff see the whole site without opening a record. Each unit carries size, floor, door type, climate control, street rate and in-place rate, current tenant, deposit, balance and insurance on file; occupancy reads by site and unit mix, with net absorption and delinquency reports the owner can run across facilities. Move-in is contactless: pick a unit online, sign the lease digitally, pay the prorated first month, and a unique gate code is provisioned the moment the lease signs. Billing runs on each tenant's own anniversary date; when payment fails, a delinquency ladder advances on its own clock — reminder, late fee, overlock work order, final notice, lien steps the agreement allows — each stage dated on the account, five days late getting a different letter than forty-five, and gate access revokes at the configured stage and restores the moment they pay, with every grant, denial and exit logged. Move-out flips the unit to turnover and creates the inspect-sweep-lock checklist before it can list again. Where a size runs near full, suggest raising its street rate; where it sits empty, suggest lowering — but never change an existing tenant's rate silently.",
+ "prompt_zh": "自助仓储仓位图：蓝图或网格上每间仓按空置/预留/已租/逾期加锁/退租清理/停用实时着色；每仓带尺寸/楼层/门型/恒温/挂牌价与在租价/租客/押金/余额/保险，占用率按场地与仓型看；无接触入驻在线选仓签约付按天折算首月、签约即发专属门禁码；租金按各租客周年日收，欠费阶梯自动推进（提醒→滞纳金→加锁工单→最终通知→留置步骤）每步记日期，门禁到阶段自动撤销、付款即恢复且进出全留痕；退租自动转清理清单，仓型近满建议涨挂牌价但不悄悄改在租租金。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-23T09:15:00+08:00",
+ "source": "同类收集，非原作摘录：Polystorage（蓝图仓位图、签约发门禁、逾期锁门）、GullySystem（周年日收租、欠费阶梯、退租清理）与 StorageUnitOS（欠费阶梯分级信件、付款恢复门禁），2026-12-23 搜索核对要点后原创改写；https://polystorage.io/ ；https://www.gullysystem.com/product/storage-facility-management-software ；https://www.storageunitos.ai/"
+}
+```
+
+#### 保龄球馆球道预订：联赛/散客/派对共用一份库存 (`saas-bowling-lane-reservations`)
+
+```json
+{
+ "id": "saas-bowling-lane-reservations",
+ "title": "保龄球馆球道预订：联赛/散客/派对共用一份库存",
+ "category": "SaaS后台",
+ "styles": [
+  "保龄球",
+  "球道预订",
+  "联赛"
+ ],
+ "scenario": "保龄球馆同时接联赛、生日派对、线上预订与散客、不能把同一条道卖两次时",
+ "prompt": "Design a bowling centre system where leagues, parties, online bookings and walk-ins all draw from one lane inventory, so no lane is ever promised twice. The front desk works a visual lane grid with real-time status per lane — open bowl, reserved, league play, cosmic/glow mode, maintenance — and can drag-and-drop a group to another lane when a pinsetter goes down, with the scoring system following: lanes open, load bowler names and close from the reservation, extra time added to the bill instead of argued about at the desk. Guests book by the hour or by the game with shoe sizes pre-selected and the full price including mandatory fees shown before paying; glow-bowling windows carry their own prices in the same calendar automatically. Walk-ins join a text waitlist (name, phone, party size, accessible-lane need) and are matched to the next suitable free lane, notified by SMS, convertible straight into a reservation. League nights are season schedules that block their lanes from every other sale, pull scores from the scoring system rather than re-typing, and compute standings, averages and handicaps under the league's own percentage and basis score, with fees split visibly between the centre's lane fees and the league prize fund. Shoe checkout is barcode-scanned by size with low-stock alerts on popular sizes, and lane-side QR ordering routes food to the kitchen with lane and seat numbers.",
+ "prompt_zh": "保龄球馆一份球道库存：联赛/派对/线上/散客共用、同一条道不卖两次；前台看实时球道网格（散打/预留/联赛/夜光模式/维修），机器故障拖拽换道且计分系统跟随开道载入姓名、超时自动计费；客人按小时或局数预订、预选鞋码、含必付费用全价先行，夜光时段自动用夜光价；散客短信候补按需求（含无障碍道）匹配空道并可直接转预订；联赛整季排程锁道、比分从计分系统拉取不重录、按联赛自己的让分规则算排名均分、费用分清球馆道费与联赛奖金池；鞋按码扫码出借、低库存预警，道边扫码点餐带道号座号进厨房。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-23T09:15:00+08:00",
+ "source": "同类收集，非原作摘录：NewAgeSysIT 保龄球馆软件（一份库存、计分联动、联赛让分与奖金池拆分）、AlleyTrak（短信候补转预订）与 IOX Lane（球道网格拖拽换道、鞋码扫码、道边点餐），2026-12-23 搜索核对要点后原创改写；https://newagesysit.com/blog/bowling-center-software-features-must-haves-for-a-us-bowling-center-and-family-entertainment-operator/ ；https://alleytrak.com/newsroom/article/?ID=213 ；https://iox.llc/lane"
+}
+```
+
+#### 轮渡订票：人车同单+甲板余位+停航一键改签 (`mobile-ferry-vehicle-booking`)
+
+```json
+{
+ "id": "mobile-ferry-vehicle-booking",
+ "title": "轮渡订票：人车同单+甲板余位+停航一键改签",
+ "category": "移动端App",
+ "styles": [
+  "轮渡",
+  "人车同单",
+  "停航通知"
+ ],
+ "scenario": "带车坐轮渡出行、要确认甲板还有没有位置、怕天气停航时",
+ "prompt": "Design a ferry booking app where passengers and vehicles are one booking against one inventory: each sailing shows estimated remaining deck space alongside seats, and a car, campervan, trailer or motorbike is booked by length and height so the deck plan fills properly — a long vehicle is never sold space that only fits a hatchback. Saved travel preferences (named routes, usual vehicle, passenger details) make rebooking a frequent crossing two taps, and the home screen leads with the next sailing being ticketed, current conditions and any service notices for your routes. The ticket lives in the phone wallet with a QR for gangway scanning that works without reception; at the terminal, the booking reference is one tap from the home screen for the ticket booth, and check-in lanes and latest check-in time are stated in plain words, not buried in terms. When weather cancels or delays a sailing, the app does not just say 'cancelled': it offers the next sailings that still fit your vehicle, one-tap rebook keeping the same passengers and vehicle, or a refund, and says which option keeps a return leg valid. Multi-trip and resident passes count down at boarding with trips remaining visible before you travel. Live position and revised arrival time update during the crossing, and port info (gate, parking, bus and taxi) is attached to each terminal.",
+ "prompt_zh": "轮渡人车同单共用一份库存：每班次同时显示座位与甲板预估余位，汽车/房车/拖车/摩托按长高预订、长车不卖短位；常用路线/车辆/乘客存成偏好、复订两下完成，首页先给正在售票的下一班、当前海况与所订路线通知；票进手机钱包、登船二维码无信号可扫，码头售票窗用的预订号首页一键调出，值机车道与最晚值机时间说人话；天气停航不只报取消——给出还能装下你车的后续班次、一键改签保留乘客与车辆、或退款，并说明哪种不影响返程；多次票/居民票登船自动扣次、余次出行前可见，航行中实时位置与修正到达时间，港口信息附在每个码头上。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-23T09:15:00+08:00",
+ "source": "同类收集，非原作摘录：Wollopit 轮渡系统（人车共享库存、按长高订甲板、停航短信改签、多次票扣次）、BC Ferries App（常用路线偏好、甲板余位、售票窗预订号）与 Hogia BOOKIT（停航批量改班次），2026-12-23 搜索核对要点后原创改写；https://wollopit.com.au/for/ferries-and-cruises/ ；https://www.bcferries.com/app ；https://www.hogia.se/int/ferry-systems"
+}
+```
+
+```json
+{
+ "id": "saas-flight-school-dispatch",
+ "title": "飞行学校调度：飞机/教员/学员三方同表+放行看板",
+ "category": "SaaS后台",
+ "styles": [
+  "调度",
+  "航空培训",
+  "冲突拦截"
+ ],
+ "scenario": "飞行学校排课时飞机、教员、学员三方任何一方冲突或飞机停飞都要在订课当下拦住时",
+ "prompt": "Design a flight school scheduling and dispatch console where aircraft, instructors, students, simulators and briefing rooms share one schedule, each resource its own row with day/week/month views. Booking a dual lesson, solo flight, rental or ground session checks all three parties at once: double-booking an aircraft, instructor or student is blocked before saving, and an aircraft in maintenance, grounded, carrying a grounding squawk or past its 100-hour/annual inspection cannot be booked at all — the row shows why in plain words. A 'find a time' flow lists only slots where student, instructor and a free aircraft all line up within school rules. The dispatch board shows today's flights with departure METAR, a risk assessment and a Go / Check / No-go verdict that names its reason but never silently blocks a flight. Closing a flight records Hobbs and tach, landings and lesson grades in one debrief entry that updates aircraft hours, inspection countdowns, the student's syllabus progress and the draft invoice together; solo checkout is refused without a current solo endorsement, and missing medicals or paperwork surface on the booking itself, not at the ramp.",
+ "prompt_zh": "飞行学校调度台：飞机/教员/学员/模拟机/讲评室同一张表各占一行，订课三方冲突当场拦截，维修中/停飞/有停飞故障单/超检的飞机根本订不了且行上写明原因；找时段只列三方都空的格子，放行看板给今日航班+METAR+风险评估+Go/Check/No-go 并说明理由；关单一次录 Hobbs/Tach/落地数/成绩，同步更新飞机小时、检修倒计时、学员大纲进度与账单草稿，无现行单飞签注不许单飞放行，证件缺失在订课时就亮出来。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-24T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：AeroLog（学员档案共享、找时段、放行看板 FRAT+METAR、停飞飞机不上表）、Sky Schedule（数据库级防重订、Hobbs/Tach 放行、证件检查）与 Tailplane（订课规则、候补名单、关单讲评一录多更新），2026-12-24 搜索核对要点后原创改写；https://aerolog.us/flight-school-software ；https://skyschedule.io/flight-school-scheduling-software ；https://tailplane.com/features/scheduling"
+}
+```
+
+```json
+{
+ "id": "saas-balloon-ride-weather-scrub",
+ "title": "热气球预订：日出班次+载重配平+天气取消一键改签",
+ "category": "SaaS后台",
+ "styles": [
+  "预订",
+  "天气取消",
+  "载重"
+ ],
+ "scenario": "热气球运营的班次跟着日出走、天气说取消就取消、篮子按重量不按座位卖时",
+ "prompt": "Design a booking and operations console for a hot air balloon ride operator, built around the three things generic ticketing gets wrong. First, slots follow the sun: sunrise and sunset departures auto-shift per launch site and season instead of hand-edited times. Second, capacity is weight, not seats: passenger weights are captured at booking, each basket load is planned against the balloon's real payload limit with a drag-and-drop load plan, and readiness turns green only when every weight and signed waiver is in. Third, weather cancels the product: scrubbing a flight is one tap that notifies every passenger by text and email, offers the next available departures, and converts the booking to a weather credit that never expires — nobody phones down a list at 4:30 a.m. Include per-balloon pilot and chase-crew assignment, printable manifests, a two-way SMS inbox threaded per customer, gift vouchers that redeem into a chosen date, and a queue holding scrubbed guests until they pick a new day. The pilot alone decides go/no-go; the software only makes acting on the decision cheap.",
+ "prompt_zh": "热气球运营台围绕三件通用售票做不对的事：班次跟日出日落自动漂移（按起飞点与季节）；容量按重量不按座位——订票收体重、每篮按真实载荷上限拖拽配平、体重与免责签署齐了才亮绿；天气取消一键完成——短信邮件通知全员、给出后续可选班次、转成永不过期的天气额度，不用凌晨逐个打电话。另含每球飞行员/追球组指派、可打印乘客名单、按客户串联的双向短信收件箱、可兑换选日的礼品券、取消客人排队待选新日；飞不飞只由飞行员定，软件只让执行决定变便宜。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-24T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：Sky Desk（日出班次、载重配平、一键天气取消+自动改签、双向短信、数字免责）、Quick Release/Bókun/TuriTop 对比（升力计算、取消转券、飞行员定飞停），2026-12-24 搜索核对要点后原创改写；https://www.myskydesk.com/ ；http://galacticnews.site/article/hot-air-balloon-booking-software-flights-weather-holds-and-gift-vouchers"
+}
+```
+
+```json
+{
+ "id": "saas-pet-grooming-salon",
+ "title": "宠物美容沙龙：按狗排时长+疫苗先查+美容单跟宠走",
+ "category": "SaaS后台",
+ "styles": [
+  "预约",
+  "宠物档案",
+  "状态流"
+ ],
+ "scenario": "宠物美容店排班时长取决于狗的体型毛量、疫苗过期要在到店前拦住时",
+ "prompt": "Design a pet grooming salon console where the appointment is built around the dog, not a fixed slot. Booking picks the pet first: breed, weight band and coat type set the price and block the right duration automatically, and one booking can hold a full groom for one dog and a bath-and-nails for the other, each priced and timed on its own line. The day view colours appointments by groomer and by operational status from pending through checked-in, bathing, grooming, to ready-for-pickup, with one-tap status moves and a lobby screen showing who is ready and the estimated ready time so clients stop asking the front desk. Every pet carries a grooming sheet that follows it forever — coat, cut preference, blade sizes, product sensitivities, temperament and behaviour flags, allergies, vet and emergency contact, before/after photos per visit. Vaccination records (rabies, bordetella) are checked at booking and again on the appointment: expired or expiring-before-the-visit flags chase the paperwork before the dog is in the building, with the salon choosing per service whether a gap warns or blocks online booking. Recurring 4/6/8-week rebooking by coat cycle, waitlist, and a one-tap 'ready for collection' text close the loop.",
+ "prompt_zh": "宠物美容沙龙台以狗为中心排班：先选宠，品种/体重档/毛质自动定价并占对时长，一单可装一只全套美容+另一只洗澡剪指甲、各自计价计时；日视图按美容师与状态（待确认→已到店→洗澡中→美容中→可接走）着色、一键推进，大厅屏显示谁好了与预计时间；每只宠一张终身美容单（毛质/造型/刀头/敏感/性情/过敏/兽医与紧急联系人/每次前后照）；疫苗（狂犬/窝咳）订时与到店前双查，过期或访前到期提前追件，沙龙可按服务定警告还是拦截；4/6/8 周按毛周期复订、候补名单、一键发「可来接」短信收尾。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-24T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：GroomPal（宠物档案/疫苗到期提醒/候补）、Furbello（八状态日历、疫苗访前到期警告、大厅屏）与 Alaga（数字美容单、前后照、按品种体型定价时长、周期复订），2026-12-24 搜索核对要点后原创改写；https://groompal.com/features ；https://www.furbello.com/features ；https://alaga.io/solutions/groomers"
+}
+```
+
+```json
+{
+ "id": "saas-theatre-costume-wardrobe",
+ "title": "剧场服装间：按尺寸年代找衣+整套件数点出点回",
+ "category": "SaaS后台",
+ "styles": [
+  "库存",
+  "租赁",
+  "扫码出入库"
+ ],
+ "scenario": "剧团/学校服装间几千件衣服靠记忆找、整套借出回来总少件时",
+ "prompt": "Design a costume wardrobe inventory for theatres and rental houses where every piece starts as a photo taken on the rack — label included, offline in the basement if need be — and becomes a record with type, colours, fabric, period, measurements and home rack. Finding is by measurement, not memory: search chest 36–38, waist 28–30, cream, Victorian, on Rack B, and see the photo grid before walking to the rail. Costumes are never double-booked: a production hold reserves racks across rehearsal and run dates and blocks other bookings, and the costume plot shows who wears what per character and scene with actor measurements, fitting photos filed on both the actor and every piece in frame. Checkout lists every piece of a look (wig, gloves, accessories included) and return check-in counts pieces back one by one — missing or damaged items bill against the deposit, late fees compute from the return timestamp, and returned pieces route to cleaning or the workroom and stay unavailable until cleaning is logged. Scanning a returned piece shows its home rack in big type so things go back where they live; a strike list shows everything still out after the show, and lending to other theatres turns an approved borrow request into a loan with fees, deposit and agreement.",
+ "prompt_zh": "剧场服装间库存：每件衣服从货架上拍一张照建档（标签入镜、地下室离线也能拍），记录类型/颜色/面料/年代/尺寸/归属货架；找衣按尺寸不靠记忆——胸围 36–38、腰围 28–30、奶油色、维多利亚、 B 架，先看照片墙再去货架；服装绝不重订，剧目占用横跨排练与演出期并挡住其他预订，服装表按角色场景列谁穿什么+演员尺寸，试装照同时挂演员与入镜每件衣；借出逐件列清单（含假发手套配饰），归还逐件点回，缺件损坏扣押金、迟还费按归还时间算，退回件进清洗或维修队列、清洗登记前不可再借；扫码归还大字显示归属货架，演后清点表列所有未归件，外借给其他剧团的申请批准后自动成带费用押金协议的借单。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-24T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：Costume Ledger（拍照建档、按尺寸找衣、扫码出入库、剧目借衣单、外借）、DeciCore Wardrobe（整套件数点出点回、押金迟还费、清洗周转）与 CueCall（服装表、试装照双挂、所有权状态），2026-12-24 搜索核对要点后原创改写；https://costumeledger.com/ ；https://www.decicore.dev/industries/costume-rental/ ；https://www.cuecall.app/features/inventory"
 }
 ```

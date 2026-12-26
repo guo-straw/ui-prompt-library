@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "categories": [
   "AI产品",
   "SaaS后台",
@@ -5159,6 +5159,118 @@
     "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
     "result": "pass",
     "note": "加密钱包仪表盘：顶栏 Ethereum 网络+截断地址 0x1234…5678+Copy，总资产 $48,291.64+24h +4.8%+7 日趋势线+前三持仓占比，代币列表可搜索（图标/名称/余额/USD 值），交易记录带 Confirmed/Pending 状态，另有错链提示条；瑕疵代币图标为首字母占位、断开连接下拉未同屏。"
+   }
+  },
+  {
+   "id": "game-leaderboard",
+   "title": "游戏化排行榜",
+   "category": "游戏娱乐",
+   "styles": [
+    "排行榜",
+    "游戏化",
+    "奖牌"
+   ],
+   "scenario": "做销售/健身/学习/游戏排行榜，想一眼看出谁领先、名次怎么变时",
+   "prompt": "Build a leaderboard as a single page that answers one question at a glance: who is winning, and by how much. A ranked list sorted high-to-low, numbered 1, 2, 3...; each row shows rank, avatar, name and score. The top three get a visual callout — gold, silver and bronze medal colours, a podium or highlight on #1 — and rows animate swapping places (FLIP animation) when ranks change. Decide the tie-break rule up front: same rank on a tie, then break by name or by who got there first. Add a search box that filters rows by name as you type, a time-period filter (daily / weekly / monthly), trend arrows showing rank changes from last week, achievement badges next to top performers, and a 'Your Position' row pinned at the bottom for the logged-in user so they never lose themselves in a long list. Include a small form to add an entry (name + score) that re-ranks live, and sortable column headers (score / name). Keep it a ranking, not a spreadsheet: the order is the point.",
+   "prompt_zh": "游戏化排行榜：高到低编号排名，前三金银铜牌+第一名高亮，名次变化时行交换动效，平局先定规则，带按名搜索、日/周/月切换、升降箭头、成就徽章与底部常驻“我的位置”行。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-30T09:20:00+08:00",
+   "source": "同类收集，非原作摘录（要点据 Embeddable《How to Build a Leaderboard Widget》、VisiblePage《Build a Leaderboard With AI》与 UI Name Zukan《Leaderboard / Ranking List》提示词搜索结果核对，提示词原创，2026-11-30；https://embeddable.co/blog/how-to-build-leaderboard-widget-for-your-website，https://www.visiblepage.com/insights/data-viz/build-a-leaderboard-with-ai/，https://ui-name-zukan.com/en/item/leaderboard/）",
+   "preview_img": "previews/game-leaderboard.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-26",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "排行榜：金银铜前三+第一名高亮、头像/徽章/升降箭头/分数、日周月切换与搜索，底部常驻“我的位置”#18；瑕疵头像为首字母占位、名次交换动效未在静态图呈现。"
+   }
+  },
+  {
+   "id": "ecom-flash-sale",
+   "title": "限时闪购落地页",
+   "category": "电商零售",
+   "styles": [
+    "限时秒杀",
+    "倒计时",
+    "紧迫感"
+   ],
+   "scenario": "电商做 24–48 小时限时闪购页，要把倒计时、折扣、库存紧迫感集中表达时",
+   "prompt": "Build a 48-hour flash sale page that concentrates urgency instead of looking like a normal sale with a smaller badge: a red urgent hero with a large live countdown (hours, minutes, seconds tiles, blinking colons) and the offer in big type ('30% off everything'), a sticky '% off everything' banner that stays visible while scrolling, and a sale product grid with strikethrough original prices, red sale prices, percent-off labels and real stock indicators ('Only 3 left' — only when inventory tracking is on, never fake scarcity). When an item sells out, swap in a replacement product automatically and mark it sold out as social proof. Write an 'over' state so the page degrades gracefully after expiry — and a countdown hero that auto-swaps to 'It's live — shop now' when the timer hits zero. Add trust signals and reviews, plus an email capture for the next flash sale. Set the deadline in the store's timezone so every region sees the same expiry moment, and reserve the timer's space on first paint so the hero never jumps. Keep 48 hours as the default window; longer than 72 hours loses urgency.",
+   "prompt_zh": "限时闪购页：红色紧迫主视觉+大倒计时（时分秒格、闪烁冒号）与吸顶折扣横幅，商品网格划线原价+红字售价+真实库存（“仅剩 3 件”），售罄自动换品，过期自动切换“已开售/已结束”态，时区统一、防布局跳动。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Framer"
+   ],
+   "added_at": "2026-11-30T09:20:00+08:00",
+   "source": "同类收集，非原作摘录（要点据 Fudge《AI Flash Sale Landing Page Builder for Shopify》扩展提示词与页面结构搜索结果核对，提示词原创，2026-11-30；https://www.fudge.ai/features/flash-sale-landing-page/）",
+   "preview_img": "previews/ecom-flash-sale.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-26",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "限时闪购：吸顶 30% 横幅+红色主视觉大倒计时（时分秒格、冒号分隔）、商品网格划线原价+红字售价+“仅剩 3 件”库存、售罄自动换品标注、信任信号与下次闪购邮件订阅；瑕疵商品图为色块占位。"
+   }
+  },
+  {
+   "id": "ai-creative-studio",
+   "title": "AI 创意工作室（图/视频双模式生成台）",
+   "category": "AI产品",
+   "styles": [
+    "创意工作室",
+    "生图生视频",
+    "多模型"
+   ],
+   "scenario": "做 AI 图片+视频双模式生成工作台（多模型切换、按次计费、生成历史）时",
+   "prompt": "Build a polished web app: an AI creative studio for generating images and videos from multiple AI models — a professional creative tool that feels like a real product, not a demo. One unified workspace with two primary modes, Image and Video, switchable without leaving the main page. Layout: a dark, premium creative-tool aesthetic; a compact left sidebar (Create, Generations, Favorites, Settings) with a configurable studio name and simple original logo; a large central generation workspace; a right-side or bottom results area. Image mode: a large prompt input, model selector, aspect ratio selector, resolution selector, number of outputs and a Generate button. Video mode: prompt input, model selector, optional image upload/reference area, duration, resolution, aspect ratio and Generate. Show the estimated cost near the Generate button based on the selected model and duration (for example '5 seconds · 1080p · Estimated cost: $0.71'). Results: a polished generation area where each generation lands as a card with hover actions to make variations, upscale or like, a copy-prompt button with success confirmation, native playback controls for videos, and a detail view showing the prompt and settings used. A Generations page displays previous image and video generations in a visual grid with a history strip for quick re-load, and skeleton tiles while images render. Include empty and error states that guide the next action. Do not connect to any real AI API yet; structure the app so a real image/video API can be connected later without rebuilding the UI.",
+   "prompt_zh": "AI 创意工作室：图/视频双模式同一工作台切换，深色专业质感，左侧栏（创作/历史/收藏/设置），提示词+模型/比例/分辨率/数量选择，生成按钮旁按模型与时长显示预估费用，结果卡片可变体/放大/收藏/复制提示词，历史网格+骨架屏加载态。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-30T09:20:00+08:00",
+   "source": "同类收集，非原作摘录（要点据 Griffin Wooldridge《AI Creative Studio》完整搭建提示词与 ReactFrame《AI Image Generation Grid》组件说明搜索结果核对，提示词原创，2026-11-30；https://griffinwooldridge.com/blog/ai-creative-studio-prompt，https://reactframe.com/components/ai-image-generation-grid）",
+   "preview_img": "previews/ai-creative-studio.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-26",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "AI 创意工作室：深色左侧栏（创作/历史/收藏/设置）、图/视频双模式切换、提示词框+模型/比例分辨率/时长选择、生成按钮旁预估费用 $0.71、参考图上传、右侧结果卡与底部历史条；瑕疵结果卡为色块占位、无悬停操作同屏。"
+   }
+  },
+  {
+   "id": "content-short-video-feed",
+   "title": "短视频竖屏信息流",
+   "category": "内容社交",
+   "styles": [
+    "短视频",
+    "竖屏信息流",
+    "创作者"
+   ],
+   "scenario": "做短视频竖屏信息流 App（滑动切故事、右侧操作栏、评论抽屉、创作者主页）时",
+   "prompt": "Build a short video feed app: a portrait feed where one story fills the screen and the user moves to the next by swipe, mouse wheel or arrow keys. A compact action rail on the right supports like, comment, save and share with counts, and added comments persist; a slide-in conversation drawer opens for comments, with a spinning sound control and animated feedback on every tap. Tapping a creator opens their profile with a grid of their stories that returns to the selected one. Design system: warm charcoal canvas (#0C0B0F), parchment ink (#F7F3EB), muted grey (#AAA3AF) and a saffron accent (#E9B44C); Manrope for interface labels, an editorial serif for story captions. Spacing on a 4px base unit: desktop header 72px with 32px horizontal padding, the portrait stage with 24px vertical breathing room, caption blocks with 16px internal gaps, action buttons 52px with 12px gaps, drawer rows 20px; mobile header 56px, bottom navigation 64px plus safe-area inset, captions 16px from the left and actions 12px from the right; desktop portrait stage radius 28px, mobile drawer 28px 28px 0 0. Desktop presents a framed portrait stage with generous dark surroundings; mobile turns the same stage into a full-bleed, thumb-friendly feed. Keep all copy and sample data in one content file, support keyboard navigation and prefers-reduced-motion, and make the feed feel alive without pretending to connect to a real media backend.",
+   "prompt_zh": "短视频竖屏信息流：一次一屏竖屏故事，滑动/滚轮/方向键切换，右侧 52px 操作栏（点赞评论收藏分享+计数），滑入式评论抽屉，创作者主页网格可回看；暖炭底+藏红花强调色，4px 基准间距，桌面框式舞台、移动端全屏拇指友好。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-11-30T09:20:00+08:00",
+   "source": "同类收集，非原作摘录（要点据 VibeFather《Short Video Feed App》模板提示词与设计系统搜索结果核对，提示词原创，2026-11-30；https://vibefather.ai/templates/short-video-feed-app）",
+   "preview_img": "previews/content-short-video-feed.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-26",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "短视频信息流：暖炭底框式竖屏舞台+藏红花强调色、标题/作者/话题、右侧操作栏带计数、滑入评论抽屉与添加评论框、滑动切换提示；瑕疵视频画面为条纹色块占位、评论/收藏图标为简笔符号。"
    }
   }
  ]

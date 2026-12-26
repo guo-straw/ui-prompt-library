@@ -61,3 +61,21 @@ Design an AI voice assistant screen: a large state word (Idle, Listening, Thinki
 ```
 
 **中文说明**：AI 语音助手屏：Idle/Listening/Thinking/Speaking 四态大字+波形（只在聆听与说话时动）、实时逐词转写可纠错，麦克风按钮点亮态明显、可随时打断插话、支持静音与 0.75–1.5 倍语速；仅在点按时请求麦克风权限、始终保留文字输入，减动效时波形静止整行显示。
+
+## AI 创意工作室（图/视频双模式生成台） (`ai-creative-studio`)
+
+![生成验证效果图](../previews/ai-creative-studio.png)
+
+生成验证：✅ 2026-12-26 通过 — AI 创意工作室：深色左侧栏（创作/历史/收藏/设置）、图/视频双模式切换、提示词框+模型/比例分辨率/时长选择、生成按钮旁预估费用 $0.71、参考图上传、右侧结果卡与底部历史条；瑕疵结果卡为色块占位、无悬停操作同屏。
+
+- 风格：创意工作室 / 生图生视频 / 多模型
+- 场景：做 AI 图片+视频双模式生成工作台（多模型切换、按次计费、生成历史）时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Build a polished web app: an AI creative studio for generating images and videos from multiple AI models — a professional creative tool that feels like a real product, not a demo. One unified workspace with two primary modes, Image and Video, switchable without leaving the main page. Layout: a dark, premium creative-tool aesthetic; a compact left sidebar (Create, Generations, Favorites, Settings) with a configurable studio name and simple original logo; a large central generation workspace; a right-side or bottom results area. Image mode: a large prompt input, model selector, aspect ratio selector, resolution selector, number of outputs and a Generate button. Video mode: prompt input, model selector, optional image upload/reference area, duration, resolution, aspect ratio and Generate. Show the estimated cost near the Generate button based on the selected model and duration (for example '5 seconds · 1080p · Estimated cost: $0.71'). Results: a polished generation area where each generation lands as a card with hover actions to make variations, upscale or like, a copy-prompt button with success confirmation, native playback controls for videos, and a detail view showing the prompt and settings used. A Generations page displays previous image and video generations in a visual grid with a history strip for quick re-load, and skeleton tiles while images render. Include empty and error states that guide the next action. Do not connect to any real AI API yet; structure the app so a real image/video API can be connected later without rebuilding the UI.
+```
+
+**中文说明**：AI 创意工作室：图/视频双模式同一工作台切换，深色专业质感，左侧栏（创作/历史/收藏/设置），提示词+模型/比例/分辨率/数量选择，生成按钮旁按模型与时长显示预估费用，结果卡片可变体/放大/收藏/复制提示词，历史网格+骨架屏加载态。

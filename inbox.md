@@ -754,105 +754,9 @@
 ### 本批新增待验证条目（5 条）
 
 
-#### 游戏化排行榜 (`game-leaderboard`)
 
-```json
-{
-  "id": "game-leaderboard",
-  "title": "游戏化排行榜",
-  "category": "游戏娱乐",
-  "styles": [
-    "排行榜",
-    "游戏化",
-    "奖牌"
-  ],
-  "scenario": "做销售/健身/学习/游戏排行榜，想一眼看出谁领先、名次怎么变时",
-  "prompt": "Build a leaderboard as a single page that answers one question at a glance: who is winning, and by how much. A ranked list sorted high-to-low, numbered 1, 2, 3...; each row shows rank, avatar, name and score. The top three get a visual callout — gold, silver and bronze medal colours, a podium or highlight on #1 — and rows animate swapping places (FLIP animation) when ranks change. Decide the tie-break rule up front: same rank on a tie, then break by name or by who got there first. Add a search box that filters rows by name as you type, a time-period filter (daily / weekly / monthly), trend arrows showing rank changes from last week, achievement badges next to top performers, and a 'Your Position' row pinned at the bottom for the logged-in user so they never lose themselves in a long list. Include a small form to add an entry (name + score) that re-ranks live, and sortable column headers (score / name). Keep it a ranking, not a spreadsheet: the order is the point.",
-  "prompt_zh": "游戏化排行榜：高到低编号排名，前三金银铜牌+第一名高亮，名次变化时行交换动效，平局先定规则，带按名搜索、日/周/月切换、升降箭头、成就徽章与底部常驻“我的位置”行。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-30T09:20:00+08:00",
-  "source": "同类收集，非原作摘录（要点据 Embeddable《How to Build a Leaderboard Widget》、VisiblePage《Build a Leaderboard With AI》与 UI Name Zukan《Leaderboard / Ranking List》提示词搜索结果核对，提示词原创，2026-11-30；https://embeddable.co/blog/how-to-build-leaderboard-widget-for-your-website，https://www.visiblepage.com/insights/data-viz/build-a-leaderboard-with-ai/，https://ui-name-zukan.com/en/item/leaderboard/）"
-}
-```
 
-#### 限时闪购落地页 (`ecom-flash-sale`)
 
-```json
-{
-  "id": "ecom-flash-sale",
-  "title": "限时闪购落地页",
-  "category": "电商零售",
-  "styles": [
-    "限时秒杀",
-    "倒计时",
-    "紧迫感"
-  ],
-  "scenario": "电商做 24–48 小时限时闪购页，要把倒计时、折扣、库存紧迫感集中表达时",
-  "prompt": "Build a 48-hour flash sale page that concentrates urgency instead of looking like a normal sale with a smaller badge: a red urgent hero with a large live countdown (hours, minutes, seconds tiles, blinking colons) and the offer in big type ('30% off everything'), a sticky '% off everything' banner that stays visible while scrolling, and a sale product grid with strikethrough original prices, red sale prices, percent-off labels and real stock indicators ('Only 3 left' — only when inventory tracking is on, never fake scarcity). When an item sells out, swap in a replacement product automatically and mark it sold out as social proof. Write an 'over' state so the page degrades gracefully after expiry — and a countdown hero that auto-swaps to 'It's live — shop now' when the timer hits zero. Add trust signals and reviews, plus an email capture for the next flash sale. Set the deadline in the store's timezone so every region sees the same expiry moment, and reserve the timer's space on first paint so the hero never jumps. Keep 48 hours as the default window; longer than 72 hours loses urgency.",
-  "prompt_zh": "限时闪购页：红色紧迫主视觉+大倒计时（时分秒格、闪烁冒号）与吸顶折扣横幅，商品网格划线原价+红字售价+真实库存（“仅剩 3 件”），售罄自动换品，过期自动切换“已开售/已结束”态，时区统一、防布局跳动。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Framer"
-  ],
-  "added_at": "2026-11-30T09:20:00+08:00",
-  "source": "同类收集，非原作摘录（要点据 Fudge《AI Flash Sale Landing Page Builder for Shopify》扩展提示词与页面结构搜索结果核对，提示词原创，2026-11-30；https://www.fudge.ai/features/flash-sale-landing-page/）"
-}
-```
-
-#### AI 创意工作室（图/视频双模式生成台） (`ai-creative-studio`)
-
-```json
-{
-  "id": "ai-creative-studio",
-  "title": "AI 创意工作室（图/视频双模式生成台）",
-  "category": "AI产品",
-  "styles": [
-    "创意工作室",
-    "生图生视频",
-    "多模型"
-  ],
-  "scenario": "做 AI 图片+视频双模式生成工作台（多模型切换、按次计费、生成历史）时",
-  "prompt": "Build a polished web app: an AI creative studio for generating images and videos from multiple AI models — a professional creative tool that feels like a real product, not a demo. One unified workspace with two primary modes, Image and Video, switchable without leaving the main page. Layout: a dark, premium creative-tool aesthetic; a compact left sidebar (Create, Generations, Favorites, Settings) with a configurable studio name and simple original logo; a large central generation workspace; a right-side or bottom results area. Image mode: a large prompt input, model selector, aspect ratio selector, resolution selector, number of outputs and a Generate button. Video mode: prompt input, model selector, optional image upload/reference area, duration, resolution, aspect ratio and Generate. Show the estimated cost near the Generate button based on the selected model and duration (for example '5 seconds · 1080p · Estimated cost: $0.71'). Results: a polished generation area where each generation lands as a card with hover actions to make variations, upscale or like, a copy-prompt button with success confirmation, native playback controls for videos, and a detail view showing the prompt and settings used. A Generations page displays previous image and video generations in a visual grid with a history strip for quick re-load, and skeleton tiles while images render. Include empty and error states that guide the next action. Do not connect to any real AI API yet; structure the app so a real image/video API can be connected later without rebuilding the UI.",
-  "prompt_zh": "AI 创意工作室：图/视频双模式同一工作台切换，深色专业质感，左侧栏（创作/历史/收藏/设置），提示词+模型/比例/分辨率/数量选择，生成按钮旁按模型与时长显示预估费用，结果卡片可变体/放大/收藏/复制提示词，历史网格+骨架屏加载态。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-30T09:20:00+08:00",
-  "source": "同类收集，非原作摘录（要点据 Griffin Wooldridge《AI Creative Studio》完整搭建提示词与 ReactFrame《AI Image Generation Grid》组件说明搜索结果核对，提示词原创，2026-11-30；https://griffinwooldridge.com/blog/ai-creative-studio-prompt，https://reactframe.com/components/ai-image-generation-grid）"
-}
-```
-
-#### 短视频竖屏信息流 (`content-short-video-feed`)
-
-```json
-{
-  "id": "content-short-video-feed",
-  "title": "短视频竖屏信息流",
-  "category": "内容社交",
-  "styles": [
-    "短视频",
-    "竖屏信息流",
-    "创作者"
-  ],
-  "scenario": "做短视频竖屏信息流 App（滑动切故事、右侧操作栏、评论抽屉、创作者主页）时",
-  "prompt": "Build a short video feed app: a portrait feed where one story fills the screen and the user moves to the next by swipe, mouse wheel or arrow keys. A compact action rail on the right supports like, comment, save and share with counts, and added comments persist; a slide-in conversation drawer opens for comments, with a spinning sound control and animated feedback on every tap. Tapping a creator opens their profile with a grid of their stories that returns to the selected one. Design system: warm charcoal canvas (#0C0B0F), parchment ink (#F7F3EB), muted grey (#AAA3AF) and a saffron accent (#E9B44C); Manrope for interface labels, an editorial serif for story captions. Spacing on a 4px base unit: desktop header 72px with 32px horizontal padding, the portrait stage with 24px vertical breathing room, caption blocks with 16px internal gaps, action buttons 52px with 12px gaps, drawer rows 20px; mobile header 56px, bottom navigation 64px plus safe-area inset, captions 16px from the left and actions 12px from the right; desktop portrait stage radius 28px, mobile drawer 28px 28px 0 0. Desktop presents a framed portrait stage with generous dark surroundings; mobile turns the same stage into a full-bleed, thumb-friendly feed. Keep all copy and sample data in one content file, support keyboard navigation and prefers-reduced-motion, and make the feed feel alive without pretending to connect to a real media backend.",
-  "prompt_zh": "短视频竖屏信息流：一次一屏竖屏故事，滑动/滚轮/方向键切换，右侧 52px 操作栏（点赞评论收藏分享+计数），滑入式评论抽屉，创作者主页网格可回看；暖炭底+藏红花强调色，4px 基准间距，桌面框式舞台、移动端全屏拇指友好。",
-  "tools": [
-    "v0",
-    "Lovable",
-    "Cursor"
-  ],
-  "added_at": "2026-11-30T09:20:00+08:00",
-  "source": "同类收集，非原作摘录（要点据 VibeFather《Short Video Feed App》模板提示词与设计系统搜索结果核对，提示词原创，2026-11-30；https://vibefather.ai/templates/short-video-feed-app）"
-}
-```
 ## 2026-12-01 · Motion Library 收集（5 条进待验证区）
 
 #### Motion Library：分段控制器 Segmented Control (`ml-segmented-control`)
@@ -6822,3 +6726,202 @@
  "source": "同类收集，非原作摘录：Waco3 报价单模板指南（六区块、扫读三件事、明细表与条款）与 RustedF HTML/PDF 报价模板（范围清单、投资明细表、有效期、双签字线不拆页），2026-12-25 搜索核对要点后原创改写；https://waco3.io/blog/business-quotation-template/ ；https://rustedf.com/blog/free-quote-template/"
 }
 ```
+
+## 2026-12-25 · 公开渠道同类收集（空间收集轮次，本轮 4 条进待验证区）
+
+```json
+{
+ "id": "detail-csv-import-mapping",
+ "title": "CSV 导入：字段映射+试运行预检+行级错误",
+ "category": "细节优化",
+ "styles": [
+  "数据导入",
+  "字段映射",
+  "行级校验"
+ ],
+ "scenario": "后台要让用户把 Excel/CSV 批量导入（客户、商品、供应商），表头五花八门、导入后才发现错一片时",
+ "prompt": "Design a CSV import flow that shows what the system understood before it writes anything. Step one, before upload: a downloadable template with the exact header row and two example rows, the rules in plain words next to the file control (required columns, date and number formats, allowed values, size and row limits), and one sentence stating what happens to existing records ('Customers are matched by email: existing ones are updated, new ones are created'). After upload, do not start work — report what was detected in a sentence (delimiter, encoding, row count, headers) with a way to override the delimiter when a semicolon file was read as commas. Then the mapping table: each file column on the left with two or three real sample values, a dropdown of destination fields on the right, pre-filled by fuzzy header matching (case, spacing, common aliases like 'Phone #' to phone). Three distinct states: mapped, ignored (an optional column left out is not an error), and unresolved required field flagged in red and blocking progress; two source columns mapped to the same destination must ask the user to resolve, never guess. Preserve identifiers as text so 00127 does not become 127, and make ambiguous dates (03/04/2026) confirm their convention instead of silently picking one. Offer a preview of the first 10-20 rows as they will be understood after mapping and transforms (trim, case, date format). Before committing, run a dry-run validation and report counts — would create, would update, skipped, rejected — with every rejected row giving row number, column, the offending value and a fix the user can apply; show the first 20 on screen and offer the full annotated error list as a download. State the commit policy in the primary button's neighbourhood: all-or-nothing or partial import, and what a blank cell does (leave existing value vs clear it). Let users save the mapping for the next import from the same source.",
+ "prompt_zh": "CSV 导入先展示系统理解了什么再写入：上传前给模板+规则+匹配键说明，上传后报告检测到的分隔符/编码/行数可纠正；映射表左列带真实样本值、右列下拉预填模糊匹配，分已映射/忽略/必填未解决三态，双列抢同一字段要用户裁决；编号保前导零、歧义日期确认格式；提交前试运行预检报新建/更新/跳过/拒绝计数，拒绝行给行号+列+原值+改法并可下载完整错误清单，明示全有全无还是部分导入、空单元格语义，映射可保存复用。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-25T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：Sylantix《CSV Imports for SaaS》（分隔符/编码检测、映射保存、前导零与歧义日期、试运行计数、行级错误下载）与 datahacks《Designing a CSV Import Screen》（模板与规则前置、展示系统理解、真实数据预览）、Mockitt《CSV Import UX》（映射三态、双列冲突、提交策略明示），2026-12-25 搜索核对要点后原创改写；https://sylantix.com/blog/csv-imports-for-saas ；https://datahacks.dev/library/designing-csv-import-screen-users ；https://mockitt.com/en/guide/csv-import-ux.html"
+}
+```
+
+```json
+{
+ "id": "landing-wabi-sabi",
+ "title": "侘寂风落地页：未漂白纸底+不对称留白+不匀圆角",
+ "category": "落地页官网",
+ "styles": [
+  "侘寂",
+  "日式极简",
+  "大地色"
+ ],
+ "scenario": "陶艺/茶/手作/民宿/建筑工作室官网，要安静、旧、带手工痕迹而非科技感时",
+ "prompt": "Design a wabi-sabi landing page for a ceramics studio where imperfection is the brand. Ground everything in unbleached paper tones (#F5F0E8 page, #E8E0D4 surfaces) with warm charcoal ink text (#3A3632) and at most two muted accents drawn from natural materials — moss green (#7A8B72) and clay (#B89B7A) — never bright or saturated colour, never gradients, glow or heavy shadow. Lay a paper/plaster grain texture at 4-10% opacity over surfaces and let tone drift slightly across a section so nothing looks factory-flat. Leave 55-75% of each screen empty: one focal item per view, placed off-centre by 8-15% on an asymmetric grid, sections separated by 96-160px of space instead of borders; where a divider is unavoidable use a 1px hairline at 20-30% opacity that stops short of both edges. Round image corners unevenly (2px, 6px, 14px, 4px on the four corners) and let one torn-paper or irregular stone silhouette break the rectangle rhythm. Typography stays quiet: a light serif (Noto Serif JP / Cormorant Garamond) at weight 300-400 only, headings 28-56px sentence case with +0.02em to +0.08em tracking, body leading 1.8, text columns capped at 600-700px, and one short vertical phrase set with writing-mode: vertical-rl as the only flourish. Buttons are transparent with a 1px ink border at 25% opacity, 2px radius, wide letter-spacing — no filled primary shouting for clicks. Product photos show cracked glaze, weathered wood and hands at work, captioned in small ash-grey text. Motion, if any, is a slow fade; no bounce, no parallax showmanship.",
+ "prompt_zh": "侘寂风落地页：未漂白纸底 #F5F0E8+暖炭墨字，最多苔绿/陶土两支低饱和点缀，纸纹肌理 4-10% 透明度；每屏 55-75% 留白、焦点偏心 8-15%、区块靠 96-160px 间距而非边框分隔，图片四角不匀圆角（2/6/14/4px）；细衬线 300-400 字重、行高 1.8、窄文本栏，一句竖排字作唯一装饰，按钮透明描边不抢戏，动效只有慢淡入。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-25T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：Skills Directory《Wabi Sabi Web》（未漂白色板、留白比例、偏心构图、不匀圆角、竖排字）与 Agence Wagner《Wabi-Sabi》、StyleKit Wabi-Sabi 风格页（纸底/墨字/苔绿陶土色值、细衬线、发丝线、拒绝高饱和与重阴影），2026-12-25 搜索核对要点后原创改写；https://www.skillsdirectory.com/skills/musicalbee-wabi-sabi-web ；https://www.agencewagner.com/webdesigns/examples/Wabi-Sabi.html ；https://www.stylekit.top/en/styles/wabi-sabi"
+}
+```
+
+```json
+{
+ "id": "ecom-loyalty-points-wallet",
+ "title": "会员积分钱包：余额换算+等级进度+到期提醒+兑换目录",
+ "category": "电商零售",
+ "styles": [
+  "会员积分",
+  "等级进度",
+  "兑换"
+ ],
+ "scenario": "电商会员中心/积分页，积分数字抽象、用户不知道值多少钱、能换什么、什么时候过期时",
+ "prompt": "Design a loyalty points wallet that answers three questions in order: what do I have, what does it buy, how do I get more. Top zone is a status readout, not a dashboard: one canonical spendable balance larger than anything else with the unit spelled out and its money value beside it ('2,480 points = $24.80', exchange rate stated in the interface, e.g. 100 points = $1), pending points shown separately with the date they unlock ('+120 pts from order #4471 available after Nov 20'), and the expiry rule surfaced right next to the balance, not buried in terms ('420 points expire March 31') with a clear path to spend them. Beside it, tier status: current tier badge, a progress bar with a text equivalent, and the gap in concrete terms ('520 pts to Platinum') plus what the next tier unlocks and when the tier period resets. Middle zone is the redemption catalog sorted by what the user can afford now: each reward card shows points cost first and any cash top-up second; rewards just out of reach show progress framing ('80 pts away') instead of a greyed-out dead end, and out-of-stock or limit-reached states say so plainly. Bottom zone: ways to earn as short rows with the reward badge per action (purchase, review, referral, streak). A points history ledger lists every earn, redemption and expiry with order references. Design the edge states explicitly: brand-new user at zero, balance below the cheapest reward, points just expired, tier upgrade available, redemption failed. The same balance pill, tier badge and earn callout ('Earn 120 points with this purchase') reuse the store's pricing tokens in header, product page, cart and checkout, where redemption is a single toggle showing applied value and the new order total live — never a separate visual language for loyalty.",
+ "prompt_zh": "会员积分钱包按「有什么/能换什么/怎么赚」三问排版：顶部唯一可花余额最大并标注换算金额（100 分=$1）、待入账积分单独带解锁日期、到期提醒紧贴余额（420 分 3 月 31 日过期）；等级徽章+进度条+具体差距（还差 520 分到铂金）与权益；兑换目录按买得起排序、差一点的显示还差多少而非灰掉；下方赚分方式与积分流水，零余额/刚过期/兑换失败等边缘状态齐全，余额药丸与赚分提示复用全站价格样式、结账一键抵扣实时更新总价。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-25T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：JustFigma《Loyalty Program UI》（余额/等级/赚分/抵扣四组件全站复用、结账抵扣状态）与 Digital Immigrant 奖励页框架（唯一余额、换算率明示、到期紧贴余额、边缘状态清单、按买得起排序）、ZSpace 电商忠诚度 UX（待入账单独显示、等级重置说明），2026-12-25 搜索核对要点后原创改写；https://justfigma.com/designing-loyalty-programs-and-rewards-ui-in-figma/ ；https://www.digitalimmigrant.org/how-to-design-a-user-reward-page-a-build-ready-framework-for-points-coupons-and-8639b69be7b2c5fcc687 ；https://www.zspace.in/blogs/ecommerce-loyalty-program-ux"
+}
+```
+
+```json
+{
+ "id": "mobile-air-quality-aqi",
+ "title": "空气质量 App：AQI 大数字+污染物拆解+最佳外出时段",
+ "category": "移动端App",
+ "styles": [
+  "空气质量",
+  "AQI",
+  "健康建议"
+ ],
+ "scenario": "做空气质量/雾霾 App，用户出门前要一眼知道能不能跑步、要不要戴口罩、几点空气最好时",
+ "prompt": "Design a mobile air quality app that turns invisible pollution into one clear answer. The hero is a single large AQI number with its band label in words ('Unhealthy for sensitive groups'), a colour-coded meter showing where the value sits on the full scale, and the main pollutant driving it named underneath ('Main pollutant: PM2.5') — colour always paired with the word, never colour alone. Directly below, plain-language guidance for today: mask, exercise and opening windows, each as a short verdict row, plus an activity guide (run, cycle, walk, air out the home) with go / caution / avoid states. A sensitive-group mode toggle (children, older adults, pregnancy, asthma) visibly tightens every recommendation and says that it did. Then the pollutant breakdown: PM2.5, PM10, O3, NO2, SO2 and CO, each with its value, its own mini scale marker, and one plain sentence on what it is and where it comes from. An hourly AQI forecast chart for the next 24 hours highlights the cleanest-air window of the day ('Best time outside: 15:00-17:00') so users can time a run or the school walk, followed by a 4-7 day outlook with expected peaks. Saved places list shows each location's AQI chip for quick comparison, alerts are threshold-based and user-set ('Notify me above 150'), and stale data is labelled with its update time instead of pretending to be live. Include a small home-screen widget variant: AQI number, band word and next-hours sparkline. Health copy carries a quiet disclaimer that it is general information, not medical advice.",
+ "prompt_zh": "空气质量 App：首屏一个 AQI 大数字+等级词+色阶标尺+首要污染物（颜色必配文字），下方口罩/运动/开窗三条大白话建议与跑步骑行等活动指南，敏感人群模式一开全部建议收紧并明示；污染物拆解 PM2.5/PM10/O3/NO2/SO2/CO 各带数值、迷你标尺和一句来源说明；24 小时预报图高亮全天最干净时段，收藏地点 AQI 对比、阈值自设提醒、数据过期标注更新时间，附桌面小组件版与健康免责声明。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-25T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：App Store《Air Quality Index: AQI Tracker》（实时 AQI 色阶、污染物拆解、最佳外出时段、敏感人群模式、活动指南）与《Weather AQI》（逐时 AQI 图、污染物逐项拆解、阈值自设提醒），2026-12-25 搜索核对要点后原创改写；https://apps.apple.com/in/app/air-quality-index-aqi-tracker/id6834343576?platform=ipad ；https://apps.apple.com/in/app/weather-aqi-air-quality-index/id6759970553"
+}
+```
+
+## 2026-12-26 · 公开渠道收集（献血预约/宠物医院/订阅盒管理/建筑事务所官网）
+
+来源核对：献血见 projectech 献血营管理与 Hemoglobin 献血 App 案例；宠物医院见 VetComputer 与 OpenVPM 功能页；订阅盒见 Webshop Toolbox 订阅自助控制设计与 Awtomic 客户门户文档；建筑事务所见 Runique 与 Swiper Studio 模板说明（均为搜索结果核对）。4 条均为库里没有的页面/功能类型，只进待验证区；提示词按来源要点原创改写，标注「同类收集，非原作摘录」。已与正式库及待验证区去重。
+
+#### 献血预约与资格自检 (`mobile-blood-donation`)
+
+```json
+{
+  "id": "mobile-blood-donation",
+  "title": "献血预约与资格自检",
+  "category": "移动端App",
+  "styles": [
+    "献血",
+    "预约",
+    "资格自检"
+  ],
+  "scenario": "做献血 App，需要资格自检、献血点预约与紧急用血响应时",
+  "prompt": "Design a blood donation app home screen: a donor card with blood group, last donation date and a clear 'eligible again on' date computed from the minimum interval; a quick eligibility self-check (age, weight, days since last donation, recent illness/travel) that explains any failing item instead of just blocking; nearby donation centres and camps with date, time slots and remaining capacity, bookable in two taps; an urgent requests feed filtered by blood group and city showing hospital, units needed and time posted, with an availability toggle so donors can pause requests; and a giving history with donation count and badges. Calm white-and-red palette, large tap targets, no paid-donor language — verified voluntary donors only.",
+  "prompt_zh": "献血 App：献血者卡（血型/上次献血/再次可献日期）+资格自检逐项说明不过原因，附近献血点时段余量两步预约，按血型城市筛紧急用血需求，可暂停接单开关与献血记录徽章。",
+  "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+  ],
+  "added_at": "2026-12-26T08:10:00+08:00",
+  "source": "同类收集，非原作摘录（要点据 projectech 献血营管理与 Hemoglobin 献血 App 案例搜索结果核对，提示词原创，2026-12-26；https://projectech.in/projects/online-blood-donation-camp-management-donor-scheduling/，https://krithikram.netlify.app/case/hemoglobin/）"
+}
+```
+
+#### 宠物医院诊疗工作台 (`saas-vet-clinic`)
+
+```json
+{
+  "id": "saas-vet-clinic",
+  "title": "宠物医院诊疗工作台",
+  "category": "SaaS后台",
+  "styles": [
+    "宠物医院",
+    "诊疗",
+    "预约日历"
+  ],
+  "scenario": "做宠物医院管理系统，前台预约、诊室病历与收费要一条线时",
+  "prompt": "Build a veterinary clinic workspace: a day agenda with one column per vet and room, colour-coded by status (booked, checked in, in exam, done, no-show), drag to move and one-click check-in that updates a shared waiting-room board on every screen; a patient record per pet with species, breed, age, weight trend, allergies and owner, and a single timeline of consultations, vaccines, prescriptions and lab results; a visit page with SOAP notes, vitals coloured against species normal ranges, vaccine batch recording and prescription dose check by weight; sign-and-lock on finished visits; billing generated from the visit, plus vaccine and recheck reminders. Few clicks, clear status, whole team on the same record.",
+  "prompt_zh": "宠物医院工作台：按医生/诊室分列的日程（状态色标、拖动改期、一键签到同步候诊屏），宠物档案+诊疗时间线，SOAP 病历+体征按物种正常范围着色+按体重剂量校验，签封病历自动生成账单与疫苗提醒。",
+  "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+  ],
+  "added_at": "2026-12-26T08:10:00+08:00",
+  "source": "同类收集，非原作摘录（要点据 VetComputer 与 OpenVPM 兽医软件功能页搜索结果核对，提示词原创，2026-12-26；https://vetcomputer.com/，https://github.com/evangauer/openvpm）"
+}
+```
+
+#### 订阅盒自助管理（跳过/暂停/取消） (`ecom-subscription-box`)
+
+```json
+{
+  "id": "ecom-subscription-box",
+  "title": "订阅盒自助管理（跳过/暂停/取消）",
+  "category": "电商零售",
+  "styles": [
+    "订阅盒",
+    "自助管理",
+    "留存"
+  ],
+  "scenario": "电商订阅盒要让用户自助跳过、暂停、改频次而不是直接取消时",
+  "prompt": "Design a subscription box management page that makes skip and pause easier than cancel: each subscription card shows status pill (active/paused/failed), what is in the next box, next charge date, next shipment date, frequency and total per delivery before any action; direct-labelled controls — 'Skip the order scheduled for 15 November' naming the exact delivery and the new next date, with undo; pause for one month or until a chosen restart date, stating plainly whether billing and shipments both stop; change frequency, swap or remove items, update address and card; cancel as the last option, offering skip/pause/frequency alternatives first with an optional one-tap reason, and stating whether an already-paid order still ships. Hide actions that do not apply to the current status.",
+  "prompt_zh": "订阅盒自助管理：卡片先讲清下箱内容/扣款日/发货日/频次/金额，跳过写明具体哪一单与新日期可撤销，暂停可选时长并说明扣款发货是否都停，取消放最后并先给跳过/暂停/改频次替代。",
+  "tools": [
+    "v0",
+    "Lovable",
+    "Framer"
+  ],
+  "added_at": "2026-12-26T08:10:00+08:00",
+  "source": "同类收集，非原作摘录（要点据 Webshop Toolbox 订阅自助控制设计与 Awtomic 客户门户文档搜索结果核对，提示词原创，2026-12-26；https://webshoptoolbox.com/how-to-design-self-service-subscription-controls-for-your-ecommerce-store-pause-skip-and-cancel-options/，https://docs.awtomic.com/docs/managing-subscriptions-in-the-customer-portal）"
+}
+```
+
+#### 建筑事务所作品集官网 (`landing-architecture-studio`)
+
+```json
+{
+  "id": "landing-architecture-studio",
+  "title": "建筑事务所作品集官网",
+  "category": "落地页官网",
+  "styles": [
+    "建筑事务所",
+    "作品集",
+    "画廊极简"
+  ],
+  "scenario": "建筑/室内设计事务所官网，要以项目影像为主、克制排版时",
+  "prompt": "Design an architecture studio portfolio site like a printed monograph: calm neutral palette (soft white, warm beige, off-black, one clay accent), generous negative space and an editorial grid; a full-bleed hero project image with the studio name in large refined type; featured projects in deliberately varied compositions (full-bleed, split grid, stacked caption) rather than a repeating card template, each with title, location, year and sector in precise small captions; a project index filterable by sector, scope, status and scale; project detail pages with key facts, description, photo grid, drawings and 'explore similar projects'; studio section with principles, process photography of sketches and models, team and offices; contact with an inquiry form. Let the buildings carry the page — decoration stays out of the way.",
+  "prompt_zh": "建筑事务所官网：画册式克制排版，暖米白+近黑+陶土强调色，全幅主图大标题，精选项目用不同构图排布（全幅/分栏/叠注），项目索引可按类型状态规模筛选，详情含关键数据与相似项目，工作室理念与过程影像。",
+  "tools": [
+    "v0",
+    "Lovable",
+    "Framer"
+  ],
+  "added_at": "2026-12-26T08:10:00+08:00",
+  "source": "同类收集，非原作摘录（要点据 Runique 建筑事务所 UI 模板与 Swiper Studio 建筑工作室模板搜索结果核对，提示词原创，2026-12-26；https://www.figma.com/community/file/1587440200639458028/runique-architecture-firm-website-ui-design-figma，https://studio.swiperjs.com/templates/architecture-studio）"
+}
+```
+

@@ -507,3 +507,39 @@ Design a first-run onboarding checklist for a B2B SaaS product that lives as a p
 ```
 
 **中文说明**：SaaS 新手引导清单：导航旁常驻 4–7 项任务+进度条（只计真实价值步骤），接数据源/建首个项目/首见价值后再邀人，全做完小庆祝后收起；绝不拿引导挡住产品入口、每步都可跳过。
+
+## 订阅数据分析仪表盘 (`saas-subscription-analytics`)
+
+![生成验证效果图](../previews/saas-subscription-analytics.png)
+
+生成验证：✅ 2026-12-28 通过 — 订阅数据分析：深色侧栏，MRR/流失率/试用转化/活跃账户按决策优先级排 KPI 带文字状态，日期对比筛选、MRR 趋势虚线对比上期、数据表露出图表数值；瑕疵骨架屏/空态/报错态未同屏。
+
+- 风格：订阅分析、KPI、数据看板
+- 场景：增长负责人要看 MRR、流失、试用转化等订阅指标并据此做决策时
+- 适用工具：v0、Cursor、ChatGPT
+
+**EN prompt（复制用）**
+
+```
+Build a responsive subscription analytics dashboard for a growth manager using React, TypeScript, Tailwind CSS, and Recharts. Rank the KPIs by decision priority: MRR, churn rate, trial conversion, then active accounts. On desktop use a collapsible sidebar and a 12-column content grid; on mobile use a top bar and stack the KPI cards. Add a date-range filter with a comparison period, a loading skeleton, an empty state, an API error state, keyboard-visible focus, a text label for every status color, and a data table that exposes the chart values. Return the page component, typed sample data, and a short verification checklist.
+```
+
+**中文说明**：订阅数据分析仪表盘：按 MRR/流失/试用转化/活跃账户排 KPI 优先级，桌面可折叠侧栏+12 列网格、移动端堆叠卡片，带日期对比、骨架屏、空态与报错态，状态颜色一律配文字标签。
+
+## 实时运维监控仪表盘 (`saas-realtime-ops-dashboard`)
+
+![生成验证效果图](../previews/saas-realtime-ops-dashboard.png)
+
+生成验证：✅ 2026-12-28 通过 — 实时运维监控：深色主题，顶部 6 个服务状态 tile 圆点加文字标签，60 秒请求量流式折线、p95 延迟与错误率、等宽日志流标注 aria-live；瑕疵脉冲动效未在静态图呈现。
+
+- 风格：实时监控、运维、深色
+- 场景：运维值班要一眼看到各服务健康状态、实时曲线和日志流时
+- 适用工具：Cursor、v0、ChatGPT
+
+**EN prompt（复制用）**
+
+```
+Build a realtime operations dashboard in Next.js with Tailwind and Recharts. Dark theme: background #09090b, panels #131316 with 1px #26262b borders, 8px radius. Status semantics: healthy #22c55e, degraded #f59e0b, down #ef4444, each shown as a dot plus a text label, never color alone. Layout: a top status strip of 6 service tiles, a large streaming line chart with a 60-second window, and a log feed in JetBrains Mono 13px with #a1a1aa timestamps. Use aria-live=polite on the log feed, 16px grid gaps, and a pulsing dot animation limited to transform and opacity for performance.
+```
+
+**中文说明**：实时运维监控仪表盘：深色主题，顶部 6 个服务状态 tile，60 秒窗口流式折线图加等宽字体日志流，健康/降级/故障一律圆点加文字标签，日志区 aria-live 播报，脉冲动效只用 transform 与 opacity。

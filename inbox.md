@@ -763,30 +763,6 @@
 
 
 
-#### Motion Library：按鈕載入成功 Loading Button (`ml-loading-button`)
-
-```json
-{
- "id": "ml-loading-button",
- "title": "Motion Library：按鈕載入成功 Loading Button",
- "category": "细节优化",
- "styles": [
-  "按钮",
-  "加载",
-  "微交互"
- ],
- "scenario": "表单提交/支付等按钮，需要按下→载入→成功打勾的完整状态反馈时",
- "prompt": "點擊「送出」按鈕時，按鈕先輕輕按下（縮到 95%），文字淡出，按鈕寬度收縮成一個圓形（約 0.4 秒），圓形中出現旋轉的載入圈；完成後載入圈消失，換成一個被畫出來的打勾，按鈕輕彈一下；停留約 0.8 秒後再展開回原本寬度、文字淡入。防止重複點擊，也讓使用者清楚知道狀態。（GSAP：timeline 依序 tween width、spinner rotation、DrawSVG 打勾；寬度用固定單位做 fromTo）",
- "prompt_zh": "按钮载入成功：按下缩 95%、文字淡出、收成圆形转载入圈，完成后打勾轻弹、停 0.8 秒再展开回原宽，防重复点击。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-12-01T08:05:00+08:00",
- "source": "Motion Library No.146 按鈕載入成功 Loading Button（https://kittenjam-motion-library.vercel.app/fx/146/，2026-12-01 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
 
 ## 2026-12-01 · 公开渠道收集（StyleKit Dashboard Prompts / Vibe Coding Engineer）
 
@@ -796,80 +772,8 @@
 
 ### 本批新增待验证条目（5 条）
 
-#### 订阅数据分析仪表盘 (`saas-subscription-analytics`)
 
-```json
-{
- "id": "saas-subscription-analytics",
- "title": "订阅数据分析仪表盘",
- "category": "SaaS后台",
- "styles": [
-  "订阅分析",
-  "KPI",
-  "数据看板"
- ],
- "scenario": "增长负责人要看 MRR、流失、试用转化等订阅指标并据此做决策时",
- "prompt": "Build a responsive subscription analytics dashboard for a growth manager using React, TypeScript, Tailwind CSS, and Recharts. Rank the KPIs by decision priority: MRR, churn rate, trial conversion, then active accounts. On desktop use a collapsible sidebar and a 12-column content grid; on mobile use a top bar and stack the KPI cards. Add a date-range filter with a comparison period, a loading skeleton, an empty state, an API error state, keyboard-visible focus, a text label for every status color, and a data table that exposes the chart values. Return the page component, typed sample data, and a short verification checklist.",
- "prompt_zh": "订阅数据分析仪表盘：按 MRR/流失/试用转化/活跃账户排 KPI 优先级，桌面可折叠侧栏+12 列网格、移动端堆叠卡片，带日期对比、骨架屏、空态与报错态，状态颜色一律配文字标签。",
- "tools": [
-  "v0",
-  "Cursor",
-  "ChatGPT"
- ],
- "added_at": "2026-12-01T09:12:00+08:00",
- "source": "StyleKit《Dashboard UI Prompts for AI》（https://www.stylekit.top/en/dashboard-prompts，2026-12-01 打开核对；实施级示例按统一格式改写，非逐字摘录）"
-}
-```
 
-#### 深色侧栏财务仪表盘 (`fin-dashboard-dark-sidebar`)
-
-```json
-{
- "id": "fin-dashboard-dark-sidebar",
- "title": "深色侧栏财务仪表盘",
- "category": "金融",
- "styles": [
-  "深色侧栏",
-  "财务",
-  "等宽数字"
- ],
- "scenario": "做收支与余额财务看板，要深色导航配浅色内容区、数字对齐可读时",
- "prompt": "Design a finance dashboard with a dark sidebar (#0f172a) and a light content area (#f8fafc). Sidebar: 256px wide, nav labels in #94a3b8, the active item with a #3b82f6 left border and #1e293b background. Content: 4 KPI cards showing balance, income, expenses, and savings rate, each with a 12-point sparkline. Numbers use tabular-nums at 28px semibold; positive deltas in #16a34a, negative in #dc2626, always paired with an arrow icon so color is not the only signal. Cards are white with 1px #e2e8f0 borders, 24px padding, and a 24px grid gap. Include a transactions table with zebra rows (#f1f5f9) and right-aligned amounts.",
- "prompt_zh": "深色侧栏财务仪表盘：256px 深色导航+浅色内容区，余额/收入/支出/储蓄率 4 张 KPI 卡配迷你折线，数字 28px 等宽 semibold，涨跌配箭头图标不只靠颜色，交易表斑马纹、金额右对齐。",
- "tools": [
-  "v0",
-  "Cursor",
-  "ChatGPT"
- ],
- "added_at": "2026-12-01T09:12:00+08:00",
- "source": "StyleKit《Dashboard UI Prompts for AI》（https://www.stylekit.top/en/dashboard-prompts，2026-12-01 打开核对；财务仪表盘示例按统一格式改写，非逐字摘录）"
-}
-```
-
-#### 实时运维监控仪表盘 (`saas-realtime-ops-dashboard`)
-
-```json
-{
- "id": "saas-realtime-ops-dashboard",
- "title": "实时运维监控仪表盘",
- "category": "SaaS后台",
- "styles": [
-  "实时监控",
-  "运维",
-  "深色"
- ],
- "scenario": "运维值班要一眼看到各服务健康状态、实时曲线和日志流时",
- "prompt": "Build a realtime operations dashboard in Next.js with Tailwind and Recharts. Dark theme: background #09090b, panels #131316 with 1px #26262b borders, 8px radius. Status semantics: healthy #22c55e, degraded #f59e0b, down #ef4444, each shown as a dot plus a text label, never color alone. Layout: a top status strip of 6 service tiles, a large streaming line chart with a 60-second window, and a log feed in JetBrains Mono 13px with #a1a1aa timestamps. Use aria-live=polite on the log feed, 16px grid gaps, and a pulsing dot animation limited to transform and opacity for performance.",
- "prompt_zh": "实时运维监控仪表盘：深色主题，顶部 6 个服务状态 tile，60 秒窗口流式折线图加等宽字体日志流，健康/降级/故障一律圆点加文字标签，日志区 aria-live 播报，脉冲动效只用 transform 与 opacity。",
- "tools": [
-  "Cursor",
-  "v0",
-  "ChatGPT"
- ],
- "added_at": "2026-12-01T09:12:00+08:00",
- "source": "StyleKit《Dashboard UI Prompts for AI》（https://www.stylekit.top/en/dashboard-prompts，2026-12-01 打开核对；实时运维示例按统一格式改写，非逐字摘录）"
-}
-```
 
 #### 移动优先数据分析仪表盘 (`mobile-analytics-dashboard`)
 
@@ -7023,5 +6927,211 @@
  ],
  "added_at": "2026-12-27T08:10:00+08:00",
  "source": "同类收集，非原作摘录（要点据志愿者管理排班指南与 Shiftly 班次调度搜索结果核对，提示词原创，2026-12-27；https://yeshbe.com/blog/build-a-volunteer-management-and-shift-sign-up-app，https://devpost.com/software/shiftly-volunteer-shift-scheduler）"
+}
+```
+
+## 2026-12-27 · 公开渠道同类收集（空间收集轮次，本轮 4 条进待验证区）
+
+#### 分页：范围总数常驻+截断页码+跳页与失效深链兜底 (`detail-pagination-range`)
+
+```json
+{
+ "id": "detail-pagination-range",
+ "title": "分页：范围总数常驻+截断页码+跳页与失效深链兜底",
+ "category": "细节优化",
+ "styles": [
+  "分页",
+  "数据表格",
+  "位置感"
+ ],
+ "scenario": "后台/搜索结果有几千条，用户要知道自己在哪、还剩多少、能跳到指定页时",
+ "prompt": "Design pagination for a work table or search result set where position is never a guess. The footer always states the range and total in words ('51–100 of 1,284'), never just 'Page 2', alongside a page-size selector with a few clearly tiered choices (10 / 25 / 50 / 100) that is remembered per user. Numbered pages truncate to at most 7–9 buttons keeping first, last and a window around the current page ('1 … 14 [15] 16 … 47'), the current page marked by contrast and aria-current, Previous/Next disabled but still visible at the boundaries so the layout never shifts. For thousand-page sets add a compact go-to-page input as a power-user affordance, validating out-of-range input inline instead of silently clamping. The page lives in the URL (?page=3) so positions are shareable and Back works; changing filters or page size returns to page 1, and changing page scrolls to the top of the table, not the top of the page, moving focus there for keyboard and screen-reader users with an aria-live announcement of the new range. Edge cases are designed, not improvised: a deep link to a page that no longer exists lands on the last valid page with a notice rather than an empty screen; when exact totals are too expensive to count, show '1,000+' and keep Previous/Next working; row selection persists across pages by id with the total selected shown in the toolbar. On mobile, drop tiny page numbers for a Load more button that states the remainder ('Show 50 more · 1,184 remaining') so the footer stays reachable. Rule of thumb shown in the design: paginate when users must locate, compare or return to a position; reserve infinite scroll for grazing feeds.",
+ "prompt_zh": "分页位置感：页脚永远写范围与总数（51–100 / 共 1284）而非只写第几页，每页条数分档选择并记住；页码截断保留首尾与当前窗（1 … 14 [15] 16 … 47）最多 7–9 个，上下页到界禁用不隐藏防布局跳动；千页级加跳页输入且越界行内报错不静默夹取；页码进 URL 可分享可后退，改筛选或条数回第 1 页，翻页滚到表格顶部并移焦、aria-live 播报新范围；深链指向已消失页落到最后有效页并提示，总数算不起时显 1000+ 仍可翻，跨页勾选按 id 保留并显总数，移动端改「再显示 50 条 · 还剩 1184」不挤小页码。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-27T09:13:00+08:00",
+ "source": "同类收集，非原作摘录：Statecraft《Pagination UX Pattern》（范围总数、页码进 URL、失效深链、移动端 Load more 显剩余）与 Andrew Coyle《Design Better Pagination》（截断逻辑、总数透明、条数分档、跳页）、Stellae Pagination 组件指南（禁用不隐藏、aria-live、移焦），2026-12-27 搜索核对要点后原创改写；https://statecraftux.com/patterns/pagination ；https://www.andrewcoyle.com/blog/design-better-pagination ；https://www.stellae.design/components/pagination"
+}
+```
+
+#### Webhook 投递日志：失败原因点名+原文载荷+一键重放 (`saas-webhook-delivery-replay`)
+
+```json
+{
+ "id": "saas-webhook-delivery-replay",
+ "title": "Webhook 投递日志：失败原因点名+原文载荷+一键重放",
+ "category": "SaaS后台",
+ "styles": [
+  "Webhook",
+  "开发者控制台",
+  "投递日志"
+ ],
+ "scenario": "开发者接了 Webhook 收不到事件，要自查是超时、签名错还是自己服务挂了时",
+ "prompt": "Design a webhook delivery log for a developer platform that answers 'what failed and why' without a support ticket. Configuration and deliveries sit on the same page or one click apart. Each delivery row is scannable without opening: event type in the exact documented name in monospace (invoice.paid), timestamp with timezone and relative time on hover, attempt number, response latency, and a status that is never colour alone — the HTTP code (200 / 404 / 500) or, when there was no response, the named failure reason, because timeout, DNS failure and TLS error are three different fixes; a slow 200 is flagged as a timeout-in-waiting. Filters slice by endpoint, event type, status and time range. The detail drawer is where debugging happens: the full request exactly as transmitted — headers, signature header, and the raw payload bytes verbatim with a copy button that copies the verbatim bytes (never a reformatted body, which would break signature comparison) — plus the response body truncated with expand, and a retention/masking note for personal data and secrets. The retry policy is written on the page in plain language ('We retry up to 8 times over 24 hours with backoff, then disable the endpoint and email you'), with an attempt timeline showing each try's time, code and next scheduled retry, and an exhausted state labelled in words ('Gave up'). Two controls are first-class: Resend this delivery, replaying the exact event under the same event id so receivers can deduplicate, and Send a test event per event type, clearly marked as test and appearing in the same log so the send–receive–verify loop checks out in one place. Endpoint health is summarised up top (success rate, consecutive failures, auto-disabled state with re-enable), and signature help shows which headers were signed and warns that re-serialising JSON breaks verification.",
+ "prompt_zh": "Webhook 投递日志：配置与投递记录同页，每行不展开可扫——事件名等宽原名、带时区时间、尝试序号、响应耗时，状态不用纯颜色、写 HTTP 码或点名失败原因（超时/DNS/TLS 是三种修法），慢 200 标预警；详情抽屉给原样请求头、签名头与原始载荷字节（复制也是原文，防重排版毁签名核对）、响应体截断可展开、个人数据留存与脱敏说明；重试策略用人话写在页面上（24 小时 8 次退避后停用端点并发邮件），尝试时间线显每次结果与下次重试，耗尽标「已放弃」；一键重放同一事件 id 供接收方去重，测试事件标明并进同一日志闭环核对，顶部汇总端点健康与自动停用恢复。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-27T09:13:00+08:00",
+ "source": "同类收集，非原作摘录：DEV《Webhook Delivery Logs: Show Developers What Failed Without Making Them Guess》（行内五要素、失败点名、载荷原文、重试策略人话、重放与测试事件）与 PublishBuddy Webhook 签名/重试文档（同 id 重投、exhausted 显 Gave up、连续失败停用端点）、BuiltUX Webhook 管理 UX（端点健康、载荷检查器、重试沙盒四层），2026-12-27 搜索核对要点后原创改写；https://dev.to/og_gravix/webhook-delivery-logs-show-developers-what-failed-without-making-them-guess-5b47 ；https://docs.publishbuddy.com/webhooks/signing ；https://builtux.com/b2b-saas-webhook-management-event-log-ux-debugging-2026/"
+}
+```
+
+#### 信封预算：待分配归零+信封液面+超支挪钱补洞 (`fin-envelope-budget`)
+
+```json
+{
+ "id": "fin-envelope-budget",
+ "title": "信封预算：待分配归零+信封液面+超支挪钱补洞",
+ "category": "金融",
+ "styles": [
+  "信封预算",
+  "纸质账本",
+  "移动端"
+ ],
+ "scenario": "想按类别管住月度花销、每笔钱先有去处、某类超了要从别类挪时",
+ "prompt": "Design a mobile envelope-budgeting app with a warm paper-ledger look: cream backdrop, ink-charcoal figures, sage green for positive balances and terracotta clay reserved only for overspending — colour appears only on money, everything structural stays calm ink on cream, amounts in tabular figures aligned to the cent. The month header leads with two numbers: safe-to-spend / left in envelopes, and a 'Ready to assign' pill that must reach zero (every dollar given a job); over-assigning turns it negative with a plain explanation. Each category is an envelope row or card whose fill level is the gauge — fill rises (or drains) with spent ÷ budget, no separate progress bars — showing assigned, activity and available as three distinct numbers, grouped under Needs / Wants / Savings with per-group totals. An overspent envelope turns clay, shows the exact over amount and a Cover action: pick a category with room (options that cannot cover the whole gap are greyed with their remaining shown), confirm, and both envelopes animate to their new balances while the month total stays unchanged. Moving money also works proactively via drag-one-envelope-onto-another or a bottom sheet with From/To selects showing remainders, a large amount with steppers and quick chips, and a confirm button naming the move ('Move $40 to Dining out'). Adding a spend previews what the category will keep before saving. Month switching shows closed months with rollover amounts and future months as not-yet-started; leftover rolls forward, last month's overspend does not haunt this month. Category detail shows a percent-spent meter, a four-week spend pattern and its transactions; a ledger tab lists dated transactions with category tags and income/expense colour discipline.",
+ "prompt_zh": "信封预算 App：纸质账本风（奶油底、墨色数字、鼠尾草绿表结余、陶土色只给超支，颜色只上钱），月头显信封余量与「待分配」必须归零（每笔钱有去处、超分配变负并说明）；每类是一个信封、液面即仪表（已花/预算，无多余进度条），分配/活动/可用三数分开，按必需/想要/储蓄分组带组小计；超支信封变陶土显确切超额，点补洞从有余类挪（补不满的选项置灰显余量），挪后双信封动画、月总额不变；也可拖信封叠挪或底部表单选从哪到哪带余量、金额步进与快捷筹码、按钮写明挪多少到哪；记一笔先预览该类还剩多少，月份可切看结转、旧超支不带入新月。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-27T09:13:00+08:00",
+ "source": "同类收集，非原作摘录：Sleek Envelope 预算模板（纸质账本、颜色只上钱、信封液面、安全可花）与 Design Lounge 信封预算屏（液面=已花/预算、超支珊瑚、拖拽挪钱、月份切换结转）、Meridian 信封预算指南（待分配归零、分配/活动/可用三数、结转规则），2026-12-27 搜索核对要点后原创改写；https://sleek.design/templates/budgeting-app ；https://www.designlounge.live/p/fintech-budget-envelopes ；https://meridianmoney.app/help/budgeting"
+}
+```
+
+#### 智能门锁访客码：三类权限+到期自动失效+开锁审计 (`smart-home-lock-guest-access`)
+
+```json
+{
+ "id": "smart-home-lock-guest-access",
+ "title": "智能门锁访客码：三类权限+到期自动失效+开锁审计",
+ "category": "智能家居",
+ "styles": [
+  "智能门锁",
+  "访客权限",
+  "审计日志"
+ ],
+ "scenario": "要给保洁、客人、维修工开门，又怕码发出去收不回、不知道谁进过时",
+ "prompt": "Design smart-lock guest access management where every code has an owner, a window and an expiry — never a shared master code. The access list groups people by type with plain labels ('Cleaner · Tue 10:00–13:00', 'Guest · this weekend') and each row shows code type, active window, last used and a one-tap revoke. Creating access starts by choosing the type, explained in one line each: Permanent for family (24/7, no expiry, visually flagged as the risky kind), Recurring schedule for cleaner/dog-walker (specific weekdays and hours, inactive outside them), Temporary for guests and contractors (explicit start and end datetime, auto-expires, with AM/PM and timezone double-checks and a small buffer suggestion), and One-time for deliveries (single unlock, then dead). Each person gets a unique auto-generated code — reuse across people is blocked with the reason (logs become meaningless) — shown once with secure-share actions and instructions for the guest, never the owner's own code. Before saving, a summary reads back the whole grant as a sentence ('Maria can unlock Front Door Tuesdays 10:00–13:00, starting Jun 3, until revoked') and warns on classic mistakes: no end date on a temporary code, window wider than the visit, lock clock/timezone out of sync. The activity log is an audit trail: who unlocked, when, by code/app/fingerprint, failed attempts and tamper alerts, filterable by person, with push-notification toggles for unlocks and failures. Expired codes move to a greyed history instead of vanishing, a periodic access-audit prompt surfaces stale grants ('Contractor code still active after 90 days — keep or revoke?'), and auto-lock timing (1–5 minutes) sits next to access settings. Revocation is instant, confirmed by name, and the log records it.",
+ "prompt_zh": "智能门锁访客权限：每个码有主人、时窗、到期日，绝不共用主码；列表按人分组标签写清（保洁·周二 10–13 点），每行显类型、有效窗、上次使用与一键撤销；新建先选类型并一句话讲清——长期（家人 24 小时、标为高风险）、周期排班（保洁遛狗、窗外自动失效）、临时（客人维修、起止时间自动过期、核对上下午与时区、建议留缓冲）、一次性（快递、用后即废）；一人一码禁止复用并说明原因（否则日志无意义），码只显一次带安全分享；保存前整句复述授权并警告无到期日、时窗过宽、锁时钟不同步；活动日志即审计（谁何时用什么方式开锁、失败尝试、防撬告警）可按人筛选，过期码进灰色历史不消失，定期审计提醒僵尸授权，自动上锁时长与权限设置相邻，撤销即时且记入日志。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-27T09:13:00+08:00",
+ "source": "同类收集，非原作摘录：SureLockKey 门锁码管理指南（长期/排班/临时三类、季度权限审计）与 DataRemovalAcademy 访客码安全分享（临时码/一次性/移动钥匙、一人一码、缓冲时窗、日志与撤销）、Suojieyun App 说明（一次性与定时密码、开锁审计记录），2026-12-27 搜索核对要点后原创改写；https://surelockkey.com/blog/change-electronic-door-lock-codes-app/ ；https://dataremovalacademy.com/share-smart-lock-access-with-guests-safely-temporary-codes-logs-and-revocation/ ；https://www.lingbits.com/en/bt-link-app/"
+}
+```
+
+## 2026-12-28 · 公开渠道同类收集（搬家报价/会议议程/家电维修/共享办公工位）
+
+来源核对：4 条均于 2026-12-28 经 web 搜索核对公开渠道主题要点（Appy Club/Swarmz/VibeFather 搬家报价、OpenDesign/Brella 会议议程、Appy Club/Swarmz 家电维修、ShipNative/Swarmz 工位预订），只按主题原创改写，标注「同类收集，非原作摘录」。去重：与正式库及待验证区既有 id/场景+风格均不重复（搬家、会议参会日程、家电维修、工位预订均为库内未有场景；会议议程区别于待验证区会议活动落地页 landing-conference-event，是参会者日程工具非售票页）。4 条均无来源视频，按旧法生成验证；本轮验证额度已用满，只进待验证区。added_at 统一记本轮时间 2026-12-28T08:10:00+08:00。
+
+#### 搬家报价：按房间盘点+体积估算+透明账本 (`mobile-moving-quote`)
+
+```json
+{
+ "id": "mobile-moving-quote",
+ "title": "搬家报价：按房间盘点+体积估算+透明账本",
+ "category": "移动端App",
+ "styles": [
+  "搬家",
+  "报价",
+  "清单"
+ ],
+ "scenario": "搬家前要自己盘点家具、拿到可信报价而不是等电话回访时",
+ "prompt": "Design a moving quote flow (mobile-first) that answers practical questions before asking for contact details. Step 1: home size and move date with real availability. Step 2: room-by-room inventory (living room, kitchen, bedrooms) — each item has a volume value, box counts are a separate line with plus/minus for small/medium/book boxes because boxes are what people undercount, and special-handling flags for piano, safe and glass. Step 3: access questions that change crew time — flights of stairs, elevator, parking distance, long carry. A persistent estimate ledger stays visible (sticky bottom sheet on mobile) explaining labor, truck size, crew, hours and mileage charges instead of one opaque number; changing any item updates volume, recommended truck and price range together. The pricing rule is stated in one sentence on the page. Booking carries the current estimate into the final step with a deposit to lock the date, and a moving-day checklist (parking cleared, elevator reserved, boxes packed) is sent after booking. Warm ivory surfaces, deep spruce text, restrained apricot accent, tabular numbers.",
+ "prompt_zh": "搬家报价：先答实用问题再要联系方式，按房间盘点家具（每件带体积、纸箱单独一行加减、钢琴保险柜标特殊搬运），再问楼层电梯停车等影响工时的问题；估价账本常驻展开人工/车型/里程构成，改任何一项体积与价格同步变，计价规则一句话写明，预订带估价付定金锁日期，事后发搬家日清单。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-28T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：Appy Club 搬家公司 App（引导盘点、真实档期、即时估价、定金锁日期、搬家日清单）与 Swarmz 搬家报价系统（按房间清单、体积、纸箱单列、特殊物品、进出条件、计价规则一句话）及 VibeFather Moving Company Quote Page（透明估价账本），2026-12-28 搜索核对要点后原创改写；https://www.appy.club/apps-for/moving-companies ；https://swarmz.net/blog/build-your-own-moving-quote-system ；https://vibefather.ai/templates/moving-company-quote-page"
+}
+```
+
+#### 会议议程：按时段收藏+冲突显形+改场通知 (`mobile-conference-agenda`)
+
+```json
+{
+ "id": "mobile-conference-agenda",
+ "title": "会议议程：按时段收藏+冲突显形+改场通知",
+ "category": "移动端App",
+ "styles": [
+  "会议",
+  "议程",
+  "收藏"
+ ],
+ "scenario": "参会者要在多轨会议里拼自己的日程、怕撞场和临时改会议室时",
+ "prompt": "Design a conference companion app, mobile-first, three connected views: Schedule, Session detail, My day. Schedule: date selector chips, track and type filters, session rows with a narrow time column, track color bar, uppercase track label, bold title, room, and a circular plus to bookmark. My day lists bookmarked sessions in time order and shows overlapping saved sessions explicitly as a conflict banner — never silently remove a selection; if a bookmark overlaps an open networking slot, ask before blocking it. Room changes and schedule changes arrive as notices pinned to the affected session, not a generic feed. Session detail: dark surface, track label, large title, speakers, room with a mini map hint, bookmark and share. Timezone is always labeled (venue time), reminders fire before bookmarked sessions, and the agenda syncs to the phone calendar. Black, white and one acid-yellow accent, bold conference typography, bottom navigation Schedule / My day / Notices / More.",
+ "prompt_zh": "会议议程 App：日程/详情/我的一天三视图，日期 chips 加轨道筛选，场次行时间列加轨道色条一键收藏；收藏撞场显式报冲突绝不悄悄删，与社交时段重叠先询问，改会议室通知钉在对应场次上，时区标注场馆时间，可同步手机日历；黑白加酸黄粗排版。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-28T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：OpenDesign Event Companion Schedule（按时间轨道浏览、个人议程、冲突与改场通知显式呈现）与 Brella 收藏场次帮助（My Schedule、与社交时段重叠询问、日历同步），2026-12-28 搜索核对要点后原创改写；https://open-design.ai/prompts/event-companion-app/ ；https://help-attendees.brella.io/en/articles/180563-bookmark-sessions-and-change-the-schedule-view"
+}
+```
+
+#### 家电维修预约：先选家电故障+照片诊断+费用明示 (`mobile-appliance-repair`)
+
+```json
+{
+ "id": "mobile-appliance-repair",
+ "title": "家电维修预约：先选家电故障+照片诊断+费用明示",
+ "category": "移动端App",
+ "styles": [
+  "维修",
+  "预约",
+  "诊断"
+ ],
+ "scenario": "家里电器坏了，想先知道大概什么问题、多少钱、什么时候能来修时",
+ "prompt": "Design an appliance repair booking app, mobile-first. Appliance first: washing machine, fridge, oven, dishwasher, dryer as big tap targets, each opening its common faults written in customer words ('won't drain', 'not cooling', 'error code on display'), never technician jargon. Then brand and model fields with a hint where the model plate hides, plus photo upload for the error code or visible damage — one photo of the display is worth a paragraph of description. The diagnostic fee is shown next to the slot picker in plain sight, with whether it is deducted from the repair bill; arrival windows are real two-hour ranges. After diagnosis, an itemized quote (parts, labor, warranty days) is approved with one tap in the app. Include an honest repair-or-replace note for old units, warranty lookup by serial number before booking a paid visit, and technician en-route status. Warm working-trust palette, big targets, no phone call required to reach a slot.",
+ "prompt_zh": "家电维修预约：先选家电大按钮、再选顾客话写的常见故障（不排水/不制冷/显示故障码），填品牌型号带铭牌位置提示，传故障码照片；诊断费贴着时段选择明示并说明是否抵扣维修费，到达窗为真实两小时段，诊断后分项报价一键确认，老机器给修还是换的实在建议，保修可先按序列号查。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-28T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：Appy Club 家电维修预约（选家电品牌、诊断时段、上门费明示、保修查询、照片故障码上传）与 Swarmz 家电维修站（家电优先、常见故障顾客话、诊断费是否抵扣、修换建议），2026-12-28 搜索核对要点后原创改写；https://www.appy.club/apps-for/appliance-repair ；https://swarmz.net/blog/appliance-repair-website"
+}
+```
+
+#### 共享办公工位预订：平面图选座+额度扣减+扫码签到 (`saas-coworking-desk-booking`)
+
+```json
+{
+ "id": "saas-coworking-desk-booking",
+ "title": "共享办公工位预订：平面图选座+额度扣减+扫码签到",
+ "category": "SaaS后台",
+ "styles": [
+  "工位预订",
+  "平面图",
+  "额度"
+ ],
+ "scenario": "共享办公/混合办公要按天订工位、按小时订会议室、防爽约占座时",
+ "prompt": "Design a coworking desk and meeting-room booking app. Book is the main screen: pick a day, then a floor plan with numbered desks (numbers match the physical desk labels) grouped by zone — window row, quiet room, phone booths — free desks clearly marked, your own booking highlighted, and a who-is-in list for the day. Desks book by the day (half-day optional), rooms by the hour; the same resource can never be double-booked for overlapping times, enforced in data not just UI. Desk types are tagged (standing, monitor, quiet, accessible near lift) and filterable. Members hold monthly credits: a desk day and a room hour each cost credits, shown before confirming and refunded if cancelled before the day starts. Each desk has a QR code; check-in scans it, and a booking not checked in by the cutoff is released with the member notified. My Bookings lists upcoming bookings with cancel and check-in; admin sees occupancy by day and desk — booked, checked-in, no-show — so full days are obvious. Calm paper tones, hairlines, one slate-blue accent.",
+ "prompt_zh": "共享办公工位预订：选日期后平面图选座（编号与实物一致、按窗边/安静区/电话亭分区、自己订的高亮、附今日在场名单），工位按天会议室按小时、数据层防重复预订，工位类型可筛；会员月额度订前显扣减、提前取消退回，扫工位二维码签到、超时未签到自动释放并通知，管理员看按天占用与爽约。",
+ "tools": [
+  "v0",
+  "Cursor",
+  "Lovable"
+ ],
+ "added_at": "2026-12-28T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：ShipNative 共享办公工位预订（平面图、额度、扫码签到、超时释放、占用统计）与 Swarmz 工位预订系统（平面图编号、按天订、工位类型、谁在场名单），2026-12-28 搜索核对要点后原创改写；https://www.shipnative.dev/build/coworking-desk-booking-app ；https://swarmz.net/blog/build-your-own-desk-booking-system"
 }
 ```

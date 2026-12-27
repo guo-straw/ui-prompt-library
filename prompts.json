@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "categories": [
   "AI产品",
   "SaaS后台",
@@ -5271,6 +5271,122 @@
     "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
     "result": "pass",
     "note": "短视频信息流：暖炭底框式竖屏舞台+藏红花强调色、标题/作者/话题、右侧操作栏带计数、滑入评论抽屉与添加评论框、滑动切换提示；瑕疵视频画面为条纹色块占位、评论/收藏图标为简笔符号。"
+   }
+  },
+  {
+   "id": "ml-segmented-control",
+   "title": "Motion Library：分段控制器 Segmented Control",
+   "category": "细节优化",
+   "styles": [
+    "分段控制",
+    "微交互",
+    "动效"
+   ],
+   "scenario": "App/网页里日/週/月/年等分段切换，需要胶囊滑块带回弹跟随选项时",
+   "prompt": "膠囊形的分段控制器，例如「日／週／月／年」；目前選項底下有一塊實心滑塊，點擊其他選項時滑塊帶一點回彈地滑到新位置，並同時改變寬度貼合新選項的文字長度；選中的文字變成與滑塊對比的顏色。約 0.45 秒。（CSS：滑塊絕對定位，JS 讀取被點按鈕的 offsetLeft 與 offsetWidth 寫進 CSS 變數，transform:translateX(var(--x)) 與 width 用 cubic-bezier(.5,1.5,.5,1) 過渡）",
+   "prompt_zh": "分段控制器：胶囊滑块带回弹滑到新选项、宽度贴合文字长度，选中文字变对比色，约 0.45 秒。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-12-01T08:05:00+08:00",
+   "source": "Motion Library No.242 分段控制器 Segmented Control（https://kittenjam-motion-library.vercel.app/fx/242/，2026-12-01 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-segmented-control.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-segmented-control.gif",
+   "verified": {
+    "date": "2026-12-27",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证），动效 GIF 帧差核对",
+    "result": "pass",
+    "note": "分段控制器：日/本周/本月/本年胶囊轨道，蓝色滑块带回弹从「日」滑到「本月」、宽度随选项变宽，选中文字变白，GIF 16 帧帧差核对为真实动效。"
+   }
+  },
+  {
+   "id": "ml-tab-bar-indicator",
+   "title": "Motion Library：底部導覽列切換 Tab Bar Indicator",
+   "category": "细节优化",
+   "styles": [
+    "底部导航",
+    "微交互",
+    "动效"
+   ],
+   "scenario": "App 底部导航栏切换分頁，需要指示器像液体一样流过去时",
+   "prompt": "App 底部的膠囊形導覽列有 4 個圖示，目前分頁底下有一顆膠囊指示器；點選另一個分頁時，指示器先往目標方向拉長、同時覆蓋新舊兩個位置（約 0.18 秒），再收縮到新分頁（約 0.34 秒、減速），像液體一樣流過去；新分頁的圖示同時從 0.7 倍彈回原尺寸，圖示與指示器形成反差。（GSAP：兩段 timeline 改變指示器的 x 與 width；圖示 scale 用 back.out(3)）",
+   "prompt_zh": "底部导航切换：胶囊指示器先拉长覆盖新旧位置、再收缩到新分页，像液体一样流过去，图标从 0.7 倍弹回原尺寸。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-12-01T08:05:00+08:00",
+   "source": "Motion Library No.144 底部導覽列切換 Tab Bar Indicator（https://kittenjam-motion-library.vercel.app/fx/144/，2026-12-01 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-tab-bar-indicator.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-tab-bar-indicator.gif",
+   "verified": {
+    "date": "2026-12-27",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证），动效 GIF 帧差核对",
+    "result": "pass",
+    "note": "底部导航切换：深色胶囊导航栏，蓝色指示器先拉长覆盖首页到消息、再收缩落到「消息」，图标单字占位（首/探/信/我），GIF 20 帧帧差核对为真实动效。"
+   }
+  },
+  {
+   "id": "ml-card-expand-detail",
+   "title": "Motion Library：卡片展開詳情 Card Expand Detail",
+   "category": "细节优化",
+   "styles": [
+    "卡片展开",
+    "动效",
+    "详情"
+   ],
+   "scenario": "作品/商品卡片列表，点击卡片展开成填满区块的详情面板时",
+   "prompt": "一排作品卡片，點擊其中一張時，它從原本的位置與大小平滑放大成填滿整個區塊的詳情面板（左側大圖、右側標題與說明），其他卡片同時淡出；詳情內的文字在放大完成前後依序淡入；再點一次則縮回原位、其他卡片淡回。約 0.6 秒、緩入緩出。（GSAP Flip：Flip.getState 記錄所有卡片 → 切換放大那張的 class（改成絕對定位填滿容器與新版面）→ Flip.from 補間，nested:true 讓內部元素一起變形）",
+   "prompt_zh": "卡片展开详情：点击卡片从原位平滑放大成详情面板（左图右文），其他卡片淡出，文字依序淡入，再点缩回，约 0.6 秒。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-12-01T08:05:00+08:00",
+   "source": "Motion Library No.216 卡片展開詳情 Card Expand Detail（https://kittenjam-motion-library.vercel.app/fx/216/，2026-12-01 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-card-expand-detail.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-card-expand-detail.gif",
+   "verified": {
+    "date": "2026-12-27",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证），动效 GIF 帧差核对",
+    "result": "pass",
+    "note": "卡片展开详情：中间「海边灯塔」卡从原位放大成左图右文详情面板、两侧卡片淡出，标题/开放时间/门票/按钮依序出现，图片为橙色色块占位，GIF 19 帧帧差核对为真实动效。"
+   }
+  },
+  {
+   "id": "ml-otp-input",
+   "title": "Motion Library：驗證碼輸入 OTP Input",
+   "category": "细节优化",
+   "styles": [
+    "验证码",
+    "表单",
+    "微交互"
+   ],
+   "scenario": "登录/验证流程的四格验证码输入，需要逐格跳转与成功/失败反馈时",
+   "prompt": "四格驗證碼輸入框：每格只能輸入一個數字，輸入後該格輕彈一下並自動跳到下一格，在空格按倒退鍵會回到上一格並清除；四格填滿後自動驗證：正確時每格依序向上跳起並填滿底色，錯誤時整排左右抖動、外框變成警示樣式。（JS：每格 maxLength=1、inputMode=\"numeric\"，input 事件後 focus 下一格，keydown Backspace 處理倒退；結果用 class 觸發 CSS keyframes，跳起用 animation-delay 錯開；手機上字級至少 16px 避免自動放大）",
+   "prompt_zh": "验证码输入：四格逐格输入、输完自动跳格，填满自动验证，正确逐格跳起填底色，错误整排抖动变警示框。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-12-01T08:05:00+08:00",
+   "source": "Motion Library No.245 驗證碼輸入 OTP Input（https://kittenjam-motion-library.vercel.app/fx/245/，2026-12-01 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-otp-input.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-otp-input.gif",
+   "verified": {
+    "date": "2026-12-27",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证），动效 GIF 帧差核对",
+    "result": "pass",
+    "note": "验证码输入：四格逐格填入自动跳格，错码 1239 整排红框抖动报错，清空格后重填 1234 逐格跳起填绿底显示验证成功，GIF 22 帧帧差核对为真实动效。"
    }
   }
  ]

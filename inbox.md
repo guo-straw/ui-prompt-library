@@ -759,105 +759,9 @@
 
 ## 2026-12-01 · Motion Library 收集（5 条进待验证区）
 
-#### Motion Library：分段控制器 Segmented Control (`ml-segmented-control`)
 
-```json
-{
- "id": "ml-segmented-control",
- "title": "Motion Library：分段控制器 Segmented Control",
- "category": "细节优化",
- "styles": [
-  "分段控制",
-  "微交互",
-  "动效"
- ],
- "scenario": "App/网页里日/週/月/年等分段切换，需要胶囊滑块带回弹跟随选项时",
- "prompt": "膠囊形的分段控制器，例如「日／週／月／年」；目前選項底下有一塊實心滑塊，點擊其他選項時滑塊帶一點回彈地滑到新位置，並同時改變寬度貼合新選項的文字長度；選中的文字變成與滑塊對比的顏色。約 0.45 秒。（CSS：滑塊絕對定位，JS 讀取被點按鈕的 offsetLeft 與 offsetWidth 寫進 CSS 變數，transform:translateX(var(--x)) 與 width 用 cubic-bezier(.5,1.5,.5,1) 過渡）",
- "prompt_zh": "分段控制器：胶囊滑块带回弹滑到新选项、宽度贴合文字长度，选中文字变对比色，约 0.45 秒。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-12-01T08:05:00+08:00",
- "source": "Motion Library No.242 分段控制器 Segmented Control（https://kittenjam-motion-library.vercel.app/fx/242/，2026-12-01 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
 
-#### Motion Library：底部導覽列切換 Tab Bar Indicator (`ml-tab-bar-indicator`)
 
-```json
-{
- "id": "ml-tab-bar-indicator",
- "title": "Motion Library：底部導覽列切換 Tab Bar Indicator",
- "category": "细节优化",
- "styles": [
-  "底部导航",
-  "微交互",
-  "动效"
- ],
- "scenario": "App 底部导航栏切换分頁，需要指示器像液体一样流过去时",
- "prompt": "App 底部的膠囊形導覽列有 4 個圖示，目前分頁底下有一顆膠囊指示器；點選另一個分頁時，指示器先往目標方向拉長、同時覆蓋新舊兩個位置（約 0.18 秒），再收縮到新分頁（約 0.34 秒、減速），像液體一樣流過去；新分頁的圖示同時從 0.7 倍彈回原尺寸，圖示與指示器形成反差。（GSAP：兩段 timeline 改變指示器的 x 與 width；圖示 scale 用 back.out(3)）",
- "prompt_zh": "底部导航切换：胶囊指示器先拉长覆盖新旧位置、再收缩到新分页，像液体一样流过去，图标从 0.7 倍弹回原尺寸。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-12-01T08:05:00+08:00",
- "source": "Motion Library No.144 底部導覽列切換 Tab Bar Indicator（https://kittenjam-motion-library.vercel.app/fx/144/，2026-12-01 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
-
-#### Motion Library：卡片展開詳情 Card Expand Detail (`ml-card-expand-detail`)
-
-```json
-{
- "id": "ml-card-expand-detail",
- "title": "Motion Library：卡片展開詳情 Card Expand Detail",
- "category": "细节优化",
- "styles": [
-  "卡片展开",
-  "动效",
-  "详情"
- ],
- "scenario": "作品/商品卡片列表，点击卡片展开成填满区块的详情面板时",
- "prompt": "一排作品卡片，點擊其中一張時，它從原本的位置與大小平滑放大成填滿整個區塊的詳情面板（左側大圖、右側標題與說明），其他卡片同時淡出；詳情內的文字在放大完成前後依序淡入；再點一次則縮回原位、其他卡片淡回。約 0.6 秒、緩入緩出。（GSAP Flip：Flip.getState 記錄所有卡片 → 切換放大那張的 class（改成絕對定位填滿容器與新版面）→ Flip.from 補間，nested:true 讓內部元素一起變形）",
- "prompt_zh": "卡片展开详情：点击卡片从原位平滑放大成详情面板（左图右文），其他卡片淡出，文字依序淡入，再点缩回，约 0.6 秒。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-12-01T08:05:00+08:00",
- "source": "Motion Library No.216 卡片展開詳情 Card Expand Detail（https://kittenjam-motion-library.vercel.app/fx/216/，2026-12-01 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
-
-#### Motion Library：驗證碼輸入 OTP Input (`ml-otp-input`)
-
-```json
-{
- "id": "ml-otp-input",
- "title": "Motion Library：驗證碼輸入 OTP Input",
- "category": "细节优化",
- "styles": [
-  "验证码",
-  "表单",
-  "微交互"
- ],
- "scenario": "登录/验证流程的四格验证码输入，需要逐格跳转与成功/失败反馈时",
- "prompt": "四格驗證碼輸入框：每格只能輸入一個數字，輸入後該格輕彈一下並自動跳到下一格，在空格按倒退鍵會回到上一格並清除；四格填滿後自動驗證：正確時每格依序向上跳起並填滿底色，錯誤時整排左右抖動、外框變成警示樣式。（JS：每格 maxLength=1、inputMode=\"numeric\"，input 事件後 focus 下一格，keydown Backspace 處理倒退；結果用 class 觸發 CSS keyframes，跳起用 animation-delay 錯開；手機上字級至少 16px 避免自動放大）",
- "prompt_zh": "验证码输入：四格逐格输入、输完自动跳格，填满自动验证，正确逐格跳起填底色，错误整排抖动变警示框。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-12-01T08:05:00+08:00",
- "source": "Motion Library No.245 驗證碼輸入 OTP Input（https://kittenjam-motion-library.vercel.app/fx/245/，2026-12-01 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
 
 #### Motion Library：按鈕載入成功 Loading Button (`ml-loading-button`)
 
@@ -6925,3 +6829,199 @@
 }
 ```
 
+
+## 2026-12-26 · 公开渠道同类收集（空间收集轮次，本轮 4 条进待验证区）
+
+```json
+{
+ "id": "detail-bulk-action-bar",
+ "title": "批量操作条：选中计数常驻+范围明示+混合资格拆分",
+ "category": "细节优化",
+ "styles": [
+  "批量操作",
+  "多选",
+  "数据表格"
+ ],
+ "scenario": "后台列表要批量打标签/归档/删除，用户最怕选错范围、误删看不见的行时",
+ "prompt": "Design bulk actions for a data table where scope is never ambiguous. Nothing is selected at rest: no permanent bulk buttons. Selecting the first row (checkbox, Shift-click for a contiguous range, Space on a focused row) swaps the table toolbar in place — same position, table does not shift down — into a selection toolbar whose most prominent copy is the live count ('14 selected'), always visible even after scrolling, with the 2-3 most frequent non-destructive actions as buttons, the rest in an overflow menu, destructive actions visually isolated, and a Clear control. The header checkbox selects only the visible page and shows an indeterminate state for partial selection; then an inline banner offers the wider scope as a separate explicit step ('All 25 on this page are selected — Select all 3,500 matching'), and choosing it updates the banner and count in words. Mixed eligibility is stated before running, never silently dropped: 'Approve 15 invoices? 5 are already paid and will be skipped.' Confirmation scales with reversibility and blast radius: reversible small sets run immediately with an undo toast naming the count; destructive or large sets confirm with the exact count and impact in the title and a verb-first button. During the run show progress; afterwards report succeeded, skipped and failed separately, with retry that re-runs only the failed items. On mobile there are no checkboxes by default: long-press or a Select button enters an explicit selection mode, the header becomes count plus Cancel, and actions move to a bottom bar within thumb reach (three plus overflow). Rule throughout: if the interface cannot say exactly which records will change, the command is not ready to run.",
+ "prompt_zh": "批量操作条：未选中时不常驻按钮，选中首行后工具栏原地切换为选中态、计数「14 已选」滚动也常驻，常用动作直出、其余进溢出、危险动作隔离；表头勾选只选本页（半选态），横幅再明示「选全部 3500 条匹配」；混合资格先拆分告知（批准 15 张、5 张已付将跳过），可逆小批量直接执行带撤销，破坏性大批量按确切数量确认；结果分成功/跳过/失败汇报、重试只跑失败项，移动端长按进选择模式、动作落底部拇指区。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-26T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：Statecraft《Bulk Actions UX Pattern》（原地切换工具栏、计数常驻、本页 vs 全部匹配、混合资格拆分）与 BuiltUX《Bulk Action Bar UX》、Figr《Bulk Actions UX》（五步序列、确认按可逆性与影响面缩放、失败重试），2026-12-26 搜索核对要点后原创改写；https://statecraftux.com/patterns/bulk-actions ；https://builtux.com/bulk-action-bar-ux-multi-select-tables-saas-2026/ ；https://figr.design/blog/bulk-actions-ux"
+}
+```
+
+```json
+{
+ "id": "detail-autosave-draft-recovery",
+ "title": "自动保存与草稿恢复：状态常驻+失败明示+版本对比",
+ "category": "细节优化",
+ "styles": [
+  "自动保存",
+  "草稿恢复",
+  "编辑器"
+ ],
+ "scenario": "长表单/文章编辑器用户写了一大段，怕关标签、断网、崩溃后内容丢失时",
+ "prompt": "Design autosave and draft recovery for a long-form editor or form so the user never has to wonder whether their work is safe. A save-status indicator sits in a fixed spot near the title or submit action and cycles through plain states — Editing, Saving, Saved with the time ('Saved 10:42') — announced politely to assistive tech, never a spinner with no words. Saving is debounced (about 800ms after typing pauses for long text, faster for short fields), also fires on blur and navigation intent, and Cmd/Ctrl+S still works as an explicit fallback; 'Saved' (draft protected) and 'Published/Submitted' are visibly different states. Every edit also persists locally, so a crash, accidental tab close or dead network loses nothing. Failure is communicated immediately and specifically, not buried: the indicator turns to a warning naming what failed and when ('Household income answer failed to save at 10:42'), the latest typed value stays visible and copyable, and scoped recovery actions sit right there — Retry save, Copy answer, Restore last saved, Continue after saved — with unsafe continuation (submit/publish) blocked or clearly warned until the risk resolves. On return, a recovery prompt shows the unsaved draft's timestamp and a preview with Restore, Preview and Discard; never silently override either the local draft or the server version. When local and server diverge (another device, a collaborator), show both versions side by side with their timestamps and let the user compare, choose, merge or duplicate — never pick a winner silently. Keep a version history of meaningful snapshots, previewable before restoring, where restoring creates a new version instead of deleting the current one. Session timeout mid-edit re-authenticates in place and restores the draft rather than discarding it.",
+ "prompt_zh": "自动保存与草稿恢复：保存状态固定位置常驻（编辑中/保存中/已保存 10:42），停顿约 800ms 防抖保存+失焦保存+Cmd+S 兜底，「已保存草稿」与「已发布」明确区分；每处编辑同步存本地，崩溃关标签不断稿；保存失败立刻点名哪一字段几点失败、最新值保持可见可复制，就地给重试/复制/恢复上次保存/保存后继续，未解决前拦住提交；回来时恢复提示带时间戳与预览（恢复/预览/丢弃），本地与服务器分叉时双版本并排对比让用户选、绝不静默覆盖，版本历史可预览、恢复生成新版本，会话超时原地重登不断稿。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-26T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：UX Patterns Guide《Autosave recovery》（失败点名、恢复动作就地、最新值可见可复制）与 JobPrep Arena《Designing Transparent Auto-Save and Draft Recovery》（状态常驻、本地持久化、恢复三选项、冲突双版本并排）、VibeFix 草稿自动保存指南（三层防护、防抖分档），2026-12-26 搜索核对要点后原创改写；https://uxpatternsguide.com/patterns/autosave-recovery/ ；https://jobpreparena.com/blog/designing-transparent-auto-save-and-draft-recovery-states-to-minimize-user-anxiety ；https://vibefix.work/en/explore/vibe-project-draft-autosave-guide"
+}
+```
+
+```json
+{
+ "id": "smart-home-routine-builder",
+ "title": "智能家居自动化编辑器：当/如果/那么+试运行+失败兜底",
+ "category": "智能家居",
+ "styles": [
+  "自动化",
+  "规则编辑器",
+  "场景"
+ ],
+ "scenario": "智能家居 App 要让普通用户自己搭「日落后开门亮玄关灯」这类自动化，又怕误触发时",
+ "prompt": "Design a smart-home routine builder readable as one plain sentence: WHEN a trigger happens, IF conditions hold, THEN actions run — three stacked sections labelled exactly that way, each row a tappable sentence fragment ('When: front door opens', 'Only if: after sunset and someone is home', 'Then: hallway light on at 20%'). Triggers cover time, sunrise/sunset with offsets (preferred over fixed clock times for lighting), motion and contact sensors, device state changes, arrival/departure and voice phrases; conditions narrow context (time window, weekday, home/away/night/guest mode, a state held for a duration like 'door open for 5 minutes') and are visually distinct from triggers — a precondition is not another trigger, and the UI says so with an 'only if' toggle. Actions are an ordered, reorderable list with optional delays between steps, and one failing step (a device offline) never halts the rest of the sequence. Every routine card in the list reads as its full sentence summary with an enable switch, last-run time and a plain-language name ('Hallway night light'), grouped by mode. Before saving, a Test run executes the actions now and reports each step's result; a 'why didn't it run' history explains skipped runs by naming the unmet condition ('Skipped 21:03 — mode was Guest'). Failure is never silent: an unavailable device produces a notification and a fallback option instead of pretending success, and every routine has an obvious manual override (pause until tomorrow, disable) so people stay in control. Warn in place about classic misfires — a motion light with no darkness condition, two routines fighting over the same device — as gentle inline hints, not blocking errors.",
+ "prompt_zh": "智能家居自动化编辑器按一句话读：当（触发）/只有当（条件）/那么（动作）三段堆叠、每行是可点的句子片段；触发含日出日落偏移（优于固定时刻）、传感器、到家离家，条件含模式（在家/离家/夜间/客人）与状态持续时长，且与触发明确区分；动作可排序可加延迟、单步失败不中断整串；列表卡片即整句摘要带开关与上次运行，保存前可试运行逐步报结果，「为何没运行」历史点名未满足的条件，设备离线发通知给兜底不假装成功，可随时暂停覆盖，经典误触发（感应灯没加天黑条件、两条规则抢同一设备）就地温和提示。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-26T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：Technygrow《Building Smart Home Routines That Actually Work》（触发/条件/动作解剖、日落偏移、模式、序列失败不中断、试运行）与 Bettesworth 自动化公式（WHEN/IF/THEN/WAIT/UNLESS/失败兜底）、Homatic SmartThings 例程编辑器说明（If/Then 两半、precondition 区分、状态持续条件），2026-12-26 搜索核对要点后原创改写；https://technygrow.com/guides/building-smart-home-routines/ ；https://bettesworthconstruction.com/automation-ideas-for-everyday-life-routines-that-make-smart-homes-actually-useful/ ；https://www.homatic.ai/how-to-build-smart-home-automations/"
+}
+```
+
+```json
+{
+ "id": "doc-contract-redline-review",
+ "title": "合同修订审阅：删除线/插入色+逐条接受拒绝+轮次对照",
+ "category": "简历文档",
+ "styles": [
+  "合同",
+  "修订痕迹",
+  "审阅"
+ ],
+ "scenario": "法务/商务要审对方发回的合同改动，逐条决定接受、拒绝还是再改一版时",
+ "prompt": "Design a contract redline review screen where every proposed change is settleable one at a time. Header states the contract's short name, both version labels being compared ('v2 ours → v3 theirs'), who holds the pen, and a live count of open changes; a view switch toggles between All markup, Clean (as if all accepted) and Original. The document column keeps standard conventions: deletions struck through and still readable, insertions underlined in a contrasting colour exactly where the new words go, a replacement shown as deletion-then-insertion of only the words that changed ('60 days' struck, '30 days' inserted) — never a whole paragraph struck to fix one number, and formatting-only noise filtered out by default with a toggle to reveal it. A right rail lists changes as cards in document order, each naming the clause and the change as a verb phrase ('Cap data-breach claims at 2x fees'), classified by what it does to the deal — substantive (money, risk, deadline, duty), drafting (same deal, different words) or housekeeping (numbering, typos) — with the margin comment explaining why, Accept filled and Reject outlined side by side; settling dims the losing side, rewrites the card to state what now stands, decrements the open count and replaces both buttons with Undo. Filters slice the rail by clause type (payment, term and renewal, liability, ownership, data), by author and by open/settled; clicking a card scrolls the document to the mark and vice versa. A clause history strip shows each side's position across negotiation rounds so wording rejected two rounds ago is recognisable when it returns. Guardrails: warn before sending if internal comments remain, show a self-run comparison result (their file vs the exact version sent) so unmarked changes cannot hide, and keep Accept-all/Reject-all behind a confirmation that names the count.",
+ "prompt_zh": "合同修订审阅：页眉写清合同名、对比的两版（v2 我方→v3 对方）、谁执笔与未决改动数，可切全部标记/干净版/原版；正文守惯例——删除线保留可读、插入下划线异色就地显示、替换只划改动的词（60 天→30 天）、纯格式噪声默认过滤；右栏改动卡按文档序、标题是动词短语并分实质/措辞/事务三类，带边注理由，接受实心拒绝描边并排，定案后败方变暗、卡片改述现行文本、计数减一并变撤销；可按付款/期限/责任/权属/数据等条款类型与作者筛选，点卡与正文互跳；条款轮次条显示双方历轮立场防旧措辞回潮，发送前提醒内部评论未清、自跑对比揪未标记改动，全部接受/拒绝要报数确认。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-26T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：BrieflyGo《How to Redline a Contract》（删除线/插入/边注惯例、只改必要的词、格式噪声）与 Bruno Delorence redline review 组件（逐条定案、接受拒绝并排、定案后撤销、计数递减）、MeetRiver 修订对照与回应日志（按对交易的影响分类、条款轮次史、自跑对比防未标记改动），2026-12-26 搜索核对要点后原创改写；https://www.brieflygo.com/docs/how-to-redline-a-contract ；https://brunodelorence.com/components/redline-review ；https://meetriver.com/tools/redline-comparison-and-response"
+}
+```
+
+## 2026-12-27 · 公开渠道同类收集（本轮 4 条进待验证区）
+
+#### 药房处方续配：余量环+到期横幅+自提配送 (`mobile-pharmacy-refill`)
+
+```json
+{
+ "id": "mobile-pharmacy-refill",
+ "title": "药房处方续配：余量环+到期横幅+自提配送",
+ "category": "移动端App",
+ "styles": [
+  "药房",
+  "处方续配",
+  "临床薄荷"
+ ],
+ "scenario": "长期用药用户要看哪种药快没了、续配要付多少、去哪取时",
+ "prompt": "Design a pharmacy prescription-refill app in a calm clinical style: paper-white base, deep slate text, mint as the trust accent and warm coral reserved only for refill-due alerts and the primary order action. Home leads with the most urgent thing: a coral 'Refill due soon' banner with Order Now, above prescription-label cards (tracked-out uppercase drug name, dosage line, prescriber) each with a circular refill ring showing pills left that turns coral when due. Medication detail shows bottle, drug class, quantity, refills left, schedule and prescriber with a sticky Order Refill button. The refill order is a three-step tracker with quantity stepper, pickup-versus-delivery toggle, pharmacy location and ETA, and a copay breakdown (medicine cost, insurance coverage, estimated copay) so the price is never a surprise. Add a daily dose timeline with checkable chips and an adherence streak, a pharmacist chat with quick-reply chips ('Side effects?', 'Can I take with food?'), and a profile with insurance card, allergy tags and refill history. States for no refills left (needs prescriber approval), out of stock at the chosen pharmacy with a transfer option, and insurance rejected with the cash price shown plainly.",
+ "prompt_zh": "药房续配 App：临床薄荷风、珊瑚色只用于到期提醒与主按钮，首页先推「即将到期」横幅，处方标签卡带余量环（到期变珊瑚），详情含剂量/剩余续配/开方医生，续配三步含自提配送切换与自付额拆分，另有服药时间线、药师聊天快捷问句、保险卡与过敏标签；无续配次数、缺货转店、保险拒付显现金价都有状态。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-27T08:10:00+08:00",
+ "source": "同类收集，非原作摘录（要点据 Sleek Pharmacy App 模板与 Figr Prescription Refill 模板搜索结果核对，提示词原创，2026-12-27；https://sleek.design/templates/pharmacy-app，https://figr.design/templates/prescription-refill）"
+}
+```
+
+#### 图书馆预约取书：馆藏状态+取书点+到期提醒 (`mobile-library-reservation`)
+
+```json
+{
+ "id": "mobile-library-reservation",
+ "title": "图书馆预约取书：馆藏状态+取书点+到期提醒",
+ "category": "移动端App",
+ "styles": [
+  "图书馆",
+  "预约",
+  "取书"
+ ],
+ "scenario": "读者想查一本书在不在馆、预约后去哪取、借的书何时到期时",
+ "prompt": "Design a public-library app organised around three reader tasks: find a title, reserve a copy, and track loans. Catalogue search is debounced with filters for category, availability and format; each result shows cover, title, author and a plain availability state (On shelf at Central, 2 copies out, due back Mar 3) — never a Reserve button enabled before availability is actually checked. Book detail separates content from action: bibliographic info and shelf location first, then Reserve with pickup-branch choice; if reservation is blocked (already borrowing it, reservation cap reached) the button is disabled with the reason written next to it, and if all copies are out, offer notify-me instead. Confirmation states what was reserved, where to pick it up, and by when, and the reservation appears under My Loans with a pickup code and expiry countdown. My Loans lists current loans with due dates sorted by urgency, one-tap renew where allowed (with the reason when not), and overdue items in a warning colour with the fine amount. Distinguish empty search results (offer to revise the query), service unavailable, and signed-out (sign in and return to the same book) as three different states.",
+ "prompt_zh": "图书馆 App 按找书/预约/看借阅三件事组织：搜索防抖+分类在馆筛选，结果写清在馆状态（在架/借出预计归还日），详情先书目与架位再预约选取书馆，被拦时按钮禁用并写原因、全借出改到货通知；确认页写清取什么去哪取何时前取，借阅页按到期紧迫排序、可续借一键续、逾期显罚款，空结果/服务不可用/未登录三种状态分开。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-27T08:10:00+08:00",
+ "source": "同类收集，非原作摘录（要点据 BookFinder 图书馆 UX 案例与图书馆 App 信息架构指南搜索结果核对，提示词原创，2026-12-27；https://contra.com/p/cQXWPsoE-a-gateway-to-the-world-of-literary-exploration-and-knowledge，https://1938.com.es/en/mobile-app-architecture-wireframes）"
+}
+```
+
+#### 租车取还车验车：同角度拍照+损伤标注+押金拆分 (`mobile-car-rental-inspection`)
+
+```json
+{
+ "id": "mobile-car-rental-inspection",
+ "title": "租车取还车验车：同角度拍照+损伤标注+押金拆分",
+ "category": "移动端App",
+ "styles": [
+  "租车",
+  "验车",
+  "拍照清单"
+ ],
+ "scenario": "自助租车取车还车时，用户怕旧伤算到自己头上、押金扣得不明不白时",
+ "prompt": "Design a self-service car-rental pickup and return inspection flow where pickup creates the evidence baseline and return is judged against it. Pickup: booking card with pickup window and address, identity check, then a guided photo checklist — front, back, left, right, each corner, interior, odometer, fuel/charge gauge — with progress ('3 of 5 photos'), timestamped captures that cannot be replaced after upload, and retake before confirming. Existing damage is marked by tapping a top-view car diagram: a pin drops, a sheet asks type (scratch, dent, chip, crack), size and note, and pins from earlier rentals show in amber so old damage is visibly not yours. Confirming shows the summary and unlocks the car (with a Bluetooth fallback note when there is no network). Return mirrors pickup exactly — same photo angles mandatory at both ends, same odometer and fuel slots — then submits as a request, not a closed case: the store confirms, and any extra fees (over-mileage, over-time, cleaning) are itemised for a second payment before the deposit moves. Deposits are shown as two separate pots (vehicle deposit, violation deposit) with separate refund timelines, never one blended number.",
+ "prompt_zh": "租车自助验车：取车建证据基线、还车按基线判，引导拍照清单（前后左右四角/内饰/里程/油电量）带进度、照片带时间戳上传后不可替换，点俯视图车身落损伤钉选类型大小、旧伤琥珀色区分；确认后解锁（无网蓝牙兜底），还车同角度同槽位必填、提交只是待门店确认，超里程超时等费用逐项列明再付款，车辆押金与违章押金两笔分开显示退款时限。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-27T08:10:00+08:00",
+ "source": "同类收集，非原作摘录（要点据 X-Rent 取车验车流程与 Ptaxi 还车验车押金说明搜索结果核对，提示词原创，2026-12-27；https://docs.afaqy.pro/en/x-rent，https://www.ptaxi.net/blog/car-rental-return-inspection-and-deposit-refund/）"
+}
+```
+
+#### 志愿者班次报名：容量进度+冲突点名+候补不冒充确认 (`saas-volunteer-shifts`)
+
+```json
+{
+ "id": "saas-volunteer-shifts",
+ "title": "志愿者班次报名：容量进度+冲突点名+候补不冒充确认",
+ "category": "SaaS后台",
+ "styles": [
+  "志愿者",
+  "班次排班",
+  "报名"
+ ],
+ "scenario": "公益组织排志愿者班次，怕超报、撞班、候补被当成已确认时",
+ "prompt": "Design a volunteer shift sign-up board where fill state is always legible. Shifts are grouped by place and day; each shift row shows role, hours, and a progress bar of signed-up against needed ('Packing 6 of 8') that turns green when full, with capacity and waitlist as separate, clearly labelled states — a waitlist place is never styled or worded like a confirmed one. Signing up is one press and leaving is one press, but a clash is refused in words: if the volunteer already holds an overlapping shift, name that shift in the status line instead of signing them up, and back-to-back shifts that merely touch are allowed. Filters narrow by place, skill and tag (outdoors, remote, family-friendly) without changing the list height, so rows do not jump. The volunteer's own commitments view totals their hours, shows check-in state, and explains cancellation effects before they confirm (who gets promoted from the waitlist). Organizer side: publish shifts with capacity, skills and recurrence, see live fill rates, pull a roster, and export CSV for check-in day; duplicate sign-ups for the same shift are rejected with a plain message. Empty states distinguish no shifts published, all shifts full (join waitlist), and filters matching nothing.",
+ "prompt_zh": "志愿者班次报名：按地点日期分组，每班角色时段+报名进度条（6/8，满员变绿），候补与已确认样式措辞严格分开不冒充；报名退班各一键，撞班直接点名已占班次拒绝、首尾相接不算撞；按地点技能标签筛选不改变列表高度防跳动，我的承诺页汇总工时与取消后果（谁从候补递补），组织者可发布带容量技能重复规则的班次、看实时满员率、导名单 CSV，重复报名明确拒绝。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-27T08:10:00+08:00",
+ "source": "同类收集，非原作摘录（要点据志愿者管理排班指南与 Shiftly 班次调度搜索结果核对，提示词原创，2026-12-27；https://yeshbe.com/blog/build-a-volunteer-management-and-shift-sign-up-app，https://devpost.com/software/shiftly-volunteer-shift-scheduler）"
+}
+```

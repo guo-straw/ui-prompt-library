@@ -775,55 +775,7 @@
 
 
 
-#### 移动优先数据分析仪表盘 (`mobile-analytics-dashboard`)
 
-```json
-{
- "id": "mobile-analytics-dashboard",
- "title": "移动优先数据分析仪表盘",
- "category": "移动端App",
- "styles": [
-  "移动优先",
-  "数据分析",
-  "响应式"
- ],
- "scenario": "手机上看数据分析，先定移动端形态、再扩展到桌面时",
- "prompt": "Create a mobile-first analytics dashboard with shadcn/ui. On mobile: a bottom tab bar with 4 items, 56px tall, 44px minimum touch targets; stacked full-width metric cards; and horizontally scrollable chart cards with scroll-snap. On md and up: switch to a 12-column grid with a collapsible left sidebar. Palette: background #fafafa, cards #ffffff with border #e5e5e5, a single accent indigo #4f46e5 for active states and chart lines. Typography: Inter, 14px body, 24px card values. Charts must include visible axis labels at 12px #737373 and pass 4.5:1 contrast for all text.",
- "prompt_zh": "移动优先数据分析仪表盘：手机端 56px 底部导航、44px 最小触点、指标卡全宽堆叠、图表卡横向滚动吸附；md 以上切 12 列网格加可折叠侧栏，单靛蓝强调色，图表坐标轴 12px 标签、全文 4.5:1 对比度。",
- "tools": [
-  "v0",
-  "Cursor",
-  "ChatGPT"
- ],
- "added_at": "2026-12-01T09:12:00+08:00",
- "source": "StyleKit《Dashboard UI Prompts for AI》（https://www.stylekit.top/en/dashboard-prompts，2026-12-01 打开核对；移动优先示例按统一格式改写，非逐字摘录）"
-}
-```
-
-#### 仪表盘信息架构简报 (`saas-dashboard-ia-brief`)
-
-```json
-{
- "id": "saas-dashboard-ia-brief",
- "title": "仪表盘信息架构简报",
- "category": "SaaS后台",
- "styles": [
-  "信息架构",
-  "需求简报",
-  "KPI"
- ],
- "scenario": "生成仪表盘之前，先定核心实体、KPI 上限和筛选器，不让 AI 乱发明图表时",
- "prompt": "Act as a product designer for a B2B dashboard. Entity: [Invoice / Task / Campaign]. User job: [job-to-be-done]. Propose exactly: 1 primary list view; 4 KPI cards max, each with a name, a plain-English definition, and empty-state text; 3 filters; 1 empty state CTA. Ban: world maps, fake realtime graphs, chat widgets, and dark theme unless requested. Output as a bullet information architecture I can paste into v0.",
- "prompt_zh": "仪表盘信息架构简报：先定核心实体与用户任务，只出 1 个主列表、最多 4 张 KPI 卡（各带定义与空态文案）、3 个筛选器、1 个空态 CTA，禁世界地图、假实时图与聊天挂件，输出可直接贴进 v0 的要点架构。",
- "tools": [
-  "ChatGPT",
-  "v0",
-  "Cursor"
- ],
- "added_at": "2026-12-01T09:12:00+08:00",
- "source": "Vibe Coding Engineer《AI Prompts for Cleaner UI Generation》（https://vibecodingengineer.com/ai-prompts-for-ui-generation/，2026-12-01 打开核对；Recipe B1 仪表盘信息架构按统一格式改写，非逐字摘录）"
-}
-```
 
 ## 2026-12-02 · Motion Library 收集（5 条进待验证区）
 
@@ -833,55 +785,7 @@
 
 ### 本批新增待验证条目（5 条）
 
-#### Motion Library：彩紙爆發 Confetti Burst (`ml-confetti-burst`)
 
-```json
-{
- "id": "ml-confetti-burst",
- "title": "Motion Library：彩紙爆發 Confetti Burst",
- "category": "细节优化",
- "styles": [
-  "彩紙",
-  "慶祝",
-  "進場"
- ],
- "scenario": "成就達成、抽獎中獎等時刻，想用一陣彩紙噴發慶祝時",
- "prompt": "文字彈性放大的同時，從下方噴出一大把紙片，紙片受重力拋物線落下、旋轉並在尾段淡出，每 2 秒一次。（GSAP：Physics2DPlugin velocity / angle / gravity，random 隨機化）",
- "prompt_zh": "彩纸爆发：文字弹性放大同时下方喷出大把纸片，纸片受重力抛物线落下、旋转、尾段淡出，每 2 秒一次。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-12-02T08:05:00+08:00",
- "source": "Motion Library No.099 彩紙爆發 Confetti Burst（https://kittenjam-motion-library.vercel.app/fx/99/，2026-12-02 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
-
-#### Motion Library：滾輪加速跑馬燈 Velocity Marquee (`ml-velocity-marquee`)
-
-```json
-{
- "id": "ml-velocity-marquee",
- "title": "Motion Library：滾輪加速跑馬燈 Velocity Marquee",
- "category": "细节优化",
- "styles": [
-  "跑马灯",
-  "滚动触发",
-  "拖曳"
- ],
- "scenario": "首页 Hero 或活动横幅想做一条随滚动加速、倾斜的跑马灯时",
- "prompt": "兩行無限跑馬燈（一行實心、一行空心描邊，方向相反），使用者滾動滾輪或拖曳時加速並依方向傾斜，停下後慢慢恢復原速。（GSAP：Observer 取得 velocityY，調整 tween.timeScale 與 skewX）",
- "prompt_zh": "滚轮加速跑马灯：两行无限跑马灯（一行实心、一行空心描边、方向相反），滚动或拖曳时加速并依方向倾斜，停下后慢慢恢复原速。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-12-02T08:05:00+08:00",
- "source": "Motion Library No.100 滾輪加速跑馬燈 Velocity Marquee（https://kittenjam-motion-library.vercel.app/fx/100/，2026-12-02 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
 
 #### Motion Library：流動光暈漸層 Aurora Gradient (`ml-aurora-gradient`)
 
@@ -6830,30 +6734,6 @@
 
 ## 2026-12-27 · 公开渠道同类收集（本轮 4 条进待验证区）
 
-#### 药房处方续配：余量环+到期横幅+自提配送 (`mobile-pharmacy-refill`)
-
-```json
-{
- "id": "mobile-pharmacy-refill",
- "title": "药房处方续配：余量环+到期横幅+自提配送",
- "category": "移动端App",
- "styles": [
-  "药房",
-  "处方续配",
-  "临床薄荷"
- ],
- "scenario": "长期用药用户要看哪种药快没了、续配要付多少、去哪取时",
- "prompt": "Design a pharmacy prescription-refill app in a calm clinical style: paper-white base, deep slate text, mint as the trust accent and warm coral reserved only for refill-due alerts and the primary order action. Home leads with the most urgent thing: a coral 'Refill due soon' banner with Order Now, above prescription-label cards (tracked-out uppercase drug name, dosage line, prescriber) each with a circular refill ring showing pills left that turns coral when due. Medication detail shows bottle, drug class, quantity, refills left, schedule and prescriber with a sticky Order Refill button. The refill order is a three-step tracker with quantity stepper, pickup-versus-delivery toggle, pharmacy location and ETA, and a copay breakdown (medicine cost, insurance coverage, estimated copay) so the price is never a surprise. Add a daily dose timeline with checkable chips and an adherence streak, a pharmacist chat with quick-reply chips ('Side effects?', 'Can I take with food?'), and a profile with insurance card, allergy tags and refill history. States for no refills left (needs prescriber approval), out of stock at the chosen pharmacy with a transfer option, and insurance rejected with the cash price shown plainly.",
- "prompt_zh": "药房续配 App：临床薄荷风、珊瑚色只用于到期提醒与主按钮，首页先推「即将到期」横幅，处方标签卡带余量环（到期变珊瑚），详情含剂量/剩余续配/开方医生，续配三步含自提配送切换与自付额拆分，另有服药时间线、药师聊天快捷问句、保险卡与过敏标签；无续配次数、缺货转店、保险拒付显现金价都有状态。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-12-27T08:10:00+08:00",
- "source": "同类收集，非原作摘录（要点据 Sleek Pharmacy App 模板与 Figr Prescription Refill 模板搜索结果核对，提示词原创，2026-12-27；https://sleek.design/templates/pharmacy-app，https://figr.design/templates/prescription-refill）"
-}
-```
 
 #### 图书馆预约取书：馆藏状态+取书点+到期提醒 (`mobile-library-reservation`)
 
@@ -7133,5 +7013,215 @@
  ],
  "added_at": "2026-12-28T08:10:00+08:00",
  "source": "同类收集，非原作摘录：ShipNative 共享办公工位预订（平面图、额度、扫码签到、超时释放、占用统计）与 Swarmz 工位预订系统（平面图编号、按天订、工位类型、谁在场名单），2026-12-28 搜索核对要点后原创改写；https://www.shipnative.dev/build/coworking-desk-booking-app ；https://swarmz.net/blog/build-your-own-desk-booking-system"
+}
+```
+
+
+## 2026-12-28 · 公开渠道同类收集（@提及补全/图片裁剪/错误追踪/一周餐单）
+
+来源核对：4 条均于 2026-12-28 经 web 搜索核对公开渠道主题要点（TechInterview/CompleteFrontend/human-kit @提及、ARC UI/neobrutalism/MiniDev 图片裁剪、Sentry 指南/error-tracking-expert/CompleteFrontend 错误追踪、Newly/Mythex/VibeFather 餐单清单），只按主题原创改写，标注「同类收集，非原作摘录」。去重：与正式库及待验证区既有 id/场景+风格均不重复（@提及补全、图片裁剪上传、错误追踪 issue、一周餐单购物清单均为库内未有场景；裁剪区别于文件上传打标签，错误追踪区别于实时运维监控与事件指挥）。4 条均无来源视频，按旧法生成验证；本轮只进待验证区。added_at 统一记本轮时间 2026-12-28T09:12:00+08:00。
+
+#### @提及补全：词首触发+光标浮层+整块 token 删除 (`detail-mention-autocomplete`)
+
+```json
+{
+ "id": "detail-mention-autocomplete",
+ "title": "@提及补全：词首触发+光标浮层+整块 token 删除",
+ "category": "细节优化",
+ "styles": [
+  "@提及",
+  "自动补全",
+  "键盘导航"
+ ],
+ "scenario": "评论/聊天输入框里打 @ 要选人通知，又怕邮箱地址误触发、选完删不干净时",
+ "prompt": "Design an @mention autocomplete for a comment/chat composer that feels invisible until needed. Trigger rules first: '@' only opens suggestions at the start of a word (start of text or after whitespace/punctuation), so typing an email like mail@example.com never pops a list; the query is the text between '@' and the caret, a space or line break closes the popup, and IME composition (Chinese/Japanese input) must not trigger or be interrupted mid-composition. The suggestion popup anchors to the caret, not the whole input, flipping above when space below is short and never covering the line being typed on mobile; each row shows avatar, display name and handle, with recently-mentioned and in-this-thread people ranked first, matched letters highlighted, and a quiet footer hinting the keys. Keyboard is the real test: ArrowUp/Down move the highlight without moving the caret, Enter or Tab inserts, Escape closes and keeps the typed text, mouse hover and keyboard highlight stay in sync, and focus never leaves the editor (combobox/listbox ARIA with the active row announced). Async search debounces ~150ms, cancels stale requests so a slow earlier response cannot overwrite newer results, shows a subtle loading row, and an empty result offers 'No matches — invite by email' instead of a dead end. Inserting replaces '@query' with a mention token that stores the user id (renames update the label, notifications resolve by id, never by parsing text), renders as a softly tinted chip, adds a trailing space so typing continues as normal text, and deletes as one unit — first Backspace at its edge selects the whole token, second removes it. Also cover '#channel' as a second trigger with its own source, and long names truncating in rows without breaking the popup width.",
+ "prompt_zh": "@提及补全：@ 只在词首触发（邮箱不误弹）、中文输入法组字不打扰，浮层贴光标定位上下翻转不挡正在打的行，行内头像+名字+账号、常提及与本串成员优先、匹配字高亮；上下键移动高亮不移光标、回车/Tab 插入、Esc 关闭保留已打文字，焦点不离编辑器且读屏播报当前行；搜索防抖并取消过期请求防旧结果覆盖，无结果给邀请入口；插入的是存用户 id 的整块 token（改名自动更新、通知按 id 不靠解析文本），带尾随空格，退格先选中整块再删，另支持 #频道第二触发。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-28T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：TechInterview《Build a Mention Input》（词首触发、光标定位、防抖取消、键盘规则、token 整块删除、combobox ARIA）与 CompleteFrontend @-mention 设计（存 id 抗改名、移动端键盘遮挡、多触发引擎）及 human-kit Mention 文档（边界规则、IME 组字不触发、原子删除），2026-12-28 搜索核对要点后原创改写；https://www.techinterview.org/post/3233475297/build-mention-input-at-tagging-twitter-slack/ ；https://completefrontend.com/system-design/problems/mention-input ；https://ui.human-kit.com/docs/mention"
+}
+```
+
+#### 图片裁剪上传：比例锁定+框外压暗+多尺寸实时预览 (`detail-image-crop-upload`)
+
+```json
+{
+ "id": "detail-image-crop-upload",
+ "title": "图片裁剪上传：比例锁定+框外压暗+多尺寸实时预览",
+ "category": "细节优化",
+ "styles": [
+  "图片裁剪",
+  "上传",
+  "头像"
+ ],
+ "scenario": "上传头像/封面/商品图必须塞进固定形状槽位，怕用户把脸裁掉或传上糊图时",
+ "prompt": "Design a crop-before-upload step for avatars, covers and product photos where the output shape is decided before the user starts. The stage letterboxes the photo at a fixed height; a crop rectangle sits over it with everything outside dimmed, rule-of-thirds gridlines inside, and eight touch-sized handles (corners and edges). When the slot shape is known, lock the aspect ratio (1:1 avatar with a circular mask preview, 16:9 cover) through every drag, resize and zoom — offer free-form only when the slot truly is; alternatively pin the frame and let dragging pan the photo underneath, which suits profile photos. Zoom slider plus pinch/wheel scale the image around the crop center (1x–4x) while the rectangle stays put and never leaves the image or shrinks below a usable minimum; add 90-degree rotate and a reset that restores position, zoom and rotation in one tap. Beside or below the stage, live previews show the result at the sizes it will actually be seen (large avatar, small list avatar, cover banner) so users judge legibility at 32px, not just the big crop, plus the output pixel dimensions — and warn plainly when the cropped region is below the recommended resolution ('This crop is 240×240, below the 512×512 we recommend — it may look soft') instead of silently accepting a blurry upload. Keyboard works fully: arrows move/pan (Shift for bigger steps), +/− zoom, R rotates, 0 resets, with position and size announced to screen readers in the image's own pixels. Export reads the crop in natural image pixels and uploads at natural resolution; loading shows a skeleton, a failed load or a cross-origin export error says what happened and how to recover, and re-cropping later reopens with the previous crop remembered rather than starting over.",
+ "prompt_zh": "裁剪上传：舞台定高信箱式放图，裁剪框外压暗、内带三分网格与八个触控手柄；槽位形状已知就全程锁比例（头像 1:1 圆罩预览、封面 16:9），或钉死框拖图平移；缩放绕裁剪中心 1–4 倍框不跑出图外，带 90° 旋转与一键重置；旁边实时预览实际使用尺寸（大头像/列表小头像/横幅）并显输出像素，裁出区域低于推荐分辨率时明说会糊而不是默默收下；键盘方向键移动、加减缩放、R 旋转、0 重置且读屏播报原图像素位置，导出按原图分辨率，加载骨架、失败说明恢复法，再次裁剪记住上次框位。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-28T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：ARC UI Image Cropper（框外压暗、三分线、比例锁定、缩放绕中心、原图像素导出、键盘与读屏播报）与 neobrutalism Image Cropper（固定框平移模式、圆形裁剪导出为方图、锁比例适用槽位）及 MiniDev UI Image Cropper（比例预设、实时预览、旋转重置快捷键），2026-12-28 搜索核对要点后原创改写；https://arcui.dev/docs/components/image-cropper/ ；https://neobrutalism.com/ui/angular/image-cropper ；https://ui.minidev.pro/docs/image-cropper"
+}
+```
+
+#### 错误追踪 Issue：指纹聚合+堆栈折叠+受影响用户与回归标记 (`saas-error-tracking-issue`)
+
+```json
+{
+ "id": "saas-error-tracking-issue",
+ "title": "错误追踪 Issue：指纹聚合+堆栈折叠+受影响用户与回归标记",
+ "category": "SaaS后台",
+ "styles": [
+  "错误追踪",
+  "开发者控制台",
+  "堆栈"
+ ],
+ "scenario": "线上报错刷屏，要分清是同一个 bug 还是新问题、影响多少人、哪个版本引入时",
+ "prompt": "Design an error-tracking issue list and detail page (Sentry-style) that answers 'what is broken, for whom, since when, and who owns it' at a glance. The list groups by fingerprint — the same bug 10,000 times is one row with an event count, never 10,000 rows — and each row shows the exception type and message, a mini bar chart of occurrences over the selected range (a spike reads as a bad deploy), events vs distinct users as two separate numbers (one user hitting it 10,000 times is a different fire than 10,000 users hitting it once), first-seen and last-seen with the release each belongs to, assignee, and state: unresolved, resolved, or ignored for known third-party noise, with the list defaulting to unresolved. A regression badge marks issues that came back after being resolved in a release, naming that release. The detail page leads with type + message, then the stack trace most-recent-call first with in-app frames expanded (file, line, the crashing line highlighted with a few lines of source context) and library/framework frames collapsed behind a count, plus a plain warning when source maps are missing and the trace is minified mush, with how to fix the upload. Beside it: tags (browser, OS, environment, release, server), request context (method + path, user id — personal data scrubbed and labelled as scrubbed), and breadcrumbs: the last actions before the crash as a timeline (clicks, navigations, network calls with status) so the bug can be diagnosed without reproducing it. Event navigation steps through individual occurrences (latest / oldest / by user) without losing the aggregate stats, and distribution panels break the issue down by browser version, release and country to expose 'only old Safari' patterns. Actions are first-class: assign, resolve in next release, ignore with a reason and an until-condition (until it affects N users / for 7 days), create a linked ticket, and alert rules for new issue, regression and spike — each state change recorded in an activity feed on the issue.",
+ "prompt_zh": "错误追踪：列表按指纹聚合（同一 bug 一万次也是一行带计数），每行显异常类型与消息、发生迷你柱图（尖峰即坏发布）、事件数与受影响用户数分开（一个人撞一万次和一万人各撞一次是两种火）、首次/末次出现及所属版本、负责人与未解决/已解决/已忽略三态，解决后复发标回归徽章并点名版本；详情堆栈最近调用在前、自己代码帧展开带崩溃行高亮与上下文、库帧折叠计数，缺 source map 时明说堆栈是压缩乱码并给上传修法；旁置标签（浏览器/环境/版本）、请求上下文（个人信息已脱敏并标注）、崩溃前操作面包屑时间线免复现可诊断；可逐条翻单次事件不丢聚合统计，按浏览器版本/版本/国家分布暴露「只在旧 Safari」；指派、随下个版本解决、带理由与到期条件的忽略、建关联工单、新问题/回归/尖峰告警都是一等操作，状态变更记入活动流。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-28T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：Sahinov Sentry 仪表盘指南（指纹聚合一行、事件/用户双数、迷你柱图、三态、source map 缺失后果）与 error-tracking-expert skill（in-app 帧指纹、面包屑叙事、版本标记与回归、用户影响区别于频次）及 CompleteFrontend 错误追踪（捕获/富化/符号化/分组/告警五职），2026-12-28 搜索核对要点后原创改写；https://www.sahinov.in/training/tools/13-sentry/dashboard-guide ；https://skills.lc/Lucent-Financial-Group/Zeta/lucent-financial-group-zeta-claude-skills-error-tracking-expert-skill-md ；https://completefrontend.com/system-design/learn/error-tracking"
+}
+```
+
+#### 一周餐单：份量缩放+库存扣减+按货架生成购物清单 (`mobile-meal-plan-grocery`)
+
+```json
+{
+ "id": "mobile-meal-plan-grocery",
+ "title": "一周餐单：份量缩放+库存扣减+按货架生成购物清单",
+ "category": "移动端App",
+ "styles": [
+  "餐单",
+  "购物清单",
+  "移动端"
+ ],
+ "scenario": "周末排一周吃什么、去超市不想漏买重买、家里已有的调料别再买时",
+ "prompt": "Design a weekly meal-planner app (mobile-first, four bottom tabs: Plan, Recipes, Groceries, Pantry) whose real job is turning seven days of dinners into one trustworthy shopping list. Plan is a week grid (Monday start, breakfast/lunch/dinner slots that can be hidden if unused): tap a slot to search the recipe library and drop a recipe in, set servings for that entry (a four-serving recipe planned for two must scale), or mark the slot as leftovers or eating out so it contributes nothing to the list; swapping a meal is one sheet, not delete-and-re-add. Recipes store ingredients as structured rows — quantity (fractions and ranges allowed), unit from a fixed list, normalized item name, preparation note kept out of the name ('onion, diced' is item onion + note diced) — because free-text ingredient lines cannot be merged. One tap on 'Send week to grocery list' scales every recipe to its planned servings, merges duplicates across the week (same item + same unit summed; mismatched units shown side by side rather than silently converted wrong), subtracts pantry stock and never-list staples (salt, oil, pepper), rounds up to whole packages where package size is known ('need 300g, sold in 500g — buy 1'), and groups what remains by store aisle in walking order (produce, dairy, pantry, bakery) with each line showing amount, unit and which recipes it came from. In the store the list is built for one hand and bad signal: big check-off targets with strikethrough, checked items sink but stay visible, manual extras (dish soap) add inline, everything works offline and syncs back for the household when reconnected, and a shared list shows who checked what. Pantry tracks staples plus optional quantities with use-by dates, warning when a planned recipe needs something expiring before its day. Show the week's estimated food cost and cost per serving, distinguishing what the meals use from what the register charges for whole packages. Sunlit kitchen palette: warm linen background, forest ink text, herb green primary, tomato red reserved for warnings, tabular figures for quantities.",
+ "prompt_zh": "一周餐单 App：计划/菜谱/购物/库存四 tab，周网格早午晚槽位可隐藏，点槽搜菜谱放入并设本餐份量（四人份菜按两人缩放），可标剩菜/外食不进清单，换菜一个面板搞定；菜谱食材结构化存（数量可分数区间、单位固定表、食材名归一、处理备注不进名字）才合并得了；一键生成清单时按份量缩放、全周同食材同单位合并（单位不一致并排显不乱换算）、扣库存与常备调料、按整包向上取整（需 300g 卖 500g 买 1 包），按超市行走顺序货架分组，每行显数量单位与来自哪几道菜；店内单手大勾选、划线沉底不消失、可加日用品、离线可用回连同步、家人共用显谁勾的；库存带保质期并警告食材在做菜日之前过期，周成本区分实际用掉与结账整包价；暖亚麻底、森林墨字、香草绿主色、番茄红只给警告。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-28T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：Newly 餐单购物清单构建（结构化食材四段、合并扣库存按货架分组、离线勾选同步）与 Mythex 餐单 App 指南（周视图槽位、份量缩放、常备品排除、家庭共享）及 VibeFather 餐单模板（四 tab、换菜面板、货架分组清单、阳光厨房配色），2026-12-28 搜索核对要点后原创改写；https://newly.app/build/meal-planner-grocery-list-app ；https://mythex.ai/guides/how-to-build-a-meal-planner-app ；https://vibefather.ai/templates/meal-planner-grocery-list-app"
+}
+```
+
+
+## 2026-12-29 · 公开渠道同类收集（礼品卡钱包/隐私数据权利/公交月票/公益捐赠页）
+
+来源核对：4 条均于 2026-12-29 经 web 搜索核对公开渠道主题要点（Brainy/JustFigma 礼品卡、JustFigma/GDPR 表单隐私权利、Farestage/NJ Transit 公交月票、C.U.N.Y./ArcStone 捐赠页），只按主题原创改写，标注「同类收集，非原作摘录」。去重：与正式库及待验证区既有 id/场景+风格均不重复（礼品卡钱包、隐私数据权利、公交月票、公益捐赠均为库内未有场景；捐赠区别于献血预约，月票区别于航班登机牌）。4 条均无来源视频，按旧法生成验证；本轮只进待验证区。added_at 统一记本轮时间 2026-12-29T08:10:00+08:00。另：本轮去重移除 2026-12-27 重复收集的 mobile-pharmacy-refill 一条（与 2026-12-14 既有条目同 id 同场景，保留较早一条）。
+
+#### 礼品卡钱包：余额上卡面+大条码+部分抵扣 (`ecom-gift-card-wallet`)
+
+```json
+{
+ "id": "ecom-gift-card-wallet",
+ "title": "礼品卡钱包：余额上卡面+大条码+部分抵扣",
+ "category": "电商零售",
+ "styles": [
+  "礼品卡",
+  "钱包",
+  "余额"
+ ],
+ "scenario": "用户手里有几张礼品卡，要一眼看清还剩多少钱、结账时怎么抵、抵不完怎么办时",
+ "prompt": "Design a gift-card wallet where the balance is the hero, not a field in a list. Each saved card shows store name small in the corner and the remaining balance as the largest type on the card face, with masked number, expiry (or 'no expiry') and a 'balance as of' timestamp so a stale figure never poses as truth. Tapping a card opens it full-screen: a large scannable barcode/QR on its own white panel sized for a cashier's scanner, card number and PIN below it with copy buttons as the fallback when scanning fails, and two clearly different actions (Use in store, Use online). Transaction history is a ledger of 56px rows — load, redeem, refund, expiry — each with date and signed amount, and the balance only changes after the register confirms. At checkout, gift cards are a payment method, not a promo code: a separate field (number + PIN) distinct from discounts, an applied row showing amount applied and remaining balance, and when the card does not cover the order, a plain 'Pay remaining $24.50 with card below' line. States: expired, zero balance, insufficient balance with the exact remaining amount, and after 3 failed attempts a rate-limit notice with a retry time. Never show a full card number unmasked by default; reveal is behind auth and logged.",
+ "prompt_zh": "礼品卡钱包：余额是卡面上最大的字（店名缩小、带掩码号/有效期/余额更新时间），点开全屏大条码供收银扫码、卡号 PIN 在下方带复制兜底，流水账本逐笔显充值/抵扣/退款；结账时礼品卡是支付方式不是优惠码（独立输入框、已抵金额与剩余余额分开显、抵不完明示还需付多少），过期/零余额/余额不足/多次失败限流都有状态，全号默认掩码、查看需验证。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-29T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：Brainy《Gift Card App Design: Balance First》（余额上卡面、条码尺寸、流水行高）与 JustFigma《Gift Cards & Vouchers UI》（支付方式非优惠码、部分抵扣、过期/零余额/限流状态），2026-12-29 搜索核对要点后原创改写；https://brainy.ink/paper/gift-card-app-design ；https://justfigma.com/designing-gift-cards-and-vouchers-ui-in-figma/"
+}
+```
+
+#### 隐私与数据权利：导出/删除/更正一页办清 (`saas-privacy-data-request`)
+
+```json
+{
+ "id": "saas-privacy-data-request",
+ "title": "隐私与数据权利：导出/删除/更正一页办清",
+ "category": "SaaS后台",
+ "styles": [
+  "隐私",
+  "数据导出",
+  "账号删除"
+ ],
+ "scenario": "用户要下载自己的数据、更正或删除账号，不想发邮件给客服干等时",
+ "prompt": "Design a 'Privacy & data' account page where data rights are self-service, in plain language, not legal shorthand. Top: a short summary of what is stored (profile, orders, addresses, payment tokens — never raw card numbers). Then four request cards — Download my data, Correct my data, Export (portable format), Delete my account — each with one sentence on what it means and what happens next. Download flow: confirm identity (password or OTP) before anything is prepared, show exactly which categories are included and which are not (payment tokens are not exportable) before confirming, then a pending state with an honest time estimate, and a ready state with file size and a download link that expires in 7 days, mirrored by email. Delete flow is visually separated at the bottom: consequences listed first (active orders, subscriptions, store credit, losing login), re-authentication, type DELETE to confirm, then a grace period with a cancel path and the exact date deletion completes; anything kept for legal reasons is named, not hidden. Every submitted request appears in an Active requests list with type, submitted date, status and the statutory response window (one month, extendable for complex requests) so the user holds a receipt. Optional sharing toggles (analytics, personalization, third-party) use plain descriptions and sync with the cookie-consent record — one source of truth, never two switches that disagree.",
+ "prompt_zh": "隐私与数据权利页：先说清存了什么（不显原始卡号），下载/更正/导出/删除四张卡各一句话讲清后果；下载先验身份、确认前列明含哪些数据不含哪些、准备中给诚实预估、就绪后链接 7 天过期并同步邮件；删除在页底单独隔离，先列后果（订单/订阅/余额/登录失效）、再验身份、输入 DELETE 确认、宽限期内可取消并写明完成日期，依法保留的逐项点名；已提交请求有清单回执（类型/日期/状态/一月法定时限），可选分享开关与 Cookie 同意共用一份记录不打架。",
+ "tools": [
+  "v0",
+  "Cursor",
+  "ChatGPT"
+ ],
+ "added_at": "2026-12-29T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：JustFigma《Privacy Settings UI》（导出/删除/开关三流程、含与不含清单、链接过期）与 GDPR 数据请求表单要点（四类请求大白话、身份确认、一月法定时限、提交回执），2026-12-29 搜索核对要点后原创改写；https://justfigma.com/designing-privacy-settings-and-data-management-ui-in-figma/ ；https://webdevpuneet.com/ui-snippets/gdpr-data-request-form/"
+}
+```
+
+#### 公交月票：大二维码+日封顶进度+自动续费说明 (`mobile-transit-pass`)
+
+```json
+{
+ "id": "mobile-transit-pass",
+ "title": "公交月票：大二维码+日封顶进度+自动续费说明",
+ "category": "移动端App",
+ "styles": [
+  "公交",
+  "月票",
+  "二维码"
+ ],
+ "scenario": "通勤族每天刷码乘车，要看月票还剩几天、今天花了多少、封顶了没有时",
+ "prompt": "Design a public-transit pass app around one job: show the code, prove the fare. Home leads with the active monthly pass as a tactile card — large QR/barcode that visibly refreshes on a timer (with a countdown ring so a screenshot is obviously stale), pass name, valid-until date as a bold numeral, and days remaining. Below it, today's fare cap as a filling progress bar: each tap adds its fare until the cap is reached, then the bar completes and the copy flips to 'Rest of today: free' — with today's journeys listed underneath showing what each actually cost, including the ones that cost nothing after the cap. Ticket wallet sorts by status (active, upcoming, expired) and buying offers single/day/week/month as four cards each stating validity in plain words ('2 hours', 'until end of service', '30 days from first tap') next to the price, never price alone. Top-up shows the balance rolling to its new figure and explains auto top-up exactly: trigger threshold, amount, and how to turn it off, before it is enabled. A low-balance or expiring-soon state warns before the gate, not at it, and the pass works offline with the last-synced time shown. Nearby departures and line status are one tap away but never push the pass below the fold.",
+ "prompt_zh": "公交月票 App：首页先给月票卡本身——大二维码定时刷新带倒计时环（截图一眼看出过期）、有效期大数字、剩余天数；下方今日票价封顶进度条随每次刷码填充、封顶后翻成「今日余下免费」，今日行程逐条显实际花费（含封顶后 0 元的）；票夹按生效/待生效/过期排序，购票四档（单次/日/周/月）价格旁写清有效期大白话；充值余额滚动到新数字、自动充值先讲清触发线与关闭方式，余额低/快到期提前在闸机前提醒，离线可用并显最后同步时间。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-29T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：Motionmart Farestage 公交 App UI kit（日封顶随刷码填充、条码刷新、充值说明）与 NJ Transit App Redesign（月票卡大二维码+日期大数字、地图-列表-票据节奏），2026-12-29 搜索核对要点后原创改写；https://motionmart.store/p/farestage ；https://freebies.fluxes.com/nj-transit-app-redesign/"
+}
+```
+
+#### 公益捐赠页：月捐默认+金额带成果+极简表单 (`landing-nonprofit-donation`)
+
+```json
+{
+ "id": "landing-nonprofit-donation",
+ "title": "公益捐赠页：月捐默认+金额带成果+极简表单",
+ "category": "落地页官网",
+ "styles": [
+  "公益",
+  "捐赠",
+  "月捐"
+ ],
+ "scenario": "公益组织要一个只做一件事的捐赠落地页，让访客在手机上快速完成月捐时",
+ "prompt": "Design a nonprofit donation landing page with exactly one job. Headline states impact, not process ('Clean water for a village, every month'), with one subhead sentence tying to the campaign the visitor arrived from. Giving type comes before amounts: Monthly and One-time at equal visual weight with Monthly pre-selected, and the annual impact shown next to the monthly figure ('$15/month = 180 meals a year'), plus a plain line on how to change or cancel anytime and a reminder before the first renewal. Suggested amounts are 4-5 options each labelled with a concrete, verified outcome ('$25 feeds a family for a week'), the middle option near the typical gift and one noticeably higher as an anchor, plus a custom amount field — never bare numbers. The form asks only for name, email and payment (Apple Pay / Google Pay first on mobile); account creation is offered after the gift, never before. Strip navigation, sidebars and competing calls to action; keep a minimal header whose logo links home and a footer with privacy and contact. Trust signals sit next to the form, not elsewhere: secure-checkout mark, registered-charity status and number, rating seal if held, and one line on where the money goes. The button repeats the commitment ('Give $25 monthly'), errors say what went wrong and how to fix it, all text meets 4.5:1 contrast, and confirmation restates the same outcome the donor picked, with an emailed receipt showing amount, date and transaction number.",
+ "prompt_zh": "公益捐赠落地页：标题讲成果不讲流程，月捐/单次同等醒目且月捐默认选中、月额旁写年化成果（$15/月=一年 180 餐）并明示随时可改可取消、续扣前提醒；4–5 个建议金额每个都带具体成果标签（中间档贴近常见捐额、一档明显更高作锚）加自定义金额，不裸奔数字；表单只收姓名/邮箱/支付（移动端 Apple/Google Pay 优先），建账号放到捐完之后；去掉导航与 competing 入口，信任信号（安全支付/慈善登记号/评级/资金去向一句）贴在表单旁，按钮复述承诺（每月捐 $25），确认页复述所选成果并邮件发带交易号的收据。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-29T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：C.U.N.Y.《Donation Page Optimization》（月捐默认、金额带成果、砍表单、去导航）与 ArcStone 捐赠页取舍指南（成果金额、信任信号、即时确认收据、无障碍对比度），2026-12-29 搜索核对要点后原创改写；https://www.cuny.com/blog/donation-page-optimization-10-tactics-to-boost-conversions/ ；https://www.arcstone.com/what-to-include-on-your-nonprofits-donation-page-and-what-to-leave-off/"
 }
 ```

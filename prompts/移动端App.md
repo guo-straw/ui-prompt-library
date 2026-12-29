@@ -670,3 +670,21 @@ Build a fitness class booking app around a weekly timetable with a live counter 
 ```
 
 **中文说明**：团课预约：周课表每节课带实时剩余名额（名额按垫子/单车/器械数定，动感单车可选具体车位），满员进候补（有人取消按序自动递补+推送，截止前 1 小时停止递补）、课包余额随订课扣减（截止前取消返还、逾期与爽约扣课时）、教练端点名表带学员备注。
+
+## 移动优先数据分析仪表盘 (`mobile-analytics-dashboard`)
+
+![生成验证效果图](../previews/mobile-analytics-dashboard.png)
+
+生成验证：✅ 2026-12-29 通过 — 移动优先数据分析：手机端全宽指标卡堆叠、图表卡带横滑提示、底部四项导航，右侧对照 md 以上可折叠侧栏+12 列网格，单靛蓝强调色、坐标轴标签齐全；瑕疵桌面侧 Sun 标签贴边、手机底栏下角为直角。
+
+- 风格：移动优先、数据分析、响应式
+- 场景：手机上看数据分析，先定移动端形态、再扩展到桌面时
+- 适用工具：v0、Cursor、ChatGPT
+
+**EN prompt（复制用）**
+
+```
+Create a mobile-first analytics dashboard with shadcn/ui. On mobile: a bottom tab bar with 4 items, 56px tall, 44px minimum touch targets; stacked full-width metric cards; and horizontally scrollable chart cards with scroll-snap. On md and up: switch to a 12-column grid with a collapsible left sidebar. Palette: background #fafafa, cards #ffffff with border #e5e5e5, a single accent indigo #4f46e5 for active states and chart lines. Typography: Inter, 14px body, 24px card values. Charts must include visible axis labels at 12px #737373 and pass 4.5:1 contrast for all text.
+```
+
+**中文说明**：移动优先数据分析仪表盘：手机端 56px 底部导航、44px 最小触点、指标卡全宽堆叠、图表卡横向滚动吸附；md 以上切 12 列网格加可折叠侧栏，单靛蓝强调色，图表坐标轴 12px 标签、全文 4.5:1 对比度。

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "categories": [
   "AI产品",
   "SaaS后台",
@@ -5500,6 +5500,120 @@
     "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
     "result": "pass",
     "note": "实时运维监控：深色主题，顶部 6 个服务状态 tile 圆点加文字标签，60 秒请求量流式折线、p95 延迟与错误率、等宽日志流标注 aria-live；瑕疵脉冲动效未在静态图呈现。"
+   }
+  },
+  {
+   "id": "mobile-analytics-dashboard",
+   "title": "移动优先数据分析仪表盘",
+   "category": "移动端App",
+   "styles": [
+    "移动优先",
+    "数据分析",
+    "响应式"
+   ],
+   "scenario": "手机上看数据分析，先定移动端形态、再扩展到桌面时",
+   "prompt": "Create a mobile-first analytics dashboard with shadcn/ui. On mobile: a bottom tab bar with 4 items, 56px tall, 44px minimum touch targets; stacked full-width metric cards; and horizontally scrollable chart cards with scroll-snap. On md and up: switch to a 12-column grid with a collapsible left sidebar. Palette: background #fafafa, cards #ffffff with border #e5e5e5, a single accent indigo #4f46e5 for active states and chart lines. Typography: Inter, 14px body, 24px card values. Charts must include visible axis labels at 12px #737373 and pass 4.5:1 contrast for all text.",
+   "prompt_zh": "移动优先数据分析仪表盘：手机端 56px 底部导航、44px 最小触点、指标卡全宽堆叠、图表卡横向滚动吸附；md 以上切 12 列网格加可折叠侧栏，单靛蓝强调色，图表坐标轴 12px 标签、全文 4.5:1 对比度。",
+   "tools": [
+    "v0",
+    "Cursor",
+    "ChatGPT"
+   ],
+   "added_at": "2026-12-01T09:12:00+08:00",
+   "source": "StyleKit《Dashboard UI Prompts for AI》（https://www.stylekit.top/en/dashboard-prompts，2026-12-01 打开核对；移动优先示例按统一格式改写，非逐字摘录）",
+   "preview_img": "previews/mobile-analytics-dashboard.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-29",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "移动优先数据分析：手机端全宽指标卡堆叠、图表卡带横滑提示、底部四项导航，右侧对照 md 以上可折叠侧栏+12 列网格，单靛蓝强调色、坐标轴标签齐全；瑕疵桌面侧 Sun 标签贴边、手机底栏下角为直角。"
+   }
+  },
+  {
+   "id": "saas-dashboard-ia-brief",
+   "title": "仪表盘信息架构简报",
+   "category": "SaaS后台",
+   "styles": [
+    "信息架构",
+    "需求简报",
+    "KPI"
+   ],
+   "scenario": "生成仪表盘之前，先定核心实体、KPI 上限和筛选器，不让 AI 乱发明图表时",
+   "prompt": "Act as a product designer for a B2B dashboard. Entity: [Invoice / Task / Campaign]. User job: [job-to-be-done]. Propose exactly: 1 primary list view; 4 KPI cards max, each with a name, a plain-English definition, and empty-state text; 3 filters; 1 empty state CTA. Ban: world maps, fake realtime graphs, chat widgets, and dark theme unless requested. Output as a bullet information architecture I can paste into v0.",
+   "prompt_zh": "仪表盘信息架构简报：先定核心实体与用户任务，只出 1 个主列表、最多 4 张 KPI 卡（各带定义与空态文案）、3 个筛选器、1 个空态 CTA，禁世界地图、假实时图与聊天挂件，输出可直接贴进 v0 的要点架构。",
+   "tools": [
+    "ChatGPT",
+    "v0",
+    "Cursor"
+   ],
+   "added_at": "2026-12-01T09:12:00+08:00",
+   "source": "Vibe Coding Engineer《AI Prompts for Cleaner UI Generation》（https://vibecodingengineer.com/ai-prompts-for-ui-generation/，2026-12-01 打开核对；Recipe B1 仪表盘信息架构按统一格式改写，非逐字摘录）",
+   "preview_img": "previews/saas-dashboard-ia-brief.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-29",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "仪表盘信息架构简报：实体 Invoice 与用户任务先行，只出 1 个主列表、4 张 KPI 卡（各带定义与空态文案）、3 个筛选器、1 个空态 CTA，底部红条列明禁用世界地图/假实时图/聊天挂件/深色主题。"
+   }
+  },
+  {
+   "id": "ml-confetti-burst",
+   "title": "Motion Library：彩紙爆發 Confetti Burst",
+   "category": "细节优化",
+   "styles": [
+    "彩紙",
+    "慶祝",
+    "進場"
+   ],
+   "scenario": "成就達成、抽獎中獎等時刻，想用一陣彩紙噴發慶祝時",
+   "prompt": "文字彈性放大的同時，從下方噴出一大把紙片，紙片受重力拋物線落下、旋轉並在尾段淡出，每 2 秒一次。（GSAP：Physics2DPlugin velocity / angle / gravity，random 隨機化）",
+   "prompt_zh": "彩纸爆发：文字弹性放大同时下方喷出大把纸片，纸片受重力抛物线落下、旋转、尾段淡出，每 2 秒一次。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-12-02T08:05:00+08:00",
+   "source": "Motion Library No.099 彩紙爆發 Confetti Burst（https://kittenjam-motion-library.vercel.app/fx/99/，2026-12-02 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-confetti-burst.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-confetti-burst.gif",
+   "verified": {
+    "date": "2026-12-29",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证），动效 GIF 帧差核对",
+    "result": "pass",
+    "note": "彩纸爆发：GOAL! 文字弹性放大同时下方喷出彩色纸片，纸片抛物线落下、旋转、尾段淡出，GIF 27 帧帧差核对为真实动效；瑕疵副标题会被飞过的纸片短暂遮挡。"
+   }
+  },
+  {
+   "id": "ml-velocity-marquee",
+   "title": "Motion Library：滾輪加速跑馬燈 Velocity Marquee",
+   "category": "细节优化",
+   "styles": [
+    "跑马灯",
+    "滚动触发",
+    "拖曳"
+   ],
+   "scenario": "首页 Hero 或活动横幅想做一条随滚动加速、倾斜的跑马灯时",
+   "prompt": "兩行無限跑馬燈（一行實心、一行空心描邊，方向相反），使用者滾動滾輪或拖曳時加速並依方向傾斜，停下後慢慢恢復原速。（GSAP：Observer 取得 velocityY，調整 tween.timeScale 與 skewX）",
+   "prompt_zh": "滚轮加速跑马灯：两行无限跑马灯（一行实心、一行空心描边、方向相反），滚动或拖曳时加速并依方向倾斜，停下后慢慢恢复原速。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-12-02T08:05:00+08:00",
+   "source": "Motion Library No.100 滾輪加速跑馬燈 Velocity Marquee（https://kittenjam-motion-library.vercel.app/fx/100/，2026-12-02 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-velocity-marquee.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-velocity-marquee.gif",
+   "verified": {
+    "date": "2026-12-29",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证），动效 GIF 帧差核对",
+    "result": "pass",
+    "note": "滚轮加速跑马灯：两行无限跑马灯实心/空心描边反向移动，加速时倾斜至 13°、速度条涨满后回落恢复原速，GIF 28 帧帧差核对为真实动效。"
    }
   }
  ]

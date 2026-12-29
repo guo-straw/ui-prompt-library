@@ -543,3 +543,21 @@ Build a realtime operations dashboard in Next.js with Tailwind and Recharts. Dar
 ```
 
 **中文说明**：实时运维监控仪表盘：深色主题，顶部 6 个服务状态 tile，60 秒窗口流式折线图加等宽字体日志流，健康/降级/故障一律圆点加文字标签，日志区 aria-live 播报，脉冲动效只用 transform 与 opacity。
+
+## 仪表盘信息架构简报 (`saas-dashboard-ia-brief`)
+
+![生成验证效果图](../previews/saas-dashboard-ia-brief.png)
+
+生成验证：✅ 2026-12-29 通过 — 仪表盘信息架构简报：实体 Invoice 与用户任务先行，只出 1 个主列表、4 张 KPI 卡（各带定义与空态文案）、3 个筛选器、1 个空态 CTA，底部红条列明禁用世界地图/假实时图/聊天挂件/深色主题。
+
+- 风格：信息架构、需求简报、KPI
+- 场景：生成仪表盘之前，先定核心实体、KPI 上限和筛选器，不让 AI 乱发明图表时
+- 适用工具：ChatGPT、v0、Cursor
+
+**EN prompt（复制用）**
+
+```
+Act as a product designer for a B2B dashboard. Entity: [Invoice / Task / Campaign]. User job: [job-to-be-done]. Propose exactly: 1 primary list view; 4 KPI cards max, each with a name, a plain-English definition, and empty-state text; 3 filters; 1 empty state CTA. Ban: world maps, fake realtime graphs, chat widgets, and dark theme unless requested. Output as a bullet information architecture I can paste into v0.
+```
+
+**中文说明**：仪表盘信息架构简报：先定核心实体与用户任务，只出 1 个主列表、最多 4 张 KPI 卡（各带定义与空态文案）、3 个筛选器、1 个空态 CTA，禁世界地图、假实时图与聊天挂件，输出可直接贴进 v0 的要点架构。

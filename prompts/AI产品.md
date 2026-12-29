@@ -79,3 +79,21 @@ Build a polished web app: an AI creative studio for generating images and videos
 ```
 
 **中文说明**：AI 创意工作室：图/视频双模式同一工作台切换，深色专业质感，左侧栏（创作/历史/收藏/设置），提示词+模型/比例/分辨率/数量选择，生成按钮旁按模型与时长显示预估费用，结果卡片可变体/放大/收藏/复制提示词，历史网格+骨架屏加载态。
+
+## AI 提示词工作台：变量插值+多模型并排对比+测试集评分 (`ai-prompt-playground`)
+
+![生成验证效果图](../previews/ai-prompt-playground.png)
+
+生成验证：✅ 2026-12-30 通过 — AI 提示词工作台：左侧编辑器 {{变量}} 可见并自动识别 4 个变量，GPT/Claude/Gemini 三模型并排各带温度、token 与耗时，下方测试集 24 例通过率表标出优胜版，Run 按钮带 Cmd+Enter。
+
+- 风格：提示词调试、多模型对比、变量插值
+- 场景：调试提示词、想让同一输入在多个模型或版本上并排跑、并用测试集打分时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design an AI prompt playground / prompt testing workbench: a left panel with a Monaco-style prompt editor where {{variable}} placeholders are highlighted and auto-generate fillable input fields; a model bar to pick up to 4 models (OpenAI, Anthropic, Gemini) with temperature and max-token sliders per panel; one Run button (Cmd+Enter) that streams all variants side by side, each showing its response plus token usage and latency; a test-suite mode that runs every variant against a dataset and scores pass/fail in a results table below; a version history rail on the side so a winning variant can be saved. Dark developer-tool aesthetic, JetBrains Mono for code, dense but calm layout, one accent color.
+```
+
+**中文说明**：AI 提示词工作台：左侧编辑器里 {{变量}} 高亮并自动生成填写框，可选最多 4 个模型并排流式跑同一输入、各带 token 与耗时，测试集模式批量打分出通过率表，侧栏留版本历史可保存优胜版。

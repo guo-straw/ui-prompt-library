@@ -787,80 +787,8 @@
 
 
 
-#### Motion Library：流動光暈漸層 Aurora Gradient (`ml-aurora-gradient`)
 
-```json
-{
- "id": "ml-aurora-gradient",
- "title": "Motion Library：流動光暈漸層 Aurora Gradient",
- "category": "细节优化",
- "styles": [
-  "光晕",
-  "渐层",
-  "背景"
- ],
- "scenario": "Hero 区块背景想做持续流动的极光渐层、前景标题保持清晰时",
- "prompt": "Hero 區塊背景放 3–4 團大型圓形光暈，經過強烈模糊後互相重疊交融，各自以不同速度（約 9–16 秒）緩慢漂移、放大縮小、來回擺盪，形成像極光一樣持續流動的漸層；前景標題保持清楚可讀。（CSS：每團用大尺寸圓形 + filter:blur + mix-blend-mode:screen，各自設不同 animation-duration 與負的 animation-delay，animation-direction:alternate）",
- "prompt_zh": "流动光晕渐层：Hero 背景 3–4 团大圆形光晕强模糊后重叠交融，各以 9–16 秒不同速度缓慢漂移、放大缩小、来回摆荡，像极光一样持续流动，前景标题保持清晰。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-12-02T08:05:00+08:00",
- "source": "Motion Library No.106 流動光暈漸層 Aurora Gradient（https://kittenjam-motion-library.vercel.app/fx/106/，2026-12-02 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
 
-#### Motion Library：聚光網格 Spotlight Grid (`ml-spotlight-grid`)
-
-```json
-{
- "id": "ml-spotlight-grid",
- "title": "Motion Library：聚光網格 Spotlight Grid",
- "category": "细节优化",
- "styles": [
-  "聚光网格",
-  "游标跟随",
-  "背景"
- ],
- "scenario": "页面背景想做细格线、游标移到哪就点亮哪一片时",
- "prompt": "整個區塊背景是淡淡的細格線，游標所在位置周圍一圈的格線會被點亮成強調色，並帶一團柔和光暈，亮區跟著游標移動、邊緣自然淡出；游標離開時亮區消失。（做法：兩層相同的格線背景，上層用強調色，再用 mask:radial-gradient(circle at var(--mx) var(--my)) 只露出游標附近；mousemove 時更新 CSS 變數 --mx、--my）",
- "prompt_zh": "聚光网格：整块背景是淡淡细格线，游标周围一圈格线被点亮成强调色、带一团柔和光晕，亮区跟随游标、边缘自然淡出，游标离开亮区消失。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-12-02T08:05:00+08:00",
- "source": "Motion Library No.107 聚光網格 Spotlight Grid（https://kittenjam-motion-library.vercel.app/fx/107/，2026-12-02 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
-
-#### Motion Library：粒子連線 Particle Network (`ml-particle-network`)
-
-```json
-{
- "id": "ml-particle-network",
- "title": "Motion Library：粒子連線 Particle Network",
- "category": "细节优化",
- "styles": [
-  "粒子",
-  "连线",
-  "背景"
- ],
- "scenario": "Hero 背景想做漂浮粒子靠近自动连线、游标能吸引粒子的星座网络时",
- "prompt": "背景有數十顆小粒子緩慢隨機漂浮、碰到邊界反彈；兩顆粒子距離夠近時自動連一條線，越近線越清楚、越遠越淡；游標移入時，附近粒子會被輕輕吸過去並和游標連線，形成像星座網路的效果。前景標題保持清楚。（Canvas 2D：requestAnimationFrame 每幀更新位置，兩兩計算距離畫線並依距離調整透明度；注意依 devicePixelRatio 設定畫布尺寸）",
- "prompt_zh": "粒子连线：背景数十颗小粒子缓慢随机漂浮、碰边界反弹，够近的两颗自动连线（越近越清楚），游标移入会轻轻吸住附近粒子并与之连线，像星座网络，前景标题保持清楚。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-12-02T08:05:00+08:00",
- "source": "Motion Library No.108 粒子連線 Particle Network（https://kittenjam-motion-library.vercel.app/fx/108/，2026-12-02 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
 
 ## 2026-12-02 · 公开渠道收集（提示词工作台/地图导航/AI 角色聊天/酒店预订/设计交付）
 
@@ -870,30 +798,6 @@
 
 ### 本批新增待验证条目（5 条）
 
-#### AI 提示词工作台：变量插值+多模型并排对比+测试集评分 (`ai-prompt-playground`)
-
-```json
-{
- "id": "ai-prompt-playground",
- "title": "AI 提示词工作台：变量插值+多模型并排对比+测试集评分",
- "category": "AI产品",
- "styles": [
-  "提示词调试",
-  "多模型对比",
-  "变量插值"
- ],
- "scenario": "调试提示词、想让同一输入在多个模型或版本上并排跑、并用测试集打分时",
- "prompt": "Design an AI prompt playground / prompt testing workbench: a left panel with a Monaco-style prompt editor where {{variable}} placeholders are highlighted and auto-generate fillable input fields; a model bar to pick up to 4 models (OpenAI, Anthropic, Gemini) with temperature and max-token sliders per panel; one Run button (Cmd+Enter) that streams all variants side by side, each showing its response plus token usage and latency; a test-suite mode that runs every variant against a dataset and scores pass/fail in a results table below; a version history rail on the side so a winning variant can be saved. Dark developer-tool aesthetic, JetBrains Mono for code, dense but calm layout, one accent color.",
- "prompt_zh": "AI 提示词工作台：左侧编辑器里 {{变量}} 高亮并自动生成填写框，可选最多 4 个模型并排流式跑同一输入、各带 token 与耗时，测试集模式批量打分出通过率表，侧栏留版本历史可保存优胜版。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-12-02T09:12:00+08:00",
- "source": "m3forge《Prompt Playground》+ Opik《Prompt Playground》文档（变量自动识别、模型选择、并排对比、测试集评分；搜索结果原文核对，2026-12-02；按主题原创改写，同类收集，非原作摘录）"
-}
-```
 
 #### 地图导航：全屏地图+路线卡片+ETA+可拖拽行程单 (`mobile-map-navigation`)
 
@@ -7223,5 +7127,210 @@
  ],
  "added_at": "2026-12-29T08:10:00+08:00",
  "source": "同类收集，非原作摘录：C.U.N.Y.《Donation Page Optimization》（月捐默认、金额带成果、砍表单、去导航）与 ArcStone 捐赠页取舍指南（成果金额、信任信号、即时确认收据、无障碍对比度），2026-12-29 搜索核对要点后原创改写；https://www.cuny.com/blog/donation-page-optimization-10-tactics-to-boost-conversions/ ；https://www.arcstone.com/what-to-include-on-your-nonprofits-donation-page-and-what-to-leave-off/"
+}
+```
+
+
+## 2026-12-29 · 公开渠道同类收集（快捷键速查/房贷摊还/ER图/花粉预报）
+
+来源核对：4 条均于 2026-12-29 经 web 搜索核对公开渠道主题要点（dev.to/Accessible Data Interfaces/SaaS UI 快捷键、uipkge/InnoxTools/PITI 房贷、db-schema-viewer/DB Planner/DevToolbox ER 图、Pollen Count/PollenPal/Pollenary 花粉预报），只按主题原创改写，标注「同类收集，非原作摘录」。去重：与正式库及待验证区既有 id/场景+风格均不重复（快捷键速查区别于命令面板，房贷摊还区别于债务偿还，ER 图、个人花粉预报均为库内未有场景）。4 条均无来源视频，按旧法生成验证；本轮只进待验证区。added_at 统一记本轮时间 2026-12-29T09:12:00+08:00。
+
+#### 快捷键速查浮层：? 唤出+按任务分组+可搜索 (`detail-keyboard-shortcuts-overlay`)
+
+```json
+{
+ "id": "detail-keyboard-shortcuts-overlay",
+ "title": "快捷键速查浮层：? 唤出+按任务分组+可搜索",
+ "category": "细节优化",
+ "styles": [
+  "快捷键",
+  "速查浮层",
+  "可发现性"
+ ],
+ "scenario": "产品快捷键越加越多，用户根本不知道有、更记不住，想学又无处查时",
+ "prompt": "Design a keyboard-shortcut cheat-sheet overlay that makes shortcuts discoverable instead of a power-user secret. It opens with '?' from every screen (including modals and empty states) and also from a visible 'Keyboard shortcuts' entry in the help menu, because someone who does not know '?' cannot find a page that only '?' opens; Esc, '?' again, or clicking outside closes it, focus returns to where it was, and it never fires while the user is typing in an input, textarea or rich-text editor. Group by task, not by key — Navigation, Editing, Lists, Account, five groups of six beat one list of thirty — with the action written in the user's words first and the key second, each group a captioned table so screen readers can read action and key as related columns. Render keys as small bordered keycaps with the platform's real modifiers (Cmd on Mac, Ctrl on Windows/Linux, detected automatically), spell key names readably for assistive tech ('Control', 'Shift', 'Up Arrow', not glyphs alone), and show sequences honestly: 'G then I' is a different promise from 'G + I'. When the list is long, put a search box at the top, focused on open, filtering across action names and keys with a friendly empty state; the overlay itself must never push the keys below the fold for decoration. Include the escape hatch in the same place: a setting to turn single-letter shortcuts off entirely (they fight screen-reader navigation and text fields), plus a note on conflicts with browser/OS bindings. Finally, teach in context, not only here: the same shortcut appears in the tooltip of the button it replaces, beside the command in the command palette, and as aria-keyshortcuts on the control — the overlay is the complete reference, those are the hints that build the habit.",
+ "prompt_zh": "快捷键速查浮层：? 在任何界面唤出、帮助菜单里也有可见入口（不知道 ? 的人靠它找），Esc/?/点外关闭、焦点归位、在输入框打字时绝不劫持；按任务分组（导航/编辑/列表/账号，五组六个胜过一列三十个）动作写用户的话在前、键在后，每组是带标题的表格供读屏按列读；键帽按平台显真实修饰键（Mac 是 Cmd、Win 是 Ctrl 自动识别），键名可读（Control/Shift/Up Arrow 不只给符号），序列诚实区分「G 然后 I」与「G+I」；列表长时顶部搜索框打开即聚焦、按动作与键过滤带空状态；同一处放单字母快捷键总开关（防与读屏和输入冲突）并说明与浏览器/系统冲突；习惯靠上下文教——按钮 tooltip、命令面板、aria-keyshortcuts 都带同一快捷键，浮层只是完整参考。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-29T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：dev.to《Keyboard Shortcut Cheat Sheets》（? 全局唤出、按任务分组、平台真实键、序列写法、可搜索）与 Accessible Data Interfaces 快捷键帮助对话框（分组表格、kbd 可读键名、单字母开关、可见入口）及 SaaS UI 快捷键 UX（约定键位、tooltip/命令面板上下文教学），2026-12-29 搜索核对要点后原创改写；https://dev.to/og_gravix/keyboard-shortcut-cheat-sheets-the-help-modal-power-users-actually-open-4l25 ；https://www.accessible-data-interfaces.com/core-aria-keyboard-navigation-for-data-uis/keyboard-shortcuts-and-command-palettes/keyboard-shortcut-help-dialogs/ ；https://www.saasui.design/blog/saas-keyboard-shortcuts-ux-patterns"
+}
+```
+
+#### 房贷摊还计算器：提前还款双曲线+本息占比+逐年表 (`fin-mortgage-amortization`)
+
+```json
+{
+ "id": "fin-mortgage-amortization",
+ "title": "房贷摊还计算器：提前还款双曲线+本息占比+逐年表",
+ "category": "金融",
+ "styles": [
+  "房贷",
+  "提前还款",
+  "摊还表"
+ ],
+ "scenario": "买房或已背房贷的人想算清月供里多少是利息、每月多还一点能省多少年多少息时",
+ "prompt": "Design a mortgage amortization calculator whose point is the comparison, not a single monthly number. Inputs on the left as paired slider + number fields (loan amount, annual rate in 0.125% steps, term with 15/20/30-year presets, start date) plus three separate extra-payment levers that must not be conflated: extra principal every month, an annual lump sum applied every 12th month, and a biweekly-equivalent toggle explained in plain words ('pays one extra month a year'). Everything recalculates live with the real fixed-rate formula — no Calculate button — and the headline is four KPI cards: standard monthly principal-and-interest, total interest paid, interest saved by the extras, and time shaved off formatted as exact years and months with the new payoff date. A dual balance curve plots the standard schedule as a dashed line against the accelerated payoff as a solid line, the gap between them shaded and labelled as interest avoided; a principal-vs-interest ratio bar shows the lifetime split, and a first-payment breakdown makes the front-loading visible ('month 1: 86% interest') so users see why early extra principal matters. Below, a year-by-year table (principal paid, interest paid, extra principal, ending balance) expands to month-by-month and exports the full schedule as CSV. Keep taxes, insurance and PMI as clearly separate optional monthly lines in a PITI donut, never blended into principal-and-interest, and state assumptions beside the results (fixed rate, extras applied to principal, no prepayment penalty) with a plain disclaimer that this is an estimate, not a lender quote. Tabular numerals everywhere, currency formatted consistently, and invalid inputs (rate 0, extra larger than balance) handled inline without wiping the chart.",
+ "prompt_zh": "房贷摊还计算器：重点是对比不是单个数字——左侧贷款额/利率（0.125% 步进）/年限预设滑杆配数字框，三种提前还款分开不混（每月多还本金、每年一笔大额、双周等效并用大白话解释为一年多还一个月），改动即实时重算不用点计算；顶部四张 KPI（标准月供本息、总利息、提前还款省下的利息、缩短的年数月数与新还清日期），双曲线图虚线标准计划对实线加速计划、中间阴影标为省下的利息，本息占比条显全期构成、首月拆分点明前期利息占大头（首月约 86% 是利息）所以早还本金才值；下方逐年表（本金/利息/额外本金/期末余额）可展开逐月并导出 CSV，税费保险 PMI 作为可选行单独进 PITI 环图绝不混入本息，假设（固定利率、多还进本金、无提前还款罚金）与「估算非银行报价」写在结果旁，等宽数字、非法输入行内提示不清空图表。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-29T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：uipkge Loan Calculator（滑杆参数、提前还款模拟、本息占比条、逐年摊还表）与 InnoxTools 房贷提前还款手册（月供/年大额/双周三杠杆、省息与缩短年限 KPI、双曲线、CSV 全表）及 webdevpuneet PITI 拆分（真实摊还公式、首月利息拆分、税费保险分开），2026-12-29 搜索核对要点后原创改写；https://uipkge.dev/vue/blocks/loan-calculator/ ；https://www.innoxtools.com/blog/mortgage-extra-principal-biweekly-amortization-curtailment-handbook ；https://webdevpuneet.com/ui-snippets/mortgage-payment-breakdown/"
+}
+```
+
+#### 数据库 ER 图：表卡片+列级连线+悬停追踪关系 (`saas-schema-er-diagram`)
+
+```json
+{
+ "id": "saas-schema-er-diagram",
+ "title": "数据库 ER 图：表卡片+列级连线+悬停追踪关系",
+ "category": "SaaS后台",
+ "styles": [
+  "ER图",
+  "数据库",
+  "开发者工具"
+ ],
+ "scenario": "接手一个几十张表的库，要看清表与表怎么关联、改一列会牵动谁时",
+ "prompt": "Design a database schema ER-diagram viewer for making a large schema legible, not just drawing boxes. Tables are cards on a pan/zoom canvas with a minimap and fit/reset controls; each card lists columns with type, PK/FK/unique badges, a not-null marker and column notes, long tables collapsing past a dozen fields with an expand affordance, and enums rendered as their own small cards so allowed values are one glance away. Relationship lines run from the referencing column to the column it references — not table to table — with crow's-foot ends (single tick for one, fork for many) and optional/mandatory marks, so 'one customer, many orders, each order exactly one customer' reads directly off the line; a notation toggle switches crow's foot / UML / Chen without moving the layout. Hovering or selecting a table highlights every relationship it takes part in and dims the rest, which is how you navigate a hundred-table schema; a left sidebar groups tables by schema namespace with search, field/FK/index counts per table, expand/collapse all, and double-click to fly the canvas to a table. Import is text-first: paste SQL DDL or DBML (or connect an ORM schema) and the diagram redraws, parse errors shown as warnings pinned to the offending line rather than a blank canvas, and positions are saved on the board, not in the schema, so tidying the picture never edits the design. Sticky notes can sit anywhere on the canvas where the questions are, a stats strip summarises tables/relationships/indexes, and export offers SVG for docs, PNG at 2x, and generated CREATE TABLE SQL — with a clear statement that parsing happens locally and the schema is never uploaded.",
+ "prompt_zh": "数据库 ER 图查看器：表是可平移缩放画布上的卡片（带小地图与适配/重置），列显类型与 PK/FK/唯一徽章、非空标记和列注释，长表超十二列折叠可展开，枚举单独成小卡一眼看可选值；关系线从外键列连到被引用列而非表对表，鸦足端（一竖为一、分叉为多）加可选/必选标记，一对多直接读线，鸦足/UML/Chen 三种记法一键切换不挪布局；悬停或选中一张表高亮它参与的全部关系、其余变暗，百表库靠这个导航，左侧栏按 schema 分组带搜索、每表字段/外键/索引计数、全部展开折叠、双击飞到该表；文本优先导入（粘 SQL DDL 或 DBML 重绘、解析错误钉在出错行而非白屏），位置存画板不存 schema、整理画面不改设计，便签贴在有疑问处，统计条汇总表/关系/索引，导出 SVG/2x PNG/CREATE TABLE SQL 并明示本地解析不上传。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-29T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：db-schema-viewer（三种 ERD 记法、PK/FK 配色、长表折叠、小地图、按 schema 分组）与 DB Planner ER 工具（列级连线、枚举卡、悬停追踪、文本为源、位置不入 schema）及 DevToolbox ERD Editor（鸦足基数、SVG/PNG/SQL 导出、本地处理），2026-12-29 搜索核对要点后原创改写；https://github.com/maxgfr/db-schema-viewer ；https://dbplanner.io/er-diagram-tool ；https://www.dev-toolbox.tech/tools/erd-editor"
+}
+```
+
+#### 花粉过敏预报：个人安全分+逐时峰值+症状日记找元凶 (`mobile-pollen-allergy-forecast`)
+
+```json
+{
+ "id": "mobile-pollen-allergy-forecast",
+ "title": "花粉过敏预报：个人安全分+逐时峰值+症状日记找元凶",
+ "category": "移动端App",
+ "styles": [
+  "花粉",
+  "过敏",
+  "健康预报"
+ ],
+ "scenario": "花粉季鼻炎/哮喘用户出门前想知道今天对自己危不危险、几点最严重、到底对哪种花粉过敏时",
+ "prompt": "Design a pollen allergy forecast app around a personal answer, not a generic count. The home screen leads with a personal Safety Score (0-10) computed only from the species the user marked as theirs — birch, grass, ragweed, mugwort, alder, olive — with a plain-language verdict and one action ('High for you after 14:00 — take antihistamine before lunch, keep windows shut this evening'), because a city-wide number that includes pollens you do not react to is noise. Below it, today's hourly curve for the user's species with the peak window shaded, split into morning/afternoon/evening at a glance, then a 4-5 day outlook where each day names the plants behind the level ('Ragweed Saturday, grass Sunday') rather than only a colour; severity uses a five-step green-to-red scale always paired with words and numbers, never colour alone. Species detail shows each pollen's level against its own threshold, season progress, and whether it is rising or falling. Alerts are per species with a severity threshold and lead time (notify 2-24 hours before it crosses), one calm morning summary covering all saved places, and a season-start alert; saved places include home, work and follow-me. The symptom diary is two taps from anywhere (congestion, sneezing, itchy eyes, headache, medicine taken), and after about ten entries an insights view correlates bad days with the pollens actually in the air, naming likely triggers with confidence and which symptoms they drive — labelled honestly as a pattern in your own log, not a diagnosis, with a 90-day PDF report to take to an allergist. Air quality (AQI, PM2.5) sits beside pollen on the same screen since the two compound, widgets show now + next peak, and stale or modelled data is timestamped rather than presented as measured fact.",
+ "prompt_zh": "花粉过敏预报 App：首页先给个人安全分（0–10，只按用户标记的物种算——桦木/草/豚草/蒿/桤木/橄榄），配大白话结论与一个动作（下午两点后对你高危、午饭前吃抗组胺、今晚关窗），全市通用数含你不过敏的花粉只是噪声；下方今日逐时曲线阴影标峰值时段、早中晚一眼分清，4–5 天预报每天点名背后的植物（周六豚草、周日草）不只给颜色，五级绿到红量表永远配文字与数字不靠颜色 alone；物种详情显各自阈值、花季进度与升降；提醒按物种设阈值与提前量（超标前 2–24 小时）、每天一条晨间汇总覆盖所有保存地点加花季开始提醒，地点含家/公司/跟随我；症状日记随处两下记完（鼻塞/喷嚏/眼痒/头痛/吃药），记满约十条后洞察把难受日与当时空气中的花粉对照、点名疑似元凶与置信度并诚实标注只是个人日志规律非诊断，可导出 90 天 PDF 给过敏医生；AQI 与 PM2.5 同屏（两者叠加），小组件显当前与下一个峰值，模型/过期数据带时间戳不冒充实测。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-29T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：Pollen Count App（逐时预报、物种阈值五级、按物种阈值提前提醒、症状日记十条后相关性分析）与 PollenPal（只按本人过敏原算安全分、花粉与 AQI 同屏、晨间一条通知）及 Pollenary（预报点名植物、两下记症状、90 天医生报告、非诊断声明），2026-12-29 搜索核对要点后原创改写；https://apps.apple.com/in/app/pollen-count-forecast-alerts/id6742685070 ；https://apps.apple.com/nz/app/pollenpal-allergy-forecast/id6761559299 ；https://apps.apple.com/pk/app/pollenary/id6775881137"
+}
+```
+
+#### 电车充电会话：电量环+剩余时间+费用实时跳字+充满提醒 (`mobile-ev-charging-session`)
+
+```json
+{
+ "id": "mobile-ev-charging-session",
+ "title": "电车充电会话：电量环+剩余时间+费用实时跳字+充满提醒",
+ "category": "移动端App",
+ "styles": [
+  "充电",
+  "电车",
+  "实时状态"
+ ],
+ "scenario": "电车在充电桩充电时，用户想一眼知道充到多少、还要多久、花了多少钱、能不能提前走时",
+ "prompt": "Design an EV charging session screen that answers three questions at a glance: how full, how long, how much. Lead with a large charge ring showing current percentage in tabular numbers, the target percentage as a tick on the ring (80% daily vs 100% trip, switchable), and live power in kW with a small charging curve showing taper as the battery fills. Below it, time remaining to target and to full side by side, estimated range added so far in km, and a live cost counter ticking up with the per-kWh price and any idle-fee warning once charging completes. Show station and connector, session start time, and energy delivered; warn plainly if power drops ('Charging slowed — shared cabinet, another car plugged in'). Actions: stop charging (with confirm), set departure time so charging finishes just before leaving, and notify-me at target. States for plugged-in-waiting, charging, complete-but-still-plugged (idle fee counting), and fault with a plain-language reason and retry. Dark, glanceable from arm's length, one accent colour, no decorative car render taking half the screen.",
+ "prompt_zh": "电车充电会话屏：一眼答三问——多满、多久、多少钱。大电量环显当前百分比（等宽数字）、目标电量刻度（日常 80%/出行 100% 可切）、实时功率 kW 与随电量收窄的充电曲线；下方到目标/到满双剩余时间、已增加续航 km、费用实时跳字带单价与充满后占位费警告；显站点/枪号、开始时间、已充电量，功率下降大白话说明原因（共用充电柜、另一辆车刚插上）；操作含停止充电（需确认）、设定出发时间倒排完成、到目标提醒；状态覆盖已插枪等待/充电中/已充满未拔枪（占位费计时）/故障（大白话原因+重试）；深色、伸手可读、单一强调色，不拿半屏放装饰车图。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-30T08:10:00+08:00",
+ "source": "公开渠道同类收集，非原作摘录：按电车充电会话常见要素（电量环、目标电量、功率曲线、费用与占位费、出发时间倒排）原创改写，2026-12-30 收集"
+}
+```
+
+#### 密码管理器保险库：健康分+弱密码清单+自动填充状态 (`saas-password-manager-vault`)
+
+```json
+{
+ "id": "saas-password-manager-vault",
+ "title": "密码管理器保险库：健康分+弱密码清单+自动填充状态",
+ "category": "效率工具",
+ "styles": [
+  "密码管理",
+  "安全",
+  "保险库"
+ ],
+ "scenario": "用户想知道自己哪些账号密码弱、重复、泄露过，并一键逐个改掉时",
+ "prompt": "Design a password manager vault home that leads with security health, not a grid of logos. Top: a health score with plain-language breakdown — weak, reused, old, and breached counts, each tappable into a fix list sorted by risk (banking and email first). The vault list groups by category with search, each row showing site, username, last-changed age, and a strength dot paired with a word, never colour alone; revealing a password requires re-authentication and auto-hides after 10 seconds, copying clears the clipboard after 30 seconds with a visible countdown. A breach alert banner names the affected accounts and the exact next step. Detail view: password history, linked passkey/2FA status, notes, and a guided change-password flow. Empty, locked, and sync-error states are calm and specific; biometric unlock is offered but never the only way in. Dense, trustworthy, one accent colour, tabular numbers for counts and ages.",
+ "prompt_zh": "密码管理器保险库首页：先讲安全健康、不堆 logo 网格。顶部健康分带大白话拆解——弱/重复/老旧/已泄露各几条，点进按风险排序的修复清单（银行与邮箱优先）；保险库按分类分组带搜索，每行显站点、用户名、上次修改距今、强度点配文字不靠颜色 alone；查看密码需重新验证、10 秒自动隐藏，复制后剪贴板 30 秒清除带可见倒计时；泄露横幅点名受影响账号与确切下一步；详情含密码历史、通行密钥/双因素状态、备注与引导式改密流程；空态/锁定/同步失败都平静具体，生物解锁可选但永不是唯一入口；信息密、可信、单一强调色，计数与时长用等宽数字。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-30T08:10:00+08:00",
+ "source": "公开渠道同类收集，非原作摘录：按密码管理器健康报告与保险库常见要素（健康分、弱/重复/泄露清单、自动隐藏与剪贴板清除）原创改写，2026-12-30 收集"
+}
+```
+
+#### 小票扫描报销：OCR 字段确认+分类+与银行卡流水对账 (`fin-receipt-scan-expense`)
+
+```json
+{
+ "id": "fin-receipt-scan-expense",
+ "title": "小票扫描报销：OCR 字段确认+分类+与银行卡流水对账",
+ "category": "金融",
+ "styles": [
+  "报销",
+  "OCR",
+  "对账"
+ ],
+ "scenario": "出差回来一堆小票要报销，想拍照自动识别、逐项确认、并和刷卡记录对上时",
+ "prompt": "Design a receipt-scan expense flow that treats OCR as a draft, never as truth. Capture screen with edge detection and a retake hint for glare; then a confirmation screen splitting the receipt image (tap to zoom, recognised regions highlighted) from extracted fields — merchant, date, total, tax, currency, payment method — each field showing a confidence state, low-confidence fields outlined and first in tab order, every value editable inline. Line items expand for split expenses: assign items to categories or people, tip and tax distribute proportionally, totals must reconcile to the receipt total with the difference shown in red until it reaches zero. Match against card transactions automatically and show matched/unmatched plainly; duplicates warn before saving. Then submit into a report with policy checks inline (over-limit, missing receipt over threshold, weekend spend) explained in plain language with what to fix, not just a red icon. Status timeline after submit: submitted, approved, paid, with dates.",
+ "prompt_zh": "小票扫描报销流程：OCR 只当草稿不当事实。拍摄屏带边缘检测与反光重拍提示；确认屏左图右字段（点图放大、识别区域高亮），商家/日期/总额/税额/币种/付款方式各带置信状态，低置信字段描边且 Tab 顺序靠前、全部可原地改；明细行可展开分摊（按分类或人分， 小费与税按比例摊），分摊合计必须与小票总额对平、差额红字显示直到归零；自动与银行卡流水匹配、已匹配/未匹配明说，重复小票保存前警告；提交进报销单时政策校验行内说明（超限、超阈值缺票、周末消费）用大白话讲怎么改、不只给红图标；提交后状态时间线：已提交/已批准/已打款带日期。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-30T08:10:00+08:00",
+ "source": "公开渠道同类收集，非原作摘录：按报销 OCR 常见要素（置信度确认、分摊对平、流水匹配、政策校验）原创改写，2026-12-30 收集"
+}
+```
+
+#### 备份与恢复状态：最近成功时间+可恢复点+恢复演练结果 (`saas-backup-restore-status`)
+
+```json
+{
+ "id": "saas-backup-restore-status",
+ "title": "备份与恢复状态：最近成功时间+可恢复点+恢复演练结果",
+ "category": "SaaS后台",
+ "styles": [
+  "备份",
+  "恢复",
+  "可靠性"
+ ],
+ "scenario": "管理员想确认备份真的能恢复、最近一次成功是什么时候、恢复要多久时",
+ "prompt": "Design a backup and restore status page that answers 'can we actually recover?' instead of 'did a job run?'. Lead with last successful backup time in plain relative language ('2 hours ago') plus the recovery point objective it implies, and the last restore drill result with date, duration, and what was verified — a backup never tested is labelled unproven, not green. A timeline of restore points shows each with size, type (full/incremental), retention expiry, and integrity-check status; failed or partial backups are listed with the plain-language reason and retry action, never silently skipped. Storage usage against quota with a forecast of when retention will force deletions. Restore flow: pick a point, preview what will be overwritten, choose in-place or side-by-side, type-to-confirm for production, progress with estimated time remaining and a cancel that explains what state it leaves behind. Schedule editor shows next run and warns if the window overlaps peak hours. Calm ops aesthetic, status always word plus colour, tabular numbers for times and sizes.",
+ "prompt_zh": "备份与恢复状态页：回答「真能恢复吗」而不是「任务跑过吗」。顶部最近成功备份的大白话相对时间（2 小时前）与它意味着的恢复点目标（RPO），加上最近一次恢复演练的结果、日期、耗时与验证了什么——没测过的备份标「未证实」不标绿；可恢复点时间线逐个显大小、类型（全量/增量）、保留到期与完整性校验状态，失败/部分备份列明大白话原因与重试、绝不静默跳过；存储用量对配额并预报何时因保留策略删旧；恢复流程：选恢复点、预览将覆盖什么、选原地或并行恢复、生产环境打字确认、进度带预计剩余时间、取消时说明会留下什么状态；计划编辑显下次运行并警告与高峰时段重叠；平静运维风，状态永远文字配颜色，时间与大小用等宽数字。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-30T08:10:00+08:00",
+ "source": "公开渠道同类收集，非原作摘录：按备份可靠性常见要素（RPO、恢复演练、完整性校验、保留预报）原创改写，2026-12-30 收集"
 }
 ```

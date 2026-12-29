@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "categories": [
   "AI产品",
   "SaaS后台",
@@ -5614,6 +5614,121 @@
     "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证），动效 GIF 帧差核对",
     "result": "pass",
     "note": "滚轮加速跑马灯：两行无限跑马灯实心/空心描边反向移动，加速时倾斜至 13°、速度条涨满后回落恢复原速，GIF 28 帧帧差核对为真实动效。"
+   }
+  },
+  {
+   "id": "ml-aurora-gradient",
+   "title": "Motion Library：流動光暈漸層 Aurora Gradient",
+   "category": "细节优化",
+   "styles": [
+    "光晕",
+    "渐层",
+    "背景"
+   ],
+   "scenario": "Hero 区块背景想做持续流动的极光渐层、前景标题保持清晰时",
+   "prompt": "Hero 區塊背景放 3–4 團大型圓形光暈，經過強烈模糊後互相重疊交融，各自以不同速度（約 9–16 秒）緩慢漂移、放大縮小、來回擺盪，形成像極光一樣持續流動的漸層；前景標題保持清楚可讀。（CSS：每團用大尺寸圓形 + filter:blur + mix-blend-mode:screen，各自設不同 animation-duration 與負的 animation-delay，animation-direction:alternate）",
+   "prompt_zh": "流动光晕渐层：Hero 背景 3–4 团大圆形光晕强模糊后重叠交融，各以 9–16 秒不同速度缓慢漂移、放大缩小、来回摆荡，像极光一样持续流动，前景标题保持清晰。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-12-02T08:05:00+08:00",
+   "source": "Motion Library No.106 流動光暈漸層 Aurora Gradient（https://kittenjam-motion-library.vercel.app/fx/106/，2026-12-02 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-aurora-gradient.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-aurora-gradient.gif",
+   "verified": {
+    "date": "2026-12-30",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证），动效 GIF 帧差核对",
+    "result": "pass",
+    "note": "流动光晕渐层：4 团蓝/紫/绿/粉大光晕强模糊重叠交融，各自漂移缩放来回摆荡，前景标题保持清晰，GIF 28 帧帧差核对为真实动效。"
+   }
+  },
+  {
+   "id": "ml-spotlight-grid",
+   "title": "Motion Library：聚光網格 Spotlight Grid",
+   "category": "细节优化",
+   "styles": [
+    "聚光网格",
+    "游标跟随",
+    "背景"
+   ],
+   "scenario": "页面背景想做细格线、游标移到哪就点亮哪一片时",
+   "prompt": "整個區塊背景是淡淡的細格線，游標所在位置周圍一圈的格線會被點亮成強調色，並帶一團柔和光暈，亮區跟著游標移動、邊緣自然淡出；游標離開時亮區消失。（做法：兩層相同的格線背景，上層用強調色，再用 mask:radial-gradient(circle at var(--mx) var(--my)) 只露出游標附近；mousemove 時更新 CSS 變數 --mx、--my）",
+   "prompt_zh": "聚光网格：整块背景是淡淡细格线，游标周围一圈格线被点亮成强调色、带一团柔和光晕，亮区跟随游标、边缘自然淡出，游标离开亮区消失。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-12-02T08:05:00+08:00",
+   "source": "Motion Library No.107 聚光網格 Spotlight Grid（https://kittenjam-motion-library.vercel.app/fx/107/，2026-12-02 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-spotlight-grid.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-spotlight-grid.gif",
+   "verified": {
+    "date": "2026-12-30",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证），动效 GIF 帧差核对",
+    "result": "pass",
+    "note": "聚光网格：淡淡细格线背景，游标周围格线点亮成天蓝并带柔和光晕，亮区跟随游标移动、边缘淡出，GIF 28 帧帧差核对为真实动效；瑕疵亮区边缘格线呈阶梯状截断。"
+   }
+  },
+  {
+   "id": "ml-particle-network",
+   "title": "Motion Library：粒子連線 Particle Network",
+   "category": "细节优化",
+   "styles": [
+    "粒子",
+    "连线",
+    "背景"
+   ],
+   "scenario": "Hero 背景想做漂浮粒子靠近自动连线、游标能吸引粒子的星座网络时",
+   "prompt": "背景有數十顆小粒子緩慢隨機漂浮、碰到邊界反彈；兩顆粒子距離夠近時自動連一條線，越近線越清楚、越遠越淡；游標移入時，附近粒子會被輕輕吸過去並和游標連線，形成像星座網路的效果。前景標題保持清楚。（Canvas 2D：requestAnimationFrame 每幀更新位置，兩兩計算距離畫線並依距離調整透明度；注意依 devicePixelRatio 設定畫布尺寸）",
+   "prompt_zh": "粒子连线：背景数十颗小粒子缓慢随机漂浮、碰边界反弹，够近的两颗自动连线（越近越清楚），游标移入会轻轻吸住附近粒子并与之连线，像星座网络，前景标题保持清楚。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-12-02T08:05:00+08:00",
+   "source": "Motion Library No.108 粒子連線 Particle Network（https://kittenjam-motion-library.vercel.app/fx/108/，2026-12-02 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-particle-network.png",
+   "preview_type": "motion",
+   "preview_gif": "previews/ml-particle-network.gif",
+   "verified": {
+    "date": "2026-12-30",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证），动效 GIF 帧差核对",
+    "result": "pass",
+    "note": "粒子连线：55 颗粒子缓慢漂浮，近距离自动连线且越近越清楚，游标吸住附近粒子并与之连线成星座网络，前景标题清楚，GIF 28 帧帧差核对为真实动效。"
+   }
+  },
+  {
+   "id": "ai-prompt-playground",
+   "title": "AI 提示词工作台：变量插值+多模型并排对比+测试集评分",
+   "category": "AI产品",
+   "styles": [
+    "提示词调试",
+    "多模型对比",
+    "变量插值"
+   ],
+   "scenario": "调试提示词、想让同一输入在多个模型或版本上并排跑、并用测试集打分时",
+   "prompt": "Design an AI prompt playground / prompt testing workbench: a left panel with a Monaco-style prompt editor where {{variable}} placeholders are highlighted and auto-generate fillable input fields; a model bar to pick up to 4 models (OpenAI, Anthropic, Gemini) with temperature and max-token sliders per panel; one Run button (Cmd+Enter) that streams all variants side by side, each showing its response plus token usage and latency; a test-suite mode that runs every variant against a dataset and scores pass/fail in a results table below; a version history rail on the side so a winning variant can be saved. Dark developer-tool aesthetic, JetBrains Mono for code, dense but calm layout, one accent color.",
+   "prompt_zh": "AI 提示词工作台：左侧编辑器里 {{变量}} 高亮并自动生成填写框，可选最多 4 个模型并排流式跑同一输入、各带 token 与耗时，测试集模式批量打分出通过率表，侧栏留版本历史可保存优胜版。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-12-02T09:12:00+08:00",
+   "source": "m3forge《Prompt Playground》+ Opik《Prompt Playground》文档（变量自动识别、模型选择、并排对比、测试集评分；搜索结果原文核对，2026-12-02；按主题原创改写，同类收集，非原作摘录）",
+   "preview_img": "previews/ai-prompt-playground.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-30",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "AI 提示词工作台：左侧编辑器 {{变量}} 可见并自动识别 4 个变量，GPT/Claude/Gemini 三模型并排各带温度、token 与耗时，下方测试集 24 例通过率表标出优胜版，Run 按钮带 Cmd+Enter。"
    }
   }
  ]

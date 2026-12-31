@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "categories": [
   "AI产品",
   "SaaS后台",
@@ -5729,6 +5729,118 @@
     "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
     "result": "pass",
     "note": "AI 提示词工作台：左侧编辑器 {{变量}} 可见并自动识别 4 个变量，GPT/Claude/Gemini 三模型并排各带温度、token 与耗时，下方测试集 24 例通过率表标出优胜版，Run 按钮带 Cmd+Enter。"
+   }
+  },
+  {
+   "id": "mobile-map-navigation",
+   "title": "地图导航：全屏地图+路线卡片+ETA+可拖拽行程单",
+   "category": "移动端App",
+   "styles": [
+    "地图导航",
+    "路线规划",
+    "底部抽屉"
+   ],
+   "scenario": "做出行类 App 的进行中导航页，全屏地图上要路线、ETA 与分步指引时",
+   "prompt": "Design a mobile turn-by-turn map navigation screen: a full-screen base map with the active route drawn as a thick accent line and the alternative route in grey; a top search bar with origin and destination fields and a swap button; a routing card showing the current maneuver (direction arrow icon, distance, street name) plus lane guidance and the next step; an ETA card with arrival time, minutes remaining and remaining distance; a draggable bottom sheet listing step-by-step directions that expands on drag; recenter and traffic-layer buttons floating on the right. Keep the map uncluttered: no more than one accent color, large touch targets, high-contrast text over the map.",
+   "prompt_zh": "地图导航页：全屏地图上主路线粗强调色、备选路线灰色，顶部起终点可互换搜索栏，路线卡片含当前转向/车道指引/下一步，ETA 卡片给到达时间与剩余里程，底部可拖拽行程单展开看分步指引。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-12-02T09:12:00+08:00",
+   "source": "VibeFather《City Transit & Route Planner App》模板 + Google《Design for Driving》Navigation 模板（路线卡片、ETA 卡片、分屏地图；搜索结果原文核对，2026-12-02；按主题原创改写，同类收集，非原作摘录）",
+   "preview_img": "previews/mobile-map-navigation.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-31",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "全屏地图主路线蓝粗线+备选灰线、起终点互换搜索栏、300m 右转机动卡含车道指引与下一步、ETA 09:42/18min/6.4km、可拖拽分步行程单提示、回中与图层浮钮齐全；瑕疵转向箭头字形缺失呈方框。"
+   }
+  },
+  {
+   "id": "ai-character-chat",
+   "title": "AI 角色聊天：角色卡片墙+聊天中换人设+逐角色会话记录",
+   "category": "AI产品",
+   "styles": [
+    "角色聊天",
+    "人设切换",
+    "对话"
+   ],
+   "scenario": "做 AI 角色/人设聊天 App，首页选角色、聊天中可换人设且历史不断线时",
+   "prompt": "Design an AI character chat app: a home screen with a 'Choose a Persona' grid of character cards — each with an avatar, name, one-line bio, personality tags and a greeting that hooks; tapping a card opens a WhatsApp-style chat (user bubbles on the right, AI on the left) where the AI always replies in that persona's voice; a persona switcher in the header lets the user change persona mid-conversation without losing history; every AI message carries a small 'Inspired by [Persona]' transparency label. Warm, minimal design, one accent color, generous message spacing, quick-reply chips under the first greeting.",
+   "prompt_zh": "AI 角色聊天：首页角色卡片墙（头像/一句话简介/人设标签/开场白），点进 WhatsApp 式聊天、AI 始终用该人设口吻回复，顶栏可中途换人设不断线，每条 AI 回复带「Inspired by 人设」小标注。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-12-02T09:12:00+08:00",
+   "source": "DocsBot《AI Persona Chat MVP Design》+ Neura《Interactive Persona-Based Chat UI》（选人设、聊天中切换人设、历史不断线；搜索结果原文核对，2026-12-02；按主题原创改写，同类收集，非原作摘录）",
+   "preview_img": "previews/ai-character-chat.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-31",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "角色卡片墙三人设（头像/简介/标签/开场白）、聊天中换人设不断线、AI 回复带 Inspired by Mira 标注、用户气泡右置、快捷回复 chips 齐全；瑕疵切换图标字形缺失。"
+   }
+  },
+  {
+   "id": "mobile-hotel-booking",
+   "title": "酒店预订详情：全幅图库+房型选择+价格明细+预订 CTA",
+   "category": "移动端App",
+   "styles": [
+    "酒店预订",
+    "房型选择",
+    "价格明细"
+   ],
+   "scenario": "做酒店/民宿预订 App 的房源详情与下单页时",
+   "prompt": "Design a mobile hotel booking detail screen: a full-bleed photo gallery with a photo-count pill and swipe dots; hotel name, star rating and review count; amenity chips (WiFi, Pool, Breakfast, Parking); a date-range picker and guest stepper; room-type cards showing bed type, max guests, nightly price and how many rooms are left; a sticky bottom bar with the total price and a 'Book now' button; tapping it opens a checkout sheet with a price breakdown — subtotal, taxes, service fee, total — plus free-cancellation terms and a confirm button. Clean travel-app look, warm neutral palette, one accent color for price and CTA.",
+   "prompt_zh": "酒店预订详情页：全幅图库带照片数角标，星级评分+设施 chips，日期范围与人数步进器，房型卡给床型/可住人数/每晚价/余房数，底部吸底总价+预订按钮，点开结算抽屉列小计/税费/服务费/总价与免费取消条款。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-12-02T09:12:00+08:00",
+   "source": "TopFreePrompts《Travel Booking App Template》+ Appetite UI《Booking app UI kit》（酒店详情、房型、日期、价格明细、确认流程；搜索结果原文核对，2026-12-02；按主题原创改写，同类收集，非原作摘录）",
+   "preview_img": "previews/mobile-hotel-booking.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-31",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "全幅图库带 24 photos 角标、五星评分与评论数、设施 chips、日期范围与人数步进、两档房型床型/人数/每晚价/余房、价格明细小计税费服务费总价、免费取消与 Book now 齐全。"
+   }
+  },
+  {
+   "id": "saas-design-handoff",
+   "title": "设计交付标注页：红线标注+状态矩阵+切图导出",
+   "category": "SaaS后台",
+   "styles": [
+    "设计交付",
+    "标注规范",
+    "开发对接"
+   ],
+   "scenario": "设计稿要交给开发实现，需要一页说清标注、状态与切图时",
+   "prompt": "Design a design-handoff / developer spec page for one screen: a large annotated mockup in the center with redline measurements (spacing, sizes, radii) that can be toggled on and off; a right panel listing the design tokens used on this screen (colors with hex codes, type scale, spacing units); a state matrix table covering default, hover, focus, disabled, loading, error and empty states for every interactive element; responsive rules per breakpoint; and an assets panel with exportable icons and images at 1x/2x/3x, each with format and file size. End with an acceptance checklist a reviewer can tick. Clean documentation aesthetic, monospace for values, subtle dividers, one accent color.",
+   "prompt_zh": "设计交付标注页：中央大图标注稿、红线尺寸可开关，右侧列本屏用到的设计 Token（色值/字阶/间距单位），状态矩阵覆盖默认/悬停/聚焦/禁用/加载/报错/空态，断点响应式规则+1x/2x/3x 切图包，末尾附验收清单。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-12-02T09:12:00+08:00",
+   "source": "CodexSkills《Design Handoff Skill》+ DesignZig《UI Design Developer Handoff Documentation Generator》（Token 标注红线、状态矩阵、切图包、验收标准；搜索结果原文核对，2026-12-02；按主题原创改写，同类收集，非原作摘录）",
+   "preview_img": "previews/saas-design-handoff.png",
+   "preview_type": "static",
+   "verified": {
+    "date": "2026-12-31",
+    "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
+    "result": "pass",
+    "note": "中央标注稿红线可开关、右侧 Token 色值/字阶/间距、七态状态矩阵、断点规则、1x/2x/3x 切图与验收清单齐全；瑕疵勾选框字形部分缺失。"
    }
   }
  ]

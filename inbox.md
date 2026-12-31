@@ -799,106 +799,6 @@
 ### 本批新增待验证条目（5 条）
 
 
-#### 地图导航：全屏地图+路线卡片+ETA+可拖拽行程单 (`mobile-map-navigation`)
-
-```json
-{
- "id": "mobile-map-navigation",
- "title": "地图导航：全屏地图+路线卡片+ETA+可拖拽行程单",
- "category": "移动端App",
- "styles": [
-  "地图导航",
-  "路线规划",
-  "底部抽屉"
- ],
- "scenario": "做出行类 App 的进行中导航页，全屏地图上要路线、ETA 与分步指引时",
- "prompt": "Design a mobile turn-by-turn map navigation screen: a full-screen base map with the active route drawn as a thick accent line and the alternative route in grey; a top search bar with origin and destination fields and a swap button; a routing card showing the current maneuver (direction arrow icon, distance, street name) plus lane guidance and the next step; an ETA card with arrival time, minutes remaining and remaining distance; a draggable bottom sheet listing step-by-step directions that expands on drag; recenter and traffic-layer buttons floating on the right. Keep the map uncluttered: no more than one accent color, large touch targets, high-contrast text over the map.",
- "prompt_zh": "地图导航页：全屏地图上主路线粗强调色、备选路线灰色，顶部起终点可互换搜索栏，路线卡片含当前转向/车道指引/下一步，ETA 卡片给到达时间与剩余里程，底部可拖拽行程单展开看分步指引。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-12-02T09:12:00+08:00",
- "source": "VibeFather《City Transit & Route Planner App》模板 + Google《Design for Driving》Navigation 模板（路线卡片、ETA 卡片、分屏地图；搜索结果原文核对，2026-12-02；按主题原创改写，同类收集，非原作摘录）"
-}
-```
-
-#### AI 角色聊天：角色卡片墙+聊天中换人设+逐角色会话记录 (`ai-character-chat`)
-
-```json
-{
- "id": "ai-character-chat",
- "title": "AI 角色聊天：角色卡片墙+聊天中换人设+逐角色会话记录",
- "category": "AI产品",
- "styles": [
-  "角色聊天",
-  "人设切换",
-  "对话"
- ],
- "scenario": "做 AI 角色/人设聊天 App，首页选角色、聊天中可换人设且历史不断线时",
- "prompt": "Design an AI character chat app: a home screen with a 'Choose a Persona' grid of character cards — each with an avatar, name, one-line bio, personality tags and a greeting that hooks; tapping a card opens a WhatsApp-style chat (user bubbles on the right, AI on the left) where the AI always replies in that persona's voice; a persona switcher in the header lets the user change persona mid-conversation without losing history; every AI message carries a small 'Inspired by [Persona]' transparency label. Warm, minimal design, one accent color, generous message spacing, quick-reply chips under the first greeting.",
- "prompt_zh": "AI 角色聊天：首页角色卡片墙（头像/一句话简介/人设标签/开场白），点进 WhatsApp 式聊天、AI 始终用该人设口吻回复，顶栏可中途换人设不断线，每条 AI 回复带「Inspired by 人设」小标注。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-12-02T09:12:00+08:00",
- "source": "DocsBot《AI Persona Chat MVP Design》+ Neura《Interactive Persona-Based Chat UI》（选人设、聊天中切换人设、历史不断线；搜索结果原文核对，2026-12-02；按主题原创改写，同类收集，非原作摘录）"
-}
-```
-
-#### 酒店预订详情：全幅图库+房型选择+价格明细+预订 CTA (`mobile-hotel-booking`)
-
-```json
-{
- "id": "mobile-hotel-booking",
- "title": "酒店预订详情：全幅图库+房型选择+价格明细+预订 CTA",
- "category": "移动端App",
- "styles": [
-  "酒店预订",
-  "房型选择",
-  "价格明细"
- ],
- "scenario": "做酒店/民宿预订 App 的房源详情与下单页时",
- "prompt": "Design a mobile hotel booking detail screen: a full-bleed photo gallery with a photo-count pill and swipe dots; hotel name, star rating and review count; amenity chips (WiFi, Pool, Breakfast, Parking); a date-range picker and guest stepper; room-type cards showing bed type, max guests, nightly price and how many rooms are left; a sticky bottom bar with the total price and a 'Book now' button; tapping it opens a checkout sheet with a price breakdown — subtotal, taxes, service fee, total — plus free-cancellation terms and a confirm button. Clean travel-app look, warm neutral palette, one accent color for price and CTA.",
- "prompt_zh": "酒店预订详情页：全幅图库带照片数角标，星级评分+设施 chips，日期范围与人数步进器，房型卡给床型/可住人数/每晚价/余房数，底部吸底总价+预订按钮，点开结算抽屉列小计/税费/服务费/总价与免费取消条款。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-12-02T09:12:00+08:00",
- "source": "TopFreePrompts《Travel Booking App Template》+ Appetite UI《Booking app UI kit》（酒店详情、房型、日期、价格明细、确认流程；搜索结果原文核对，2026-12-02；按主题原创改写，同类收集，非原作摘录）"
-}
-```
-
-#### 设计交付标注页：红线标注+状态矩阵+切图导出 (`saas-design-handoff`)
-
-```json
-{
- "id": "saas-design-handoff",
- "title": "设计交付标注页：红线标注+状态矩阵+切图导出",
- "category": "SaaS后台",
- "styles": [
-  "设计交付",
-  "标注规范",
-  "开发对接"
- ],
- "scenario": "设计稿要交给开发实现，需要一页说清标注、状态与切图时",
- "prompt": "Design a design-handoff / developer spec page for one screen: a large annotated mockup in the center with redline measurements (spacing, sizes, radii) that can be toggled on and off; a right panel listing the design tokens used on this screen (colors with hex codes, type scale, spacing units); a state matrix table covering default, hover, focus, disabled, loading, error and empty states for every interactive element; responsive rules per breakpoint; and an assets panel with exportable icons and images at 1x/2x/3x, each with format and file size. End with an acceptance checklist a reviewer can tick. Clean documentation aesthetic, monospace for values, subtle dividers, one accent color.",
- "prompt_zh": "设计交付标注页：中央大图标注稿、红线尺寸可开关，右侧列本屏用到的设计 Token（色值/字阶/间距单位），状态矩阵覆盖默认/悬停/聚焦/禁用/加载/报错/空态，断点响应式规则+1x/2x/3x 切图包，末尾附验收清单。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-12-02T09:12:00+08:00",
- "source": "CodexSkills《Design Handoff Skill》+ DesignZig《UI Design Developer Handoff Documentation Generator》（Token 标注红线、状态矩阵、切图包、验收标准；搜索结果原文核对，2026-12-02；按主题原创改写，同类收集，非原作摘录）"
-}
-```
-
 ## 2026-12-03 · Motion Library 收集（5 条进待验证区）
 - 原文/链接：https://kittenjam-motion-library.vercel.app/fx/82/、/fx/69/、/fx/56/、/fx/54/、/fx/53/（2026-12-03 已打开详情页核对原文）
 - 状态：2026-12-03 已核对上述五页正文，点「複製 AI 提示詞」取原文（原文繁体中文照录）；与正式库 97 条 + 待验证区 130 条逐一去重：格狀擴散与正式库 detail-staggered-entrance（错开入场：区块元素依次淡入上浮）不同，是同一字符排成 10×5 格子、中心向外波纹缩放旋转；空心字与待验证区 ml-highlight-text（荧光笔扫过）不同，是空心描边字逐行填色；直書三層与待验证区 ml-split-rise（逐字升起）不同，是三层直排竖字视差流动；其余 2 条无重复。No.069/056/054/053 四页注明参考来源 @ai_tjb「文字動態效果」（Threads），已记入条目来源。
@@ -7334,3 +7234,236 @@
  "source": "公开渠道同类收集，非原作摘录：按备份可靠性常见要素（RPO、恢复演练、完整性校验、保留预报）原创改写，2026-12-30 收集"
 }
 ```
+
+#### 金额输入框：按币种小数位+本地分隔符+失焦格式化+粘贴读回确认 (`detail-currency-input-locale`)
+
+```json
+{
+ "id": "detail-currency-input-locale",
+ "title": "金额输入框：按币种小数位+本地分隔符+失焦格式化+粘贴读回确认",
+ "category": "细节优化",
+ "styles": [
+  "金额输入",
+  "本地化",
+  "表单细节"
+ ],
+ "scenario": "做跨境收款、报销或定价表单时，金额要让不同地区用户按自己习惯输入、且绝不能被静默四舍五入时",
+ "prompt": "Design a currency amount input that treats typed text, the parsed amount, and the displayed format as three separate things. Never use type=number (browser steppers, rejects comma decimals); use inputmode=decimal so mobile shows a decimal keypad. The currency symbol or ISO code sits inline on the side the locale expects — prefix for USD/GBP, suffix for SEK/PLN — always visible so the user knows what they are entering, and the numeric value is right-aligned in tabular figures. Decimal places come from the currency, not a hard-coded two: JPY 0, USD/EUR/CNY 2, KWD/BHD 3. Do not reformat while the user is typing and jump their caret; format on blur with Intl.NumberFormat in the viewer's locale but the value's currency (a German reviewer of a US amount sees 1.234,56 $). Accept pasted amounts with their own symbol, group separators and decimal separator, strip and parse them, but refuse a different currency than the field's and never round silently — if the pasted value has more decimals than the currency allows, or the text is ambiguous (1.250 could be one-thousand-two-hundred-fifty or one-point-two-five), stop and ask, showing a read-back line under the field in the user's own format ('You entered: 1,250.00 USD') before submit. Store integer minor units plus ISO 4217 code internally, never a float. Negative amounts: accounting parentheses in ledgers and tables, a real minus sign (U+2212) for deltas, never colour alone. The aria-label names the currency, the symbol is aria-hidden, helper text states min/max, and the field is wide enough for the longest amount at 200% zoom without clipping.",
+ "prompt_zh": "金额输入框把「打的字、解析出的金额、显示格式」当三件事：不用 type=number（步进器+拒逗号小数），用 inputmode=decimal 唤起小数键盘；币种符号/代码按本地习惯内联在左或右且永远可见，数字右对齐等宽；小数位由币种定不写死两位（日元 0、美元/欧元/人民币 2、科威特第纳尔 3）；打字时不重排跳光标、失焦才用 Intl.NumberFormat 按看的人的地区格式+值的币种格式化；粘贴带符号与分隔符的金额可解析，但币种不符拒绝、小数超位绝不静默四舍五入、1.250 这类歧义停下来问，并在框下用用户自己的格式读回确认（你输入的是 1,250.00 USD）再提交；内部存整数最小单位+ISO 代码不用浮点；负数在账本用会计括号、增减用真减号 U+2212、不靠颜色 alone；aria-label 点名币种、符号 aria-hidden、辅助文字写明上下限，框宽够 200% 缩放不截断。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-30T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：UX Patterns for Developers《Currency Input Pattern》（按币种小数位、符号前后缀、失焦格式化、不用 type=number）与 uiready.dev《Design a Money and Number Input That Works in Every Locale》（文本/金额/显示三分离、粘贴解析、歧义询问、读回确认、整数最小单位），2026-12-30 搜索核对要点后原创改写；https://uxpatterns.dev/patterns/forms/currency-input ；https://uiready.dev/system-design/locale-money-number-input"
+}
+```
+
+#### 装饰艺术落地页：黑金双线边框+太阳放射纹+阶梯框+宽字距大写 (`landing-art-deco`)
+
+```json
+{
+ "id": "landing-art-deco",
+ "title": "装饰艺术落地页：黑金双线边框+太阳放射纹+阶梯框+宽字距大写",
+ "category": "落地页官网",
+ "styles": [
+  "Art Deco",
+  "黑金",
+  "对称几何"
+ ],
+ "scenario": "精品酒店、爵士酒吧、婚礼/晚宴或高端酒类品牌想要 1920 年代盖茨比式奢华感、又怕做成化装舞会时",
+ "prompt": "Design a landing page in strict Art Deco style — controlled extravagance, geometry as the ornament itself. Palette is a three-colour contract only: near-black lacquer ground (#1a1a1a), metallic gold (#D4AF37) for all linework, borders and key chrome, warm cream (#F5F0E8) for text and light sections; at most one deep jewel accent (emerald or oxblood) for rare emphasis, never a second metal. Every composition is centred and mirrored on a single vertical axis: a stepped ziggurat frame (nested, incrementally sized rectangles traced in a thin gilt line, like a skyscraper crown) around the hero image, and one sunburst/fan motif radiating from a fixed centre point built with conic-gradient — ornament lives in frames and that one sunburst, nowhere else. Borders are 1-2px solid gold, doubled or tripled with small gaps, with small diamond or chevron glyphs as section markers; depth comes from line weight and stepped bands, never soft shadows or blur. Typography stands tall: an elegant display serif or geometric sans in uppercase with 0.2-0.3em letter-spacing for headlines and nav, light-to-medium weight never heavy, quiet body text below; a small-caps utility strip of metadata (date, location, edition) frames the content under the nav. Generous luxury spacing, sharp edges, chevron dividers. No organic hand-drawn illustration, no rounded friendly sans, no asymmetric loose grid — Deco stylises nature into geometry, never the reverse. Gold text only on black (passes AA), never gold on emerald; any shimmer respects prefers-reduced-motion.",
+ "prompt_zh": "严格 Art Deco 落地页——克制的奢华、几何本身就是装饰。配色只守三色契约：近黑漆面底（#1a1a1a）、金属金（#D4AF37）包办全部线条边框与关键控件、暖奶油（#F5F0E8）做文字与浅色段，最多一个深宝石色（祖母绿/牛血红）偶尔点缀、绝不上第二种金属；所有构图居中沿单条竖轴镜像——主图套阶梯金字塔框（逐层缩小的矩形细金线，像摩天楼冠），一处太阳放射/扇形纹从固定中心以 conic-gradient 放射，装饰只住在边框和这一处放射纹里；边框 1–2px 实金线、双线或三线带小间隙，小菱形/人字纹做章节标记，纵深靠线宽与阶梯带、不用柔影不用模糊；字体挺拔：优雅衬线或几何无衬线大写加 0.2–0.3em 字距做标题导航、轻中字重不用粗黑，正文安静，导航下加一条小写大写体元信息带（日期/地点/期号）；留白奢侈、边缘锐利、人字纹分隔；不用有机手绘插画、不用圆润亲和无衬线、不用松散非对称网格——Deco 是把自然几何化、永不反过来；金字只压黑底（过 AA）、绝不金压祖母绿，微光动效尊重 prefers-reduced-motion。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-30T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：aesthetic.fyi《Art Deco》（金压黑 #D4AF37/#1a1a1a、几何对称、双三线金边、宽字距大写、阶梯形）与 palettedesk《Art Deco Website Design》（阶梯框、太阳放射、双线代柔影、小写大写体元信息带）及 claude-design-skills Art Deco 规范（金压黑过 AA、金压祖母绿禁用、装饰只放边框与一处放射纹），2026-12-30 搜索核对要点后原创改写；https://aesthetic.fyi/art-deco/ ；https://palettedesk.com/en/styles/art-deco ；https://claude-design-skills.convoke.software/styles/art-deco"
+}
+```
+
+#### 遛狗实时报告：GPS 路线+大小便图钉+照片卡+结束报告卡 (`mobile-dog-walking-live-report`)
+
+```json
+{
+ "id": "mobile-dog-walking-live-report",
+ "title": "遛狗实时报告：GPS 路线+大小便图钉+照片卡+结束报告卡",
+ "category": "移动端App",
+ "styles": [
+  "遛狗",
+  "GPS追踪",
+  "报告卡"
+ ],
+ "scenario": "主人把狗交给遛狗员后，想实时看到走到哪、尿了几次、喝水没，结束收到一张能转发的报告卡时",
+ "prompt": "Design a dog-walking live report app with two faces: the walker's one-thumb recording screen and the owner's follow-along view. Walker side: today's route list with each dog, address, lockbox/gate/alarm notes visible only to the assigned walker; tap Start when the leash clips on and GPS begins drawing the route with elapsed time, distance, pace and weather pinned at top, recording continuing with the phone locked or offline (events queue and sync later). Tagging what happens is single big buttons sized for gloves with a leash in the other hand — pee, poop (with stool quality), water, treat, play, note, photo — never a form; each tap pins to the map and timeline exactly where and when it happened, photos captioned with the minute taken and nearest cross street. Owner side: a notification when the walk starts and when it ends (not a ping for every pee), a live map with route, time and updates, plus lock-screen Live Activity. On Finish the report card builds itself — route map with pee/poop/water/food pins, duration, distance, timeline, checklist, photo cards and a short personal note — shareable to family in one tap and deliverable by text/email private link so owners need not install anything. Group walks track each dog's own time through pickups and drop-offs, and owners only ever see their own pet's photos and notes. Weather flags heat/cold risk for today's dogs so walks get shortened in time. Warm, trustworthy, one accent colour, tabular numbers for time and distance.",
+ "prompt_zh": "遛狗实时报告 App 双面设计：遛狗员单手记录屏+主人跟随屏。遛狗员侧：今日路线单列每只狗、地址与锁盒/侧门/警报备注（只对当日指派者可见），牵引绳扣上点开始、GPS 即画路线，顶部钉住时长/距离/配速/天气，锁屏与离线都继续记、事件排队后同步；记录发生的事全是单颗大按钮（戴手套、另一手牵绳也能按）——小便、大便（带性状）、喝水、零食、玩耍、备注、拍照，绝不填表单，每次点按都钉到地图与时间线上发生的位置时刻，照片带拍摄分钟与最近路口；主人侧：开始与结束各一条通知（不为每次小便 ping），实时地图看路线时长与动态，锁屏 Live Activity；点结束报告卡自动生成——带大小便/喝水/进食图钉的路线图、时长距离、时间线、清单、照片卡与一句个人备注，一键分享家人，也可短信/邮件私密链接送达、主人不用装 App；群遛逐只计各自时长（接送穿插），主人只看自家宠物的照片备注；天气对今日的狗标高温/严寒风险以便及时缩短；温暖可信、单一强调色，时长距离等宽数字。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-30T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：Walkies（实时 GPS 路线、大小便地图标记、结束报告卡、Live Activity、离线记录、高温风险提醒）与 LeashReport（单手大按钮记录、照片带时间路口、锁盒备注只对指派者可见、短信邮件私密链接送达）及 Doggy Logs（群遛逐只计时、主人只看自家宠物），2026-12-30 搜索核对要点后原创改写；https://personalwalkies.com/features/gps-walk-tracking ；https://leashreport.com/ ；https://apps.apple.com/gh/app/doggy-logs/id823392086"
+}
+```
+
+#### 数据标注工作台：数字键选类+框选画布+AI 预标注虚线框+复核队列 (`ai-data-annotation-labeling`)
+
+```json
+{
+ "id": "ai-data-annotation-labeling",
+ "title": "数据标注工作台：数字键选类+框选画布+AI 预标注虚线框+复核队列",
+ "category": "AI产品",
+ "styles": [
+  "数据标注",
+  "键盘优先",
+  "复核队列"
+ ],
+ "scenario": "给训练数据打标（图片框选/文本分类）要快又准，AI 先预标注、人来纠正并经第二人复核时",
+ "prompt": "Design a data annotation workbench built keyboard-first, because mouse-only labeling is several times slower. Layout: left queue rail listing tasks with status and label count, centre canvas, right class palette and annotation list (one line per label on this item). Number keys 1-9 select the class (the lit class is what you draw next), B bounding box, G polygon, V select/edit, Space or P pan, wheel zoom, F fit, H hide overlays to check pixel-tight edges, ? opens the shortcut sheet, Ctrl/Cmd+Enter submits and prefetches the next task so transitions are instant. Drawing: click-drag for boxes, click points then Enter to close a polygon, arrow keys nudge, overlaps get z-order controls, min box size and max count validated inline. AI pre-labels arrive as dashed outlines with visible confidence and source (AI vs human) so they read as suggestions to correct, not facts; smart-select and text-prompt assist sit beside manual tools. An 'unsure' toggle plus a short edge-case comment routes the item to review instead of forcing a guess. Review queue: a second person (never the original labeler) approves, requests changes with a pinned issue on the exact zone, or reassigns; flagged reasons are explicit — uncertain, difficult, disagreement between labelers, low model confidence — and consensus projects need 2-3 independent labelers to agree before acceptance. Opening a task takes an edit lease (locked_by with expiry) so two people never label the same item, incomplete work returns to the queue after timeout, and accepted labels lock with author and date kept. Top bar shows save state, queue depth and throughput per hour. Dense, calm, dark developer-tool aesthetic, one accent colour.",
+ "prompt_zh": "键盘优先的数据标注工作台——纯鼠标打标慢好几倍。布局：左队列栏列任务状态与已有标签数，中间画布，右侧类别盘与标注清单（本条每个标签一行）；数字键 1–9 选类（亮着的类就是接下来画的），B 框选、G 多边形、V 选择编辑、空格/P 平移、滚轮缩放、F 适配、H 隐藏覆盖层查像素级贴边、? 开快捷键表、Ctrl/Cmd+Enter 提交并预取下一条做到切换零等待；绘制：拖拽画框、逐点点击后 Enter 闭合多边形、方向键微移，重叠有层级控制，最小框与最大数量行内校验；AI 预标注以虚线框出现并显置信度与来源（AI/人工），读作待纠正的建议不当事实，智能选区与文本提示辅助与手动工具并排；「不确定」开关加一句边界备注把条目送复核、不逼人猜；复核队列由第二人（绝不是原标注者）批准、把问题钉在具体区域退回修改、或重新指派，标记原因明说——不确定/困难/标注者分歧/模型低置信，共识项目需 2–3 人独立一致才接受；打开任务即拿编辑租约（锁定人带过期）防两人标同一条，超时未完成回队列，已接受标签锁定并保留作者日期；顶栏显保存状态、队列深度与每小时产量；信息密、平静、深色开发者工具风、单一强调色。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-30T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：yeshbe《Build a Data Labeling and Annotation Tool》（键盘优先、任务锁定与过期、共识人数、AI 建议虚线框、预取下一条）与 VISION 文档（数字键选类、B/G/V/H/? 快捷键、编辑租约、复核批准/退回）及 m3forge Annotators（不确定标记、复核原因分类、标注者一致性），2026-12-30 搜索核对要点后原创改写；https://yeshbe.com/blog/build-a-data-labeling-and-annotation-tool ；https://evtechvision.com/docs ；https://www.m3forge.com/docs/processors/annotators"
+}
+```
+
+#### 员工股权门户：已归属/未归属三数+悬崖时间线+下期归属+行权成本 (`fin-equity-vesting-portal`)
+
+```json
+{
+ "id": "fin-equity-vesting-portal",
+ "title": "员工股权门户：已归属/未归属三数+悬崖时间线+下期归属+行权成本",
+ "category": "金融",
+ "styles": [
+  "股权归属",
+  "悬崖期",
+  "员工门户"
+ ],
+ "scenario": "员工拿到期权/RSU 后想知道现在真正属于自己多少、下一次归属何时多少、离职会失去什么时",
+ "prompt": "Design an employee equity portal that answers in plain language, because grant paperwork does not. Each employee sees only their own grants. Lead with three clear numbers: what it is worth today (at the latest share price, labelled paper value not cash, with the price date), what is already theirs (vested shares and their value), and what it costs to claim (exercise cost at strike). Below, a visual vesting timeline per grant — start, cliff (nothing vests before it; on the cliff date the accumulated months vest at once, e.g. 25% at month 12 of a 48-month schedule), then equal monthly tranches to fully vested — with today marked on the line, next tranche date and amount called out, and a table of every vest date with shares vesting, cumulative shares and cumulative percentage. Grant cards name the type (ISO/NSO/RSU/RSA), grant date, strike and current FMV, and refresher or promotion grants are separate cards with their own schedules, never merged. A what-if slider shows value at today's price, 2x and 5x, clearly hypothetical. Time-sensitive windows get countdown banners: the 30-day 83(b) election clock for restricted stock, option expiry, and the post-leaving exercise window — with what happens on leaving stated plainly (unvested forfeited; vested exercisable until a date). Accepting a new grant happens here after reading terms and schedule. Every figure carries 'not tax advice — talk to a CPA' where tax is implied, numbers are tabular, status is word plus colour, calm trustworthy fintech aesthetic, one accent colour.",
+ "prompt_zh": "用大白话回答的员工股权门户——授予文件可不说人话。每人只看自己的授予；顶部三数讲清：今天值多少（按最新股价、标注纸面价值非现金并带股价日期）、已真正属于自己的多少（已归属股数与价值）、拿走要花多少（按行权价的行权成本）；下方每笔授予一条可视归属时间线——开始、悬崖（悬崖前一股不归、悬崖日累计月份一次归属，如 48 个月计划第 12 个月归 25%）、之后等额月度分期到全归属——今天标在线上，下期归属日期与股数点名，附每期日期/归属股数/累计股数/累计百分比表；授予卡点名类型（ISO/NSO/RSU/RSA）、授予日、行权价与当前公允价，刷新/晋升授予各自独立成卡带自己的计划、绝不合并；假设滑杆看现价/2 倍/5 倍价值并明说假设；时效窗口用倒计时横幅——限制性股票 83(b) 的 30 天时钟、期权到期、离职后行权窗口，离职后果大白话写明（未归属作废、已归属可于某日前行权）；新授予在此读完条款与计划后接受；凡涉税处带「非税务建议、请咨询 CPA」，数字等宽、状态文字配颜色，平静可信金融风、单一强调色。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-30T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：OpenCaptable 员工页（今天值多少/已属于你/行权成本三数、悬崖时间线、现价/2x/5x 假设滑杆、纸面价值声明）与 Anima HR 股权文档（悬崖前不归、悬崖日累计一次归属、下期与全归属日期）及 AxisSynapse Equity 文档（授予类型、83(b) 30 天时钟、刷新授予独立成卡、非税务建议），2026-12-30 搜索核对要点后原创改写；https://opencaptable.dev/features ；https://animahr.io/docs/admin/modules/equity-grants/ ；https://docs.axissynapse.com/hcm/equity"
+}
+```
+
+## 2026-12-31 · 公开渠道收集（冲浪潮汐/有声书/博物馆分时/烘焙换算）
+
+- 状态：2026-12-31 搜索核对各来源要点后按统一格式原创改写，标注「同类收集，非原作摘录」；与正式库及待验证区去重，四主题库内均无同类条目。
+- 说明：本批 4 条均为待验证候选，未进 prompts.json 正式库；验证通过后转入并补 verified 与 previews 效果图。
+
+### 本批新增待验证条目（4 条）
+
+#### 潮汐冲浪预报：可拖动浪高时钟+潮汐曲线+最佳时段评分 (`mobile-tide-surf-forecast`)
+
+```json
+{
+ "id": "mobile-tide-surf-forecast",
+ "title": "潮汐冲浪预报：可拖动浪高时钟+潮汐曲线+最佳时段评分",
+ "category": "移动端App",
+ "styles": [
+  "冲浪预报",
+  "潮汐曲线",
+  "时段评分"
+ ],
+ "scenario": "冲浪/赶海前想一眼判断几点去、浪多大、风与潮是否配合时",
+ "prompt": "Design a mobile surf and tide forecast screen built around one scrub-able 24-hour swell clock: the saved spot leads with surf height now in large numerals and a poor/fair/good rating; 24 hourly swell bars coloured by quality with wind arrows (speed and direction, offshore called out) and a tide curve underneath showing high/low times and heights, the spot's best tide band shaded and night dimmed; scrubbing any hour updates swell height, period, direction, wind and tide readouts together so they never disagree. Below, a seven-day strip of three-hour blocks (tap a day to open its clock), a swell compass showing primary and secondary swell trains against the spot's swell window, and an alert builder (minimum surf, acceptable winds, tide range) that re-marks which hours this week would ring. State units (m/ft, km/h) and the spot's local time explicitly, label the forecast model and its update time, and never present a rating without the numbers behind it. Light-first for reading in sun, one accent colour, tabular numerals.",
+ "prompt_zh": "潮汐冲浪预报：浪点以当前浪高大数字+差/可/好评级领衔，24 小时浪高柱按质量着色、风箭头标离岸风、下方潮汐曲线标高低潮时刻高度并阴影最佳潮位带与夜间；拖动任一小时浪高/周期/方向/风/潮读数同步更新；下方七日三小时块、涌浪罗盘（主/次涌浪对浪点窗口）、提醒设置回标本周会响的时段；单位、浪点本地时间、预报模型与更新时间明说，评级必带背后数字。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-31T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：Groundswell 冲浪预报 UI kit（可拖动浪高时钟、潮汐曲线最佳潮位带、涌浪罗盘、提醒回标）与 Surfcast（主/次/三级涌浪、3 小时时段、潮汐曲线、单位选择），2026-12-31 搜索核对要点后原创改写；https://motionmart.store/p/groundswell ；https://apps.apple.com/us/app/surfcast-swell-wind-tide/id6760907145"
+}
+```
+
+#### 有声书播放器：整书进度+章节列表+命名书签+睡眠定时渐弱 (`content-audiobook-player`)
+
+```json
+{
+ "id": "content-audiobook-player",
+ "title": "有声书播放器：整书进度+章节列表+命名书签+睡眠定时渐弱",
+ "category": "内容社交",
+ "styles": [
+  "有声书",
+  "章节导航",
+  "睡眠定时"
+ ],
+ "scenario": "听长篇有声书，跨天续听、跳章节、睡前定时且不丢位置时",
+ "prompt": "Design an audiobook player that treats a book like a book, not an album: a large cover, title, author and narrator; two progress levels — whole-book progress with time remaining at the actual playback speed (tap to toggle total length) and current-chapter progress — with chapter tick marks on the book bar; a chapter list highlighting and auto-scrolling to the current chapter, each row showing its length and finished state; transport with separately configurable skip-back/skip-forward intervals (15/30/45/60s) shown on the buttons, speed control 0.5x-3x remembered per book, and an undo action after any scrub or chapter/bookmark jump. Named bookmarks with an optional note, listed in a sheet with jump-to and delete, marked on the progress bar. Sleep timer by minutes or end of chapter, fading volume over the last 15 seconds instead of cutting mid-word, with shake-to-extend. Smart rewind on resume proportional to pause length (capped), position auto-saved continuously, and a mini-player that persists across screens. Warm, calm, one accent colour, large thumb-zone controls.",
+ "prompt_zh": "把书当书听的有声书播放器：大封面+作者/朗读者；双层进度——整书进度按实际倍速算剩余时间（点按切总时长）、章节刻度标在整书条上，当前章进度单列；章节列表高亮并自动滚到当前章、每行带时长与听完态；快退/快进间隔分别可设（15/30/45/60 秒）且标在按钮上，0.5–3 倍速逐书记忆，拖动或跳章/跳书签后可撤销；命名书签带备注、在进度条打点、清单可跳可删；睡眠定时按分钟或章末、最后 15 秒渐弱不切词、摇一摇延长；恢复播放按暂停时长智能回退，位置持续自动保存，迷你播放器跨屏常驻。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-31T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：Saga 有声书播放器（整书/章节双进度、按倍速剩余时间、命名书签、睡眠定时渐弱、智能回退、撤销跳转）与 Volume（逐章进度、撤销上次快进、倍速预设），2026-12-31 搜索核对要点后原创改写；https://github.com/gaut3/saga ；https://apps.apple.com/au/app/volume/id6782785495"
+}
+```
+
+#### 博物馆分时预约：日期日历+时段余量+票种步进+容量防超卖 (`ecom-museum-timed-entry`)
+
+```json
+{
+ "id": "ecom-museum-timed-entry",
+ "title": "博物馆分时预约：日期日历+时段余量+票种步进+容量防超卖",
+ "category": "电商零售",
+ "styles": [
+  "分时预约",
+  "容量控制",
+  "票务"
+ ],
+ "scenario": "博物馆/展览要分时段限流售票，游客选日期时段票种且不能超卖时",
+ "prompt": "Design a museum timed-entry booking page in three numbered steps beside a sticky order summary: step one, a mini month calendar disabling past days and closed weekdays (e.g. Mondays) with keyboard focus and month paging; step two, entry time slots for the chosen date, each showing places remaining with low-availability and sold-out states — sold-out slots offer a waitlist instead of a dead end; step three, ticket types (adult, senior, student, child, free child, member) with circular quantity steppers, eligibility badges and per-ticket prices, free tickets still consuming slot capacity. The summary rewrites date, time and guest count live, lists each ticket line, a per-paid-ticket service fee and the total; validation caps tickets per order, never sells beyond the slot's remaining capacity, holds places during checkout and re-counts before payment, and enables checkout only when date, time and at least one ticket are chosen. State the arrival window and late-arrival rule plainly ('enter between 10:00 and 10:30, stay as long as you like'), member free-slot rules, and that the ticket carries a QR code checked against its window at the gate. Quiet gallery aesthetic, serif display plus clean sans, one accent colour, AA contrast, reflows to 360px.",
+ "prompt_zh": "博物馆分时预约三步页+吸顶订单摘要：第一步小月历禁用过去日期与闭馆日（如周一）、支持键盘与翻月；第二步所选日期的入场时段各显余量、低余量与售罄态，售罄给候补而非死路；第三步票种（成人/老人/学生/儿童/免票儿童/会员）圆形数量步进+资格徽章+单价，免票也占时段容量；摘要实时改写日期/时段/人数、逐行票款、按付费票收的服务费与总价；校验限单笔张数、绝不超卖时段余量、结账期间锁位且付款前复数，日期时段票齐了才可结账；到场窗口与迟到规则大白话写明（10:00–10:30 入场、停留不限），会员免票预约规则与票面二维码按窗口核验一并说明；安静画廊风、衬线标题配无衬线正文、单一强调色、AA 对比、360px 可用。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-31T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：VenueOra 分时票务指南（时段容量、售罄关售、闸机核窗口与宽限）与 stealthis.dev 博物馆订票页（三步流程、时段余量、票种步进、防超卖校验）及 Ticket Falcon（结账锁位、售罄候补、到场窗口），2026-12-31 搜索核对要点后原创改写；https://venueora.io/guides/timed-entry-ticketing-capacity-and-time-slots ；https://stealthis.dev/r/museum-ticket-booking/ ；https://www.ticketfalcon.com/timed-entry-ticketing/"
+}
+```
+
+#### 烘焙配方换算：份量/烤盘面积缩放+烘焙百分比+克重分数双显 (`tool-baking-recipe-scaler`)
+
+```json
+{
+ "id": "tool-baking-recipe-scaler",
+ "title": "烘焙配方换算：份量/烤盘面积缩放+烘焙百分比+克重分数双显",
+ "category": "效率工具",
+ "styles": [
+  "配方缩放",
+  "烘焙百分比",
+  "烤盘换算"
+ ],
+ "scenario": "把配方改份量或换烤盘尺寸，要每样原料克重与水合率都不算错时",
+ "prompt": "Design a baking recipe scaler with two modes sharing one ingredient table: (A) serving multiplier — original to target servings with the exact scale factor shown (e.g. 4 to 6 = 1.50x); (B) pan-area converter — original pan to your pan (round, square, rectangular, loaf; inches or cm) computing true surface area (round pi r squared vs length x width) so batter depth stays identical, with the area ratio stated (8-inch round 50.3 sq in to 9x13 117.0 sq in = 2.33x). Each ingredient row shows base amount, scaled kitchen fraction (1/4, 1/3, 1/2, 2/3, 3/4) and exact metric grams/mL side by side, converted with ingredient-specific density so a cup of flour and a cup of sugar differ; a baker's-percentage column sets flour to 100% and expresses everything relative to it, with hydration (liquid/flour) called out and invariant under scaling. Handle eggs honestly: scaled egg count rounded to whole eggs with the back-calculated factor offered for re-scaling. Warn beyond 2x to check leavening, spices and bake time rather than trusting the original timer, note fill no more than two-thirds, and show a bake-time cue (+5-10 min for a larger batch, test the centre). Fixed arithmetic, no AI guessing; everything stays in the browser. Warm kitchen-counter aesthetic, tabular numerals, one accent colour.",
+ "prompt_zh": "双模式烘焙配方换算共用一张原料表：(A) 份量倍率——原份量到目标份量并明示精确倍率（如 4→6 为 1.50 倍）；(B) 烤盘面积换算——原盘到自有盘（圆/方/长方/吐司模，英寸或厘米）按真实面积算（圆 πr² 对长×宽）保持面糊深度一致并写明面积比（8 寸圆 50.3 平方英寸到 9×13 的 117.0 为 2.33 倍）；每行原料并排显示原量、缩放后厨房分数（1/4、1/3、1/2、2/3、3/4）与精确克/毫升，按原料密度换算（一杯面粉与一杯糖不同重）；烘焙百分比列以面粉为 100%、其余相对面粉，水合率（液体/面粉）点名且缩放不变；鸡蛋如实处理——缩放后取整并给出反算倍率供再缩放；超 2 倍提醒核对膨松剂/香料/烘烤时间别信原计时、装模不超三分之二、给烘烤时间提示（大批量 +5–10 分钟、测中心）；固定算术不靠 AI 猜、数据只留浏览器；温暖厨房台面风、等宽数字、单一强调色。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-31T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：Paran 配方份量与烤盘换算（分数+克重双显、水合率、面积公式、烘烤时间提示）与 ScheckEats 配方计算器（烘焙百分比、按盘/按蛋缩放、密度换算）及 MFXGJ 烤盘换算（整蛋取整与反算倍率、装模三分之二），2026-12-31 搜索核对要点后原创改写；https://paran.app/guides/recipe-serving-pan-size-converter/ ；https://scheckeats.com/recipe-calculator/ ；https://mfxgj.com/baking-recipe-scaler/"
+}
+```
+

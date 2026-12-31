@@ -688,3 +688,39 @@ Create a mobile-first analytics dashboard with shadcn/ui. On mobile: a bottom ta
 ```
 
 **中文说明**：移动优先数据分析仪表盘：手机端 56px 底部导航、44px 最小触点、指标卡全宽堆叠、图表卡横向滚动吸附；md 以上切 12 列网格加可折叠侧栏，单靛蓝强调色，图表坐标轴 12px 标签、全文 4.5:1 对比度。
+
+## 地图导航：全屏地图+路线卡片+ETA+可拖拽行程单 (`mobile-map-navigation`)
+
+![生成验证效果图](../previews/mobile-map-navigation.png)
+
+生成验证：✅ 2026-12-31 通过 — 全屏地图主路线蓝粗线+备选灰线、起终点互换搜索栏、300m 右转机动卡含车道指引与下一步、ETA 09:42/18min/6.4km、可拖拽分步行程单提示、回中与图层浮钮齐全；瑕疵转向箭头字形缺失呈方框。
+
+- 风格：地图导航、路线规划、底部抽屉
+- 场景：做出行类 App 的进行中导航页，全屏地图上要路线、ETA 与分步指引时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a mobile turn-by-turn map navigation screen: a full-screen base map with the active route drawn as a thick accent line and the alternative route in grey; a top search bar with origin and destination fields and a swap button; a routing card showing the current maneuver (direction arrow icon, distance, street name) plus lane guidance and the next step; an ETA card with arrival time, minutes remaining and remaining distance; a draggable bottom sheet listing step-by-step directions that expands on drag; recenter and traffic-layer buttons floating on the right. Keep the map uncluttered: no more than one accent color, large touch targets, high-contrast text over the map.
+```
+
+**中文说明**：地图导航页：全屏地图上主路线粗强调色、备选路线灰色，顶部起终点可互换搜索栏，路线卡片含当前转向/车道指引/下一步，ETA 卡片给到达时间与剩余里程，底部可拖拽行程单展开看分步指引。
+
+## 酒店预订详情：全幅图库+房型选择+价格明细+预订 CTA (`mobile-hotel-booking`)
+
+![生成验证效果图](../previews/mobile-hotel-booking.png)
+
+生成验证：✅ 2026-12-31 通过 — 全幅图库带 24 photos 角标、五星评分与评论数、设施 chips、日期范围与人数步进、两档房型床型/人数/每晚价/余房、价格明细小计税费服务费总价、免费取消与 Book now 齐全。
+
+- 风格：酒店预订、房型选择、价格明细
+- 场景：做酒店/民宿预订 App 的房源详情与下单页时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a mobile hotel booking detail screen: a full-bleed photo gallery with a photo-count pill and swipe dots; hotel name, star rating and review count; amenity chips (WiFi, Pool, Breakfast, Parking); a date-range picker and guest stepper; room-type cards showing bed type, max guests, nightly price and how many rooms are left; a sticky bottom bar with the total price and a 'Book now' button; tapping it opens a checkout sheet with a price breakdown — subtotal, taxes, service fee, total — plus free-cancellation terms and a confirm button. Clean travel-app look, warm neutral palette, one accent color for price and CTA.
+```
+
+**中文说明**：酒店预订详情页：全幅图库带照片数角标，星级评分+设施 chips，日期范围与人数步进器，房型卡给床型/可住人数/每晚价/余房数，底部吸底总价+预订按钮，点开结算抽屉列小计/税费/服务费/总价与免费取消条款。

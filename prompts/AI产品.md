@@ -97,3 +97,21 @@ Design an AI prompt playground / prompt testing workbench: a left panel with a M
 ```
 
 **中文说明**：AI 提示词工作台：左侧编辑器里 {{变量}} 高亮并自动生成填写框，可选最多 4 个模型并排流式跑同一输入、各带 token 与耗时，测试集模式批量打分出通过率表，侧栏留版本历史可保存优胜版。
+
+## AI 角色聊天：角色卡片墙+聊天中换人设+逐角色会话记录 (`ai-character-chat`)
+
+![生成验证效果图](../previews/ai-character-chat.png)
+
+生成验证：✅ 2026-12-31 通过 — 角色卡片墙三人设（头像/简介/标签/开场白）、聊天中换人设不断线、AI 回复带 Inspired by Mira 标注、用户气泡右置、快捷回复 chips 齐全；瑕疵切换图标字形缺失。
+
+- 风格：角色聊天、人设切换、对话
+- 场景：做 AI 角色/人设聊天 App，首页选角色、聊天中可换人设且历史不断线时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design an AI character chat app: a home screen with a 'Choose a Persona' grid of character cards — each with an avatar, name, one-line bio, personality tags and a greeting that hooks; tapping a card opens a WhatsApp-style chat (user bubbles on the right, AI on the left) where the AI always replies in that persona's voice; a persona switcher in the header lets the user change persona mid-conversation without losing history; every AI message carries a small 'Inspired by [Persona]' transparency label. Warm, minimal design, one accent color, generous message spacing, quick-reply chips under the first greeting.
+```
+
+**中文说明**：AI 角色聊天：首页角色卡片墙（头像/一句话简介/人设标签/开场白），点进 WhatsApp 式聊天、AI 始终用该人设口吻回复，顶栏可中途换人设不断线，每条 AI 回复带「Inspired by 人设」小标注。

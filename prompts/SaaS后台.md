@@ -561,3 +561,21 @@ Act as a product designer for a B2B dashboard. Entity: [Invoice / Task / Campaig
 ```
 
 **中文说明**：仪表盘信息架构简报：先定核心实体与用户任务，只出 1 个主列表、最多 4 张 KPI 卡（各带定义与空态文案）、3 个筛选器、1 个空态 CTA，禁世界地图、假实时图与聊天挂件，输出可直接贴进 v0 的要点架构。
+
+## 设计交付标注页：红线标注+状态矩阵+切图导出 (`saas-design-handoff`)
+
+![生成验证效果图](../previews/saas-design-handoff.png)
+
+生成验证：✅ 2026-12-31 通过 — 中央标注稿红线可开关、右侧 Token 色值/字阶/间距、七态状态矩阵、断点规则、1x/2x/3x 切图与验收清单齐全；瑕疵勾选框字形部分缺失。
+
+- 风格：设计交付、标注规范、开发对接
+- 场景：设计稿要交给开发实现，需要一页说清标注、状态与切图时
+- 适用工具：v0、Lovable、Cursor
+
+**EN prompt（复制用）**
+
+```
+Design a design-handoff / developer spec page for one screen: a large annotated mockup in the center with redline measurements (spacing, sizes, radii) that can be toggled on and off; a right panel listing the design tokens used on this screen (colors with hex codes, type scale, spacing units); a state matrix table covering default, hover, focus, disabled, loading, error and empty states for every interactive element; responsive rules per breakpoint; and an assets panel with exportable icons and images at 1x/2x/3x, each with format and file size. End with an acceptance checklist a reviewer can tick. Clean documentation aesthetic, monospace for values, subtle dividers, one accent color.
+```
+
+**中文说明**：设计交付标注页：中央大图标注稿、红线尺寸可开关，右侧列本屏用到的设计 Token（色值/字阶/间距单位），状态矩阵覆盖默认/悬停/聚焦/禁用/加载/报错/空态，断点响应式规则+1x/2x/3x 切图包，末尾附验收清单。

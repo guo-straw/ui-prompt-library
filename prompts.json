@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-31",
+ "updated": "2027-01-02",
  "categories": [
   "AI产品",
   "SaaS后台",
@@ -5841,6 +5841,122 @@
     "method": "按提示词程序渲染效果图并目检（无来源视频，旧法生成验证）",
     "result": "pass",
     "note": "中央标注稿红线可开关、右侧 Token 色值/字阶/间距、七态状态矩阵、断点规则、1x/2x/3x 切图与验收清单齐全；瑕疵勾选框字形部分缺失。"
+   }
+  },
+  {
+   "id": "ml-grid-stagger",
+   "title": "Motion Library：格狀擴散 Grid Stagger",
+   "category": "细节优化",
+   "styles": [
+    "格狀擴散",
+    "动效",
+    "背景氛圍"
+   ],
+   "scenario": "页面标题/背景想用同一字符排成格子、从中心向外一波波缩放旋转成波纹时",
+   "prompt": "同一個字排成 10×5 的格子，從中心向外一波波縮小旋轉變淡，再從邊緣往內放大轉回，形成波紋。（GSAP：stagger { grid:[5,10], from:\"center\" / \"edges\", amount:1 }）",
+   "prompt_zh": "格狀擴散：同一字符排成 10×5 格子，从中心向外一波波缩小旋转变淡、再从边缘往内放大转回成波纹。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-12-03T08:05:00+08:00",
+   "source": "Motion Library No.082 格狀擴散 Grid Stagger（https://kittenjam-motion-library.vercel.app/fx/82/，2026-12-03 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-grid-stagger.png",
+   "preview_gif": "previews/ml-grid-stagger.gif",
+   "preview_type": "motion",
+   "verified": {
+    "date": "2027-01-02",
+    "method": "无来源视频，按旧法按提示词程序渲染效果图与动效 GIF 并目检、帧差核对",
+    "result": "pass",
+    "note": "格状扩散：同一字「波」排成 10×5 格子，从中心向外一波波缩小旋转变淡、再从边缘往内放大转回成波纹，GIF 32 帧帧差核对为真实动效。"
+   }
+  },
+  {
+   "id": "ml-outline-text",
+   "title": "Motion Library：空心字 Outline Text",
+   "category": "细节优化",
+   "styles": [
+    "空心字",
+    "动效",
+    "背景氛圍"
+   ],
+   "scenario": "页面背景/标题想铺满空心描边大字、逐行填色再退回空心，做出质感 MV 感时",
+   "prompt": "畫面鋪滿多行重複的空心描邊文字，每行往不同方向緩慢橫移，並由上到下一行一行填滿顏色再退回空心。約 3.2 秒一輪，質感 MV。",
+   "prompt_zh": "空心字：画面铺满多行重复空心描边字，每行往不同方向缓慢横移，由上到下逐行填满颜色再退回空心，约 3.2 秒一轮。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-12-03T08:05:00+08:00",
+   "source": "Motion Library No.069 空心字 Outline Text（https://kittenjam-motion-library.vercel.app/fx/69/，2026-12-03 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；页面注明参考来源 @ai_tjb「文字動態效果」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-outline-text.png",
+   "preview_gif": "previews/ml-outline-text.gif",
+   "preview_type": "motion",
+   "verified": {
+    "date": "2027-01-02",
+    "method": "无来源视频，按旧法按提示词程序渲染效果图与动效 GIF 并目检、帧差核对",
+    "result": "pass",
+    "note": "空心字：多行重复空心描边字铺满画面、每行反向缓慢横移，由上到下逐行填满天蓝再退回空心，GIF 32 帧帧差核对为真实动效；首版文字重叠已修正重渲。"
+   }
+  },
+  {
+   "id": "ml-text-corridor",
+   "title": "Motion Library：文字走廊 Text Corridor",
+   "category": "细节优化",
+   "styles": [
+    "文字走廊",
+    "动效",
+    "3D透视"
+   ],
+   "scenario": "想做沉浸式标题/Hero 背景，文字铺满走廊四壁、持续向前流动时",
+   "prompt": "3D 透視的走廊，地板、天花板、左右牆面全部鋪滿重複文字，文字往觀者方向持續流動，中心消失點處有暗色漸層。約 6 秒一輪，沉浸往前感。",
+   "prompt_zh": "文字走廊：3D 透视走廊地板/天花板/左右墙全铺重复文字，文字向观者持续流动，中心消失点暗色渐层，约 6 秒一轮。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-12-03T08:05:00+08:00",
+   "source": "Motion Library No.056 文字走廊 Text Corridor（https://kittenjam-motion-library.vercel.app/fx/56/，2026-12-03 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；页面注明参考来源 @ai_tjb「文字動態效果」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-text-corridor.png",
+   "preview_gif": "previews/ml-text-corridor.gif",
+   "preview_type": "motion",
+   "verified": {
+    "date": "2027-01-02",
+    "method": "无来源视频，按旧法按提示词程序渲染效果图与动效 GIF 并目检、帧差核对",
+    "result": "pass",
+    "note": "文字走廊：3D 透视走廊四壁铺满重复文字、向观者持续流动放大，中心消失点暗色渐层，GIF 32 帧帧差核对为真实动效；瑕疵四壁以同心框层近似透视、非真 3D 贴图。"
+   }
+  },
+  {
+   "id": "ml-tape-cross",
+   "title": "Motion Library：封鎖膠帶 Tape Cross",
+   "category": "细节优化",
+   "styles": [
+    "封鎖膠帶",
+    "动效",
+    "警告"
+   ],
+   "scenario": "页面需要警告/封锁感的强调背景或分隔带时",
+   "prompt": "兩條上下有粗邊的警示膠帶交叉成 X 形，膠帶上的重複文字往相反方向滑動，帶陰影。約 6–8 秒一輪，警告封鎖感。",
+   "prompt_zh": "封鎖膠帶：两条粗边警示胶带交叉成 X 形，胶带上重复文字往相反方向滑动带阴影，约 6–8 秒一轮。",
+   "tools": [
+    "v0",
+    "Lovable",
+    "Cursor"
+   ],
+   "added_at": "2026-12-03T08:05:00+08:00",
+   "source": "Motion Library No.054 封鎖膠帶 Tape Cross（https://kittenjam-motion-library.vercel.app/fx/54/，2026-12-03 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；页面注明参考来源 @ai_tjb「文字動態效果」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）",
+   "preview_img": "previews/ml-tape-cross.png",
+   "preview_gif": "previews/ml-tape-cross.gif",
+   "preview_type": "motion",
+   "verified": {
+    "date": "2027-01-02",
+    "method": "无来源视频，按旧法按提示词程序渲染效果图与动效 GIF 并目检、帧差核对",
+    "result": "pass",
+    "note": "封锁胶带：两条粗边黄黑警示胶带交叉成 X 形，胶带上重复文字往相反方向滑动带阴影，GIF 32 帧帧差核对为真实动效。"
    }
   }
  ]

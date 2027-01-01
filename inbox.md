@@ -806,105 +806,9 @@
 
 ### 本批新增待验证条目（5 条）
 
-#### Motion Library：格狀擴散 Grid Stagger (`ml-grid-stagger`)
 
-```json
-{
- "id": "ml-grid-stagger",
- "title": "Motion Library：格狀擴散 Grid Stagger",
- "category": "细节优化",
- "styles": [
-  "格狀擴散",
-  "动效",
-  "背景氛圍"
- ],
- "scenario": "页面标题/背景想用同一字符排成格子、从中心向外一波波缩放旋转成波纹时",
- "prompt": "同一個字排成 10×5 的格子，從中心向外一波波縮小旋轉變淡，再從邊緣往內放大轉回，形成波紋。（GSAP：stagger { grid:[5,10], from:\"center\" / \"edges\", amount:1 }）",
- "prompt_zh": "格狀擴散：同一字符排成 10×5 格子，从中心向外一波波缩小旋转变淡、再从边缘往内放大转回成波纹。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-12-03T08:05:00+08:00",
- "source": "Motion Library No.082 格狀擴散 Grid Stagger（https://kittenjam-motion-library.vercel.app/fx/82/，2026-12-03 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
 
-#### Motion Library：空心字 Outline Text (`ml-outline-text`)
 
-```json
-{
- "id": "ml-outline-text",
- "title": "Motion Library：空心字 Outline Text",
- "category": "细节优化",
- "styles": [
-  "空心字",
-  "动效",
-  "背景氛圍"
- ],
- "scenario": "页面背景/标题想铺满空心描边大字、逐行填色再退回空心，做出质感 MV 感时",
- "prompt": "畫面鋪滿多行重複的空心描邊文字，每行往不同方向緩慢橫移，並由上到下一行一行填滿顏色再退回空心。約 3.2 秒一輪，質感 MV。",
- "prompt_zh": "空心字：画面铺满多行重复空心描边字，每行往不同方向缓慢横移，由上到下逐行填满颜色再退回空心，约 3.2 秒一轮。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-12-03T08:05:00+08:00",
- "source": "Motion Library No.069 空心字 Outline Text（https://kittenjam-motion-library.vercel.app/fx/69/，2026-12-03 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；页面注明参考来源 @ai_tjb「文字動態效果」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
-
-#### Motion Library：文字走廊 Text Corridor (`ml-text-corridor`)
-
-```json
-{
- "id": "ml-text-corridor",
- "title": "Motion Library：文字走廊 Text Corridor",
- "category": "细节优化",
- "styles": [
-  "文字走廊",
-  "动效",
-  "3D透视"
- ],
- "scenario": "想做沉浸式标题/Hero 背景，文字铺满走廊四壁、持续向前流动时",
- "prompt": "3D 透視的走廊，地板、天花板、左右牆面全部鋪滿重複文字，文字往觀者方向持續流動，中心消失點處有暗色漸層。約 6 秒一輪，沉浸往前感。",
- "prompt_zh": "文字走廊：3D 透视走廊地板/天花板/左右墙全铺重复文字，文字向观者持续流动，中心消失点暗色渐层，约 6 秒一轮。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-12-03T08:05:00+08:00",
- "source": "Motion Library No.056 文字走廊 Text Corridor（https://kittenjam-motion-library.vercel.app/fx/56/，2026-12-03 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；页面注明参考来源 @ai_tjb「文字動態效果」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
-
-#### Motion Library：封鎖膠帶 Tape Cross (`ml-tape-cross`)
-
-```json
-{
- "id": "ml-tape-cross",
- "title": "Motion Library：封鎖膠帶 Tape Cross",
- "category": "细节优化",
- "styles": [
-  "封鎖膠帶",
-  "动效",
-  "警告"
- ],
- "scenario": "页面需要警告/封锁感的强调背景或分隔带时",
- "prompt": "兩條上下有粗邊的警示膠帶交叉成 X 形，膠帶上的重複文字往相反方向滑動，帶陰影。約 6–8 秒一輪，警告封鎖感。",
- "prompt_zh": "封鎖膠帶：两条粗边警示胶带交叉成 X 形，胶带上重复文字往相反方向滑动带阴影，约 6–8 秒一轮。",
- "tools": [
-  "v0",
-  "Lovable",
-  "Cursor"
- ],
- "added_at": "2026-12-03T08:05:00+08:00",
- "source": "Motion Library No.054 封鎖膠帶 Tape Cross（https://kittenjam-motion-library.vercel.app/fx/54/，2026-12-03 打开详情页点「複製 AI 提示詞」取原文；原文为繁体中文，照录；页面注明参考来源 @ai_tjb「文字動態效果」（Threads），名称与描述来自原作者整理；站上注明复制时会自动附加「依照網站既有主題色搭配」说明；该站无源码与授权说明，只当收集来源与参考）"
-}
-```
 
 #### Motion Library：直書三層 Parallax Columns (`ml-parallax-columns`)
 
@@ -7467,3 +7371,341 @@
 }
 ```
 
+## 2026-12-31 · 公开渠道收集（Cron 构建器/图片热点/信用分模拟/乐观回滚）
+
+- 状态：2026-12-31 搜索核对各来源要点后按统一格式原创改写，标注「同类收集，非原作摘录」；与正式库及待验证区去重，四主题库内均无同类条目。
+- 说明：本批 4 条均为待验证候选，未进 prompts.json 正式库；验证通过后转入并补 verified 与 previews 效果图。
+
+### 本批新增待验证条目（4 条）
+
+#### Cron 表达式构建器：五段命名高亮+人话解读+下五次运行+夏令时提醒 (`tool-cron-expression-builder`)
+
+```json
+{
+ "id": "tool-cron-expression-builder",
+ "title": "Cron 表达式构建器：五段命名高亮+人话解读+下五次运行+夏令时提醒",
+ "category": "效率工具",
+ "styles": [
+  "Cron 表达式",
+  "开发者工具",
+  "自然语言解读"
+ ],
+ "scenario": "写定时任务表达式怕读错，需要边写边确认它到底何时触发时",
+ "prompt": "Design a cron expression builder/explainer as a single self-explaining field: the five parts (minute, hour, day of month, month, weekday) sit in one monospace input with each part's name labelled underneath, and the part under the caret lights up with a gliding hairline underline. Directly below, a plain-language sentence updates on every keystroke ('At 09:00, Monday to Friday'), generated from the parsed value sets rather than canned templates so ranges, lists and steps (*/15, 1-5, 1,3,5) all read correctly. Under that, list the next five actual run times computed by minute-stepping from now, each with date, time in the schedule's own time zone (with a zone picker, defaulting to local and warning that servers usually run UTC) and a relative 'in 3h 20m'. Preset chips (every 5 minutes, hourly, daily 09:00, weekdays, monthly) write all five fields at once and re-highlight whichever preset the current expression matches. Validation is per-field and names the culprit ('The hour goes from 0 to 23, not 24'), turning only that part red while the last good sentence and run list stay visible, dimmed, so nothing jumps. Handle the two classic traps explicitly: when both day-of-month and weekday are restricted, state that standard cron fires on either (OR, not AND); and flag any upcoming run that a daylight-saving change would skip or repeat in the chosen zone. An expression that can never fire (30 February) terminates with a clear 'never runs' message instead of spinning. Copy button with a confirmation state; everything runs in the browser. Quiet developer-tool aesthetic, tabular numerals, one accent colour, AA contrast.",
+ "prompt_zh": "Cron 表达式构建/解读合一：五段（分/时/日/月/周）在一个等宽输入框里、每段下方标名字、光标所在段以滑动细线高亮；正下方人话句随每次击键更新（「09:00，周一至周五」），由解析出的值集生成而非套模板，范围/列表/步进（*/15、1-5、1,3,5）都读得对；再下列出按分钟步进实算的下五次运行时间，带日期、所选时区时间（时区选择器，默认本地并提醒服务器多为 UTC）与「3 小时 20 分后」相对时间；预设 chips（每 5 分钟/每小时/每天 09:00/工作日/每月）一键写五段且当前表达式命中哪个预设哪个高亮；校验逐段点名（「小时是 0–23，不是 24」），只把出错段标红、上一版正确解读与运行列表变淡保留不跳动；两个经典坑明说——日与周同时受限时标准 cron 是「或」不是「与」，所选时区夏令时跳过/重复的运行要标记；永不触发的表达式（2 月 30 日）明确报「永不运行」不空转；复制按钮带确认态、全在浏览器跑；安静开发者工具风、等宽数字、单一强调色、AA 对比。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-31T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：Hairline UI Cron 输入（五段命名高亮、人话句、下五次运行、逐段报错、夏令时标记）与 webdevpuneet Cron 构建器（值集展开、日/周 OR 规则、永不触发上限、预设回高亮）及 tinymind（五组件、分钟步进算下次运行），2026-12-31 搜索核对要点后原创改写；https://hairlineui.com/ui/cron-input ；https://webdevpuneet.com/ui-snippets/cron-expression-builder/ ；https://tinymind.eu/blog/cron-builder.html"
+}
+```
+
+#### Shop the Look 图片热点：编号圆点+边缘翻转商品卡+同图商品清单 (`ecom-shop-the-look-hotspots`)
+
+```json
+{
+ "id": "ecom-shop-the-look-hotspots",
+ "title": "Shop the Look 图片热点：编号圆点+边缘翻转商品卡+同图商品清单",
+ "category": "电商零售",
+ "styles": [
+  "图片热点",
+  "Lookbook",
+  "可购物图片"
+ ],
+ "scenario": "一张穿搭/家居场景图里的单品要能直接点开买，而不是让用户自己去搜时",
+ "prompt": "Design a 'shop the look' section: a large editorial photo (portrait 4:5 on desktop, full-width on mobile) with four to five numbered hotspot dots placed by percentage coordinates so each stays glued to its garment or object at any size. Dots are small frosted discs that grow into numbered discs on hover/focus and always show their number on touch screens; a gentle pulse ring stops entirely under prefers-reduced-motion. Tapping, clicking or hovering a dot opens a compact product card (thumbnail, name, colour pictured, price, size selector when needed, Add to bag) that flips to open leftwards for dots on the right side of the photo and upwards near the bottom edge so it never runs off the image; Escape or an outside tap closes it and returns focus to the dot, and the card stays open while the pointer moves onto it. Beside or below the photo, list every product again as ordinary numbered rows (name, price, link) synced both ways: hovering a row highlights its dot, tapping a dot scrolls only the list — never the page — to its row. Add an 'Add all N items' button with the combined total that announces its result in a status message, and if an item needs a size first, say so in text instead of failing silently. Accessibility is structural, not decorative: each dot is a real button at least 24px with a product name label ('Show product: Linen overshirt') and aria-expanded, a visible focus outline, at least 3:1 contrast against busy photos via a white ring plus dark border, dots ordered top-to-bottom for keyboard travel, and the photo's alt text describes the scene in one sentence without repeating product names and prices. Only tag items in stock. Editorial fashion aesthetic, serif display plus clean sans, one accent colour.",
+ "prompt_zh": "Shop the Look 区块：大图（桌面竖版 4:5、移动端全宽）上 4–5 个编号热点圆点按百分比坐标定位、任意尺寸都贴住对应单品；圆点平时小而磨砂、悬停/聚焦长大成编号盘、触屏常显编号，脉冲环在 reduced-motion 下完全停止；点按/点击/悬停圆点弹出紧凑商品卡（缩略图、名称、图中颜色、价格、需要时选尺码、加入购物袋），靠右的点向左开、靠底的点向上开永不出图，Esc 或点外部关闭并把焦点还给圆点，指针移上卡片不消失；图旁/图下再把全部商品列成普通编号行（名称、价格、链接）双向同步——悬停行高亮圆点、点圆点只滚列表不滚页面；「全部加入 N 件」按钮带合计价、结果用状态消息播报，需先选尺码的用文字说明不静默失败；无障碍是结构性的：圆点是至少 24px 的真按钮、带商品名标签（「查看商品：亚麻衬衫」）与 aria-expanded、焦点框可见、白环加深边保证在繁杂照片上至少 3:1 对比、键盘顺序自上而下、图片 alt 一句话描述场景不复述商品名价格；只标有库存的单品；时尚编辑风、衬线标题配无衬线正文、单一强调色。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-31T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：webdevpuneet Shop the Look 模板（百分比定位、边缘翻转卡、脉冲点与 reduced-motion）与 Altwise 可购物图片无障碍指南（真按钮 24px、3:1 对比、自上而下顺序、普通清单兜底）及 Badger Commerce 可购物图片文档（编号清单双向同步、只滚列表、全加按钮），2026-12-31 搜索核对要点后原创改写；https://webdevpuneet.com/website-section-templates/shop-the-look/ ；https://www.getaltwise.com/guides/shop-the-look-lookbook-shoppable-image-hotspots-social-gallery-accessibility ；https://docs.bdgr.co.uk/features/shoppable-images/"
+}
+```
+
+#### 信用分模拟器：五因素权重条+What-if 开关+分数区间而非假精确 (`fin-credit-score-simulator`)
+
+```json
+{
+ "id": "fin-credit-score-simulator",
+ "title": "信用分模拟器：五因素权重条+What-if 开关+分数区间而非假精确",
+ "category": "金融",
+ "styles": [
+  "信用分模拟",
+  "What-if 推演",
+  "因素权重"
+ ],
+ "scenario": "想知道还清卡债/开新卡/逾期一次大概会把信用分推向哪边、幅度多大时",
+ "prompt": "Design an educational credit-score simulator that shows direction and rough magnitude, never fake precision. Left panel: a simplified current profile — estimated score slider (300-850), on-time payment rate and missed payments in the last 24 months, card balances and limits as editable rows so overall utilization is computed (balances divided by limits) rather than typed, average account age, credit types held, and hard inquiries in the last 6 months. Center: a gauge showing the estimated score as a range band (e.g. 656-706, 'Good') with the current band and the simulated band both marked, so the delta reads as a shift, not a promise. Below it, five factor bars with their published weights — payment history 35%, amounts owed/utilization 30%, length of history 15%, credit mix 10%, new credit 10% — each bar scored within its factor and animating when a scenario changes, with threshold hints in plain words ('under 30% utilization is good, under 10% is ideal; paying before the statement date lowers the reported balance'). Right panel: what-if toggles that can combine — pay off all card debt, pay down $X (a dollar-to-points slider), open a new card, close the oldest card, miss one payment, raise a limit — each toggle instantly re-running the model and listing which factors moved and why ('closing the oldest card cuts average age and total limit at once'). A 12/24-month timeline shows late payments and inquiries fading with time. State plainly, in the UI and not in fine print, that real scoring formulas are proprietary, this is a simplified educational model using published factor weights, no bureau data is touched, nothing leaves the browser, and using it cannot affect a real score. Calm fintech aesthetic, tabular numerals, one accent colour, colour never the only signal on the gauge.",
+ "prompt_zh": "教育型信用分模拟器，只给方向与大致幅度、绝不假精确：左栏简化当前画像——估计分滑杆（300–850）、近 24 个月准时率与逾期次数、卡余额/额度逐行可编辑使总使用率由「余额÷额度」算出而非手填、平均账龄、持有信用类型、近 6 个月硬查询；中间仪表盘把估计分显示为区间带（如 656–706「良好」），当前带与模拟带同图标记，变化读作平移而非承诺；其下五因素权重条——还款记录 35%、欠款/使用率 30%、历史长度 15%、信用组合 10%、新信用 10%，每条在因素内打分、场景变化时动画，并用大白话给阈值提示（「使用率 30% 以下好、10% 以下理想；账单日前还款降低上报余额」）；右栏可组合的 What-if 开关——还清全部卡债、还 $X（金额换分数滑杆）、开新卡、关最老卡、逾期一次、提额，每个开关即时重跑模型并列出哪些因素动了、为什么（「关最老卡同时砍平均账龄与总额度」）；12/24 个月时间线显示逾期与查询随时间淡化；在界面正文而非小字里明说真实评分公式不公开、这是用已公布权重的简化教育模型、不碰征信数据、数据不离浏览器、用它不会影响真实分数；沉稳金融科技风、等宽数字、单一强调色、仪表盘不只靠颜色传意。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-31T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：itsmyideas 信用分模拟器设想（五因素权重、场景表、免责口径）与 freecreditscoresimulator（画像输入、What-if 开关、区间估计、浏览器内运行）及 shobfree 因素模拟器（分数区间带、12/24 个月、账单日前还款提示），2026-12-31 搜索核对要点后原创改写；https://itsmyideas.com/ideas/personal-credit-score-simulator/ ；https://freecreditscoresimulator.com/ ；https://shobfree.com/credit-score-factor-simulator"
+}
+```
+
+#### 乐观更新回滚：先上屏后确认+失败不静默弹回+就地重试 (`detail-optimistic-rollback`)
+
+```json
+{
+ "id": "detail-optimistic-rollback",
+ "title": "乐观更新回滚：先上屏后确认+失败不静默弹回+就地重试",
+ "category": "细节优化",
+ "styles": [
+  "乐观更新",
+  "失败回滚",
+  "就地重试"
+ ],
+ "scenario": "勾选/点赞/改状态要秒响应，但请求失败时不能让界面悄悄变回去装没事时",
+ "prompt": "Design the optimistic-update pattern for a task checklist / issue list so it feels instant without ever lying. On action, apply the change to the screen in the same tick (well under 50ms) but render it as pending, not fact: slightly reduced opacity plus a small 'saving' affordance on that row, and keep the confirmed server state and the optimistic overlay as separate layers so rollback is simply dropping the pending layer, never overwriting real data. Snapshot the previous value before applying, not after. On success, the pending styling fades and nothing else moves. On failure, never silently snap back: animate the row reverting so the causality is visible, mark it with a subtle amber edge, and put the server's reason next to the item itself ('Couldn't close — this issue was reassigned') with a one-click Retry that replays the same action; a toast may accompany it but must not be the only place the reason lives, because toasts disappear. Queue rapid repeat actions on the same item so a slow failure cannot undo a newer success, and guard double-submit while pending even though the UI already looks done. Draw the boundary explicitly in the design: cheap reversible actions (tick, like, rename, reorder) are optimistic; irreversible or high-stakes ones (ship, pay, delete permanently, trade) wait for the server with a pending state, and a pending optimistic item can never be the input to an irreversible step (the Ship button stays disabled while any task is still open on the server, whatever the screen shows). Offline, queue the mutation and show a 'will sync' state instead of an error banner. Include a small demo toggle that forces the next save to fail so the rollback path is reviewable. Restrained product aesthetic, motion under 300ms, reduced-motion respected.",
+ "prompt_zh": "为任务清单/工单列表设计乐观更新：操作当帧上屏（远低于 50ms）但渲染成「待确认」而非事实——该行略降透明度加小「保存中」标记，已确认的服务端状态与乐观覆盖层分开存，回滚只是丢掉待确认层、永不覆盖真实数据；快照在应用修改之前拍、不是之后；成功时待确认样式淡去、其余纹丝不动；失败时绝不静默弹回——行以动画回退让因果可见、加 subtle 琥珀色边、把服务端原因写在条目旁边（「无法关闭——该工单已被转派」）并给一键重试重放同一操作，Toast 可陪衬但不能是原因的唯一存放处（Toast 会消失）；同一条目的快速连操作排队执行，慢失败不能撤销新成功；界面看着已完成也要防重复提交；在设计里明画边界——便宜可逆操作（勾选/点赞/改名/排序）走乐观，不可逆或高风险操作（发货/付款/永久删除/交易）等服务端确认并显示待处理态，待确认条目永不能成为不可逆步骤的输入（只要服务端还有未完成任务，Ship 按钮就禁用，不管屏幕显示什么）；离线时把变更排队并显示「待同步」而非报错横幅；附一个强制下次保存失败的演示开关让回滚路径可评审；克制产品风、动效 300ms 内、尊重 reduced-motion。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2026-12-31T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：BuiltUX 乐观 UI 回滚工效学（静默弹回是原罪、琥珀边+可操作重试 Toast、离线队列、高风险不乐观）与 Frontend Casebook（待确认层与真实状态分离、原因写在条目旁、排队防慢失败撤销新成功、Ship 按钮口径）及 Praxis 模式（先快照后应用、双击防护），2026-12-31 搜索核对要点后原创改写；https://builtux.com/optimistic-ui-rollback-ergonomics-saas/ ；https://frontendcasebook.com/optimistic-ui-rollback/ ；https://praxis.devstash.me/learn/data-layer/optimistic-ui-implementation-patterns"
+}
+```
+
+## 2027-01-01 · 公开渠道收集（正则测试器/Diff 查看器/填字游戏/文档抽取校对/温控周排程）
+
+- 状态：2027-01-01 搜索核对各来源要点后按统一格式原创改写，标注「同类收集，非原作摘录」；与正式库及待验证区去重，五主题库内均无同类条目。
+- 说明：本批 5 条均为待验证候选，未进 prompts.json 正式库；验证通过后转入并补 verified 与 previews 效果图。
+
+### 本批新增待验证条目（5 条）
+
+#### 正则表达式测试器：实时匹配高亮+捕获组清单+替换预览+回溯超时防护 (`tool-regex-tester`)
+
+```json
+{
+ "id": "tool-regex-tester",
+ "title": "正则表达式测试器：实时匹配高亮+捕获组清单+替换预览+回溯超时防护",
+ "category": "效率工具",
+ "styles": [
+  "正则测试",
+  "开发者工具",
+  "实时高亮"
+ ],
+ "scenario": "写或接手一条正则，要立刻确认它匹配了什么、捕获组抓到了什么、替换后变成什么样时",
+ "prompt": "Design a regex tester that explains itself while you type. Top: one monospace pattern field between slashes with flag toggles beside it (g, i, m, s, u, y), each flag labelled with what it does in plain words ('m: ^ and $ match at line starts'), not just its letter. Below left, a test-text area where matches highlight live in alternating colours so neighbours are distinguishable, zero-length matches render as a thin caret bar instead of disappearing, and capture groups inside a match get their own dashed outline — nested groups included, so the highlighting must be built from match indices, not string replacement. Below right, a match list: each row shows match number, character offset ('#3 @ 47'), the matched text, and every numbered and named group with its value, an optional group that did not participate shown as '(did not participate)' rather than blank or undefined. A replace field previews the substitution live supporting $1, $<name> and $&, with the changed spans marked in the result. Errors are first-class: an invalid pattern shows the engine's own message next to the field while the last good highlighting stays visible, dimmed, instead of blanking. Run matching in a worker with a hard timeout (about 1.5s) so a catastrophic-backtracking pattern like (a+)+b reports 'timed out — likely catastrophic backtracking' instead of freezing the tab, and warn when u is off and the text contains emoji or CJK, since . then matches half a character and \\w never matches Chinese. Preset chips (email, URL, UUID, ISO date, hex colour) load pattern plus sample text together, with a note that presets check shape, not meaning (2026-02-31 passes the date shape). Everything runs in the browser, nothing is uploaded; copy buttons for pattern and result with confirmation states. Quiet developer-tool aesthetic, tabular numerals, one accent colour.",
+ "prompt_zh": "边打边自解释的正则测试器：顶部等宽模式框夹在斜杠之间、旁边是带大白话说明的标志开关（g/i/m/s/u/y，如「m：^ 与 $ 匹配行首行尾」）不只给字母；左下测试文本里匹配实时高亮、相邻匹配交替配色、零长度匹配画成细竖条不消失，捕获组在匹配内有自己的虚线框（含嵌套组，高亮须按索引构建而非字符串替换）；右下匹配清单每行给序号、字符偏移（「#3 @ 47」）、匹配文本与每个编号/命名组的值，未参与的可选组写「（未参与）」而非空白或 undefined；替换框实时预览、支持 $1/$<name>/$& 并标记改动片段；错误是一等公民——模式非法时在框旁显示引擎原话、上一版正确高亮变淡保留不清空；匹配跑在 Worker 里带约 1.5 秒硬超时，(a+)+b 这类灾难性回溯报「超时——疑似灾难性回溯」而不是冻死标签页；未开 u 且文本含 emoji/中文时提醒「. 会匹配半个字符、\\w 永不匹配中文」；预设 chips（邮箱/URL/UUID/ISO 日期/十六进制颜色）同时载入模式与样例文本，并注明预设只查形状不查含义（2026-02-31 能过日期形状）；全在浏览器跑、不上传，模式与结果复制按钮带确认态；安静开发者工具风、等宽数字、单一强调色。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2027-01-01T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：Xerobit 正则测试器（标志说明、捕获组 $0/$1、替换 $&、灾难性回溯、命名组）与 SimpleToolsDaily（引擎原话报错、偏移量、未参与组、u 标志切半 emoji、零长度推进）及 Letvr（交替配色高亮、零长度细条、Worker 1.5 秒超时、\\w 不匹配中文、预设只查形状），2027-01-01 搜索核对要点后原创改写；https://xerobit.dev/tools/regex-tester/ ；https://www.simpletoolsdaily.com/textdev/regex/ ；https://letvr.com/regex-tester/"
+}
+```
+
+#### 代码 Diff 查看器：统一/分栏双视图+词级高亮+折叠未变更+忽略空白 (`detail-diff-viewer`)
+
+```json
+{
+ "id": "detail-diff-viewer",
+ "title": "代码 Diff 查看器：统一/分栏双视图+词级高亮+折叠未变更+忽略空白",
+ "category": "细节优化",
+ "styles": [
+  "Diff 查看",
+  "代码评审",
+  "词级高亮"
+ ],
+ "scenario": "评审代码或配置变更，要一眼看清改了哪几行、每行里到底改了哪个词时",
+ "prompt": "Design a code diff viewer computed from two texts, not pre-baked patch data. Header: file name, +N / −N stats counted from the diff itself, and controls — Unified | Split toggle, word-highlight switch, ignore-whitespace / ignore-case switches. Unified view is the git-style single column with dual line-number gutters (old and new), a +/−/space sign column, low-alpha green/red row tints with matching tinted gutters; split view puts old left and new right, row-aligned by change block, with a dimmed empty cell opposite unpaired additions or deletions so alignment never drifts. Both views render from the same paired op stream, so toggling is a pure re-render. Inside paired replacement lines, highlight only the changed words (a second word-level diff pass), never the whole line; when a change block replaces unequal numbers of lines, fall back to line-level shading rather than inventing misleading pairings. Long unchanged runs collapse into an 'Expand N unchanged lines' bar keeping three context lines around each change; fold bars are real buttons, keyboard-focusable, expandable with Enter, and expand-all / collapse-all act on every region at once; fold state resets when the data changes so old positions cannot point at new content. Ignore-whitespace normalises runs and trims line edges for comparison while still displaying the original text. Additions and deletions are conveyed by sign, background and accessible name together, never colour alone; the viewport is a single Tab stop with arrow-key row navigation. Identical inputs show 'Both sides are identical' with every row kept; huge diffs cap the edit distance and degrade to block replacement with a visible notice instead of blocking the main thread. On narrow containers split view degrades to unified so neither side becomes unreadable. Restrained developer-tool aesthetic, monospace code, tabular numerals.",
+ "prompt_zh": "由两段文本实算的代码 Diff 查看器（不是预烘焙补丁数据）：文件头给文件名、由 Diff 本身数出的 +N/−N 统计与控制项——统一/分栏切换、词级高亮开关、忽略空白/忽略大小写开关；统一视图是 git 式单栏、双行号槽（旧/新）、+/−/空格符号列、低透明度绿/红行底配同色行号槽；分栏视图旧左新右、按变更块行对齐，未配对的增删对面留变淡空单元格对齐永不漂移；两视图共用同一配对操作流，切换只是重渲染；配对的替换行内只高亮改动的词（第二遍词级 diff），绝不整行涂色，变更块增删行数不等时退回行级着色、不编造误导配对；长未变更段折叠成「展开 N 行未变更」条、每处变更保留三行上下文，折叠条是真按钮可键盘聚焦、Enter 展开，全部展开/全部折叠一次作用所有区域，数据变化时折叠状态重置、旧位置不指向新内容；忽略空白时比较前归一化空白串并修剪行首尾、显示仍是原文；增删由符号+背景+无障碍名共同传达、绝不只靠颜色，视口是单个 Tab 停靠点、方向键逐行导航；两边相同显示「两边完全相同」并保留所有行；超大 Diff 封顶编辑距离、降级为整块替换并明示，不阻塞主线程；窄容器下分栏自动降级统一视图、两边都不至不可读；克制开发者工具风、等宽代码、等宽数字。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2027-01-01T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：webdevpuneet 代码 Diff（LCS 实算、双行号槽、词级高亮、折叠未变更、+6/−4 统计）与 OAS-UI DiffViewer（不等行数不硬配对、折叠条键盘可达、数据变化重置折叠、符号+颜色+无障碍名、窄屏降级统一、编辑距离封顶）及 Fluxo UI（统一/分栏/内联变体、忽略空白/大小写/空行开关），2027-01-01 搜索核对要点后原创改写；https://webdevpuneet.com/ui-snippets/code-diff-viewer/ ；https://www.oas-ui.dev/en/components/diff-viewer ；https://fluxo-ui.utilsware.com/components/diff-viewer/"
+}
+```
+
+#### 填字游戏：当前词高亮+线索条常驻+检查/揭示分级+铅笔模式 (`game-crossword-puzzle`)
+
+```json
+{
+ "id": "game-crossword-puzzle",
+ "title": "填字游戏：当前词高亮+线索条常驻+检查/揭示分级+铅笔模式",
+ "category": "游戏娱乐",
+ "styles": [
+  "填字游戏",
+  "报纸风",
+  "键盘导航"
+ ],
+ "scenario": "做一个能认真玩完的每日填字：格子、线索、键盘手感和求助分级都要对时",
+ "prompt": "Design a daily crossword that plays like a newspaper puzzle, not a form. A symmetric grid (11x11 to 15x15) with black squares, small clue numbers in cell corners, and separators for hyphenated or multi-word answers. Three highlight levels at once: the cursor cell strongest, its whole current word tinted, and the crossing clue edged in the clue list — so you always know which word you are in and what crosses it. A clue bar pinned above the grid always shows the active clue with previous/next buttons, so on mobile the clue stays in view while the keyboard is up; beside or below, Across and Down clue lists where clues are buttons, the active one marked, completed ones struck through softly, and pressing a clue jumps the cursor to its first empty cell. Typing a letter advances within the word in the same frame, skipping already-filled cells; Space or tapping the cursor cell again switches Across/Down; Tab moves to the next clue (Shift+Tab back, Escape leaves the grid); arrows move cell to cell and an arrow across the current direction turns it first; Backspace clears then steps back along the typing path. Help is graded and honest: Check letter / word / puzzle marks wrong cells without filling them, Reveal letter / word fills and locks those cells in a distinct style, and the completion state reports whether help was used ('Solved' vs 'Solved with reveals') plus time, with the timer hideable and the grid hidden while paused. Pencil mode renders tentative letters smaller and grey, excluded from checking. Smart clear: clearing a word keeps letters shared with crossing answers already in progress. One hidden text input keeps focus so phone keyboards stay up; a polite live region announces clue, position in answer and cell contents for screen readers. Newsprint aesthetic: warm paper, black ink, one highlighter accent, serif clue type.",
+ "prompt_zh": "像报纸填字一样能认真玩完的每日填字：对称网格（11×11 至 15×15）带黑格、格角小线索编号、连字符/多词答案分隔线；三级高亮同时存在——光标格最强、当前整词染色、线索列表里交叉线索描边，永远知道自己在哪个词、被什么交叉；网格上方常驻线索条显示当前线索带上一条/下一条，移动端键盘弹起时线索不消失；旁/下方横向与纵向线索列表，线索是按钮、当前条标记、已完成条柔和划掉，点线索跳到其第一个空格；打字同帧在词内前进并跳过已填格，空格或再点光标格切换横/纵，Tab 跳下一条线索（Shift+Tab 回退、Esc 离开网格），方向键逐格移动且横切当前方向时先转向，退格先清除再沿打字路径回退；求助分级且诚实——检查字母/整词/全图只标记错格不填答案，揭示字母/整词填入并以区别样式锁定，完成态报告是否用过求助（「独立完成」对「借助揭示完成」）与用时，计时器可隐藏、暂停时网格隐藏；铅笔模式暂定字母更小更灰且不参与检查；智能清除——清一个词时保留与进行中交叉答案共享的字母；单个隐藏输入框保持焦点使手机键盘不收起，礼貌 live region 为读屏播报线索、词内位置与格内字母；新闻纸风：暖纸底、黑墨、单一荧光笔强调色、衬线线索字体。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2027-01-01T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：mycrossword（线索选中高亮、Tab 循环线索、智能清除保留交叉字母、检查/揭示、live region 播报）与 FeelGood Crossword（线索条常驻、三级高亮、空格切换方向、退格回退、单输入框保键盘、完成态区分是否求助）及 Crossword Classic（铅笔模式、检查格/词/全图、跳过已填格、暂停隐藏网格、计时器可隐藏），2027-01-01 搜索核对要点后原创改写；https://npm.io/package/mycrossword ；https://www.feelgood.sh/components/crossword ；https://www.appbrain.com/app/crossword-classic-daily-puzzle/com.seventysevendevelopers.crosswordclassic"
+}
+```
+
+#### AI 文档抽取校对：字段与原文区域双向高亮+逐段确认+一致性校验 (`ai-document-extraction-review`)
+
+```json
+{
+ "id": "ai-document-extraction-review",
+ "title": "AI 文档抽取校对：字段与原文区域双向高亮+逐段确认+一致性校验",
+ "category": "AI产品",
+ "styles": [
+  "文档 AI",
+  "人机协同校对",
+  "原文定位"
+ ],
+ "scenario": "AI 从发票/合同/报表里抽了字段，人要快速核对每个值是不是从对的地方读的时",
+ "prompt": "Design a human-in-the-loop review screen for AI document extraction where verification is visual, not re-typing. Left pane: the document page itself, zoomable, with each extracted value's source region outlined on the page (outline style, so dense text stays readable under it). Right pane: extracted fields in stable schema order on every document, grouped into sections, each field showing label, value, and a confidence indicator where available. The link between the panes is two-way: selecting or hovering a field highlights its exact source line or table cell and turns to the right page; hovering a region highlights every field read from it. This catches the error class a score cannot — a plausible value read from the wrong place (header instead of service line, line 1 instead of line 2) — so a value the model cannot ground to a real region is flagged 'not found in document' rather than pointing at a fake box. Review is keyboard-first and override-only: arrow keys move field to field with the highlight following, Enter edits, Esc leaves, an untouched field is accepted as extracted so confirming costs one keystroke, and retyping the same value does not count as a correction. Confirmation is per section, never whole-document-at-once: each section has a confirm button whose state says what it will do (confident values ready / only low-confidence left / section done), and deterministic consistency checks run alongside — line items sum to the total, assets equal liabilities plus equity, dates in range — with warnings pinned to the failing field group, and section-confirm skipping fields in groups that fail a check. Low-confidence and validation-failing fields are queued first, but every field remains reachable; nothing is auto-approved by a threshold alone. Every correction is logged with old value, new value, reviewer and time, and the original extraction stays immutable beside the corrected layer. Calm operations aesthetic, tabular numerals, one accent colour, colour never the only signal for confidence.",
+ "prompt_zh": "AI 文档抽取的人机协同校对屏，核对靠看、不靠重打：左栏是文档页本身（可缩放），每个抽取值在页上的来源区域以描边框标出（描边而非填充，框下密排文字仍可读）；右栏抽取字段在每份文档里都按稳定 schema 顺序分组排列，每字段给标签、值与（有则）置信度指示；两栏双向联动——选中/悬停字段高亮其确切来源行或表格单元格并翻到对应页，悬停区域高亮所有从该处读出的字段；这能抓分数抓不到的那类错——数值看着对、却读错了地方（读了页眉而非服务行、读了第 1 行而非第 2 行），模型无法定位到真实区域的值标记「文档中未找到」、不指假框；校对键盘优先且只改不确认——方向键逐字段移动高亮跟随、Enter 编辑、Esc 退出，未动字段即视为接受、确认只花一次击键，重打相同值不算修正；确认按段进行、绝不整份一键确认，每段确认按钮状态说明它将做什么（有高置信值可确认/只剩低置信/该段已完成），确定性一致性校验并行运行——明细加总等于总额、资产等于负债加权益、日期在范围内，警告钉在不通过的字段组上，段确认跳过校验失败组内的字段；低置信与校验失败字段排队在前，但每个字段都可达、没有任何字段仅凭阈值自动通过；每次修正记录旧值、新值、校对人与时间，原始抽取层保持不可变、与修正层并存；沉稳运营风、等宽数字、单一强调色、置信度不只靠颜色传意。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2027-01-01T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：side-by-side-document-review（双向高亮+连接线、原文引用定位、无法定位不给假框、逐段确认按钮三态、一致性校验跳过失败组）与 LandingAI 人机协同校对指南（来源与值并排、键盘优先、只改不确认、稳定字段顺序、描边高亮）及 SchemaCare OCR 人工校对（逐字段置信度、来源链接、阈值排队、修正日志、读错位置这类错），2027-01-01 搜索核对要点后原创改写；https://github.com/ondrej-novak/side-by-side-document-review ；https://landing.ai/guides/building-human-in-the-loop-review-workflows-for-document-ai ；https://schemacare.com/blog/ocr-with-human-review"
+}
+```
+
+#### 智能温控周排程：在家/离家双时间线+15 分钟时间块+手动覆盖恢复 (`smart-home-thermostat-schedule`)
+
+```json
+{
+ "id": "smart-home-thermostat-schedule",
+ "title": "智能温控周排程：在家/离家双时间线+15 分钟时间块+手动覆盖恢复",
+ "category": "智能家居",
+ "styles": [
+  "温控排程",
+  "周时间线",
+  "在家离家"
+ ],
+ "scenario": "给每个房间的温控器排一周温度，又要能临时手动改、改完自动回到排程时",
+ "prompt": "Design a weekly thermostat schedule editor built around two timelines per room: Home and Away. Top: room picker showing each thermostat's room, current temperature and today's schedule at a glance, plus a presence control (Auto / Home / Away) — Auto follows household presence and says so ('Away because nobody is home'), manual override is explicit and reversible. The week renders as seven day rows (Monday to Sunday), each a 24-hour coloured timeline that expands into its time blocks; blocks sit on a 15-minute grid, each block set to a target temperature in half-degree steps or Off — and where a device cannot truly turn off, Off is labelled as frost protection with its floor temperature, not pretending. Editing a block (tap to change start, end, temperature; drag edges to resize) shortens or replaces overlapping neighbours the way calendar apps do, and the day can never contain a gap or an overlap — the timeline is always fully covered, which the UI states. An 'Every day' mode edits one 24-hour card applied to all seven days; 'By day' gives each day its own, and switching modes explains what will happen before it happens. Copy one day and paste it onto others, or copy a whole room's schedule to other rooms, with the target days/rooms named in the confirmation. Manual changes are a first-class state, not an error: when someone turns the thermostat by hand, the room card shows what it was set to, when, how long the hold lasts (until next block / set duration / until restored, chosen per room) and a one-tap 'Restore schedule'; quick holds like 'Comfort 2h' and 'Eco 2h' cover the unexpected stay-home or shopping trip and return to the plan by themselves. The plan card always answers 'what happens next' in words ('Following the plan — next: Eco 18° at 22:00'). Celsius/Fahrenheit toggle converts every value including block labels; temperature is never conveyed by colour alone — every block carries its number. Calm home aesthetic, tabular numerals, one warm accent for heating and one cool for eco, AA contrast.",
+ "prompt_zh": "围绕每房间两条时间线（在家/离家）的温控周排程编辑器：顶部房间选择器一览每个温控器的房间、当前温度与今日排程，另有在场控制（自动/在家/离家）——自动跟随家庭在场状态并说明原因（「因无人在家而离家」），手动覆盖明确且可撤销；一周渲染为周一至周日七行、每行是可展开为时间块的 24 小时彩色时间线，时间块落在 15 分钟网格上、每块设目标温度（半度步进）或关闭，设备无法真关时「关闭」标注为防冻保护并给下限温度、不装样子；编辑时间块（点按改起止与温度、拖边缘改时长）像日历应用一样缩短或替换重叠邻块，一天之内永无空缺也永无重叠——时间线始终全覆盖且界面明说；「每天相同」模式编辑一张 24 小时卡应用到七天，「按天」模式各天独立，切换模式前先说明将发生什么；可复制一天粘贴到其他天、或把整间房排程复制到其他房间，确认框里点名目标天/房间；手动改温是一等状态而非错误——有人手调温控器时房间卡显示调到了多少、何时调的、保持多久（到下一时间块/固定时长/直到恢复，按房间选）与一键「恢复排程」，「舒适 2 小时」「节能 2 小时」快捷保持应付临时在家或出门购物、到期自动回排程；排程卡永远用文字回答「接下来发生什么」（「跟随排程——下一步：22:00 节能 18°」）；摄氏/华氏切换转换所有数值含时间块标签，温度绝不只靠颜色传达、每块带数字；沉稳家居风、等宽数字、制热暖色与节能冷色各一强调、AA 对比。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2027-01-01T09:12:00+08:00",
+ "source": "同类收集，非原作摘录：Smart Heating Schedule（在家/离家双周排程、七天彩色时间线、15 分钟时间块、重叠缩短/替换、复制天/复制房间、在场自动切换、手动覆盖恢复与保持时长）与 AktIOme 气候页（舒适/节能/关闭、周计划卡「下一步」文字、舒适 2h/节能 2h、半度步进、保存前不生效），2027-01-01 搜索核对要点后原创改写；https://github.com/talhaucar/smart-heating-schedule ；https://community.home-assistant.io/t/smart-heating-schedule-weekly-home-away-heating-schedules-for-any-climate-entity/1034569 ；https://www.aktiome.com/docs/en/app_climate.html"
+}
+```
+
+#### 塔防游戏 HUD：波次预告+建造卡四态+塔检视面板+射程环 (`game-tower-defense-hud`)
+
+```json
+{
+ "id": "game-tower-defense-hud",
+ "title": "塔防游戏 HUD：波次预告+建造卡四态+塔检视面板+射程环",
+ "category": "游戏娱乐",
+ "styles": [
+  "塔防",
+  "游戏 HUD",
+  "波次预告"
+ ],
+ "scenario": "做塔防游戏局内界面，玩家要一眼看清资源、下一波敌人和每座塔的升级取舍时",
+ "prompt": "Design an in-match tower-defense HUD. Top bar: lives, gold, wave x/y with enemies remaining, score and a wave timer, each with gain/loss/urgent flash states; boss waves get a segmented boss health bar. Bottom build tray: tower cards (arrow, cannon, frost, fire, lightning, support) each with cost, hotkey and four states — normal, hover, armed for placement, disabled when unaffordable (cost shown in red with the shortfall). Placing a tower shows its range ring on the map, green on valid tiles and red on blocked ones, with a ghost footprint; support towers show their aura radius separately. Selecting a placed tower opens an inspector panel: portrait, tier stars, damage/range/fire-rate pips, targeting toggle (first / last / strongest / closest), upgrade A/B buttons previewing exactly what the next tier adds, and sell with its refund value. A wave-preview strip shows the next wave's enemy-type chips with counts (fast, armored, flying, healer, boss) so the player can prepare counters, plus a 'call next wave early' button showing the bonus gold for starting now. Controls: pause, game speed x1/x2/x3, next wave, abilities with radial cooldown sweep and ready glow. Notifications are animated banners: wave incoming, low lives, not enough gold, perfect wave. All numbers are live text over text-free art, tabular numerals, readable at a glance mid-battle.",
+ "prompt_zh": "塔防局内 HUD：顶栏生命/金币/波次 x/y 与剩余敌人/分数/波次计时，带增减与紧急闪烁态，Boss 波有分段血条；底部建造栏塔卡（箭/炮/冰/火/电/支援）带造价、热键与四态——正常/悬停/已选中待放置/买不起置灰（造价标红并写差多少）；放置时地图显示射程环，合法格绿、非法格红带幽灵占位，支援塔另显光环半径；选中已建塔开检视面板：头像、阶级星、伤害/射程/射速刻度、索敌切换（最前/最后/最强/最近）、升级 A/B 预览下一阶到底加什么、出售带返还额；波次预告条给下一波敌人类型 chips 带数量（快速/重甲/飞行/治疗/Boss）方便备克制，另有「提前开波」按钮写清奖励金币；控制含暂停、倍速 x1/x2/x3、下一波、技能径向冷却扫过+就绪发光；通知是动画横幅（波次来袭/生命告急/金币不足/完美波次）；所有数字是活文字叠在无字美术上、等宽数字、战斗中一眼可读。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2027-01-02T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：Runeforged Tower Defense HUD（建造卡四态、波次预告图标、射程环、索敌四档、Boss 警告）与 Faction Wars（顶栏+底部建造栏+右侧塔面板、提前开波倒计时）及 WW2 Tower Defense UI Kit（塔面板下一阶预览、出售），2027-01-02 搜索核对要点后原创改写；https://deltacorestudio.itch.io/runeforged-tower-defense-hud ；https://zotgame.com/games/faction-wars ；https://yupigame.itch.io/ww2-tower-defense-ui-kit"
+}
+```
+
+#### 车机辅助驾驶环境视图：车道与周围车辆感知+变道计划预告+状态分级 (`car-adas-environment-view`)
+
+```json
+{
+ "id": "car-adas-environment-view",
+ "title": "车机辅助驾驶环境视图：车道与周围车辆感知+变道计划预告+状态分级",
+ "category": "车机出行",
+ "styles": [
+  "辅助驾驶",
+  "环境感知",
+  "车机 HMI"
+ ],
+ "scenario": "做智能驾驶中控/仪表视图，要让驾驶员一眼看懂车看到了什么、打算做什么时",
+ "prompt": "Design an ADAS environment visualization for a car cockpit. Center: the ego car seen from behind-above on a multi-lane road rendered in calm 3D — detected lane markings, the current lane highlighted, and surrounding vehicles, trucks, motorcycles and bicycles as simple models at their real relative positions, drawn only as far ahead and to the sides as perception is confident, fading out where sensor range ends rather than inventing empty road. A navigation 'carpet' — a highlighted path flowing along the correct lane — removes ambiguity at complex junctions. Automation transparency is the core: the display always states what the system perceives, what it is doing and what it expects next, with an explicit state machine (OFF / STANDBY / ACTIVE / TRANSITIONING / FAILED) mapped to icon, text and colour together. When the system plans a lane change, show the plan before moving: the target lane tinted, a curved path bending into it and a box marking where the car will end up, including a vehicle approaching from behind in the target lane even if hidden by a pillar; during the change the path follows the car across the line. Adaptive cruise shows whether a lead vehicle is locked and the set gap; traffic-sign recognition shows the current limit. Warnings are tiered — informational blue, cautionary amber, warning red with chime — and a takeover request gives a minimum 5-10 seconds with a countdown bar. Map-based detail (lane geometry from map data) fades smoothly to sensor-only view when map confidence drops, and the UI says which mode it is in. Glanceable in under two seconds: draw less, no decoration, large type.",
+ "prompt_zh": "车机辅助驾驶环境视图：中央自车后上方视角的平静 3D 多车道道路——识别到的车道线、当前车道高亮、周围轿车/货车/摩托/自行车按真实相对位置以简模呈现，只画感知有把握的范围、传感器边缘淡出而不编造空路；导航「地毯」高亮路径沿正确车道流动，复杂路口不含糊；核心是自动化透明——界面永远说明系统看到了什么、正在做什么、接下来期望什么，状态机明确（关闭/待命/激活/过渡/故障）以图标+文字+颜色共同映射；系统计划变道时先展示计划再动：目标车道染色、弯曲路径弯入、框标记落点，目标车道后方来车即使被 A 柱挡住也画出来，变道中路径跟随车辆跨线；自适应巡航显示是否锁定前车与设定跟车距离，交通标志识别显示当前限速；警告分级——信息蓝、提醒琥珀、警告红加提示音，接管请求至少提前 5–10 秒带倒计时条；地图级细节（地图车道几何）在地图置信度下降时平滑淡出为纯传感器视图，并明说当前模式；两秒内一瞥可读：少画、无装饰、大字号。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2027-01-02T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：CARIAD/Audi IFA 环境视图（地图级 HIGH 与传感器 LOW 双模式、导航地毯、约 200 米感知）与 ADAS 界面设计（自动化透明、状态机、警告三级、接管提前量）及极越驾驶视图（先展示变道计划、目标车道落点框、被柱遮挡的后车），2027-01-02 搜索核对要点后原创改写；https://cariad.technology/de/en/news/stories/see-what-the-car-sees.html ；https://cstopics.com/encyclopedia/hci/mobile-and-responsive-design/cross-platform-and-automotive/adas-interface-design ；https://peixinyao.com/work/driving-states/"
+}
+```
+
+#### 弃购挽回邮件：确切商品图+单一 CTA+三封序列分工 (`email-abandoned-cart-recovery`)
+
+```json
+{
+ "id": "email-abandoned-cart-recovery",
+ "title": "弃购挽回邮件：确切商品图+单一 CTA+三封序列分工",
+ "category": "邮件模板",
+ "styles": [
+  "弃购挽回",
+  "电商邮件",
+  "单栏布局"
+ ],
+ "scenario": "给电商店铺做购物车挽回邮件，要把人带回结账而不是训练他们等折扣时",
+ "prompt": "Design an abandoned-cart recovery email as a three-email sequence with distinct jobs. Email 1 (30-60 minutes after abandonment) is a pure reminder, no discount — discounting first trains shoppers to abandon for offers. Single column, mobile-first: small logo only (no nav bar pushing the product down), one-line headline, then the exact abandoned product as the hero — large image (400-600px) in the correct colour and variant, product name, variant details, quantity and visible price. One primary CTA directly below the product, the highest-contrast element in the layout, full-width on mobile with at least 44px height, linking back to the cart with items preserved; body copy under 150 words, one trust line (free returns / shipping speed) below the CTA. Email 2 (24 hours) addresses objections: one or two short reviews with star rating under the product title, return policy, still one CTA. Email 3 (72 hours) closes with a time-limited offer: discount code in a dashed-border coupon box directly above the CTA, original price struck through beside the discounted price, expiry stated plainly. Multiple items use anchor-and-list: the highest-value item as the large hero, the rest as a compact thumbnail list. Urgency must be genuine — real stock counts only ('only 3 left' when true), never manufactured scarcity. Subject lines name the product. Dark-mode safe, minimum 14px body text, unsubscribe and physical address in the footer.",
+ "prompt_zh": "弃购挽回邮件做成三封分工明确的序列：第 1 封（弃购后 30–60 分钟）纯提醒、不给折扣——先给折扣会训练顾客为优惠而弃购；单栏移动优先：只有小 logo（无导航栏把商品往下推）、一行标题，然后确切的弃购商品当主角——大图（400–600px）正确颜色与规格、商品名、规格细节、数量与可见价格；商品正下方一个主 CTA，是版面里对比最强的元素、移动端全宽至少 44px 高，链回保留商品的购物车；正文 150 词以内，CTA 下方一行信任信息（免费退货/发货速度）；第 2 封（24 小时）处理顾虑：商品名下星级评分、一两条短评价、退货政策，仍只有一个 CTA；第 3 封（72 小时）以限时优惠收尾：折扣码放在 CTA 正上方的虚线边框优惠券框里，原价划线与折后价并排，到期时间明说；多件商品用锚点+列表：最高价值一件大图主角、其余紧凑缩略图列表；紧迫感必须真实——只用真实库存数（真剩 3 件才写），绝不制造稀缺；主题行点名商品；深色模式安全、正文至少 14px、页脚退订与实体地址。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2027-01-02T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：弃购邮件模板指南（三封序列 30 分钟/24 小时/72 小时、首封不给折扣、五要素）与 Geysera 弃购邮件设计（单栏、商品图为核心、CTA 44px、正文 150 词）及 NeuroAds 版式（锚点+列表、虚线优惠券框、真实紧迫），2027-01-02 搜索核对要点后原创改写；https://dev.to/marcus_the_architect/abandoned-cart-email-templates-that-actually-convert-2026-59hh ；https://www.geysera.com/blog/abandoned-cart-email/abandoned-cart-email-design-templates-layout-and-cta-best-practices-for-2026 ；https://neuroads.ai/articles/cart-abandonment-email-visual-layouts"
+}
+```
+
+#### K 歌舞台：逐字歌词高亮+音高引导线+逐行评级+点歌队列 (`content-karaoke-stage`)
+
+```json
+{
+ "id": "content-karaoke-stage",
+ "title": "K 歌舞台：逐字歌词高亮+音高引导线+逐行评级+点歌队列",
+ "category": "内容社交",
+ "styles": [
+  "K 歌",
+  "逐字歌词",
+  "音高评分"
+ ],
+ "scenario": "做家庭/聚会 K 歌界面，唱的人要跟得上词、看得见音准，排队的人要知道轮到谁时",
+ "prompt": "Design a karaoke stage screen for a living-room party. Center stage: word-by-word lyrics in large type (classic 2-line or immersive 4-line layout), the current word filling with colour exactly as it is sung, the next line dimmed below; after instrumental gaps, count-in dots appear before the entry so nobody misses the first word. A live pitch guide runs beside the lyrics: the melody drawn as note bars on a pitch lane with the singer's detected pitch as a moving trail, so flat or sharp is visible at a glance; each finished line gets an instant rating — PERFECT / GREAT / GOOD / MISS — and a running score. The queue is always visible: reserved songs with who requested them and position (R:1, R:2), next song announced, priority push-to-top for urgent requests, and a QR code so guests can queue from their phones without an account. Controls that never block the lyrics: key shift -6 to +6 semitones, tempo 50-150%, guide vocal toggle, microphone reverb/echo, skip and restart. Duet and relay modes colour-code each singer's lines and score them separately with a team total. After the song, a score card breaks down pitch, stability, rhythm and long notes with a reason per line, then flows straight into the next reserved track. Wrong lyrics can be swapped from the queue or stage; readings (pinyin/furigana) toggle per singer. Neon-but-readable aesthetic, lyrics legible from across the room, tabular score numerals.",
+ "prompt_zh": "客厅聚会 K 歌舞台：中央大字逐字歌词（经典双行或沉浸四行），当前字随演唱精确填色、下一行在下方变淡，间奏后进唱前出现倒数点、没人错过第一个字；歌词旁实时音高引导——旋律画成音高泳道上的音符条、演唱者检测音高是移动轨迹，偏低偏高一眼可见，每行唱完即时评级 PERFECT/GREAT/GOOD/MISS 并累计分数；点歌队列常驻可见：已点歌曲带点歌人与顺位（R:1、R:2）、下一首预告、紧急请求置顶、二维码让客人手机点歌免账号；控制项永不遮歌词：升降调 ±6 半音、速度 50–150%、原唱引导开关、麦克风混响/回声、切歌与重唱；对唱与接力模式按歌手给歌词行配色、分别评分加团队总分；唱完评分卡拆解音准/稳定/节奏/长音并逐行给原因，然后直接进入下一首已点歌曲；歌词错了可从队列或舞台更换，拼音/注音按歌手开关；霓虹但可读、歌词隔屋可辨、分数等宽数字。",
+ "tools": [
+  "v0",
+  "Lovable",
+  "Cursor"
+ ],
+ "added_at": "2027-01-02T08:10:00+08:00",
+ "source": "同类收集，非原作摘录：KeyUp 自托管 K 歌（逐字歌词、音高引导、逐行评级、接力/对唱、扫码点歌）与 KaraOkeGO（双行/四行歌词、升降调 ±6、预订队列 R:1/R:2、置顶）及 SingZ（逐字高亮、进唱倒数点、音符条钢琴卷帘），2027-01-02 搜索核对要点后原创改写；https://github.com/owenliu0924/KeyUp ；https://apps.apple.com/sg/app/karaokego/id6822927089 ；https://github.com/lexasoft123/SingZ"
+}
+```
